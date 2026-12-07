@@ -13,6 +13,8 @@ The [production architecture](production-architecture.md) defines the full studi
 
 The current milestone is only the video output. Creative direction is recognizable, stylized Mahabharata heroes. The current shot is an Arjuna-inspired test of focus using an attributed, customized rigged character. Follow the [step-by-step video proof plan](video-proof-plan.md). Publishing and analytics remain planned.
 
+Use the [one-minute quality pipeline](one-minute-quality-pipeline.md) for recurring A/B/C comparisons and independent review.
+
 ## Current asset direction
 
 Episode rendering is paused. The user rejected childish or chibi proportions. Follow the [adult character and motion plan](character-production-plan.md) and use the [Arjuna look review](arjuna-look-review.md) for the visual approval gate before building out the cast. The old KayKit shot remains a pipeline test. Rejected chibi asset experiments are outside the repo under `/workspace/mayachaya-cast`.
