@@ -16,7 +16,7 @@ CC BY attribution should include asset name, creator, source link, license and c
 
 Retrieved Mesh2Motion's formal walk, subtle idle, bow draw and a held pose from its CC0 human animation library. Blender 4.3.2 could not import the upstream meshopt-compressed GLBs directly. Converted the embedded compression with pinned meshoptimizer 0.24.0 and opened all four in Blender. Each imported on a 66-bone armature. Blender sampled different poses in the walk, idle and draw. The hold is a static pose.
 
-The verified files and report are in `/workspace/mayachaya-sourced-motion/blender-ready`. [The asset lock](../assets/royal-motion-source.lock.json) records original and converted checksums. [Upstream asset license](https://github.com/Mesh2Motion/mesh2motion-app/blob/342da14956893dab0d2a4687588c2ce09f423e01/LICENSE-CC0.MD).
+The verified files, license and report are available as the [Blender-ready motion pack](../assets/motion/royal-motion-blender.tar.gz) in this checkout. [The asset lock](../assets/royal-motion-source.lock.json) records original and converted checksums. [Upstream asset license](https://github.com/Mesh2Motion/mesh2motion-app/blob/342da14956893dab0d2a4687588c2ce09f423e01/LICENSE-CC0.MD).
 
 For conversion, retrieve the [meshoptimizer 0.24.0 archive](https://registry.npmjs.org/meshoptimizer/-/meshoptimizer-0.24.0.tgz), extract `package/meshopt_decoder.module.js` as `meshopt_decoder.mjs`, and run `node scripts/decompress_motion_glb.mjs meshopt_decoder.mjs input.glb output.glb`. The converter checks the decoder hash. These clips have not been retargeted to the existing 163-bone adult Arjuna puppet.
 
