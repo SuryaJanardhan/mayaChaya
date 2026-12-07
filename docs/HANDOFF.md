@@ -11,7 +11,7 @@ Start here with [workspace instructions](../AGENTS.md). This file records where 
 
 The [production architecture](production-architecture.md) defines the full studio scope, including MCP, versioned assets, automated YouTube and Instagram publishing, and feedback from analytics. The five-second target is an integration test on the path to that full system.
 
-The current milestone is only the video output. Follow the [step-by-step video proof plan](video-proof-plan.md). Publishing and analytics remain planned.
+The current milestone is only the video output. Creative direction is recognizable, stylized Mahabharata heroes. The current shot is an Arjuna-inspired test of focus using an attributed, customized rigged character. Follow the [step-by-step video proof plan](video-proof-plan.md). Publishing and analytics remain planned.
 
 ## Implementation order
 

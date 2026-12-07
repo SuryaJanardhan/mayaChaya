@@ -15,3 +15,12 @@ python3 -m mayachaya render --manifest examples/video-proof.json --output /works
 ```
 
 The output directory receives the MP4, keyframes, FFprobe data, render log and run report. Run the same command to reuse verified PNGs. The fixture uses original Blender geometry, articulated transform pivots and synthesized audio, with no separate asset downloads.
+
+### Arjuna-inspired fixture
+
+Place the pinned KayKit asset from `assets/arjuna-base.lock.json` in the Cloud asset directory. The runner verifies the checksum and works offline after the asset is staged.
+
+```sh
+python3 -m mayachaya render --manifest examples/video-proof-arjuna.json \
+  --asset-dir /workspace/mayachaya-assets --output /workspace/mayachaya-video-arjuna
+```

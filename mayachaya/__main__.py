@@ -17,6 +17,8 @@ import zlib
 
 
 SCENE = Path(__file__).with_name("scene.py")
+RIGGED_SCENE = SCENE.with_name("rigged_scene.py")
+ASSET_LOCK = SCENE.parent.parent / "assets" / "arjuna-base.lock.json"
 FIELDS = {"version", "shot", "frames", "fps", "cue_frame", "width", "height", "samples", "seed"}
 
 
@@ -30,8 +32,10 @@ def run(*args, capture=False, log=None):
 
 def validate(path):
     config = json.loads(path.read_text())
-    if not isinstance(config, dict) or set(config) != FIELDS:
+    if not isinstance(config, dict) or set(config) - {"asset"} != FIELDS:
         raise ValueError("Expected exactly the version 1 video proof fields")
+    if "asset" in config and config["asset"] != "arjuna-base":
+        raise ValueError("Unsupported character asset")
     if any(type(config[key]) is not int for key in FIELDS - {"shot"}):
         raise ValueError("Numeric settings must be integers")
     if (config["version"], config["shot"], config["frames"], config["fps"]) != (
@@ -122,13 +126,26 @@ def verify(probe, config):
         raise ValueError("Output streams do not match the expected duration")
 
 
-def render(config, output):
+def resolve_asset(config, asset_dir):
+    if "asset" not in config:
+        return None
+    if asset_dir is None:
+        raise ValueError("The rigged fixture requires --asset-dir")
+    lock = json.loads(ASSET_LOCK.read_text())
+    asset = (asset_dir / lock["file"]).resolve()
+    if hashlib.sha256(asset.read_bytes()).hexdigest() != lock["sha256"]:
+        raise ValueError("Rogue.glb does not match the pinned asset checksum")
+    return asset
+
+
+def render(config, output, asset):
     started = time.monotonic()
     tools = {tool: run(tool, "--version" if tool == "blender" else "-version", capture=True)
              .splitlines()[0] for tool in ("blender", "ffmpeg", "ffprobe")}
     inputs = hashlib.sha256(
         json.dumps({"config": config, "blender": tools["blender"]}, sort_keys=True).encode()
         + SCENE.read_bytes()
+        + (RIGGED_SCENE.read_bytes() + ASSET_LOCK.read_bytes() if asset else b"")
     ).hexdigest()
     frames_dir = output / "frames" / inputs
     frames_dir.mkdir(parents=True, exist_ok=True)
@@ -141,9 +158,13 @@ def render(config, output):
     print(f"Rendering {len(missing)} frames, reusing {config['frames'] - len(missing)}", flush=True)
     if missing:
         with (output / "blender.log").open("a") as log:
+            script = RIGGED_SCENE if asset else SCENE
+            scene_args = [str(config_path), str(frames_dir)]
+            if asset:
+                scene_args.append(str(asset))
             run("blender", "-b", "-noaudio", "--factory-startup", "-t", "3",
-                "--python-exit-code", "1", "--python", str(SCENE.resolve()), "--",
-                str(config_path), str(frames_dir), *map(str, missing), log=log)
+                "--python-exit-code", "1", "--python", str(script.resolve()), "--",
+                *scene_args, *map(str, missing), log=log)
     if not all(valid_png(frames_dir / f"{frame:04d}.png", config["width"], config["height"])
                for frame in frame_numbers):
         raise ValueError("Render did not produce all expected PNG frames")
@@ -151,9 +172,21 @@ def render(config, output):
     audio = output / "audio.wav"
     cue = soundtrack(audio, config)
     pending = output / ".video.mp4"
+    filters = []
+    if asset:
+        alpha = "alpha='max(0,min(1,min(t/0.35,(2.18-t)/0.55)))'"
+        title = (
+            "drawtext=font=DejaVu Serif:text=ARJUNA:fontcolor=0xffe3aa:"
+            "fontsize=h*0.050:x=(w-tw)/2:y=h*0.119:shadowcolor=black:shadowx=2:shadowy=2:"
+        )
+        subtitle = (
+            "drawtext=font=DejaVu Serif:text=The eye of the bird:fontcolor=white:"
+            "fontsize=h*0.022:x=(w-tw)/2:y=h*0.18:"
+        )
+        filters = ["-vf", f"hqdn3d=2.5:2:3:2.5,{title}{alpha},{subtitle}{alpha}"]
     run("ffmpeg", "-nostdin", "-hide_banner", "-loglevel", "error", "-y",
         "-framerate", str(config["fps"]), "-start_number", "1", "-i", str(frames_dir / "%04d.png"),
-        "-i", str(audio), "-map", "0:v:0", "-map", "1:a:0",
+        "-i", str(audio), "-map", "0:v:0", "-map", "1:a:0", *filters,
         "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(pending))
     probe = json.loads(run("ffprobe", "-v", "error", "-count_frames", "-show_streams",
@@ -179,14 +212,16 @@ def main():
     parser.add_argument("command", choices=("render",))
     parser.add_argument("--manifest", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
+    parser.add_argument("--asset-dir", type=Path)
     args = parser.parse_args()
     try:
         config = validate(args.manifest)
+        asset = resolve_asset(config, args.asset_dir)
         output = args.output.resolve()
         output.mkdir(parents=True, exist_ok=True)
         with (output / ".render.lock").open("a") as lock:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-            render(config, output)
+            render(config, output, asset)
     except (ValueError, OSError, subprocess.CalledProcessError) as error:
         parser.exit(1, f"Video proof failed: {error}\n")
 
