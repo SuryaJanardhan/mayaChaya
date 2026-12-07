@@ -11,6 +11,8 @@ Start here with [workspace instructions](../AGENTS.md). This file records where 
 
 The [production architecture](production-architecture.md) defines the full studio scope, including MCP, versioned assets, automated YouTube and Instagram publishing, and feedback from analytics. The five-second target is an integration test on the path to that full system.
 
+The current milestone is only the video output. Follow the [step-by-step video proof plan](video-proof-plan.md). Publishing and analytics remain planned.
+
 ## Implementation order
 
 1. After the project owner approves implementation, build a small headless Blender and FFmpeg workflow using installed tools. Resolve one commercially cleared rig and compatible movement, add an intentional camera move and light, and put one sound cue on the authored action event. Record provenance before importing assets. Get separate approval if a step requires installation or a large download.
