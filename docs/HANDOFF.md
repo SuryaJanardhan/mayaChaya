@@ -13,6 +13,10 @@ The [production architecture](production-architecture.md) defines the full studi
 
 The current milestone is only the video output. Creative direction is recognizable, stylized Mahabharata heroes. The current shot is an Arjuna-inspired test of focus using an attributed, customized rigged character. Follow the [step-by-step video proof plan](video-proof-plan.md). Publishing and analytics remain planned.
 
+## Current asset direction
+
+Episode rendering is paused. The user rejected childish or chibi proportions. Follow the [adult character and motion plan](character-production-plan.md) and show one Arjuna look review before building out the cast. The old KayKit shot remains a pipeline test. Rejected chibi asset experiments are outside the repo under `/workspace/mayachaya-cast`.
+
 ## Implementation order
 
 1. After the project owner approves implementation, build a small headless Blender and FFmpeg workflow using installed tools. Resolve one commercially cleared rig and compatible movement, add an intentional camera move and light, and put one sound cue on the authored action event. Record provenance before importing assets. Get separate approval if a step requires installation or a large download.
