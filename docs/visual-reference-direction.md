@@ -4,7 +4,7 @@ The two screenshots supplied by the user inform separate production choices. Fin
 
 ## Workflow reference
 
-The screenshot advertises a Claude + Blender setup with more than 50 systems and names `/finn-x-blender-mcp`. The [public landing page](https://finnardley.com/) asks for the exact X post URL and a follow check before unlocking the matching file. The package was not inspected, installed or executed. A GitHub repository search for the exact skill name returned zero results. If the user provides the downloaded archive, inspect its docs, license and source files before using it.
+The screenshot advertises a Claude + Blender setup with more than 50 systems and names `/finn-x-blender-mcp`. The [public landing page](https://finnardley.com/) asks for the exact X post URL and a follow check before unlocking the matching file. The package was not inspected, installed or executed. A GitHub repository search for the exact skill name returned zero results. The user subsequently supplied the single-file guide. See the [review and adopted techniques](finn-blender-workflow-review.md).
 
 For mayaChaya, the applicable workflow is an interactive Blender MCP for inspection, posing and tool-assisted authoring, plus a checked-in Blender Python CLI for deterministic renders and final output. Compare any third-party skill to the project's actual bottlenecks, which are facial quality, credible movement, garment fit, light and color, and inspection of revisions. [Existing Blender MCP candidate](https://github.com/ahujasid/mcp-for-blender).
 
