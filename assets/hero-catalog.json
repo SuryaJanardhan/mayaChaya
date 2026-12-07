@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "characters": {
+    "character.arjuna.v1": {
+      "collection": "Arjuna_Hero_v1",
+      "rig": "Arjuna | MakeHuman skeleton",
+      "library": "arjuna-hero-v1.blend",
+      "fps": 24,
+      "actions": {
+        "quiet_hold": {
+          "blender_action": "Arjuna_QuietHold",
+          "frames": 24,
+          "description": "A planted, near-neutral hold with a small head shift."
+        },
+        "focus_right": {
+          "blender_action": "Arjuna_FocusRight",
+          "frames": 48,
+          "description": "Eyes and head turn toward the character's right and settle. No foot movement."
+        }
+      },
+      "source_motions": ["walk-formal.glb", "bow-pull.glb", "bow-pull-hold.glb"],
+      "source_motion_status": "Needs retargeting and contact review before planning."
+    }
+  }
+}

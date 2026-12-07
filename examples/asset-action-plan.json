@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "audience_intent": "Show Arjuna noticing something off to his right after a quiet pause.",
+  "character": "character.arjuna.v1",
+  "fps": 24,
+  "frames": 72,
+  "actions": [
+    {"action": "quiet_hold", "start_frame": 1},
+    {"action": "focus_right", "start_frame": 25}
+  ]
+}

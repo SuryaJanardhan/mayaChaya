@@ -17,6 +17,8 @@ Use the [one-minute quality pipeline](one-minute-quality-pipeline.md) for recurr
 
 ## Current asset direction
 
+The user prioritizes building strong assets before staging moments. See [asset-first action planning](asset-first-orchestration.md) for the reusable adult Arjuna library and the catalog-to-Blender action compiler.
+
 The user supplied new reference images. Use the [visual reference direction](visual-reference-direction.md) for adult painterly realism, Blender workflow research and the next A/B/C motion test.
 
 See [royal character sourcing](royal-character-sourcing.md) for adult warrior candidates, download status and verified CC0 Blender motion clips.
