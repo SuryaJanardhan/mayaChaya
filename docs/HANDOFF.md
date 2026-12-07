@@ -17,7 +17,7 @@ Use the [one-minute quality pipeline](one-minute-quality-pipeline.md) for recurr
 
 ## Current asset direction
 
-Episode rendering is paused. The user rejected childish or chibi proportions. Follow the [adult character and motion plan](character-production-plan.md) and use the [Arjuna look review](arjuna-look-review.md) for the visual approval gate before building out the cast. The old KayKit shot remains a pipeline test. Rejected chibi asset experiments are outside the repo under `/workspace/mayachaya-cast`.
+A one-minute adult Arjuna adaptation is built and verified. See the [one-minute film report](arjuna-minute.md) for output, checks and reproduction. The user rejected childish or chibi proportions. Follow the [adult character and motion plan](character-production-plan.md) and use the [Arjuna look review](arjuna-look-review.md) for the visual approval gate before building out the cast. The old KayKit shot remains a pipeline test. Rejected chibi asset experiments are outside the repo under `/workspace/mayachaya-cast`.
 
 ## Implementation order
 

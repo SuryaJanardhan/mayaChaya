@@ -20,3 +20,10 @@ python3 scripts/build_arjuna_minute.py \
 ```
 
 Use a clean output directory when changing source geometry, animation, lighting or cameras. Reusing the same folder allows interrupted renders to resume from existing shot frames. Generated media stays outside Git. Publishing and analytics are deferred.
+
+## Verified Cloud delivery
+
+- Seven cuts, 268 Blender source frames, 1,440 decoded H.264 output frames, 720 × 1280 at 24 fps, exactly 60.000 seconds of video and AAC audio. The full master decoded without errors. Measured audio was −18.8 LUFS integrated and −2.1 dBTP.
+- Checked 480 armature poses at three-frame intervals. Maximum measured bow-center-to-palm drift and planted foot drift were below 1 mm. Independent review of a 45-frame excerpt and enlarged grip crops found no visible separation after the grip revision. Reviewed a representative encoded frame from every cut, including the embedded captions.
+- Timings on this Cloud run were 1,333.15 seconds for scene render and first assembly and 104.83 seconds for the revised denoised master assembly. The source frames and final deliverables are under `/workspace/mayachaya-minute`. Final MP4 SHA-256 is `5471f7efa2329835581c28d45aa01088660a4ede952aefac672e973ea408d376`.
+- Motion and costume are still blocking-level. The stylized set is deliberately simple, Arjuna's acting is restrained, and the dialogue is captioned. The sequence does not depict a complete archery draw.
