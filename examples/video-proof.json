@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "shot": "ruin-traveler",
+  "frames": 120,
+  "fps": 24,
+  "cue_frame": 60,
+  "width": 720,
+  "height": 1280,
+  "samples": 4,
+  "seed": 42
+}

@@ -5,7 +5,7 @@ Start here with [workspace instructions](../AGENTS.md). This file records where 
 ## Current state
 
 - The project is a local-first mythology animation studio. It should turn an approved storyboard into consistent character animation, synchronized sound and a 60–90-second social video. The first deliverable is a five-second portrait proof.
-- Phase 0 research and Cloud renderer smoke checks are documented. Implementation, installations, model and asset downloads, and media publishing have not started.
+- Phase 0 research and Cloud renderer smoke checks are documented. The video proof CLI is implemented. See the [video proof results](video-proof-results.md) for status and verification. No installations, model downloads or publishing have started.
 - The Cloud checkout was `/workspace/mayaChaya`. Research is in local commit `a70615a`. Run `git status --short --branch` and `git log -5 --oneline` when resuming. Commit future progress to the Cloud checkout only.
 - Observed Cloud tools were Blender 4.3.2, FFmpeg/FFprobe 7.1.5 and Python 3.12.14. The Cloud exposed no GPU. EEVEE timed out with an EGL error. CPU Cycles rendered one 160 × 90 default-scene frame with denoising disabled. FFmpeg encoded a 24-frame H.264 smoke clip. These checks did not cover rigged animation, audio synchronization or production performance. Recheck tools if the environment changes.
 
