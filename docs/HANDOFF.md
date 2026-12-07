@@ -15,7 +15,7 @@ The current milestone is only the video output. Creative direction is recognizab
 
 ## Current asset direction
 
-Episode rendering is paused. The user rejected childish or chibi proportions. Follow the [adult character and motion plan](character-production-plan.md) and show one Arjuna look review before building out the cast. The old KayKit shot remains a pipeline test. Rejected chibi asset experiments are outside the repo under `/workspace/mayachaya-cast`.
+Episode rendering is paused. The user rejected childish or chibi proportions. Follow the [adult character and motion plan](character-production-plan.md) and use the [Arjuna look review](arjuna-look-review.md) for the visual approval gate before building out the cast. The old KayKit shot remains a pipeline test. Rejected chibi asset experiments are outside the repo under `/workspace/mayachaya-cast`.
 
 ## Implementation order
 
