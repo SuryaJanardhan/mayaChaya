@@ -31,3 +31,5 @@ blender -b -t 1 --python-exit-code 1 --python scripts/apply_asset_action_plan.py
 The asset build writes the reusable library and two look-review PNGs. The compile example shows a pause followed by a head-and-eye turn. The compiler appends only the requested collection and selected Blender Actions. Evaluate the hero at silhouette and close-up scale, then develop body and cloth deformation, locomotion and hand contact before a full-body scene comparison.
 
 Verified in Blender 4.3.2 by reopening the compiled scene. Its two action strips land at the cataloged intervals, the head turns toward the character's right, and the attached hair moves with the head. The plan validator rejected unknown assets/actions, overlaps, invalid frame rate, timeline overflow and unexpected command fields. Look review still shows a simplified face and garment silhouette. Production-quality deformation, retargeting and a live LLM integration remain open.
+
+See the [shot recipe review](shot-recipe-reference.md) for the proposed camera catalog and per-shot checks. These recipes extend the planning direction after the character and actions are approved.
