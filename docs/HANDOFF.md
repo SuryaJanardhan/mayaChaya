@@ -9,6 +9,8 @@ Start here with [workspace instructions](../AGENTS.md). This file records where 
 - The Cloud checkout was `/workspace/mayaChaya`. Research is in local commit `a70615a`. Run `git status --short --branch` and `git log -5 --oneline` when resuming. Commit future progress to the Cloud checkout only.
 - Observed Cloud tools were Blender 4.3.2, FFmpeg/FFprobe 7.1.5 and Python 3.12.14. The Cloud exposed no GPU. EEVEE timed out with an EGL error. CPU Cycles rendered one 160 × 90 default-scene frame with denoising disabled. FFmpeg encoded a 24-frame H.264 smoke clip. These checks did not cover rigged animation, audio synchronization or production performance. Recheck tools if the environment changes.
 
+The [production architecture](production-architecture.md) defines the full studio scope, including MCP, versioned assets, automated YouTube and Instagram publishing, and feedback from analytics. The five-second target is an integration test on the path to that full system.
+
 ## Implementation order
 
 1. After the project owner approves implementation, build a small headless Blender and FFmpeg workflow using installed tools. Resolve one commercially cleared rig and compatible movement, add an intentional camera move and light, and put one sound cue on the authored action event. Record provenance before importing assets. Get separate approval if a step requires installation or a large download.
