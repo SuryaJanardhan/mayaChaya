@@ -1,0 +1,23 @@
+# mayaChaya handoff
+
+Start here with [workspace instructions](../AGENTS.md). This file records where to resume. The [original brief](project-brief.md) provides the full product requirements. The [Phase 0 assessment](phase-0-assessment.md) has the evaluation, source links, architecture, estimates and milestones. Follow the workspace instructions for Cloud-only access and local commits wherever the historical brief differs.
+
+## Current state
+
+- The project is a local-first mythology animation studio. It should turn an approved storyboard into consistent character animation, synchronized sound and a 60–90-second social video. The first deliverable is a five-second portrait proof.
+- Phase 0 research and Cloud renderer smoke checks are documented. Implementation, installations, model and asset downloads, and media publishing have not started.
+- The Cloud checkout was `/workspace/mayaChaya`. Research is in local commit `a70615a`. Run `git status --short --branch` and `git log -5 --oneline` when resuming. Commit future progress to the Cloud checkout only.
+- Observed Cloud tools were Blender 4.3.2, FFmpeg/FFprobe 7.1.5 and Python 3.12.14. The Cloud exposed no GPU. EEVEE timed out with an EGL error. CPU Cycles rendered one 160 × 90 default-scene frame with denoising disabled. FFmpeg encoded a 24-frame H.264 smoke clip. These checks did not cover rigged animation, audio synchronization or production performance. Recheck tools if the environment changes.
+
+## Implementation order
+
+1. After the project owner approves implementation, build a small headless Blender and FFmpeg workflow using installed tools. Resolve one commercially cleared rig and compatible movement, add an intentional camera move and light, and put one sound cue on the authored action event. Record provenance before importing assets. Get separate approval if a step requires installation or a large download.
+2. Render 120 frames at 24 FPS. Review a 360 × 640 portrait preview, then verify a five-second 720 × 1280 H.264/AAC export. Inspect framing and motion over playback, check the audio cue within one frame, and demonstrate recovery of one missing frame. Record renderer and measured time, memory when available, output size and license information.
+3. Use the proof to choose what to generalize. Add a versioned asset catalog, persistent character state, coordinated combat templates and voices in the roadmap order. Keep Blender execution deterministic and use MCP only for interactive work when available. Build the dashboard after the command-line path works.
+4. At each milestone, update this file and commit the workspace changes plus supporting findings, test commands, observed results, remaining gaps and the next action. Keep media, caches, credentials and large binaries out of commits.
+
+## Switching agents
+
+Open the same authorized Cloud checkout in the new agent, or restore a complete Git bundle into an authorized Cloud workspace. A fresh remote clone only contains the remote history, so it will omit Cloud-only commits. Claude Code can load the root `CLAUDE.md`. In Antigravity or any other agent, start with this instruction:
+
+> Read AGENTS.md and docs/HANDOFF.md. Check the current branch and recent commits. Use only the authorized Cloud workspace, keep commits local, and follow the approval gates. Continue from the first unfinished milestone and update the handoff with verified results.
