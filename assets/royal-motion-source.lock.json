@@ -1,0 +1,45 @@
+{
+  "repository": "https://github.com/Mesh2Motion/mesh2motion-app",
+  "revision": "342da14956893dab0d2a4687588c2ce09f423e01",
+  "license": "CC0-1.0",
+  "source_dir": "static/assets/human/animations",
+  "verified_in": "Blender 4.3.2",
+  "clips": [
+    {
+      "file": "bow-pull-hold.glb",
+      "bones": 66,
+      "action": "Bow Pull Hold_Armature",
+      "source_seconds": 2.458,
+      "sampled_distinct_poses": 1,
+      "source_sha256": "f8574e1ace7564174f6f4bc0793088bf313c408917166c733c308d90b6b4cd89",
+      "blender_ready_sha256": "475274fac95d7afcd219df47d5accd512a5566efb698739617c23843f6703bd3"
+    },
+    {
+      "file": "bow-pull.glb",
+      "bones": 66,
+      "action": "Bow Pull Back_Armature",
+      "source_seconds": 2.5,
+      "sampled_distinct_poses": 4,
+      "source_sha256": "37633813e15f14f8d4e0cd1dcbfc68834c67553df34a34f7e3c54f538ee4a8e0",
+      "blender_ready_sha256": "f5a342f42912fba85ea29b7968af78637798572b87e20b00f7cece7d7e185732"
+    },
+    {
+      "file": "idle-subtle.glb",
+      "bones": 66,
+      "action": "Idle_Subtle_Armature",
+      "source_seconds": 2.542,
+      "sampled_distinct_poses": 7,
+      "source_sha256": "847e7940489504963800a04c5c25fdf29532b5f92064154c8a8cc87c74bdea30",
+      "blender_ready_sha256": "1063efdd79e55e82db71a57e784c093baaa542105dba582688dd346d68369937"
+    },
+    {
+      "file": "walk-formal.glb",
+      "bones": 66,
+      "action": "Walk_Formal_Armature",
+      "source_seconds": 1.625,
+      "sampled_distinct_poses": 7,
+      "source_sha256": "ce6aafaf7fe2014f162054c80aa0fb0734a4e48ca833b1a8f63323297458aa81",
+      "blender_ready_sha256": "6c13465d5b911e7bebf130aa1e54d40b5d7ed397e5ad998b70199b22ab443f9f"
+    }
+  ]
+}
