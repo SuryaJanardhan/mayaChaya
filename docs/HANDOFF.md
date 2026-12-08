@@ -17,6 +17,8 @@ Use the [one-minute quality pipeline](one-minute-quality-pipeline.md) for recurr
 
 ## Current asset direction
 
+The owner authorized local terminal work for this project on 2026-12-08; browser-based Cloud work remains in Cloud. Blender 4.3.2 was run locally from a checksum-verified installation at `/media/surya/windows/mayaChaya-tools/blender-4.3.2-linux-x64/blender`. The existing adult Arjuna look built a reusable hero library, silhouette and focus review images, and a compiled two-action scene. Local outputs are under `cloud/local-hero-assets/` and are not committed. `python3 -m mayachaya.action_plan examples/asset-action-plan.json` passed with 2 actions over 72 frames. The Blender asset build and action compiler completed without errors. Visual review: the adult silhouette is readable, but the face and garment forms are still simplified. The sourced formal walk imports with a 66-bone armature; the hero library uses 163 bones. Retargeting, foot contact, hand gesture, and the A/B/C five-second motion comparison remain unverified. See [asset-first action planning](asset-first-orchestration.md) for local reproduction.
+
 The user prioritizes building strong assets before staging moments. See [asset-first action planning](asset-first-orchestration.md) for the reusable adult Arjuna library and the catalog-to-Blender action compiler.
 
 The user supplied new reference images. Use the [visual reference direction](visual-reference-direction.md) for adult painterly realism, Blender workflow research and the next A/B/C motion test.

@@ -33,3 +33,19 @@ The asset build writes the reusable library and two look-review PNGs. The compil
 Verified in Blender 4.3.2 by reopening the compiled scene. Its two action strips land at the cataloged intervals, the head turns toward the character's right, and the attached hair moves with the head. The plan validator rejected unknown assets/actions, overlaps, invalid frame rate, timeline overflow and unexpected command fields. Look review still shows a simplified face and garment silhouette. Production-quality deformation, retargeting and a live LLM integration remain open.
 
 See the [shot recipe review](shot-recipe-reference.md) for the proposed camera catalog and per-shot checks. These recipes extend the planning direction after the character and actions are approved.
+
+## Local reproduction, 2026-12-08
+
+The owner authorized local terminal work. With Blender 4.3.2 installed, the transferred Cloud source scene at `cloud/mayachaya-arjuna-look/final/arjuna-look.blend` produced the hero library and two review PNGs. The action-plan validator passed, and the compiler saved `compiled-action-test.blend`. The outputs are stored outside Git at `cloud/local-hero-assets/`.
+
+```sh
+blender -b cloud/mayachaya-arjuna-look/final/arjuna-look.blend -t 2 \
+  --python-exit-code 1 --python scripts/build_arjuna_asset.py -- \
+  --output cloud/local-hero-assets
+python3 -m mayachaya.action_plan examples/asset-action-plan.json
+blender -b -t 1 --python-exit-code 1 --python scripts/apply_asset_action_plan.py -- \
+  --plan examples/asset-action-plan.json --library cloud/local-hero-assets \
+  --output cloud/local-hero-assets/compiled-action-test.blend
+```
+
+This verifies only the cataloged quiet hold and head/eye focus actions. The CC0 formal walk imported on a 66-bone armature, while the adult Arjuna library has 163 bones. Retarget and inspect planted feet, body weight, garment clearance and hand contact before attempting the A/B/C motion test. The verified Blender 4.3.2 binary is installed at `/media/surya/windows/mayaChaya-tools/blender-4.3.2-linux-x64/blender`; generated outputs remain local under `cloud/local-hero-assets/`.
