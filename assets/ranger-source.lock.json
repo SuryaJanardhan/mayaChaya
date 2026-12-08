@@ -1,0 +1,12 @@
+{
+  "asset": "Ranger from Quaternius RPG Character Pack",
+  "creator": "Quaternius",
+  "upstream_page": "https://quaternius.com/packs/rpgcharacters.html",
+  "license": "CC0-1.0",
+  "license_page": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded_conversion": "https://raw.githubusercontent.com/euuuuuuan/cairnfall-public/main/assets/vendor/quaternius_rpg/Ranger.gltf",
+  "downloaded_conversion_sha256": "2732741d5e21c20760d7f3dd9d71812d4b796f466be1a6cba212f45483dd56ed",
+  "local_path": "cloud/third-party/quaternius-ranger/Ranger.gltf",
+  "inspection": "Blender 4.3.2 imported a textured Ranger, bow, cloak, 1 armature and 14 animation actions including Run, Bow_Draw and Bow_Shoot.",
+  "provenance_limit": "This is a public conversion mirror, not a fresh download from the creator's official folder. Compare with the official archive before production adoption."
+}
