@@ -193,7 +193,7 @@ export const DivineFrameBorder: React.FC = () => (
 export const EpicTitleCard: React.FC<{ title: string; subtitle?: string; top?: string }> = ({
   title,
   subtitle,
-  top = "9%",
+  top = "5.5%",
 }) => (
   <div
     style={{

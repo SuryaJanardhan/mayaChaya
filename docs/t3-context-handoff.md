@@ -46,8 +46,12 @@ Tracks explicit commands, installs, renders, artifacts, and status executed in t
   - Contact sheet: `studio/out/epic-short-51-golden-bow-sheet.png` (visual check: clean `royal_blue_archer`/`woman_grace`/`sage_elder` rigs & subtitles; minor polish note: `b1` subtitle `"NO ONE COULD LIFT"` touches top curve of the `palace_arch_night` moon window).
   - Updated `#51` in [scripts_50_v2.json](../studio/src/epics/catalog/scripts_50_v2.json) → `review_status: "pending_review"`.
 
+### 5. Title Fix & Batch Runner Added (Chatterbox Installing)
+- Owner approved [review_51.md](../../review_51.md) (`#51` preview MP4 + contact sheet copied to artifacts dir).
+- Fixed `EpicTitleCard` default `top` (`9%` → `5.5%`) in [ShortsCaptions.tsx](../studio/src/epics/ShortsCaptions.tsx) to clear `palace_arch_night` moon window.
+- Added resumable [batch_generate_50_v2.py](../studio/scripts/batch_generate_50_v2.py) (`--engine chatterbox|edge`, auto-spec, `1080×1920` CRF-16 HD, `ffmpeg -xerror` verify, 2×2 sheet, updates `scripts_50_v2.json`).
+- Installing **Chatterbox Multilingual CPU** in `/home/antigravity/mayachaya-tools/chatterbox/venv` (`HF_HOME=/home/antigravity/mayachaya-tools/chatterbox/hf-cache`).
+
 ## Pending / Next Steps
-- **Owner review** of `#51` (`studio/out/epic-short-51-golden-bow.mp4`).
-- Note minor polish for batch run: nudge `EpicTitleCard` slightly upward on `palace_arch_night` (or shift moon window down) to clear the subtitle.
-- On owner greenlight: batch-generate remaining `49` Shorts (`#52–#100`) on this VM.
+- Wait for Chatterbox CPU install to complete, then run `batch_generate_50_v2.py --engine chatterbox` for `#51` (re-check) or `#52–#100`, storing MP4s in `studio/out/` on VM.
 - When owner provides Supabase URL/bucket/key: upload rendered MP4s to the new bucket.

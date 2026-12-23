@@ -2,6 +2,12 @@
 
 Start here with [workspace instructions](../AGENTS.md). This file records where to resume. The [original brief](project-brief.md) provides the full product requirements. The [Phase 0 assessment](phase-0-assessment.md) has the evaluation, source links, architecture, estimates and milestones. Follow the current workspace instructions for laptop access and Cloud commits wherever the historical brief differs.
 
+## 2026-12-23 · `#51` Approved, Title Fix, Sheet 2 Batch Runner & Chatterbox Install
+
+- Owner approved `#51` (`review_51.md`). Fixed `EpicTitleCard` `top: "9%"` → `"5.5%"` in [ShortsCaptions.tsx](../studio/src/epics/ShortsCaptions.tsx).
+- Added [batch_generate_50_v2.py](../studio/scripts/batch_generate_50_v2.py) (`--engine chatterbox|edge`, resumable, `1080×1920` CRF-16 HD).
+- Installing Chatterbox Multilingual CPU in `/home/antigravity/mayachaya-tools/chatterbox/venv`; once done, batch-generate Sheet 2 (`#51–#100`) to `studio/out/` pending Supabase upload signal.
+
 ## 2026-12-23 · Review Short `#51` Rendered on Cloud VM (`pending_review`)
 
 - Installed `ffmpeg 6.1.1`, Chromium libs, `edge-tts`, `numpy`, and Remotion (`studio/package.json`, `studio/src/epics-entry.tsx`, `tsc --noEmit` PASS).
