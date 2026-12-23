@@ -2,6 +2,10 @@
 
 Start here with [workspace instructions](../AGENTS.md). This file records where to resume. The [original brief](project-brief.md) provides the full product requirements. The [Phase 0 assessment](phase-0-assessment.md) has the evaluation, source links, architecture, estimates and milestones. Follow the current workspace instructions for laptop access and Cloud commits wherever the historical brief differs.
 
+## 2026-12-23 · Git Policy Updated: Commit & Push Meaningful Changes to `origin/main`
+
+- **Owner directive:** Explicitly updated [AGENTS.md](../AGENTS.md) so every meaningful change is committed and pushed to `origin` (`main`) instead of kept local-only. Generated media, credentials, and large binary assets remain excluded from commits.
+
 ## 2026-12-23 · Cron Paused, README Updated (`25429a1`), Resuming Remaining 41/50 Videos
 
 - **Linux cron paused cleanly:** commented `# PAUSED:` in user `crontab` (easy to unpause when keys are placed).
