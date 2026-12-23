@@ -18,7 +18,6 @@ import tempfile
 import time
 from pathlib import Path
 
-import edge_tts
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -81,6 +80,7 @@ def synthesize_ambient_bed(out_wav: Path, duration_s: float) -> None:
 
 
 async def tts_line(text: str, out_mp3: Path, voice: str, rate: str) -> None:
+    import edge_tts
     comm = edge_tts.Communicate(text, voice=voice, rate=rate)
     await comm.save(str(out_mp3))
 
