@@ -59,6 +59,12 @@ Tracks explicit commands, installs, renders, artifacts, and status executed in t
 - [batch_generate_50_v2.py](../studio/scripts/batch_generate_50_v2.py): centered 2-char/3-char puppet slots (`(245, 475)` / `(175, 360, 545)`).
 - Verified: `npx tsc --noEmit` exit `0`; rendered `out/v2_b1.png` (`f=45`), `out/v2_b4.png` (`f=660`), combined `out/v2_layout_check.png` (`330K`, inspected visually — zero overlap, balanced framing).
 
+### 7. Chatterbox Multilingual CPU Installed & `#51` Verified
+- Installed in `/home/antigravity/mayachaya-tools/chatterbox/venv` (`torch 2.6.0+cu124`, `chatterbox-tts`, `HF_HOME=.../hf-cache`).
+- Lazy-imported `edge_tts` in [build_epic_story_vm.py](../studio/scripts/build_epic_story_vm.py) (`f5eacf1`).
+- Rendered `#51` with Chatterbox + layout v2: `studio/out/epic-short-51.mp4` (`14,467,647` bytes, `1080×1920`, `30 fps`, `1,044` f, `34.80s`, `DECODE_OK`, `LRA 4.3 LU`, peak `-1.7 dBFS`, `373.9s` cold).
+- Contact sheet check caught mid-word title slice (`[:26]` → `COUL`); fixed to clean word-boundary wrapping in [batch_generate_50_v2.py](../studio/scripts/batch_generate_50_v2.py).
+
 ## Pending / Next Steps
-- Wait for Chatterbox CPU install to complete, then run `batch_generate_50_v2.py --engine chatterbox` to render Sheet 2 (`#51–#100`) to `studio/out/` on VM.
+- Background batch rendering `#52–#100` via `batch_generate_50_v2.py --engine chatterbox`, logging to `studio/out/batch_50_v2.log` (MP4s stored on VM).
 - When owner provides Supabase URL/bucket/key: upload rendered MP4s to the new bucket.

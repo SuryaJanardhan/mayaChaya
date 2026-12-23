@@ -1,0 +1,219 @@
+{
+  "title": "The Golden Bow No One Could Lift",
+  "subtitle": "Untold Ramayana",
+  "fps": 30,
+  "durationS": 34.806,
+  "durationInFrames": 1044,
+  "audioFile": "assets/epic-short-51.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "palace_arch_night",
+      "text": "In Mithila's grand court lay Shiva's giant bow, so heavy not even ten warriors could drag it.",
+      "title": "THE GOLDEN BOW NO ONE COUL",
+      "subtitle": "UNTOLD RAMAYANA",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 0.6,
+      "endS": 5.356,
+      "startFrame": 18,
+      "spokenEndFrame": 161,
+      "endFrame": 177,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "palace_arch_night",
+      "text": "Proud kings lined up, strained with red faces, and fell back in shame.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 5.916,
+      "endS": 9.269,
+      "startFrame": 177,
+      "spokenEndFrame": 278,
+      "endFrame": 295,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "palace_arch_night",
+      "text": "When Rama stepped forward, he did not flex his muscles. He bowed quietly to the bow.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 9.829,
+      "endS": 22.697,
+      "startFrame": 295,
+      "spokenEndFrame": 681,
+      "endFrame": 698,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "mountain_sunburst",
+      "text": "With one calm breath, he lifted it, strung it, and it snapped like thunder across the sky.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 23.257,
+      "endS": 27.522,
+      "startFrame": 698,
+      "spokenEndFrame": 826,
+      "endFrame": 842,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "palace_arch_night",
+      "text": "Sita smiled softly. The strongest heart in the room was also the gentlest.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 28.082,
+      "endS": 33.006,
+      "startFrame": 842,
+      "spokenEndFrame": 990,
+      "endFrame": 1044,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

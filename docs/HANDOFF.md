@@ -2,6 +2,12 @@
 
 Start here with [workspace instructions](../AGENTS.md). This file records where to resume. The [original brief](project-brief.md) provides the full product requirements. The [Phase 0 assessment](phase-0-assessment.md) has the evaluation, source links, architecture, estimates and milestones. Follow the current workspace instructions for laptop access and Cloud commits wherever the historical brief differs.
 
+## 2026-12-23 · Chatterbox CPU `#51` Verified + Launching Sheet 2 Batch (`#52–#100`)
+
+- Chatterbox Multilingual CPU installed in `/home/antigravity/mayachaya-tools/chatterbox/venv` (`torch 2.6.0+cu124`); weights cached.
+- Verified `#51` (`studio/out/epic-short-51.mp4`, `14.5 MB`, `1,044` f, `34.80s`, `DECODE_OK`, `LRA 4.3 LU`, peak `-1.7 dBFS`). Fixed word-boundary title wrap in [batch_generate_50_v2.py](../studio/scripts/batch_generate_50_v2.py).
+- Launching `#52–#100` background batch (`studio/out/batch_50_v2.log`). MP4s stay in VM until owner shares Supabase details.
+
 ## 2026-12-23 · Visual Quality & Layout Upgrade Verified (`v2_layout_check.png`)
 
 - Upgraded [PalaceSet.tsx](../studio/src/epics/PalaceSet.tsx) (lowered moon window, wider arch, royal carpet runner, gold trim, diya floor pools), [EpicSets.tsx](../studio/src/epics/EpicSets.tsx) (dawn horizon glow), and [EpicShortEngine.tsx](../studio/src/epics/EpicShortEngine.tsx) (contact shadows, `1.12×` puppet scale, top/bottom scrims, `top="4.8%"` title).

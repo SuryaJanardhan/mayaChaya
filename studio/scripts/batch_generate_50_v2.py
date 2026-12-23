@@ -89,7 +89,16 @@ def build_spec_from_script(entry: dict) -> dict:
             "puppets": puppets,
         }
         if bi == 0:
-            beat["title"] = entry["title"].upper()[:26]
+            raw_t = entry["title"].upper().strip()
+            if len(raw_t) > 24:
+                words_t = raw_t.split()
+                kept = []
+                for wt in words_t:
+                    if sum(len(x) for x in kept) + len(kept) + len(wt) > 24:
+                        break
+                    kept.append(wt)
+                raw_t = " ".join(kept) if kept else words_t[0]
+            beat["title"] = raw_t
             beat["subtitle"] = entry["subtitle"].upper()
         beats.append(beat)
 
