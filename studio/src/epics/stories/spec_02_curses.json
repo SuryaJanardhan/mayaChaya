@@ -1,0 +1,69 @@
+{
+  "slug": "epic-short-02",
+  "title": "The Three Curses",
+  "subtitle": "Untold Mahabharata",
+  "bgmOffset": 14.0,
+  "beats": [
+    {
+      "id": "b1",
+      "set": "mountain_sunburst",
+      "title": "THE THREE CURSES",
+      "subtitle": "UNTOLD MAHABHARATA",
+      "highlightColor": "#ffd966",
+      "pauseAfter": 0.85,
+      "auraAtX": 485,
+      "text": "Karna was stronger than Arjuna, yet three quiet curses sealed his fate.",
+      "puppets": [
+        {"preset": "divine_blue", "x": 230, "scale": 1.06, "facing": "right", "leftArm": "rest", "rightArm": "rest"},
+        {"preset": "prince_tan", "x": 485, "scale": 1.1, "facing": "left", "leftArm": "rest", "rightArm": "hold_bow", "speaking": true}
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "palace_arch_night",
+      "highlightColor": "#66e3ff",
+      "pauseAfter": 0.85,
+      "auraAtX": 235,
+      "text": "First, his teacher cursed him to forget his greatest weapon when he needed it most.",
+      "puppets": [
+        {"preset": "guardian_gold", "x": 235, "scale": 1.08, "facing": "right", "leftArm": "hold_staff", "rightArm": "speak", "speaking": true},
+        {"preset": "prince_tan", "x": 485, "scale": 1.06, "facing": "left", "leftArm": "namaste", "rightArm": "namaste"}
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "river_night",
+      "highlightColor": "#ffd966",
+      "pauseAfter": 0.85,
+      "auraAtX": 360,
+      "text": "Second, the Earth herself vowed to swallow his chariot wheel at the final hour.",
+      "puppets": [
+        {"preset": "prince_tan", "x": 360, "scale": 1.12, "facing": "front", "leftArm": "rest", "rightArm": "hold_bow", "speaking": true}
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "mountain_sunburst",
+      "highlightColor": "#66e3ff",
+      "pauseAfter": 0.9,
+      "auraAtX": 485,
+      "text": "Third, a sage declared he would die unarmed, just as the helpless calf fell.",
+      "puppets": [
+        {"preset": "divine_blue", "x": 230, "scale": 1.08, "facing": "right", "leftArm": "rest", "rightArm": "speak", "speaking": true},
+        {"preset": "prince_tan", "x": 485, "scale": 1.08, "facing": "left", "leftArm": "rest", "rightArm": "rest"}
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "river_night",
+      "highlightColor": "#ffd966",
+      "pauseAfter": 1.6,
+      "auraAtX": 360,
+      "text": "Destiny did not beat Karna with an arrow. It kept three promises at once.",
+      "puppets": [
+        {"preset": "divine_blue", "x": 225, "scale": 1.08, "facing": "right", "leftArm": "rest", "rightArm": "speak", "speaking": true},
+        {"preset": "prince_tan", "x": 495, "scale": 1.08, "facing": "left", "leftArm": "rest", "rightArm": "hold_bow"}
+      ]
+    }
+  ]
+}

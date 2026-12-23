@@ -1,0 +1,159 @@
+{
+  "title": "The Ash of Desire",
+  "subtitle": "Untold Puranas",
+  "fps": 30,
+  "durationS": 30.515,
+  "durationInFrames": 915,
+  "audioFile": "assets/epic-short-06.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "mountain_sunburst",
+      "text": "Once, Shiva sat in deep silence on Kailash while a demon conquered all the heavens.",
+      "title": "THE ASH OF DESIRE",
+      "subtitle": "UNTOLD PURANAS",
+      "highlightColor": "#ffd966",
+      "auraAtX": 235,
+      "startS": 0.6,
+      "endS": 6.233,
+      "startFrame": 18,
+      "spokenEndFrame": 187,
+      "endFrame": 206,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 235,
+          "scale": 1.1,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest",
+          "speaking": true
+        },
+        {
+          "preset": "sage_elder",
+          "x": 485,
+          "scale": 1.06,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "palace_arch_night",
+      "text": "The gods begged Kamadeva, lord of love, to wake Shiva with a single flower arrow.",
+      "highlightColor": "#66e3ff",
+      "auraAtX": 485,
+      "startS": 6.873,
+      "endS": 11.701,
+      "startFrame": 206,
+      "spokenEndFrame": 351,
+      "endFrame": 371,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 235,
+          "scale": 1.06,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "prince_tan",
+          "x": 485,
+          "scale": 1.08,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "mountain_sunburst",
+      "text": "Kamadeva knew it would cost his life, yet he stepped forward and drew his bow anyway.",
+      "highlightColor": "#ffd966",
+      "auraAtX": 360,
+      "startS": 12.371,
+      "endS": 17.018,
+      "startFrame": 371,
+      "spokenEndFrame": 511,
+      "endFrame": 531,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "scale": 1.14,
+          "facing": "front",
+          "leftArm": "rest",
+          "rightArm": "hold_bow",
+          "speaking": true
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "river_night",
+      "text": "Shiva's third eye blazed open in a flash, turning Kamadeva instantly to gentle ash.",
+      "highlightColor": "#66e3ff",
+      "auraAtX": 235,
+      "startS": 17.688,
+      "endS": 22.885,
+      "startFrame": 531,
+      "spokenEndFrame": 687,
+      "endFrame": 707,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 235,
+          "scale": 1.12,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "prince_tan",
+          "x": 485,
+          "scale": 1.04,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "palace_arch_night",
+      "text": "That quiet sacrifice ended the cosmic freeze, proving even love can dare to wake the universe.",
+      "highlightColor": "#ffd966",
+      "auraAtX": 360,
+      "startS": 23.555,
+      "endS": 28.715,
+      "startFrame": 707,
+      "spokenEndFrame": 861,
+      "endFrame": 915,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 235,
+          "scale": 1.08,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "prince_tan",
+          "x": 485,
+          "scale": 1.08,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

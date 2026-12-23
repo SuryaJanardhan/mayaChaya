@@ -1,0 +1,159 @@
+{
+  "title": "The Bed of Arrows",
+  "subtitle": "Untold Mahabharata",
+  "fps": 30,
+  "durationS": 30.167,
+  "durationInFrames": 905,
+  "audioFile": "assets/epic-short-05.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "river_night",
+      "text": "Why did Bhishma stay alive on a bed of arrows for fifty-eight painful days?",
+      "title": "THE BED OF ARROWS",
+      "subtitle": "UNTOLD MAHABHARATA",
+      "highlightColor": "#66e3ff",
+      "auraAtX": 360,
+      "startS": 0.6,
+      "endS": 4.555,
+      "startFrame": 18,
+      "spokenEndFrame": 137,
+      "endFrame": 156,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 360,
+          "scale": 1.12,
+          "facing": "front",
+          "leftArm": "hold_staff",
+          "rightArm": "rest",
+          "speaking": true
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "mountain_sunburst",
+      "text": "His father had blessed him with a rare boon: death could only come when Bhishma chose the hour.",
+      "highlightColor": "#ffd966",
+      "auraAtX": 235,
+      "startS": 5.195,
+      "endS": 10.457,
+      "startFrame": 156,
+      "spokenEndFrame": 314,
+      "endFrame": 334,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 235,
+          "scale": 1.08,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "sage_elder",
+          "x": 485,
+          "scale": 1.08,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "namaste"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "river_night",
+      "text": "The sun was still moving south, and Bhishma refused to leave until the bright northern journey began.",
+      "highlightColor": "#66e3ff",
+      "auraAtX": 485,
+      "startS": 11.127,
+      "endS": 16.64,
+      "startFrame": 334,
+      "spokenEndFrame": 499,
+      "endFrame": 519,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 235,
+          "scale": 1.06,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 485,
+          "scale": 1.08,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "speaking": true
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "palace_arch_night",
+      "text": "During those quiet weeks, he taught the future kings how to rule with mercy instead of pride.",
+      "highlightColor": "#ffd966",
+      "auraAtX": 360,
+      "startS": 17.31,
+      "endS": 22.565,
+      "startFrame": 519,
+      "spokenEndFrame": 677,
+      "endFrame": 697,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 200,
+          "scale": 1.05,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 365,
+          "scale": 1.08,
+          "facing": "front",
+          "leftArm": "hold_staff",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "prince_tan",
+          "x": 525,
+          "scale": 1.05,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "mountain_sunburst",
+      "text": "Only when Uttarayan dawned did Bhishma close his eyes and finally rest in peace.",
+      "highlightColor": "#66e3ff",
+      "auraAtX": 360,
+      "startS": 23.235,
+      "endS": 28.367,
+      "startFrame": 697,
+      "spokenEndFrame": 851,
+      "endFrame": 905,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 360,
+          "scale": 1.12,
+          "facing": "front",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "speaking": true
+        }
+      ]
+    }
+  ]
+}

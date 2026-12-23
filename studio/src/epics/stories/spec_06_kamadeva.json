@@ -1,0 +1,69 @@
+{
+  "slug": "epic-short-06",
+  "title": "The Ash of Desire",
+  "subtitle": "Untold Puranas",
+  "bgmOffset": 36.0,
+  "beats": [
+    {
+      "id": "b1",
+      "set": "mountain_sunburst",
+      "title": "THE ASH OF DESIRE",
+      "subtitle": "UNTOLD PURANAS",
+      "highlightColor": "#ffd966",
+      "pauseAfter": 0.42,
+      "auraAtX": 235,
+      "text": "Once, Shiva sat in deep silence on Kailash while a demon conquered all the heavens.",
+      "puppets": [
+        {"preset": "divine_blue", "x": 235, "scale": 1.1, "facing": "right", "leftArm": "rest", "rightArm": "rest", "speaking": true},
+        {"preset": "sage_elder", "x": 485, "scale": 1.06, "facing": "left", "leftArm": "hold_staff", "rightArm": "rest"}
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "palace_arch_night",
+      "highlightColor": "#66e3ff",
+      "pauseAfter": 0.45,
+      "auraAtX": 485,
+      "text": "The gods begged Kamadeva, lord of love, to wake Shiva with a single flower arrow.",
+      "puppets": [
+        {"preset": "sage_elder", "x": 235, "scale": 1.06, "facing": "right", "leftArm": "hold_staff", "rightArm": "speak", "speaking": true},
+        {"preset": "prince_tan", "x": 485, "scale": 1.08, "facing": "left", "leftArm": "rest", "rightArm": "hold_bow"}
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "mountain_sunburst",
+      "highlightColor": "#ffd966",
+      "pauseAfter": 0.45,
+      "auraAtX": 360,
+      "text": "Kamadeva knew it would cost his life, yet he stepped forward and drew his bow anyway.",
+      "puppets": [
+        {"preset": "prince_tan", "x": 360, "scale": 1.14, "facing": "front", "leftArm": "rest", "rightArm": "hold_bow", "speaking": true}
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "river_night",
+      "highlightColor": "#66e3ff",
+      "pauseAfter": 0.45,
+      "auraAtX": 235,
+      "text": "Shiva's third eye blazed open in a flash, turning Kamadeva instantly to gentle ash.",
+      "puppets": [
+        {"preset": "divine_blue", "x": 235, "scale": 1.12, "facing": "right", "leftArm": "rest", "rightArm": "speak", "speaking": true},
+        {"preset": "prince_tan", "x": 485, "scale": 1.04, "facing": "left", "leftArm": "namaste", "rightArm": "namaste"}
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "palace_arch_night",
+      "highlightColor": "#ffd966",
+      "pauseAfter": 1.1,
+      "auraAtX": 360,
+      "text": "That quiet sacrifice ended the cosmic freeze, proving even love can dare to wake the universe.",
+      "puppets": [
+        {"preset": "divine_blue", "x": 235, "scale": 1.08, "facing": "right", "leftArm": "rest", "rightArm": "speak", "speaking": true},
+        {"preset": "prince_tan", "x": 485, "scale": 1.08, "facing": "left", "leftArm": "namaste", "rightArm": "namaste"}
+      ]
+    }
+  ]
+}

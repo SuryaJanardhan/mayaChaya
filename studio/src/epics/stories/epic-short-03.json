@@ -1,0 +1,175 @@
+{
+  "title": "The Silent Promise",
+  "subtitle": "Untold Mahabharata",
+  "fps": 30,
+  "durationS": 33.886,
+  "durationInFrames": 1017,
+  "audioFile": "assets/epic-short-03.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "river_night",
+      "text": "Before the war began, Karna quietly promised to spare four of his five brothers.",
+      "title": "THE SILENT PROMISE",
+      "subtitle": "UNTOLD MAHABHARATA",
+      "highlightColor": "#66e3ff",
+      "auraAtX": 360,
+      "startS": 0.6,
+      "endS": 7.312,
+      "startFrame": 18,
+      "spokenEndFrame": 219,
+      "endFrame": 245,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 235,
+          "scale": 1.08,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow",
+          "speaking": true
+        },
+        {
+          "preset": "sage_elder",
+          "x": 485,
+          "scale": 1.08,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "palace_arch_night",
+      "text": "Even when Krishna revealed his birthright to the throne, Karna still refused.",
+      "highlightColor": "#ffd966",
+      "auraAtX": 235,
+      "startS": 8.162,
+      "endS": 13.956,
+      "startFrame": 245,
+      "spokenEndFrame": 419,
+      "endFrame": 444,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 235,
+          "scale": 1.1,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "prince_tan",
+          "x": 485,
+          "scale": 1.08,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "mountain_sunburst",
+      "text": "Loyalty to one friend weighed heavier than a crown over the whole kingdom.",
+      "highlightColor": "#66e3ff",
+      "auraAtX": 485,
+      "startS": 14.806,
+      "endS": 20.511,
+      "startFrame": 444,
+      "spokenEndFrame": 615,
+      "endFrame": 641,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 230,
+          "scale": 1.06,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 485,
+          "scale": 1.1,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "hold_bow",
+          "speaking": true
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "river_night",
+      "text": "He chose a losing side with eyes wide open, asking for nothing in return.",
+      "highlightColor": "#ffd966",
+      "auraAtX": 235,
+      "startS": 21.361,
+      "endS": 26.307,
+      "startFrame": 641,
+      "spokenEndFrame": 789,
+      "endFrame": 816,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 235,
+          "scale": 1.08,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "prince_tan",
+          "x": 485,
+          "scale": 1.08,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "palace_arch_night",
+      "text": "When the battle ended, only five sons still lived, just as Karna promised.",
+      "highlightColor": "#66e3ff",
+      "auraAtX": 360,
+      "startS": 27.207,
+      "endS": 32.286,
+      "startFrame": 816,
+      "spokenEndFrame": 969,
+      "endFrame": 1017,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 200,
+          "scale": 1.06,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 365,
+          "scale": 1.06,
+          "facing": "front",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 525,
+          "scale": 1.06,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "hold_bow",
+          "speaking": true
+        }
+      ]
+    }
+  ]
+}

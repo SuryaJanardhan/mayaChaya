@@ -1,0 +1,69 @@
+{
+  "slug": "epic-short-04",
+  "title": "The Unspoken Thumb",
+  "subtitle": "Untold Mahabharata",
+  "bgmOffset": 4.0,
+  "beats": [
+    {
+      "id": "b1",
+      "set": "mountain_sunburst",
+      "title": "THE UNSPOKEN THUMB",
+      "subtitle": "UNTOLD MAHABHARATA",
+      "highlightColor": "#ffd966",
+      "pauseAfter": 0.42,
+      "auraAtX": 485,
+      "text": "Do you know why Ekalavya gave away his thumb without a single tear?",
+      "puppets": [
+        {"preset": "sage_elder", "x": 235, "scale": 1.06, "facing": "right", "leftArm": "hold_staff", "rightArm": "rest"},
+        {"preset": "prince_tan", "x": 485, "scale": 1.1, "facing": "left", "leftArm": "rest", "rightArm": "hold_bow", "speaking": true}
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "palace_arch_night",
+      "highlightColor": "#66e3ff",
+      "pauseAfter": 0.45,
+      "auraAtX": 235,
+      "text": "Drona rejected him at the royal gate, so Ekalavya built a clay statue in the forest and trained alone.",
+      "puppets": [
+        {"preset": "sage_elder", "x": 235, "scale": 1.08, "facing": "right", "leftArm": "hold_staff", "rightArm": "speak", "speaking": true},
+        {"preset": "prince_tan", "x": 485, "scale": 1.08, "facing": "left", "leftArm": "namaste", "rightArm": "namaste"}
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "mountain_sunburst",
+      "highlightColor": "#ffd966",
+      "pauseAfter": 0.45,
+      "auraAtX": 360,
+      "text": "In silence, he mastered arrows faster than every prince of Hastinapura.",
+      "puppets": [
+        {"preset": "prince_tan", "x": 360, "scale": 1.14, "facing": "front", "leftArm": "rest", "rightArm": "hold_bow", "speaking": true}
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "river_night",
+      "highlightColor": "#66e3ff",
+      "pauseAfter": 0.45,
+      "auraAtX": 235,
+      "text": "Drona knew Hastinapura's oath demanded the finest archer stand for the throne, not a rival forest tribe.",
+      "puppets": [
+        {"preset": "sage_elder", "x": 235, "scale": 1.08, "facing": "right", "leftArm": "hold_staff", "rightArm": "speak", "speaking": true},
+        {"preset": "prince_tan", "x": 485, "scale": 1.06, "facing": "left", "leftArm": "rest", "rightArm": "rest"}
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "palace_arch_night",
+      "highlightColor": "#ffd966",
+      "pauseAfter": 1.1,
+      "auraAtX": 485,
+      "text": "He surrendered his thumb smiling, proving devotion mattered more than victory.",
+      "puppets": [
+        {"preset": "sage_elder", "x": 225, "scale": 1.06, "facing": "right", "leftArm": "hold_staff", "rightArm": "rest"},
+        {"preset": "prince_tan", "x": 490, "scale": 1.1, "facing": "left", "leftArm": "namaste", "rightArm": "namaste", "speaking": true}
+      ]
+    }
+  ]
+}

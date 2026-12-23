@@ -1,0 +1,301 @@
+{
+  "title": "Geethopadesam",
+  "subtitle": "Why Arjuna Dropped His Bow",
+  "fps": 30,
+  "durationS": 57.656,
+  "durationInFrames": 1730,
+  "audioFile": "assets/epic-short-07-60s-v2.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "mountain_sunburst",
+      "text": "A great war was about to start. Two armies stood face to face on Kurukshetra.",
+      "title": "GEETHOPADESAM",
+      "subtitle": "WHY ARJUNA DROPPED HIS BOW",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 0.6,
+      "endS": 5.481,
+      "startFrame": 18,
+      "spokenEndFrame": 164,
+      "endFrame": 188,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 225,
+          "scale": 1.06,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 485,
+          "scale": 1.12,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "mountain_sunburst",
+      "text": "Everyone waited for the first arrow. But the strongest warrior dropped his bow.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 225,
+      "startS": 6.261,
+      "endS": 12.564,
+      "startFrame": 188,
+      "spokenEndFrame": 377,
+      "endFrame": 400,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 225,
+          "scale": 1.06,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow",
+          "action": "lower_bow"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 485,
+          "scale": 1.12,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "mountain_sunburst",
+      "text": "Why? Across the field stood his own family. His teachers, his brothers, and his grandfather.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 225,
+      "startS": 13.344,
+      "endS": 19.898,
+      "startFrame": 400,
+      "spokenEndFrame": 597,
+      "endFrame": 621,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 225,
+          "scale": 1.06,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "tremble_grief"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 485,
+          "scale": 1.12,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "mountain_sunburst",
+      "text": "His hands began to shake. Krishna, how can I fight the people I love?",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 225,
+      "startS": 20.698,
+      "endS": 24.475,
+      "startFrame": 621,
+      "spokenEndFrame": 734,
+      "endFrame": 758,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 225,
+          "scale": 1.06,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep",
+          "speaking": true
+        },
+        {
+          "preset": "divine_blue",
+          "x": 485,
+          "scale": 1.12,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "mountain_sunburst",
+      "text": "Krishna smiled calmly. The soul never dies. Arjuna, do what is right, without fear.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 485,
+      "startS": 25.255,
+      "endS": 31.425,
+      "startFrame": 758,
+      "spokenEndFrame": 943,
+      "endFrame": 967,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 225,
+          "scale": 1.06,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 485,
+          "scale": 1.14,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "set": "mountain_sunburst",
+      "text": "Arjuna folded his hands. Then show me the truth. Show me who you really are.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 225,
+      "startS": 32.225,
+      "endS": 37.021,
+      "startFrame": 967,
+      "spokenEndFrame": 1111,
+      "endFrame": 1136,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 225,
+          "scale": 1.06,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep",
+          "speaking": true
+        },
+        {
+          "preset": "divine_blue",
+          "x": 485,
+          "scale": 1.14,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b7",
+      "set": "palace_arch_night",
+      "text": "The wind went silent. Krishna grew huge and bright. Brighter than a thousand suns.",
+      "highlightColor": "#ffe48f",
+      "startS": 37.861,
+      "endS": 43.927,
+      "startFrame": 1136,
+      "spokenEndFrame": 1318,
+      "endFrame": 1343,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 864,
+          "scale": 1.62,
+          "facing": "front",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true,
+          "avatara": true,
+          "action": "avatara_rise"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 134,
+          "y": 904,
+          "scale": 0.9,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        }
+      ]
+    },
+    {
+      "id": "b8",
+      "set": "palace_arch_night",
+      "text": "Every star lived inside him. Stand up, Arjuna, he said. I am already with you.",
+      "highlightColor": "#ffe48f",
+      "startS": 44.767,
+      "endS": 49.844,
+      "startFrame": 1343,
+      "spokenEndFrame": 1495,
+      "endFrame": 1521,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 860,
+          "scale": 1.65,
+          "facing": "front",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true,
+          "avatara": true
+        },
+        {
+          "preset": "prince_tan",
+          "x": 134,
+          "y": 904,
+          "scale": 0.9,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        }
+      ]
+    },
+    {
+      "id": "b9",
+      "set": "mountain_sunburst",
+      "text": "Slowly, the bright light turned soft. Arjuna picked up his bow and walked into dharma.",
+      "highlightColor": "#ffe48f",
+      "startS": 50.684,
+      "endS": 55.856,
+      "startFrame": 1521,
+      "spokenEndFrame": 1676,
+      "endFrame": 1730,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 864,
+          "scale": 1.5,
+          "facing": "front",
+          "leftArm": "rest",
+          "rightArm": "rest",
+          "avatara": true
+        },
+        {
+          "preset": "prince_tan",
+          "x": 134,
+          "y": 904,
+          "scale": 0.92,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow",
+          "action": "raise_bow"
+        }
+      ]
+    }
+  ]
+}

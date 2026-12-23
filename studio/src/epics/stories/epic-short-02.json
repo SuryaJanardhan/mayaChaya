@@ -1,0 +1,159 @@
+{
+  "title": "The Three Curses",
+  "subtitle": "Untold Mahabharata",
+  "fps": 30,
+  "durationS": 33.514,
+  "durationInFrames": 1005,
+  "audioFile": "assets/epic-short-02.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "mountain_sunburst",
+      "text": "Karna was stronger than Arjuna, yet three quiet curses sealed his fate.",
+      "title": "THE THREE CURSES",
+      "subtitle": "UNTOLD MAHABHARATA",
+      "highlightColor": "#ffd966",
+      "auraAtX": 485,
+      "startS": 0.6,
+      "endS": 7.44,
+      "startFrame": 18,
+      "spokenEndFrame": 223,
+      "endFrame": 249,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 230,
+          "scale": 1.06,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 485,
+          "scale": 1.1,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "hold_bow",
+          "speaking": true
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "palace_arch_night",
+      "text": "First, his teacher cursed him to forget his greatest weapon when he needed it most.",
+      "highlightColor": "#66e3ff",
+      "auraAtX": 235,
+      "startS": 8.29,
+      "endS": 12.827,
+      "startFrame": 249,
+      "spokenEndFrame": 385,
+      "endFrame": 410,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 235,
+          "scale": 1.08,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "prince_tan",
+          "x": 485,
+          "scale": 1.06,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "river_night",
+      "text": "Second, the Earth herself vowed to swallow his chariot wheel at the final hour.",
+      "highlightColor": "#ffd966",
+      "auraAtX": 360,
+      "startS": 13.677,
+      "endS": 19.795,
+      "startFrame": 410,
+      "spokenEndFrame": 594,
+      "endFrame": 619,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "scale": 1.12,
+          "facing": "front",
+          "leftArm": "rest",
+          "rightArm": "hold_bow",
+          "speaking": true
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "mountain_sunburst",
+      "text": "Third, a sage declared he would die unarmed, just as the helpless calf fell.",
+      "highlightColor": "#66e3ff",
+      "auraAtX": 485,
+      "startS": 20.645,
+      "endS": 25.882,
+      "startFrame": 619,
+      "spokenEndFrame": 776,
+      "endFrame": 803,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 230,
+          "scale": 1.08,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "prince_tan",
+          "x": 485,
+          "scale": 1.08,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "river_night",
+      "text": "Destiny did not beat Karna with an arrow. It kept three promises at once.",
+      "highlightColor": "#ffd966",
+      "auraAtX": 360,
+      "startS": 26.782,
+      "endS": 31.914,
+      "startFrame": 803,
+      "spokenEndFrame": 957,
+      "endFrame": 1005,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 225,
+          "scale": 1.08,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "prince_tan",
+          "x": 495,
+          "scale": 1.08,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        }
+      ]
+    }
+  ]
+}

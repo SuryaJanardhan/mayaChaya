@@ -1,0 +1,69 @@
+{
+  "slug": "epic-short-05",
+  "title": "The Bed of Arrows",
+  "subtitle": "Untold Mahabharata",
+  "bgmOffset": 20.0,
+  "beats": [
+    {
+      "id": "b1",
+      "set": "river_night",
+      "title": "THE BED OF ARROWS",
+      "subtitle": "UNTOLD MAHABHARATA",
+      "highlightColor": "#66e3ff",
+      "pauseAfter": 0.42,
+      "auraAtX": 360,
+      "text": "Why did Bhishma stay alive on a bed of arrows for fifty-eight painful days?",
+      "puppets": [
+        {"preset": "sage_elder", "x": 360, "scale": 1.12, "facing": "front", "leftArm": "hold_staff", "rightArm": "rest", "speaking": true}
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "mountain_sunburst",
+      "highlightColor": "#ffd966",
+      "pauseAfter": 0.45,
+      "auraAtX": 235,
+      "text": "His father had blessed him with a rare boon: death could only come when Bhishma chose the hour.",
+      "puppets": [
+        {"preset": "divine_blue", "x": 235, "scale": 1.08, "facing": "right", "leftArm": "rest", "rightArm": "speak", "speaking": true},
+        {"preset": "sage_elder", "x": 485, "scale": 1.08, "facing": "left", "leftArm": "hold_staff", "rightArm": "namaste"}
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "river_night",
+      "highlightColor": "#66e3ff",
+      "pauseAfter": 0.45,
+      "auraAtX": 485,
+      "text": "The sun was still moving south, and Bhishma refused to leave until the bright northern journey began.",
+      "puppets": [
+        {"preset": "sage_elder", "x": 235, "scale": 1.06, "facing": "right", "leftArm": "hold_staff", "rightArm": "rest"},
+        {"preset": "prince_tan", "x": 485, "scale": 1.08, "facing": "left", "leftArm": "namaste", "rightArm": "namaste", "speaking": true}
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "palace_arch_night",
+      "highlightColor": "#ffd966",
+      "pauseAfter": 0.45,
+      "auraAtX": 360,
+      "text": "During those quiet weeks, he taught the future kings how to rule with mercy instead of pride.",
+      "puppets": [
+        {"preset": "divine_blue", "x": 200, "scale": 1.05, "facing": "right", "leftArm": "rest", "rightArm": "rest"},
+        {"preset": "sage_elder", "x": 365, "scale": 1.08, "facing": "front", "leftArm": "hold_staff", "rightArm": "speak", "speaking": true},
+        {"preset": "prince_tan", "x": 525, "scale": 1.05, "facing": "left", "leftArm": "namaste", "rightArm": "namaste"}
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "mountain_sunburst",
+      "highlightColor": "#66e3ff",
+      "pauseAfter": 1.1,
+      "auraAtX": 360,
+      "text": "Only when Uttarayan dawned did Bhishma close his eyes and finally rest in peace.",
+      "puppets": [
+        {"preset": "sage_elder", "x": 360, "scale": 1.12, "facing": "front", "leftArm": "namaste", "rightArm": "namaste", "speaking": true}
+      ]
+    }
+  ]
+}

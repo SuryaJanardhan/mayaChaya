@@ -1,0 +1,85 @@
+{
+  "slug": "epic-short-07-v2",
+  "title": "Geethopadesam",
+  "subtitle": "The Cosmic Counsel",
+  "bgmOffset": 18.0,
+  "beats": [
+    {
+      "id": "b1",
+      "set": "mountain_sunburst",
+      "title": "GEETHOPADESAM",
+      "subtitle": "WHY ARJUNA DROPPED HIS BOW",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.46,
+      "pauseAfter": 0.58,
+      "auraAtX": 225,
+      "text": "The greatest warrior alive just dropped his bow. Right before the war began.",
+      "puppets": [
+        {"preset": "prince_tan", "x": 225, "scale": 1.08, "facing": "right", "leftArm": "rest", "rightArm": "hold_bow", "action": "lower_bow"},
+        {"preset": "divine_blue", "x": 485, "scale": 1.12, "facing": "left", "leftArm": "rest", "rightArm": "rest"}
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "mountain_sunburst",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.48,
+      "pauseAfter": 0.58,
+      "auraAtX": 485,
+      "text": "Why? The army waiting to kill him was his own family.",
+      "puppets": [
+        {"preset": "prince_tan", "x": 225, "scale": 1.08, "facing": "right", "leftArm": "namaste", "rightArm": "namaste", "action": "tremble_grief"},
+        {"preset": "divine_blue", "x": 485, "scale": 1.14, "facing": "left", "leftArm": "rest", "rightArm": "speak", "speaking": true}
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "river_night",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.46,
+      "pauseAfter": 0.62,
+      "auraAtX": 235,
+      "text": "Arjuna bowed to Krishna. Show me the truth behind all time.",
+      "puppets": [
+        {"preset": "prince_tan", "x": 235, "scale": 1.08, "facing": "right", "leftArm": "namaste", "rightArm": "namaste", "action": "bow_deep", "speaking": true},
+        {"preset": "divine_blue", "x": 485, "scale": 1.12, "facing": "left", "leftArm": "rest", "rightArm": "rest"}
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "palace_arch_night",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.50,
+      "pauseAfter": 0.62,
+      "text": "Then silence broke. Krishna rose into his infinite cosmic form, brighter than a thousand suns.",
+      "puppets": [
+        {"preset": "divine_blue", "x": 360, "y": 864, "scale": 1.62, "facing": "front", "leftArm": "rest", "rightArm": "speak", "speaking": true, "avatara": true, "action": "avatara_rise"},
+        {"preset": "prince_tan", "x": 130, "y": 906, "scale": 0.88, "facing": "right", "leftArm": "namaste", "rightArm": "namaste", "action": "bow_deep"}
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "river_night",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.48,
+      "pauseAfter": 0.64,
+      "text": "Rise, Arjuna. I am already the victory.",
+      "puppets": [
+        {"preset": "divine_blue", "x": 360, "y": 860, "scale": 1.66, "facing": "front", "leftArm": "rest", "rightArm": "speak", "speaking": true, "avatara": true},
+        {"preset": "prince_tan", "x": 590, "y": 906, "scale": 0.88, "facing": "left", "leftArm": "namaste", "rightArm": "namaste", "action": "bow_deep"}
+      ]
+    },
+    {
+      "id": "b6",
+      "set": "mountain_sunburst",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.48,
+      "pauseAfter": 1.1,
+      "text": "His hands stopped shaking. Arjuna lifted his bow and walked into dharma.",
+      "puppets": [
+        {"preset": "divine_blue", "x": 360, "y": 864, "scale": 1.50, "facing": "front", "leftArm": "rest", "rightArm": "rest", "avatara": true},
+        {"preset": "prince_tan", "x": 134, "y": 904, "scale": 0.92, "facing": "right", "leftArm": "rest", "rightArm": "hold_bow", "action": "raise_bow"}
+      ]
+    }
+  ]
+}

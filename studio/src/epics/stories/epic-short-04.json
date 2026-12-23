@@ -1,0 +1,159 @@
+{
+  "title": "The Unspoken Thumb",
+  "subtitle": "Untold Mahabharata",
+  "fps": 30,
+  "durationS": 29.171,
+  "durationInFrames": 875,
+  "audioFile": "assets/epic-short-04.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "mountain_sunburst",
+      "text": "Do you know why Ekalavya gave away his thumb without a single tear?",
+      "title": "THE UNSPOKEN THUMB",
+      "subtitle": "UNTOLD MAHABHARATA",
+      "highlightColor": "#ffd966",
+      "auraAtX": 485,
+      "startS": 0.6,
+      "endS": 4.532,
+      "startFrame": 18,
+      "spokenEndFrame": 136,
+      "endFrame": 155,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 235,
+          "scale": 1.06,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 485,
+          "scale": 1.1,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "hold_bow",
+          "speaking": true
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "palace_arch_night",
+      "text": "Drona rejected him at the royal gate, so Ekalavya built a clay statue in the forest and trained alone.",
+      "highlightColor": "#66e3ff",
+      "auraAtX": 235,
+      "startS": 5.172,
+      "endS": 10.699,
+      "startFrame": 155,
+      "spokenEndFrame": 321,
+      "endFrame": 341,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 235,
+          "scale": 1.08,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "prince_tan",
+          "x": 485,
+          "scale": 1.08,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "mountain_sunburst",
+      "text": "In silence, he mastered arrows faster than every prince of Hastinapura.",
+      "highlightColor": "#ffd966",
+      "auraAtX": 360,
+      "startS": 11.369,
+      "endS": 16.062,
+      "startFrame": 341,
+      "spokenEndFrame": 482,
+      "endFrame": 502,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "scale": 1.14,
+          "facing": "front",
+          "leftArm": "rest",
+          "rightArm": "hold_bow",
+          "speaking": true
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "river_night",
+      "text": "Drona knew Hastinapura's oath demanded the finest archer stand for the throne, not a rival forest tribe.",
+      "highlightColor": "#66e3ff",
+      "auraAtX": 235,
+      "startS": 16.732,
+      "endS": 22.61,
+      "startFrame": 502,
+      "spokenEndFrame": 678,
+      "endFrame": 698,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 235,
+          "scale": 1.08,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "prince_tan",
+          "x": 485,
+          "scale": 1.06,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "palace_arch_night",
+      "text": "He surrendered his thumb smiling, proving devotion mattered more than victory.",
+      "highlightColor": "#ffd966",
+      "auraAtX": 485,
+      "startS": 23.28,
+      "endS": 27.371,
+      "startFrame": 698,
+      "spokenEndFrame": 821,
+      "endFrame": 875,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 225,
+          "scale": 1.06,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 490,
+          "scale": 1.1,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "speaking": true
+        }
+      ]
+    }
+  ]
+}

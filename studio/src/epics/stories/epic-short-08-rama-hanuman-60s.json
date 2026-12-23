@@ -1,0 +1,478 @@
+{
+  "title": "Rama & Hanuman",
+  "subtitle": "The Only Treasure",
+  "fps": 30,
+  "durationS": 63.981,
+  "durationInFrames": 1919,
+  "audioFile": "assets/epic-short-08-rama-hanuman-60s.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "palace_arch_night",
+      "text": "The great war was finally over. Rama sat in Ayodhya with Sita and Lakshmana beside him.",
+      "title": "RAMA & HANUMAN",
+      "subtitle": "THE ONLY TREASURE",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 300,
+      "startS": 0.6,
+      "endS": 6.616,
+      "startFrame": 18,
+      "spokenEndFrame": 198,
+      "endFrame": 222,
+      "puppets": [
+        {
+          "preset": "lakshmana_guard",
+          "x": 118,
+          "y": 894,
+          "scale": 0.9,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 270,
+          "y": 886,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 405,
+          "y": 886,
+          "scale": 0.96,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "guardian_gold",
+          "x": 575,
+          "y": 894,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "palace_arch_night",
+      "text": "Sita held a bright pearl necklace. She smiled warmly and gave it to Hanuman for his love.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 405,
+      "startS": 7.396,
+      "endS": 12.611,
+      "startFrame": 222,
+      "spokenEndFrame": 378,
+      "endFrame": 402,
+      "puppets": [
+        {
+          "preset": "lakshmana_guard",
+          "x": 118,
+          "y": 894,
+          "scale": 0.9,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 270,
+          "y": 886,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 405,
+          "y": 886,
+          "scale": 0.96,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "guardian_gold",
+          "x": 575,
+          "y": 894,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "palace_arch_night",
+      "text": "Everyone smiled in joy. But Hanuman broke the pearls one by one, looking inside each piece.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 575,
+      "startS": 13.391,
+      "endS": 19.336,
+      "startFrame": 402,
+      "spokenEndFrame": 580,
+      "endFrame": 603,
+      "puppets": [
+        {
+          "preset": "lakshmana_guard",
+          "x": 118,
+          "y": 894,
+          "scale": 0.9,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 270,
+          "y": 886,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 405,
+          "y": 886,
+          "scale": 0.96,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "guardian_gold",
+          "x": 575,
+          "y": 894,
+          "scale": 0.96,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "speak",
+          "speaking": true
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "palace_arch_night",
+      "text": "Lakshmana gasped in anger. Hanuman, why did you break Sita's priceless gift?",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 140,
+      "startS": 20.116,
+      "endS": 25.364,
+      "startFrame": 603,
+      "spokenEndFrame": 761,
+      "endFrame": 784,
+      "puppets": [
+        {
+          "preset": "lakshmana_guard",
+          "x": 130,
+          "y": 894,
+          "scale": 0.95,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow",
+          "action": "raise_bow",
+          "speaking": true
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 275,
+          "y": 886,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 405,
+          "y": 886,
+          "scale": 0.96,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "guardian_gold",
+          "x": 575,
+          "y": 894,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "palace_arch_night",
+      "text": "Hanuman bowed low and whispered. I checked inside every pearl. If Rama and Sita are not there, it means nothing to me.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 575,
+      "startS": 26.144,
+      "endS": 33.847,
+      "startFrame": 784,
+      "spokenEndFrame": 1015,
+      "endFrame": 1039,
+      "puppets": [
+        {
+          "preset": "lakshmana_guard",
+          "x": 118,
+          "y": 894,
+          "scale": 0.9,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 270,
+          "y": 886,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 405,
+          "y": 886,
+          "scale": 0.96,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "guardian_gold",
+          "x": 575,
+          "y": 894,
+          "scale": 0.96,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep",
+          "speaking": true
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "set": "palace_arch_night",
+      "text": "The whole court went quiet. Tell us, Hanuman. Are Rama and Sita truly inside your heart?",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 270,
+      "startS": 34.647,
+      "endS": 40.482,
+      "startFrame": 1039,
+      "spokenEndFrame": 1214,
+      "endFrame": 1239,
+      "puppets": [
+        {
+          "preset": "lakshmana_guard",
+          "x": 118,
+          "y": 894,
+          "scale": 0.9,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 270,
+          "y": 886,
+          "scale": 1.04,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "woman_grace",
+          "x": 405,
+          "y": 886,
+          "scale": 0.96,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "guardian_gold",
+          "x": 575,
+          "y": 894,
+          "scale": 0.96,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    },
+    {
+      "id": "b7",
+      "set": "palace_arch_night",
+      "text": "Tears rolled down Hanuman's face. Slowly, he opened his chest to show them his heart.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 41.302,
+      "endS": 47.029,
+      "startFrame": 1239,
+      "spokenEndFrame": 1411,
+      "endFrame": 1436,
+      "puppets": [
+        {
+          "preset": "lakshmana_guard",
+          "x": 108,
+          "y": 900,
+          "scale": 0.84,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 212,
+          "y": 894,
+          "scale": 0.9,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 556,
+          "y": 894,
+          "scale": 0.9,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "guardian_gold",
+          "x": 384,
+          "y": 872,
+          "scale": 1.38,
+          "facing": "front",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "heartGlow": true,
+          "speaking": true
+        }
+      ]
+    },
+    {
+      "id": "b8",
+      "set": "palace_arch_night",
+      "text": "Everyone bowed in awe. Inside Hanuman's heart shone Rama and Sita, smiling in golden light.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 384,
+      "startS": 47.869,
+      "endS": 54.162,
+      "startFrame": 1436,
+      "spokenEndFrame": 1625,
+      "endFrame": 1650,
+      "puppets": [
+        {
+          "preset": "lakshmana_guard",
+          "x": 108,
+          "y": 900,
+          "scale": 0.84,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 212,
+          "y": 894,
+          "scale": 0.9,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 556,
+          "y": 894,
+          "scale": 0.9,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "guardian_gold",
+          "x": 384,
+          "y": 872,
+          "scale": 1.42,
+          "facing": "front",
+          "leftArm": "rest",
+          "rightArm": "rest",
+          "heartGlow": true
+        }
+      ]
+    },
+    {
+      "id": "b9",
+      "set": "palace_arch_night",
+      "text": "Rama smiled with wet eyes. Sita and Lakshmana bowed softly. True love needs no gift at all.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 55.002,
+      "endS": 62.181,
+      "startFrame": 1650,
+      "spokenEndFrame": 1865,
+      "endFrame": 1919,
+      "puppets": [
+        {
+          "preset": "lakshmana_guard",
+          "x": 116,
+          "y": 894,
+          "scale": 0.88,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 265,
+          "y": 886,
+          "scale": 1.0,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 415,
+          "y": 886,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "guardian_gold",
+          "x": 565,
+          "y": 890,
+          "scale": 0.98,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "heartGlow": true,
+          "action": "bow_deep"
+        }
+      ]
+    }
+  ]
+}

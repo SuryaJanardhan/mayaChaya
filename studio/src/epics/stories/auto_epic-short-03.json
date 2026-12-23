@@ -1,0 +1,181 @@
+{
+  "title": "The Secret of the Ring",
+  "subtitle": "Untold Ramayana",
+  "fps": 30,
+  "durationS": 20.676,
+  "durationInFrames": 620,
+  "audioFile": "assets/epic-short-03.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "river_night",
+      "text": "One day, Rama gently dropped his ring into a tiny crack in the floor.",
+      "title": "THE SECRET OF THE RING",
+      "subtitle": "UNTOLD RAMAYANA",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 165,
+      "startS": 0.6,
+      "endS": 4.645,
+      "startFrame": 18,
+      "spokenEndFrame": 139,
+      "endFrame": 163,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 165,
+          "y": 894,
+          "scale": 0.98,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow",
+          "speaking": true
+        },
+        {
+          "preset": "guardian_gold",
+          "x": 360,
+          "y": 894,
+          "scale": 0.98,
+          "facing": "front",
+          "leftArm": "hold_staff",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 555,
+          "y": 894,
+          "scale": 0.98,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "river_night",
+      "text": "He asked Hanuman to bring it back from the world below.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 5.425,
+      "endS": 7.854,
+      "startFrame": 163,
+      "spokenEndFrame": 236,
+      "endFrame": 259,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 165,
+          "y": 894,
+          "scale": 0.98,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "guardian_gold",
+          "x": 360,
+          "y": 894,
+          "scale": 0.98,
+          "facing": "front",
+          "leftArm": "namaste",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "sage_elder",
+          "x": 555,
+          "y": 894,
+          "scale": 0.98,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "river_night",
+      "text": "Hanuman dove down and gasped. There was a whole mountain of identical rings.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 555,
+      "startS": 8.634,
+      "endS": 13.074,
+      "startFrame": 259,
+      "spokenEndFrame": 392,
+      "endFrame": 416,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 165,
+          "y": 894,
+          "scale": 0.98,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "guardian_gold",
+          "x": 360,
+          "y": 894,
+          "scale": 0.98,
+          "facing": "front",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 555,
+          "y": 894,
+          "scale": 0.98,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "speak",
+          "speaking": true
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "river_night",
+      "text": "The king of snakes smiled. In every age, Rama drops a ring, and Hanuman returns.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 165,
+      "startS": 13.854,
+      "endS": 18.876,
+      "startFrame": 416,
+      "spokenEndFrame": 566,
+      "endFrame": 620,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 165,
+          "y": 894,
+          "scale": 0.98,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow",
+          "speaking": true,
+          "action": "raise_bow"
+        },
+        {
+          "preset": "guardian_gold",
+          "x": 360,
+          "y": 894,
+          "scale": 0.98,
+          "facing": "front",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 555,
+          "y": 894,
+          "scale": 0.98,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    }
+  ]
+}

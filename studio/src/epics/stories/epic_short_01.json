@@ -1,0 +1,190 @@
+{
+  "title": "The Guarded Door",
+  "subtitle": "Untold Ramayana",
+  "fps": 30,
+  "durationS": 42.78,
+  "durationInFrames": 1283,
+  "audioFile": "assets/epic-short-01.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "palace_arch_night",
+      "text": "Even death could not enter Rama's palace, because Hanuman stood at his door.",
+      "title": "THE GUARDED DOOR",
+      "subtitle": "UNTOLD RAMAYANA",
+      "highlightColor": "#66e3ff",
+      "auraAtX": 475,
+      "startS": 0.65,
+      "endS": 7.509,
+      "startFrame": 20,
+      "spokenEndFrame": 225,
+      "endFrame": 252,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 235,
+          "scale": 1.08,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "guardian_gold",
+          "x": 475,
+          "scale": 1.1,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest",
+          "speaking": true
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "palace_arch_night",
+      "text": "So Rama let his golden ring fall through a crack in the floor.",
+      "highlightColor": "#ffd966",
+      "auraAtX": 255,
+      "startS": 8.409,
+      "endS": 12.76,
+      "startFrame": 252,
+      "spokenEndFrame": 383,
+      "endFrame": 410,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 255,
+          "scale": 1.12,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "guardian_gold",
+          "x": 475,
+          "scale": 1.06,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "namaste"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "river_night",
+      "text": "He sent Hanuman beneath the earth to bring that single ring back.",
+      "highlightColor": "#66e3ff",
+      "auraAtX": 360,
+      "startS": 13.66,
+      "endS": 20.613,
+      "startFrame": 410,
+      "spokenEndFrame": 618,
+      "endFrame": 647,
+      "puppets": [
+        {
+          "preset": "guardian_gold",
+          "x": 360,
+          "scale": 1.14,
+          "facing": "front",
+          "leftArm": "hold_staff",
+          "rightArm": "speak",
+          "speaking": true
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "mountain_sunburst",
+      "text": "There stood a mountain of identical rings, every one belonged to a past Rama.",
+      "highlightColor": "#ffd966",
+      "auraAtX": 360,
+      "startS": 21.563,
+      "endS": 28.485,
+      "startFrame": 647,
+      "spokenEndFrame": 855,
+      "endFrame": 883,
+      "puppets": [
+        {
+          "preset": "guardian_gold",
+          "x": 240,
+          "scale": 1.06,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 485,
+          "scale": 1.08,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "hold_bow",
+          "speaking": true
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "river_night",
+      "text": "Each time a Rama leaves the world, another ring falls into the depths.",
+      "highlightColor": "#66e3ff",
+      "auraAtX": 235,
+      "startS": 29.435,
+      "endS": 34.671,
+      "startFrame": 883,
+      "spokenEndFrame": 1040,
+      "endFrame": 1070,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 235,
+          "scale": 1.1,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "prince_tan",
+          "x": 485,
+          "scale": 1.06,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "set": "palace_arch_night",
+      "text": "Hanuman never failed his watch. Rama simply stepped aside so time could move.",
+      "highlightColor": "#ffd966",
+      "auraAtX": 360,
+      "startS": 35.671,
+      "endS": 40.98,
+      "startFrame": 1070,
+      "spokenEndFrame": 1229,
+      "endFrame": 1283,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 225,
+          "scale": 1.08,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "guardian_gold",
+          "x": 490,
+          "scale": 1.08,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

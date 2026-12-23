@@ -1,0 +1,265 @@
+import React from "react";
+import { Audio, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { PalaceArchSet } from "./PalaceSet";
+import { MountainSunburstSet, RiverNightSet } from "./EpicSets";
+import { ArmPose, EPIC_PUPPETS, PuppetAction, PuppetFigure, PuppetPreset } from "./PuppetFigure";
+import { DivineFrameBorder, DivineProgressBar, EpicTitleCard, ShortsCaptions } from "./ShortsCaptions";
+
+export type EpicSetId = "palace_arch_night" | "mountain_sunburst" | "river_night";
+
+export interface EpicPuppetPlacement {
+  preset: PuppetPreset;
+  x: number;
+  y?: number;
+  scale?: number;
+  facing?: "left" | "right" | "front";
+  leftArm?: ArmPose;
+  rightArm?: ArmPose;
+  speaking?: boolean;
+  avatara?: boolean;
+  heartGlow?: boolean;
+  action?: PuppetAction;
+}
+
+export interface EpicBeat {
+  id: string;
+  set: EpicSetId;
+  text: string;
+  title?: string;
+  subtitle?: string;
+  highlightColor?: string;
+  auraAtX?: number;
+  startS: number;
+  endS: number;
+  startFrame: number;
+  spokenEndFrame: number;
+  endFrame: number;
+  puppets: EpicPuppetPlacement[];
+}
+
+export interface EpicStoryTiming {
+  title: string;
+  subtitle: string;
+  fps: number;
+  durationS: number;
+  durationInFrames: number;
+  audioFile: string;
+  beats: EpicBeat[];
+}
+
+const SetRenderer: React.FC<{ set: EpicSetId; children: React.ReactNode }> = ({ set, children }) => {
+  switch (set) {
+    case "mountain_sunburst":
+      return <MountainSunburstSet>{children}</MountainSunburstSet>;
+    case "river_night":
+      return <RiverNightSet>{children}</RiverNightSet>;
+    case "palace_arch_night":
+    default:
+      return <PalaceArchSet>{children}</PalaceArchSet>;
+  }
+};
+
+const CROSSFADE_FRAMES = 26;
+
+const BeatLayer: React.FC<{
+  beat: EpicBeat;
+  localFrame: number;
+  spokenDur: number;
+  isSpoken: boolean;
+  t: number;
+  layerKey: string;
+  opacity: number;
+}> = ({ beat, localFrame, spokenDur, isSpoken, t, layerKey, opacity }) => (
+  <div
+    style={{
+      position: "absolute",
+      inset: 0,
+      width: 720,
+      height: 1280,
+      opacity,
+    }}
+  >
+    <SetRenderer set={beat.set}>
+      {/* Soft radial storytelling aura behind focal character (zero hard disc edge) */}
+      {typeof beat.auraAtX === "number" ? (
+        <>
+          <defs>
+            <radialGradient id={`ep-aura-${beat.id}-${layerKey}`} cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stopColor="#ffe08a" stopOpacity={0.34 + Math.sin(t * 2.4) * 0.06} />
+              <stop offset="55%" stopColor="#ffe08a" stopOpacity="0.1" />
+              <stop offset="100%" stopColor="#ffe08a" stopOpacity="0" />
+            </radialGradient>
+          </defs>
+          <circle
+            cx={beat.auraAtX}
+            cy={755}
+            r={165 + Math.sin(t * 2.4) * 10}
+            fill={`url(#ep-aura-${beat.id}-${layerKey})`}
+          />
+        </>
+      ) : null}
+
+      {beat.puppets.map((p, i) => {
+        const base = EPIC_PUPPETS[p.preset];
+        return (
+          <PuppetFigure
+            key={`${beat.id}-${p.preset}-${i}`}
+            config={{
+              ...base,
+              leftArm: p.leftArm ?? base.leftArm,
+              rightArm: p.rightArm ?? base.rightArm,
+            }}
+            x={p.x}
+            y={p.y ?? 886}
+            scale={p.scale ?? 1.08}
+            t={isSpoken && p.speaking ? t * 1.45 : t}
+            facing={p.facing ?? "front"}
+            avatara={p.avatara}
+            heartGlow={p.heartGlow}
+            action={p.action}
+            actionProgress={Math.min(1, localFrame / Math.max(1, spokenDur * 0.78))}
+          />
+        );
+      })}
+    </SetRenderer>
+  </div>
+);
+
+/**
+ * Reusable JSON-driven Short renderer for Untold Indian Epics.
+ * Uses silky cross-dissolves + continuous camera drift so scenes flow like one unbroken film.
+ */
+export const EpicShortEngine: React.FC<{ story: EpicStoryTiming }> = ({ story }) => {
+  const frame = useCurrentFrame();
+  const { fps, width } = useVideoConfig();
+  const hdScale = width / 720;
+  const t = frame / fps;
+
+  const beatIdx = Math.max(
+    0,
+    story.beats.findIndex((b, i) => frame < b.endFrame || i === story.beats.length - 1),
+  );
+  const beat = story.beats[beatIdx];
+  const prevBeat = beatIdx > 0 ? story.beats[beatIdx - 1] : null;
+  const localFrame = Math.max(0, frame - beat.startFrame);
+  const spokenDur = Math.max(1, beat.spokenEndFrame - beat.startFrame);
+  const isSpoken = frame >= beat.startFrame && frame <= beat.spokenEndFrame;
+
+  const words = beat.text.split(/\s+/).filter(Boolean);
+  const activeWordIdx = isSpoken
+    ? Math.min(words.length - 1, Math.floor((localFrame / spokenDur) * words.length))
+    : -1;
+
+  // Smoothstep cross-dissolve progress (no fade-to-black dip; prevBeat holds underneath)
+  const rawXfade =
+    prevBeat !== null
+      ? Math.max(0, Math.min(1, (frame - beat.startFrame) / CROSSFADE_FRAMES))
+      : 1;
+  const xfade = rawXfade * rawXfade * (3 - 2 * rawXfade);
+
+  // Continuous unbroken cinematic camera drift across the ENTIRE video (no jump-cut resets!)
+  const globalZoom = interpolate(frame, [0, story.durationInFrames], [1.0, 1.055], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  const globalPanY = Math.sin(t * 0.42) * 3.0;
+
+  const masterFade = interpolate(
+    frame,
+    [0, 18, story.durationInFrames - 32, story.durationInFrames - 1],
+    [0, 1, 1, 0],
+    { extrapolateLeft: "clamp", extrapolateRight: "clamp" },
+  );
+
+  // Silky fade-in & fade-out for opening title card
+  const titleOpacity = beat.title
+    ? interpolate(
+        localFrame,
+        [0, 20, Math.max(40, beat.endFrame - beat.startFrame - 24), Math.max(45, beat.endFrame - beat.startFrame)],
+        [0, 1, 1, 0],
+        { extrapolateLeft: "clamp", extrapolateRight: "clamp" },
+      )
+    : 0;
+
+  return (
+    <div style={{ position: "relative", width, height: (1280 * width) / 720, backgroundColor: "#0e0808", overflow: "hidden" }}>
+    <div style={{ position: "relative", width: 720, height: 1280, transform: `scale(${hdScale})`, transformOrigin: "top left", backgroundColor: "#0e0808", opacity: masterFade }}>
+      <Audio src={staticFile(story.audioFile)} />
+
+      {/* Continuous camera container */}
+      <div
+        style={{
+          position: "relative",
+          width: 720,
+          height: 1280,
+          transform: `translateY(${globalPanY}px) scale(${globalZoom})`,
+          transformOrigin: "50% 58%",
+        }}
+      >
+        {prevBeat && xfade < 1 ? (
+          <BeatLayer
+            beat={prevBeat}
+            localFrame={Math.max(0, frame - prevBeat.startFrame)}
+            spokenDur={Math.max(1, prevBeat.spokenEndFrame - prevBeat.startFrame)}
+            isSpoken={false}
+            t={t}
+            layerKey="prev"
+            opacity={1}
+          />
+        ) : null}
+
+        <BeatLayer
+          beat={beat}
+          localFrame={localFrame}
+          spokenDur={spokenDur}
+          isSpoken={isSpoken}
+          t={t}
+          layerKey="curr"
+          opacity={xfade}
+        />
+      </div>
+
+      {/* Continuous floating golden dust motes above transitions (zero flicker across beats) */}
+      <svg
+        width={720}
+        height={1280}
+        viewBox="0 0 720 1280"
+        style={{ position: "absolute", inset: 0, pointerEvents: "none" }}
+      >
+        {Array.from({ length: 20 }).map((_, mi) => {
+          const mx = ((mi * 97 + t * (9 + (mi % 4) * 3.5)) % 720);
+          const my = 120 + ((mi * 131 - t * (5.5 + (mi % 3) * 2.5) + 1200) % 860);
+          const mr = 1.2 + (mi % 3) * 0.7;
+          return (
+            <circle
+              key={`mote-${mi}`}
+              cx={mx}
+              cy={my}
+              r={mr}
+              fill="#ffe8a8"
+              opacity={0.18 + 0.16 * Math.sin(t * 2.0 + mi)}
+            />
+          );
+        })}
+      </svg>
+
+      {beat.title ? (
+        <div style={{ opacity: titleOpacity }}>
+          <EpicTitleCard title={beat.title} subtitle={beat.subtitle} top="7%" />
+        </div>
+      ) : null}
+
+      <DivineFrameBorder />
+
+      <DivineProgressBar progress={frame / Math.max(1, story.durationInFrames - 1)} />
+
+      <ShortsCaptions
+        words={words}
+        activeIndex={activeWordIdx}
+        highlightColor="#f7d982"
+        top="77%"
+      />
+    </div>
+    </div>
+  );
+};

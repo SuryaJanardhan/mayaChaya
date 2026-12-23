@@ -1,0 +1,301 @@
+{
+  "title": "Geethopadesam",
+  "subtitle": "The Cosmic Counsel",
+  "fps": 30,
+  "durationS": 64.753,
+  "durationInFrames": 1943,
+  "audioFile": "assets/epic-short-07-60s.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "mountain_sunburst",
+      "text": "At the dawn of the greatest war in history, two armies stood silent across the plains of Kurukshetra.",
+      "title": "GEETHOPADESAM",
+      "subtitle": "THE NIGHT TIME STOOD STILL",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 0.6,
+      "endS": 5.597,
+      "startFrame": 18,
+      "spokenEndFrame": 168,
+      "endFrame": 191,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 225,
+          "scale": 1.06,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 485,
+          "scale": 1.12,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "mountain_sunburst",
+      "text": "Every eye waited for a single signal. And then, the greatest warrior alive dropped his bow.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 225,
+      "startS": 6.377,
+      "endS": 11.896,
+      "startFrame": 191,
+      "spokenEndFrame": 357,
+      "endFrame": 380,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 225,
+          "scale": 1.06,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow",
+          "action": "lower_bow"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 485,
+          "scale": 1.12,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "mountain_sunburst",
+      "text": "Why? Because standing across from him were his own teachers, his brothers, and the grandfather who raised him.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 225,
+      "startS": 12.676,
+      "endS": 18.932,
+      "startFrame": 380,
+      "spokenEndFrame": 568,
+      "endFrame": 592,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 225,
+          "scale": 1.06,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "tremble_grief"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 485,
+          "scale": 1.12,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "mountain_sunburst",
+      "text": "His hands shook. Krishna, he whispered, what victory can come from hurting our own family?",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 225,
+      "startS": 19.732,
+      "endS": 25.365,
+      "startFrame": 592,
+      "spokenEndFrame": 761,
+      "endFrame": 784,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 225,
+          "scale": 1.06,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep",
+          "speaking": true
+        },
+        {
+          "preset": "divine_blue",
+          "x": 485,
+          "scale": 1.12,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "mountain_sunburst",
+      "text": "Krishna smiled with timeless peace. You grieve for what can never die. Arjuna, do your duty without fear.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 485,
+      "startS": 26.145,
+      "endS": 32.589,
+      "startFrame": 784,
+      "spokenEndFrame": 978,
+      "endFrame": 1002,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 225,
+          "scale": 1.06,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 485,
+          "scale": 1.14,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "set": "mountain_sunburst",
+      "text": "Arjuna folded his hands. Show me the truth behind all time. Show me who you truly are.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 225,
+      "startS": 33.389,
+      "endS": 39.277,
+      "startFrame": 1002,
+      "spokenEndFrame": 1178,
+      "endFrame": 1204,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 225,
+          "scale": 1.06,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep",
+          "speaking": true
+        },
+        {
+          "preset": "divine_blue",
+          "x": 485,
+          "scale": 1.14,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b7",
+      "set": "palace_arch_night",
+      "text": "The wind stopped. Silence broke across the sky. Krishna rose into his infinite cosmic form, brighter than a thousand suns.",
+      "highlightColor": "#ffe48f",
+      "startS": 40.117,
+      "endS": 47.833,
+      "startFrame": 1204,
+      "spokenEndFrame": 1435,
+      "endFrame": 1460,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 864,
+          "scale": 1.62,
+          "facing": "front",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true,
+          "avatara": true,
+          "action": "avatara_rise"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 134,
+          "y": 904,
+          "scale": 0.9,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        }
+      ]
+    },
+    {
+      "id": "b8",
+      "set": "palace_arch_night",
+      "text": "Every star and every moment lived inside him. Rise, Arjuna, he whispered. I am already the victory.",
+      "highlightColor": "#ffe48f",
+      "startS": 48.673,
+      "endS": 55.832,
+      "startFrame": 1460,
+      "spokenEndFrame": 1675,
+      "endFrame": 1700,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 860,
+          "scale": 1.65,
+          "facing": "front",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true,
+          "avatara": true
+        },
+        {
+          "preset": "prince_tan",
+          "x": 134,
+          "y": 904,
+          "scale": 0.9,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        }
+      ]
+    },
+    {
+      "id": "b9",
+      "set": "mountain_sunburst",
+      "text": "Slowly, the golden light softened into dawn. Arjuna lifted his bow and walked into dharma.",
+      "highlightColor": "#ffe48f",
+      "startS": 56.672,
+      "endS": 62.953,
+      "startFrame": 1700,
+      "spokenEndFrame": 1889,
+      "endFrame": 1943,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 864,
+          "scale": 1.5,
+          "facing": "front",
+          "leftArm": "rest",
+          "rightArm": "rest",
+          "avatara": true
+        },
+        {
+          "preset": "prince_tan",
+          "x": 134,
+          "y": 904,
+          "scale": 0.92,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow",
+          "action": "raise_bow"
+        }
+      ]
+    }
+  ]
+}
