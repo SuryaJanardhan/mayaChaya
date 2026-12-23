@@ -1,0 +1,1362 @@
+{
+  "catalog": "mayaChaya Untold Indian Epics — Sheet 2 (Scripts 51-100)",
+  "version": "v2",
+  "count": 50,
+  "copyright_policy": {
+    "visuals": "100% original in-house SVG/React Kathputli geometry (zero third-party plates/clips)",
+    "audio_bgm": "Public Domain solo bass bansuri (bansuri-e-bass-pd.ogg) only",
+    "voice": "Local TTS narration only (zero unauthorized celebrity voice scraping)"
+  },
+  "scripts": [
+    {
+      "id": "51",
+      "series": "Ramayana",
+      "title": "The Golden Bow No One Could Lift",
+      "subtitle": "Untold Ramayana",
+      "set": "palace_arch_night",
+      "required_chars": [
+        "royal_blue_archer",
+        "woman_grace",
+        "sage_elder"
+      ],
+      "hook": "Two hundred mighty kings failed to move Shiva's bow even an inch. Then a quiet prince walked up.",
+      "catch": "True strength never shouts; it bows before it lifts.",
+      "dialogues": [
+        "In Mithila's grand court lay Shiva's giant bow, so heavy not even ten warriors could drag it.",
+        "Proud kings lined up, strained with red faces, and fell back in shame.",
+        "When Rama stepped forward, he did not flex his muscles. He bowed quietly to the bow.",
+        "With one calm breath, he lifted it, strung it, and it snapped like thunder across the sky.",
+        "Sita smiled softly. The strongest heart in the room was also the gentlest."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "52",
+      "series": "Ramayana",
+      "title": "The Crow That Tested Rama",
+      "subtitle": "Untold Ramayana",
+      "set": "mountain_sunburst",
+      "required_chars": [
+        "royal_blue_archer",
+        "woman_grace",
+        "lakshmana_guard"
+      ],
+      "hook": "Indra's own son hurt Sita with a sharp claw. So Rama picked up a single blade of grass.",
+      "catch": "Even the weakest weapon becomes unstoppable in the hands of dharma.",
+      "dialogues": [
+        "While Rama rested beneath a tree, a proud crow swooped down and scratched Sita's foot.",
+        "Seeing a drop of blood, Rama did not reach for his golden quiver.",
+        "He simply plucked one tiny blade of grass and whispered a mantra.",
+        "The blade chased the crow across three worlds until no god dared shelter him.",
+        "Only when he fell at Rama's feet did mercy spare his life."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "53",
+      "series": "Ramayana",
+      "title": "Why the Peacock Has Bright Feathers",
+      "subtitle": "Untold Ramayana",
+      "set": "mountain_sunburst",
+      "required_chars": [
+        "royal_blue_archer",
+        "woman_grace",
+        "guardian_gold"
+      ],
+      "hook": "When Sita was taken, every creature in the forest cried. One small bird helped Rama follow the trail.",
+      "catch": "Kindness is remembered in color forever.",
+      "dialogues": [
+        "Rama walked through silent woods, searching for any sign of where Sita had gone.",
+        "High above, a gentle peacock had seen Ravana's golden chariot race south.",
+        "To mark the path for Rama, the bird dropped its brightest feathers along the forest floor.",
+        "Follow my colors, the peacock whispered before falling tired on the grass.",
+        "Rama blessed its wings with shimmering eyes of gold and blue that still shine today."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "54",
+      "series": "Ramayana",
+      "title": "The Demon Who Asked Rama to Smile",
+      "subtitle": "Untold Ramayana",
+      "set": "river_night",
+      "required_chars": [
+        "royal_blue_archer",
+        "lakshmana_guard",
+        "sage_elder"
+      ],
+      "hook": "A cursed giant begged Rama not to spare him—but to end his nightmare.",
+      "catch": "Even inside a monster's shadow can hide a soul waiting to be freed.",
+      "dialogues": [
+        "In the dark forest stood Kabandha, a giant so terrifying even lions fled his voice.",
+        "Yet when Rama approached, the giant didn't roar. He cried out in relief.",
+        "Long ago, a curse trapped my gentle soul inside this broken body, he said.",
+        "Only the hands of Rama could ever set me free.",
+        "When Rama honored him with fire, a radiant celestial spirit bowed and pointed the way to Sita."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "55",
+      "series": "Ramayana",
+      "title": "The Sleep That Saved Ayodhya",
+      "subtitle": "Untold Ramayana",
+      "set": "palace_arch_night",
+      "required_chars": [
+        "guardian_gold",
+        "royal_blue_archer",
+        "sage_elder"
+      ],
+      "hook": "Kumbhakarna slept for six months straight. Why did the wisest giant in Lanka still fight for the wrong side?",
+      "catch": "Loyalty without truth can break even a giant's heart.",
+      "dialogues": [
+        "Kumbhakarna woke to war drums shaking the stone walls of Lanka.",
+        "He looked straight at Ravana and said, Brother, you stole another man's wife. You are wrong.",
+        "Ravana knew he was right—yet begged his younger brother not to abandon him.",
+        "With tears in his eyes, Kumbhakarna walked onto the field knowing he would never return.",
+        "Sometimes love tests us hardest when the one we love refuses to listen."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "56",
+      "series": "Ramayana",
+      "title": "The Stone That Remembered",
+      "subtitle": "Untold Ramayana",
+      "set": "mountain_sunburst",
+      "required_chars": [
+        "royal_blue_archer",
+        "woman_grace",
+        "sage_elder"
+      ],
+      "hook": "Everyone called Ahalya a stone. She wasn't cursed to be forgotten—she was waiting to be seen.",
+      "catch": "Grace sees the human soul beneath the dust of years.",
+      "dialogues": [
+        "At the edge of a quiet ashram lay a gray stone covered in wind-blown dust.",
+        "People walked past for ages, whispering she deserved her lonely silence.",
+        "Rama stepped softly, without anger or judgment, and gently touched the stone.",
+        "A soft warm light broke the silence. Ahalya rose with tears of gratitude.",
+        "Rama didn't judge her past. He simply welcomed her back into the light."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "57",
+      "series": "Ramayana",
+      "title": "The Bridge Built of Floating Names",
+      "subtitle": "Untold Ramayana",
+      "set": "river_night",
+      "required_chars": [
+        "guardian_gold",
+        "royal_blue_archer",
+        "lakshmana_guard"
+      ],
+      "hook": "Heavy rocks sank to the bottom of the sea. Until someone wrote a single name on every stone.",
+      "catch": "Faith carries what strength alone cannot hold.",
+      "dialogues": [
+        "Nala and Neela dropped massive stones into the ocean waves—and every rock vanished below.",
+        "Rama smiled quietly from the shore, watching his army grow worried.",
+        "Then Hanuman wrote just two letters on a heavy boulder and placed it on the water.",
+        "To everyone's awe, the stone floated calmly like a lotus leaf.",
+        "Soon a shimmering bridge carried the whole army across the roaring sea."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "58",
+      "series": "Ramayana",
+      "title": "The Mirror in Sita's Garden",
+      "subtitle": "Untold Ramayana",
+      "set": "palace_arch_night",
+      "required_chars": [
+        "woman_grace",
+        "guardian_gold",
+        "royal_blue_archer"
+      ],
+      "hook": "Hanuman could have carried Sita home on his shoulders that very night. Why did she say no?",
+      "catch": "Dignity matters more than a quick escape.",
+      "dialogues": [
+        "Beneath the Ashoka tree, Hanuman knelt before Sita and whispered, Climb on my back. I will fly you home now.",
+        "Sita smiled through her tears, yet gently shook her head.",
+        "If I leave in secret, the world will say Rama could not rescue his own wife.",
+        "Let Rama come with honor, so truth shines before every kingdom.",
+        "Hanuman bowed deeper than ever—her courage was even greater than his flight."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "59",
+      "series": "Ramayana",
+      "title": "The Warrior Who Conquered Sleep and Hunger",
+      "subtitle": "Untold Ramayana",
+      "set": "mountain_sunburst",
+      "required_chars": [
+        "lakshmana_guard",
+        "royal_blue_archer",
+        "sage_elder"
+      ],
+      "hook": "Why did Indrajit's defeat belong only to Lakshmana—and not even to Rama?",
+      "catch": "Every great battle has a champion quietly shaped for that single moment.",
+      "dialogues": [
+        "Ravana's son Indrajit held a rare boon: only a man who hadn't slept for fourteen years could defeat him.",
+        "When the dark clouds parted, everyone looked at Rama.",
+        "Instead, Lakshmana stepped forward quietly with his bow drawn.",
+        "For fourteen years, he had kept watch every single night without closing his eyes.",
+        "Silent discipline won the battle no boastful warrior could touch."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "60",
+      "series": "Ramayana",
+      "title": "The Last Gift of a Dying King",
+      "subtitle": "Untold Ramayana",
+      "set": "palace_arch_night",
+      "required_chars": [
+        "royal_blue_archer",
+        "prince_tan",
+        "sage_elder"
+      ],
+      "hook": "Dasharatha's final word wasn't about his kingdom. It was about a blind boy's parents.",
+      "catch": "Every action echoes forward—even across a lifetime.",
+      "dialogues": [
+        "Long before Rama was born, young King Dasharatha fired an arrow at the sound of splashing water.",
+        "He thought it was a deer—but it was Shravana, carrying water to his blind parents.",
+        "With broken hearts, the parents whispered, One day you will also die longing for your son.",
+        "Years later, as Rama left for the forest, the old king finally understood.",
+        "No crown is higher than the law of karma."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "61",
+      "series": "Ramayana",
+      "title": "The Three Promises Rama Never Broke",
+      "subtitle": "Untold Ramayana",
+      "set": "palace_arch_night",
+      "required_chars": [
+        "royal_blue_archer",
+        "woman_grace",
+        "prince_tan"
+      ],
+      "hook": "Rama was offered the throne twice on the same day. Why did he choose the forest?",
+      "catch": "He protected his father's word more than his own comfort.",
+      "dialogues": [
+        "The streets of Ayodhya glowed with lamps ready to crown Rama king.",
+        "Suddenly Kaikeyi brought out two old promises Dasharatha once swore to keep.",
+        "Bharata wept and begged Rama to take the crown anyway.",
+        "Rama gently held his brother's hands. If I break my father's truth today, what king would I be?",
+        "He walked into the forest smiling—richer in honor than any emperor."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "62",
+      "series": "Ramayana",
+      "title": "The Ocean That Bowed to Silence",
+      "subtitle": "Untold Ramayana",
+      "set": "river_night",
+      "required_chars": [
+        "royal_blue_archer",
+        "lakshmana_guard",
+        "guardian_gold"
+      ],
+      "hook": "Rama prayed politely to the ocean for three days. Only when he lifted his bow did the sea finally speak.",
+      "catch": "Patience first—firmness only when kindness is ignored.",
+      "dialogues": [
+        "For three quiet nights, Rama sat fasting on the sand, praying to the ocean king for a path.",
+        "The waves crashed loudly without a single answer.",
+        "On the fourth morning, Rama's calm eyes lit up with quiet fire as he strung his bow.",
+        "Before an arrow left the string, the ocean rose with folded hands.",
+        "Forgive my pride, Lord. Even gentle water must learn respect."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "63",
+      "series": "Ramayana",
+      "title": "The Mother Who Saved Her Step-Son's Name",
+      "subtitle": "Untold Ramayana",
+      "set": "palace_arch_night",
+      "required_chars": [
+        "woman_grace",
+        "royal_blue_archer",
+        "prince_tan"
+      ],
+      "hook": "Everyone blamed Kaikeyi for the fourteen-year exile. Yet one secret shows why she never hated Rama.",
+      "catch": "History often forgets the hidden pain behind a hard choice.",
+      "dialogues": [
+        "When Rama returned to Ayodhya after fourteen long years, the whole palace stood waiting.",
+        "Everyone bowed to Kausalya first—but Rama walked straight to Kaikeyi's room.",
+        "Why do you honor the woman who sent you away? asked a stunned courtier.",
+        "Rama smiled gently. She never wanted to hurt me. She only carried the weight of a promise.",
+        "Forgiveness healed a kingdom faster than any sword."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "64",
+      "series": "Ramayana",
+      "title": "The Monkey Who Refused a Throne",
+      "subtitle": "Untold Ramayana",
+      "set": "mountain_sunburst",
+      "required_chars": [
+        "guardian_gold",
+        "royal_blue_archer",
+        "lakshmana_guard"
+      ],
+      "hook": "After the war, Rama offered Hanuman anything in the universe. What Hanuman asked for stunned the court.",
+      "catch": "Service is the highest reward a loyal heart knows.",
+      "dialogues": [
+        "Gold, palaces, even half a kingdom—Rama stood ready to give Hanuman any gift.",
+        "Hanuman knelt humbly, folding his palms over his chest.",
+        "I do not want crowns or jewels, Lord.",
+        "Let me stay in this world as long as your story is told, just to hear your name.",
+        "Rama embraced him tightly. As long as the sun rises, your devotion will never fade."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "65",
+      "series": "Ramayana",
+      "title": "The Chariot With No Wheels",
+      "subtitle": "Untold Ramayana",
+      "set": "mountain_sunburst",
+      "required_chars": [
+        "royal_blue_archer",
+        "lakshmana_guard",
+        "sage_elder"
+      ],
+      "hook": "Ravana stood on a giant golden war chariot. Rama stood barefoot on the dust. How did he win?",
+      "catch": "The greatest armor is a steady mind.",
+      "dialogues": [
+        "Ravana laughed from high atop his blazing chariot, flanked by rows of weapons.",
+        "Rama stood calmly on the bare ground with not even sandals on his feet.",
+        "Vibhishana worried aloud. How can you fight a king so high above you?",
+        "Rama smiled. My chariot runs on truth and patience. Courage is its horse, and mercy its reins.",
+        "With one quiet arrow of dharma, the towering arrogance fell."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "66",
+      "series": "Ramayana",
+      "title": "The Song of Two Little Princes",
+      "subtitle": "Untold Ramayana",
+      "set": "palace_arch_night",
+      "required_chars": [
+        "royal_blue_archer",
+        "prince_tan",
+        "sage_elder"
+      ],
+      "hook": "Two barefoot boys sang Rama's entire life inside his own palace—without knowing he was their father.",
+      "catch": "Truth always finds its way back home in song.",
+      "dialogues": [
+        "In the grand hall of Ayodhya, two young boys stepped up holding simple wooden lutes.",
+        "Their voices rang pure as they sang the Ramayana from beginning to end.",
+        "The great king sat frozen on his throne as tears slid quietly down his cheeks.",
+        "Everyone felt the secret hanging in the air—Lava and Kusha carried Rama's own eyes.",
+        "A story meant to teach the world brought a family face to face."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "67",
+      "series": "Ramayana",
+      "title": "The Quiet River at the End",
+      "subtitle": "Untold Ramayana",
+      "set": "river_night",
+      "required_chars": [
+        "royal_blue_archer",
+        "lakshmana_guard",
+        "guardian_gold"
+      ],
+      "hook": "When Rama knew his time on earth was complete, he walked calmly into the Sarayu river—and smiled.",
+      "catch": "Leaving with grace is the final victory of a noble life.",
+      "dialogues": [
+        "Ayodhya stood peacefully in the golden evening light, every duty fulfilled.",
+        "Rama walked slowly toward the shimmering Sarayu river as citizens followed silently.",
+        "Not a single tear fell from his eyes—only quiet gratitude for the love he shared.",
+        "Stepping softly into the cool water, he merged back into timeless light.",
+        "His footsteps faded from the sand, yet his name stayed forever in every heart."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "68",
+      "series": "Mahabharata",
+      "title": "The Arrow That Never Missed Its Mark",
+      "subtitle": "Untold Mahabharata",
+      "set": "mountain_sunburst",
+      "required_chars": [
+        "prince_tan",
+        "divine_blue",
+        "sage_elder"
+      ],
+      "hook": "When Arjuna aimed for the spinning fish's eye, he didn't even look up at the target.",
+      "catch": "Focus sees the reflection clearly when the mind stops shaking.",
+      "dialogues": [
+        "A wooden fish spun high above a boiling ring of water in Draupadi's grand hall.",
+        "Great kings looked straight up, dizzy from the glare, and missed every shot.",
+        "Arjuna knelt calmly and looked straight down into the shimmering oil below.",
+        "Holding one steady breath, he aimed by the reflection alone.",
+        "One golden arrow pierced the eye cleanly—and silence turned into thunder."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "69",
+      "series": "Mahabharata",
+      "title": "The Feast for a Hundred Hungry Hearts",
+      "subtitle": "Untold Mahabharata",
+      "set": "palace_arch_night",
+      "required_chars": [
+        "woman_grace",
+        "divine_blue",
+        "sage_elder"
+      ],
+      "hook": "Angry sage Durvasa arrived with ten thousand starving students—and Draupadi's pot was completely empty.",
+      "catch": "One tiny grain offered with love can feed the universe.",
+      "dialogues": [
+        "Draupadi stared into her magic cooking pot after everyone had eaten. Not a spoonful remained.",
+        "Minutes later, fierce sage Durvasa would return—ready to curse the Pandavas if left hungry.",
+        "In tears, Draupadi closed her eyes and called out softly to Krishna.",
+        "Krishna walked in smiling and asked for just a single speck of food stuck to the rim.",
+        "The moment he tasted that one leaf, ten thousand stomachs felt completely full across the river."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "70",
+      "series": "Mahabharata",
+      "title": "The Old Man Who Guarded a Lake",
+      "subtitle": "Untold Mahabharata",
+      "set": "river_night",
+      "required_chars": [
+        "prince_tan",
+        "divine_blue",
+        "sage_elder"
+      ],
+      "hook": "A burning forest, a deadly serpent, and the one friend who stayed right by Arjuna's side.",
+      "catch": "Real courage is standing tall before the fire even begins.",
+      "dialogues": [
+        "When Khandava forest blazed toward the sky, the heavens poured rain to stop the fire.",
+        "Arjuna built a glittering roof of arrows above the burning trees, never missing a drop.",
+        "Not for anger—but to honor the sacred fire god's promise.",
+        "From that trial, Arjuna earned the mighty Gandiva bow that would echo across Kurukshetra.",
+        "Big moments never appear overnight; they are forged quietly in small tests."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "71",
+      "series": "Mahabharata",
+      "title": "The Teacher Who Chose a Losing Side",
+      "subtitle": "Untold Mahabharata",
+      "set": "palace_arch_night",
+      "required_chars": [
+        "sage_elder",
+        "prince_tan",
+        "divine_blue"
+      ],
+      "hook": "Both Bhishma and Drona knew Krishna stood with the Pandavas. Why did they still fight against him?",
+      "catch": "Sometimes duty traps even the wisest souls in silence.",
+      "dialogues": [
+        "Before the war horns blew, Yudhishthira walked barefoot across the field to touch Drona's feet.",
+        "Master, how can we ever defeat the man who taught us every arrow?",
+        "Drona's eyes watered. My body belongs to Hastinapura's throne, son—even when my heart is with you.",
+        "A man is bound by his food, he whispered sadly, and my blessing stays with dharma.",
+        "War doesn't just break armies—it breaks the teachers who raised them."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "72",
+      "series": "Mahabharata",
+      "title": "The Blindfolded Queen's Only Regret",
+      "subtitle": "Untold Mahabharata",
+      "set": "palace_arch_night",
+      "required_chars": [
+        "woman_grace",
+        "prince_tan",
+        "divine_blue"
+      ],
+      "hook": "Gandhari kept her eyes blindfolded her entire life. The one time she removed the cloth, she nearly made her son invincible.",
+      "catch": "A mother's love can shine brighter than fire—yet truth decides what stands.",
+      "dialogues": [
+        "For decades, Queen Gandhari walked in darkness to share her husband's blindness.",
+        "Before the final duel, she told Duryodhana, Come before me tonight without clothes, and my gaze will make you diamond-hard.",
+        "On his way, Krishna teased him gently for walking bare before his own mother.",
+        "Shy and hurried, Duryodhana wrapped a cloth around his waist.",
+        "One glance hardened his whole body—except the single spot that sealed his fate."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "73",
+      "series": "Mahabharata",
+      "title": "The Prince Who Refused to Fight His Uncle",
+      "subtitle": "Untold Mahabharata",
+      "set": "mountain_sunburst",
+      "required_chars": [
+        "prince_tan",
+        "divine_blue",
+        "sage_elder"
+      ],
+      "hook": "Shalya was the Pandavas' own uncle—yet he drove Karna's chariot. How did that happen?",
+      "catch": "One small act of kindness can win an entire army before dawn.",
+      "dialogues": [
+        "King Shalya marched gladly to join his nephews, the Pandavas.",
+        "Along the road, grand tents with cool water and warm meals welcomed his tired soldiers.",
+        "Shalya blessed his hosts—only to discover Duryodhana had secretly built every tent.",
+        "Bound by his word, Shalya sighed and agreed to fight on the opposite side.",
+        "Even pride knows how to disguise itself as hospitality."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "74",
+      "series": "Mahabharata",
+      "title": "The Shadow on the Flag",
+      "subtitle": "Untold Mahabharata",
+      "set": "mountain_sunburst",
+      "required_chars": [
+        "prince_tan",
+        "divine_blue",
+        "guardian_gold"
+      ],
+      "hook": "Every warrior stared at Arjuna's chariot banner—because someone invincible sat quietly on top.",
+      "catch": "When Hanuman guards your flag, even thunder holds its breath.",
+      "dialogues": [
+        "During the eighteen-day war, enemies fired storms of burning arrows at Arjuna's chariot.",
+        "Yet the wooden wheels never cracked—not until the very last evening.",
+        "When the war ended, Krishna told Arjuna to step down first before he dropped the reins.",
+        "The instant Krishna stepped off, the entire chariot burst into towering flames.",
+        "It had already been destroyed days ago—only Krishna's grace held it together."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "75",
+      "series": "Mahabharata",
+      "title": "The Secret Name of the Forest Exile",
+      "subtitle": "Untold Mahabharata",
+      "set": "mountain_sunburst",
+      "required_chars": [
+        "prince_tan",
+        "woman_grace",
+        "sage_elder"
+      ],
+      "hook": "The mighty Pandavas had to hide in plain sight for one full year. One tiny slip meant twelve more years of exile.",
+      "catch": "True power knows how to stay invisible until the right hour.",
+      "dialogues": [
+        "After twelve hard years in the woods, the five heroes became humble servants in King Virata's court.",
+        "Yudhishthira played quiet dice games. Bhima cooked steaming rice in the palace kitchen.",
+        "Arjuna—greatest archer alive—calmly taught young girls how to dance.",
+        "They swallowed every insult with silent patience.",
+        "When the year finally ended, their true strength stunned an entire army."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "76",
+      "series": "Mahabharata",
+      "title": "The Single Question Draupadi Asked the Hall",
+      "subtitle": "Untold Mahabharata",
+      "set": "palace_arch_night",
+      "required_chars": [
+        "woman_grace",
+        "prince_tan",
+        "sage_elder"
+      ],
+      "hook": "Before anyone touched her crown, Draupadi asked one quiet legal question that left the greatest scholars speechless.",
+      "catch": "Silence in the face of injustice is also a choice.",
+      "dialogues": [
+        "Surrounded by kings and elders, Draupadi stood tall without begging for mercy.",
+        "She looked straight at Grandfather Bhishma and asked one sharp question.",
+        "If a king loses himself first in a game of dice, what right did he have left to wager me?",
+        "Great warriors stared at the marble floor. Not one scholar dared answer clearly.",
+        "History remembered her single voice louder than a hundred silent swords."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "77",
+      "series": "Mahabharata",
+      "title": "The Curse of the Stolen Water",
+      "subtitle": "Untold Mahabharata",
+      "set": "river_night",
+      "required_chars": [
+        "prince_tan",
+        "sage_elder",
+        "woman_grace"
+      ],
+      "hook": "When Abhimanyu was barely born, he heard only half a secret. That missing half shaped the entire war.",
+      "catch": "What we leave unfinished always echoes louder tomorrow.",
+      "dialogues": [
+        "Inside the peaceful camp, Arjuna whispered the secret of entering the deadly spiral formation.",
+        "Subhadra listened softly—while unborn Abhimanyu heard every word from inside her womb.",
+        "Just before Arjuna explained how to exit the spiral, Subhadra drifted peacefully to sleep.",
+        "Years later, young Abhimanyu smashed straight inside without fear.",
+        "Half the wisdom made him a hero; the missing half made him immortal."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "78",
+      "series": "Mahabharata",
+      "title": "The Messenger Who Refused Royal Gold",
+      "subtitle": "Untold Mahabharata",
+      "set": "palace_arch_night",
+      "required_chars": [
+        "divine_blue",
+        "sage_elder",
+        "prince_tan"
+      ],
+      "hook": "Duryodhana prepared a palace feast for Krishna. Instead, Krishna walked straight to a simple mud hut.",
+      "catch": "Love sits where the heart is honest, not where the plates are gold.",
+      "dialogues": [
+        "Golden tables overflowed with sweets when Krishna arrived in Hastinapura for peace talks.",
+        "Duryodhana smiled smugly, waiting for Krishna to take the royal seat.",
+        "Krishna calmly turned away and walked to humble Vidura's tiny cottage.",
+        "There he ate simple leafy greens served with trembling hands and pure joy.",
+        "A feast without love tastes empty; a single leaf offered in truth feeds the soul."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "79",
+      "series": "Mahabharata",
+      "title": "The Drum That Warned the World",
+      "subtitle": "Untold Mahabharata",
+      "set": "mountain_sunburst",
+      "required_chars": [
+        "prince_tan",
+        "divine_blue",
+        "sage_elder"
+      ],
+      "hook": "Why did Krishna agree to offer only five tiny villages to stop the deadliest war in history?",
+      "catch": "Peace asks for almost nothing—yet pride refuses even that.",
+      "dialogues": [
+        "We do not want an empire, Yudhishthira told Krishna gently.",
+        "Just five small villages—one for each brother—so no mother has to weep.",
+        "Krishna carried that humble offer straight to Duryodhana's throne.",
+        "Duryodhana laughed coldly. I will not give them even the earth on the tip of a sharp needle.",
+        "With one arrogant line, the fate of millions was sealed."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "80",
+      "series": "Mahabharata",
+      "title": "The Brother Who Refused to Kill His Elder",
+      "subtitle": "Untold Mahabharata",
+      "set": "mountain_sunburst",
+      "required_chars": [
+        "prince_tan",
+        "sage_elder",
+        "divine_blue"
+      ],
+      "hook": "During the fierce battle, Karna defeated four Pandava brothers easily—and let every single one walk away alive.",
+      "catch": "A promise to a mother stood stronger than the roar of war.",
+      "dialogues": [
+        "One by one, Bhima, Nakula, Sahadeva, and Yudhishthira fell under Karna's arrows.",
+        "Every single time, his bow lowered just before the fatal shot.",
+        "He remembered Kunti's quiet tears on the riverbank: Spare my sons.",
+        "Only when Arjuna rolled forward did Karna finally draw his full strength.",
+        "He kept his mother's promise with every heartbeat until the very end."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "81",
+      "series": "Mahabharata",
+      "title": "The Golden Chariot of the Dawn",
+      "subtitle": "Untold Mahabharata",
+      "set": "river_night",
+      "required_chars": [
+        "prince_tan",
+        "divine_blue",
+        "sage_elder"
+      ],
+      "hook": "Even after defeating everyone, Yudhishthira wept louder than the losers. Why?",
+      "catch": "Winning a war over your own family never feels like victory.",
+      "dialogues": [
+        "When the final sunset lit Kurukshetra, silent ashes drifted across the wide river.",
+        "No drums played. No soldiers cheered as Yudhishthira stepped down from his chariot.",
+        "He knelt on the cool sand, weeping for brothers, teachers, and sons now gone.",
+        "Victory without joy feels like the heaviest defeat, he whispered to Krishna.",
+        "Only then did Bhishma teach him how a broken kingdom learns to heal again."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "82",
+      "series": "Mahabharata",
+      "title": "The Ring Around the Fallen Star",
+      "subtitle": "Untold Mahabharata",
+      "set": "mountain_sunburst",
+      "required_chars": [
+        "prince_tan",
+        "sage_elder",
+        "divine_blue"
+      ],
+      "hook": "Why did Ghatotkacha smile as he fell on the battlefield of Kurukshetra?",
+      "catch": "He gave up his own life so Arjuna could live to see tomorrow.",
+      "dialogues": [
+        "Under the dark midnight sky, giant Ghatotkacha shook the entire enemy camp.",
+        "Terrified soldiers begged Karna to fire his single invincible divine spear—saved only for Arjuna.",
+        "Karna hesitated, then loosed the blazing lightning straight into the night sky.",
+        "As Ghatotkacha fell, he smiled happily. His final sacrifice saved Arjuna's life.",
+        "True heroes measure life by who they protect, never by how long they stay."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "83",
+      "series": "Mahabharata",
+      "title": "The Lamp That Never Went Out",
+      "subtitle": "Untold Mahabharata",
+      "set": "palace_arch_night",
+      "required_chars": [
+        "woman_grace",
+        "prince_tan",
+        "divine_blue"
+      ],
+      "hook": "When every lamp in the Pandava camp went dark on the eighteenth night, one mother's courage sparked the future.",
+      "catch": "Hope survives even when an entire generation falls.",
+      "dialogues": [
+        "On the quiet final night, grief hung thick across the victorious tents.",
+        "Young Uttara knelt weeping—her husband Abhimanyu was gone, and her unborn child was in danger.",
+        "When a dark curse struck the womb, everyone froze in helpless despair.",
+        "Krishna placed his calm palm gently above her and whispered, Fear nothing.",
+        "That single tiny heartbeat grew into Parikshit—the light that saved the whole lineage."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "84",
+      "series": "Mahabharata",
+      "title": "The Man Who Turned Back a River",
+      "subtitle": "Untold Mahabharata",
+      "set": "river_night",
+      "required_chars": [
+        "sage_elder",
+        "prince_tan",
+        "woman_grace"
+      ],
+      "hook": "Long before Kurukshetra, young Bhishma made one vow so fierce that heaven itself showered flowers.",
+      "catch": "Some promises shape not one life, but an entire age.",
+      "dialogues": [
+        "To see his aging father smile again, young prince Devavrata stepped before a simple fisherman.",
+        "I promise I will never sit on the throne, he said clearly.",
+        "The fisherman hesitated. What if your children fight my daughter's sons?",
+        "Without blinking, the prince swore a vow of lifelong celibacy and sacrifice.",
+        "Thunder echoed across the sky—and the world forever named him Bhishma, the Terrible."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "85",
+      "series": "Mahabharata",
+      "title": "The Quiet Archer Who Stood Outside",
+      "subtitle": "Untold Mahabharata",
+      "set": "mountain_sunburst",
+      "required_chars": [
+        "prince_tan",
+        "sage_elder",
+        "divine_blue"
+      ],
+      "hook": "Satyaki learned archery straight from Arjuna—and faced his own guru's favorite student in silence.",
+      "catch": "Respect for a teacher never erases loyalty to truth.",
+      "dialogues": [
+        "Both Arjuna and Satyaki stood ready across a battlefield torn by family vows.",
+        "Yet Satyaki never carried hatred in his eyes when he raised his bow.",
+        "Every arrow he fired honored the calm skill Arjuna had once taught him.",
+        "Dharma is not about who you like, he whispered. It is about what must stand.",
+        "Even in fierce conflict, grace keeps a warrior human."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "86",
+      "series": "Mahabharata",
+      "title": "The Final Walk Through the Snow",
+      "subtitle": "Untold Mahabharata",
+      "set": "mountain_sunburst",
+      "required_chars": [
+        "prince_tan",
+        "woman_grace",
+        "divine_blue"
+      ],
+      "hook": "When the five Pandavas climbed the frozen Himalayas to heaven, they fell one by one—for one quiet reason.",
+      "catch": "Even tiny pride weighs heavily at the top of the mountain.",
+      "dialogues": [
+        "Leaving their golden crown behind, the brothers and Draupadi walked silently into the snow.",
+        "Along the high ridge, each slipped into the mist as their last small flaw surfaced.",
+        "Only Yudhishthira kept climbing, calm and humble beside a loyal stray dog.",
+        "He realized even kings carry nothing upward except their own truth.",
+        "Lightness of heart is the only passport at the gates of peace."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "87",
+      "series": "Puranas",
+      "title": "The Ocean That Gave Birth to the Moon",
+      "subtitle": "Untold Puranas",
+      "set": "river_night",
+      "required_chars": [
+        "divine_blue",
+        "sage_elder",
+        "woman_grace"
+      ],
+      "hook": "Gods and demons worked side by side for one day—stirring an entire ocean with a golden mountain.",
+      "catch": "Even great rivals must pull together to discover hidden treasures.",
+      "dialogues": [
+        "To recover lost nectar of life, devas and asuras set aside their ancient war.",
+        "They lifted Mount Mandara into the milky ocean and churned with a giant serpent rope.",
+        "Out rose the shining moon, a glowing gem, and the gentle goddess of wealth.",
+        "Before the sweet nectar came bitter poison—yet patience turned turmoil into grace.",
+        "Life churns our storms the same way, pulling hidden strength to the surface."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "88",
+      "series": "Puranas",
+      "title": "The Goddess Born From Silent Light",
+      "subtitle": "Untold Puranas",
+      "set": "mountain_sunburst",
+      "required_chars": [
+        "woman_grace",
+        "divine_blue",
+        "sage_elder"
+      ],
+      "hook": "When no single god could stop the raging buffalo demon, they stopped competing—and merged their light.",
+      "catch": "Unity turns scattered sparks into an unstoppable sun.",
+      "dialogues": [
+        "Every great warrior fled in fear as Mahishasura roared across the heavens.",
+        "Exhausted and humbled, the gods realized pride had kept them divided.",
+        "So each poured a beam of pure golden light into one radiant center.",
+        "From that quiet glow stepped Durga—calm, fearless, and shining bright.",
+        "When courage unites, even the darkest storm loses its power."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "89",
+      "series": "Puranas",
+      "title": "The Sage Who Drank the Ocean",
+      "subtitle": "Untold Puranas",
+      "set": "river_night",
+      "required_chars": [
+        "sage_elder",
+        "divine_blue",
+        "prince_tan"
+      ],
+      "hook": "Demons hid deep beneath the waves where no sword could reach them. So one tiny sage walked to the shore.",
+      "catch": "True power never depends on the size of the body.",
+      "dialogues": [
+        "Each night, fierce demons attacked the sky and slipped back beneath the deep sea.",
+        "Gods stood helpless on the beach until short, gentle sage Agastya arrived.",
+        "He cupped his simple palms together and smiled calmly at the roaring ocean.",
+        "In one quiet sip, he gathered the entire sea so truth could finally shine below.",
+        "A steady spirit holds more strength than a thousand towering waves."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "90",
+      "series": "Puranas",
+      "title": "The Pearl Inside the Lotus",
+      "subtitle": "Untold Puranas",
+      "set": "river_night",
+      "required_chars": [
+        "woman_grace",
+        "divine_blue",
+        "sage_elder"
+      ],
+      "hook": "Why does Lakshmi always stand on a lotus blooming right out of muddy water?",
+      "catch": "True beauty rises cleanly above the noise without hating the mud.",
+      "dialogues": [
+        "A lotus grows deep in dark, cloudy water—yet not a single drop of mud clings to its petals.",
+        "When sunrise touches the lake, it opens wide with spotless golden light.",
+        "Goddess Lakshmi chose that flower as her throne for one quiet lesson.",
+        "Stay kind, stay clear, and never let the mess around you stain your heart.",
+        "Grace doesn't run from hard places; it blooms right inside them."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "91",
+      "series": "Puranas",
+      "title": "The Giant Who Forgot How to Wake",
+      "subtitle": "Untold Puranas",
+      "set": "mountain_sunburst",
+      "required_chars": [
+        "divine_blue",
+        "sage_elder",
+        "woman_grace"
+      ],
+      "hook": "When the whole universe flooded into silent darkness, Vishnu rested calmly on a single tiny banyan leaf.",
+      "catch": "Even when everything ends, calm awareness begins again.",
+      "dialogues": [
+        "Ages passed like falling rain until oceans swallowed every mountain on earth.",
+        "Wise sage Markandeya drifted alone, terrified that nothing was left alive.",
+        "Suddenly, through the mist glowed a single green leaf floating peacefully on the waves.",
+        "On that tiny leaf smiled a serene child holding the entire cosmos inside his breath.",
+        "Fear melts away the instant you realize peace is deeper than any storm."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "92",
+      "series": "Puranas",
+      "title": "The Peacock That Rode the Wind",
+      "subtitle": "Untold Puranas",
+      "set": "mountain_sunburst",
+      "required_chars": [
+        "prince_tan",
+        "divine_blue",
+        "woman_grace"
+      ],
+      "hook": "Young Kartikeya looked at a giant demon who split into a rooster and a peacock—and chose mercy over anger.",
+      "catch": "Even a defeated enemy can become a loyal friend.",
+      "dialogues": [
+        "After a long fierce battle, proud Surapadma finally fell beneath Kartikeya's shining spear.",
+        "Instead of ending his rival's life in fury, the young warrior paused with gentle eyes.",
+        "He lifted the trembling spirit and blessed him to serve beside light forever.",
+        "The demon turned into a bright peacock, carrying Kartikeya gracefully across the skies.",
+        "True victory heals the heart instead of just silencing the sword."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "93",
+      "series": "Puranas",
+      "title": "The Seed That Outlived the Flood",
+      "subtitle": "Untold Puranas",
+      "set": "river_night",
+      "required_chars": [
+        "divine_blue",
+        "sage_elder",
+        "prince_tan"
+      ],
+      "hook": "A tiny fish begged King Manu for just one cup of water. Days later, it grew big enough to save all life.",
+      "catch": "Never ignore small kindnesses—they carry tomorrow's rescue.",
+      "dialogues": [
+        "While washing his hands in the morning river, kind King Manu found a shimmering tiny fish.",
+        "Please save me from the bigger fish, it whispered softly.",
+        "Manu carried it home to a clay jar, then a pond, then a river, and finally the open sea.",
+        "When a giant flood arrived, that grateful fish pulled Manu's boat safely above the waves.",
+        "What you protect when it is small may one day protect your whole world."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "94",
+      "series": "Puranas",
+      "title": "The Mountain That Learned to Bow",
+      "subtitle": "Untold Puranas",
+      "set": "mountain_sunburst",
+      "required_chars": [
+        "sage_elder",
+        "prince_tan",
+        "divine_blue"
+      ],
+      "hook": "Proud Vindhya mountain grew so tall it blocked the path of the sun—until his tiny teacher walked south.",
+      "catch": "Humility stops a storm faster than force ever could.",
+      "dialogues": [
+        "Jealous of the mighty Himalayas, Vindhya pushed higher and higher until daylight dimmed.",
+        "The whole earth shivered in shadow, yet no army could shrink solid rock.",
+        "Then calm sage Agastya walked up to the mountain's foot.",
+        "The moment Vindhya bowed low in respect, the sage smiled. Stay bowed until I return.",
+        "Agastya stayed peacefully in the south—so sunlight still shines over India today."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "95",
+      "series": "Puranas",
+      "title": "The Flute That Never Asked for Praise",
+      "subtitle": "Untold Puranas",
+      "set": "river_night",
+      "required_chars": [
+        "divine_blue",
+        "woman_grace",
+        "prince_tan"
+      ],
+      "hook": "Why did Krishna choose a simple hollow bamboo flute over every golden instrument in the palace?",
+      "catch": "When the ego empties out, music flows effortlessly.",
+      "dialogues": [
+        "Palace musicians proudly offered Krishna harps of gold and drums carved with jewels.",
+        "He smiled gently and picked up an ordinary piece of hollow bamboo from the river bank.",
+        "Before I can play a melody, the bamboo must let go of everything inside it, he said.",
+        "No anger, no noise, no pride—just open space for breath to sing.",
+        "When our heart grows quiet like that flute, every moment turns into song."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "96",
+      "series": "Puranas",
+      "title": "The Two Drops of Rain",
+      "subtitle": "Untold Puranas",
+      "set": "river_night",
+      "required_chars": [
+        "sage_elder",
+        "divine_blue",
+        "woman_grace"
+      ],
+      "hook": "Sage Narada asked why some people stay restless even in palaces while others smile in simple huts.",
+      "catch": "Happiness follows gratitude, never the size of your roof.",
+      "dialogues": [
+        "Narada flew across kingdoms asking the richest kings if they had finally found peace.",
+        "Every king sighed. Just one more battle. Just one more vault of gold.",
+        "Then Narada passed a smiling farmer sharing half his simple meal with a hungry bird.",
+        "What more do you wish for? Narada asked.",
+        "Nothing at all, the farmer laughed. I already have enough to share."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "97",
+      "series": "Puranas",
+      "title": "The Little Boy Who Guarded Shiva's Door",
+      "subtitle": "Untold Puranas",
+      "set": "palace_arch_night",
+      "required_chars": [
+        "prince_tan",
+        "woman_grace",
+        "divine_blue"
+      ],
+      "hook": "Even Shiva himself couldn't step past one fearless boy standing guard outside his mother's door.",
+      "catch": "A child's promise to his mother can pause the Lord of the Universe.",
+      "dialogues": [
+        "Parvati shaped a brave little boy out of fragrant clay and told him, Let no one enter while I rest.",
+        "Minutes later, mighty Shiva returned home and tried to walk straight inside.",
+        "The tiny guard crossed his arms and refused to budge even an inch.",
+        "His fearless loyalty amazed every god watching from the clouds.",
+        "Honored with the elephant head of wisdom, Ganesha became the first name prayed before every journey."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "98",
+      "series": "Puranas",
+      "title": "The Bell Inside the Forest",
+      "subtitle": "Untold Puranas",
+      "set": "mountain_sunburst",
+      "required_chars": [
+        "sage_elder",
+        "divine_blue",
+        "woman_grace"
+      ],
+      "hook": "Why do temples ring a brass bell right before offering a quiet prayer?",
+      "catch": "One clear ring sweeps scattered thoughts into stillness.",
+      "dialogues": [
+        "A tired traveler walked into a silent forest shrine carrying a head full of worry.",
+        "An old priest smiled and pointed to the golden bell hanging gently at the archway.",
+        "Before you speak to God, ring it once and listen until the last echo fades.",
+        "As the warm hum washed across the trees, the traveler's mind grew completely calm.",
+        "When noise stops inside you, every answer is already waiting."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "99",
+      "series": "Puranas",
+      "title": "The Garland of Ten Thousand Stars",
+      "subtitle": "Untold Puranas",
+      "set": "river_night",
+      "required_chars": [
+        "divine_blue",
+        "woman_grace",
+        "sage_elder"
+      ],
+      "hook": "One tiny firefly thought it could light up the whole dark forest—until it met the morning sun.",
+      "catch": "Every small light matters, especially when we stay humble.",
+      "dialogues": [
+        "Inside the deep midnight woods, a brave little firefly glowed with all its might.",
+        "I am keeping the night alive! it told the quiet river below.",
+        "When golden dawn rose behind the peaks, the firefly felt tiny and embarrassed.",
+        "The sun smiled warmly down at it. Without your spark at midnight, travelers would have lost the trail.",
+        "Never compare your season to someone else's sky. Just shine where you stand."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    },
+    {
+      "id": "100",
+      "series": "Puranas",
+      "title": "The River That Forgot Where It Came From",
+      "subtitle": "Untold Puranas",
+      "set": "river_night",
+      "required_chars": [
+        "divine_blue",
+        "woman_grace",
+        "sage_elder"
+      ],
+      "hook": "A racing river feared disappearing into the giant ocean—until it finally touched the waves.",
+      "catch": "Letting go isn't the end; it's becoming something bigger.",
+      "dialogues": [
+        "All through the valleys, a bright little stream rushed past rocks and tall pines.",
+        "As it neared the endless sea, fear whispered, Once you enter, you will be gone forever.",
+        "Trembling, it flowed over the golden sand—and opened into a dazzling blue horizon.",
+        "It didn't vanish at all. It had finally come home to the ocean it always belonged to.",
+        "Every story ends quietly in light, ready to begin again."
+      ],
+      "status": "not_posted",
+      "review_status": "pending_generation",
+      "local_render": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "posted_at": null
+    }
+  ]
+}

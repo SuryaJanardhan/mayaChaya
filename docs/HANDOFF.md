@@ -2,6 +2,12 @@
 
 Start here with [workspace instructions](../AGENTS.md). This file records where to resume. The [original brief](project-brief.md) provides the full product requirements. The [Phase 0 assessment](phase-0-assessment.md) has the evaluation, source links, architecture, estimates and milestones. Follow the current workspace instructions for laptop access and Cloud commits wherever the historical brief differs.
 
+## 2026-12-23 · Sheet 2 Catalog (`51–100`) & `t3-context-handoff.md`
+
+- Created [generate_scripts_50_v2.py](../studio/scripts/generate_scripts_50_v2.py) → [scripts_50_v2.json](../studio/src/epics/catalog/scripts_50_v2.json) + [epics-50-scripts-v2.md](epics-50-scripts-v2.md) (`50` unique scripts, `0` title overlap with Sheet 1).
+- Added [t3-context-handoff.md](t3-context-handoff.md) to track exact Cloud VM commands, installs, renders, and pending Supabase upload step.
+- Next: install `ffmpeg` + Remotion deps + TTS in VM, render `#51` for owner review before running all 50.
+
 ## 2026-12-23 · Git Policy Updated: Commit & Push Meaningful Changes to `origin/main`
 
 - **Owner directive:** Explicitly updated [AGENTS.md](../AGENTS.md) so every meaningful change is committed and pushed to `origin` (`main`) instead of kept local-only. Generated media, credentials, and large binary assets remain excluded from commits.
