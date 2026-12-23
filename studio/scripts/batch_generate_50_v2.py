@@ -42,9 +42,9 @@ def build_spec_from_script(entry: dict) -> dict:
 
     # Grounded horizontal slots for 2 or 3 puppets (never overlapping)
     if len(chars) == 2:
-        slots = [(230, "right"), (490, "left")]
+        slots = [(245, "right"), (475, "left")]
     else:
-        slots = [(150, "right"), (360, "right"), (560, "left")]
+        slots = [(175, "right"), (360, "right"), (545, "left")]
 
     beats = []
     for bi, line in enumerate(dialogues):

@@ -66,8 +66,8 @@ export const PalaceArchSet: React.FC<{ children?: React.ReactNode }> = ({ childr
         </React.Fragment>
       ))}
 
-      {/* Upper starry crescent moon window */}
-      <g>
+      {/* Upper starry crescent moon window (shifted down cleanly below title header) */}
+      <g transform="translate(0, 32)">
         <path
           d="M250,350 L250,185 Q360,72 470,185 L470,350 Z"
           fill="url(#ep-night)"
@@ -89,40 +89,52 @@ export const PalaceArchSet: React.FC<{ children?: React.ReactNode }> = ({ childr
       {/* Concentric golden glowing palace archway behind characters */}
       <g>
         <path
-          d="M150,890 L150,510 Q360,310 570,510 L570,890 Z"
+          d="M138,890 L138,510 Q360,305 582,510 L582,890 Z"
           fill="#8f291c"
           stroke={INK}
           strokeWidth="2.5"
         />
         <path
-          d="M174,890 L174,524 Q360,348 546,524 L546,890 Z"
+          d="M164,890 L164,524 Q360,346 556,524 L556,890 Z"
           fill="#cc6828"
           stroke="#f0c05a"
           strokeWidth="3"
         />
         <path
-          d="M198,890 L198,538 Q360,384 522,538 L522,890 Z"
+          d="M190,890 L190,540 Q360,384 530,540 L530,890 Z"
           fill="url(#ep-arch-glow)"
         />
         {/* Crest medallion above arch */}
-        <circle cx="360" cy="368" r="26" fill="#e6b042" stroke={INK} strokeWidth="2.5" />
-        <circle cx="360" cy="368" r="16" fill="#9c2c22" stroke={INK} strokeWidth="1.5" />
-        <circle cx="360" cy="368" r="7" fill="#fff0c0" />
+        <circle cx="360" cy="400" r="24" fill="#e6b042" stroke={INK} strokeWidth="2.5" />
+        <circle cx="360" cy="400" r="14" fill="#9c2c22" stroke={INK} strokeWidth="1.5" />
+        <circle cx="360" cy="400" r="6" fill="#fff0c0" />
       </g>
 
       {/* Draped crimson curtains on far edges */}
       <path d="M0,0 L76,0 L62,890 L0,890 Z" fill="url(#ep-curtain)" stroke={INK} strokeWidth="2" />
       <path d="M644,0 L720,0 L720,890 L658,890 Z" fill="url(#ep-curtain)" stroke={INK} strokeWidth="2" />
+      {/* Subtle vertical curtain gold trim */}
+      <line x1="68" y1="0" x2="54" y2="890" stroke="#e2b04e" strokeWidth="1.6" opacity="0.48" />
+      <line x1="652" y1="0" x2="666" y2="890" stroke="#e2b04e" strokeWidth="1.6" opacity="0.48" />
 
       {/* Floor diyas flanking the arch (clear of puppets) */}
-      <FloorDiya x={116} y={830} scale={0.92} />
-      <FloorDiya x={604} y={830} scale={0.92} />
+      <FloorDiya x={108} y={830} scale={0.94} />
+      <FloorDiya x={612} y={830} scale={0.94} />
 
-      {/* Stone dais & stepped floor */}
+      {/* Stone dais & stepped royal stage floor */}
       <rect x="0" y="886" width={EPICS_W} height="34" fill="#4f2419" stroke={INK} strokeWidth="2" />
       <rect x="0" y="920" width={EPICS_W} height="48" fill="#3b1912" stroke={INK} strokeWidth="2" />
-      <rect x="0" y="968" width={EPICS_W} height="312" fill="#210d0a" />
-      <line x1="0" y1="886" x2={EPICS_W} y2="886" stroke="#d9a13e" strokeWidth="2.4" opacity="0.65" />
+      <rect x="0" y="968" width={EPICS_W} height="312" fill="#1f0b0a" />
+      {/* Royal crimson carpet runner & gold trim */}
+      <path d="M180,886 L540,886 L610,1280 L110,1280 Z" fill="#4a1414" opacity="0.58" />
+      <line x1="184" y1="886" x2="116" y2="1280" stroke="#d9a13e" strokeWidth="1.4" opacity="0.34" />
+      <line x1="536" y1="886" x2="604" y2="1280" stroke="#d9a13e" strokeWidth="1.4" opacity="0.34" />
+      {/* Subtle warm diya floor glow pools */}
+      <ellipse cx="108" cy="892" rx="68" ry="12" fill="#ffcf6b" opacity="0.16" />
+      <ellipse cx="612" cy="892" rx="68" ry="12" fill="#ffcf6b" opacity="0.16" />
+      {/* Decorative plinth hairline divider */}
+      <line x1="0" y1="886" x2={EPICS_W} y2="886" stroke="#e4b34f" strokeWidth="2.6" opacity="0.72" />
+      <line x1="60" y1="944" x2="660" y2="944" stroke="#e4b34f" strokeWidth="1" opacity="0.22" />
 
       {/* Foreground children (puppets & props stand directly on y=886) */}
       {children}

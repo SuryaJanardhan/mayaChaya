@@ -52,6 +52,13 @@ Tracks explicit commands, installs, renders, artifacts, and status executed in t
 - Added resumable [batch_generate_50_v2.py](../studio/scripts/batch_generate_50_v2.py) (`--engine chatterbox|edge`, auto-spec, `1080×1920` CRF-16 HD, `ffmpeg -xerror` verify, 2×2 sheet, updates `scripts_50_v2.json`).
 - Installing **Chatterbox Multilingual CPU** in `/home/antigravity/mayachaya-tools/chatterbox/venv` (`HF_HOME=/home/antigravity/mayachaya-tools/chatterbox/hf-cache`).
 
+### 6. Visual Quality & Layout Upgrade Verified (`v2_layout_check.png`)
+- [PalaceSet.tsx](../studio/src/epics/PalaceSet.tsx): lowered crescent moon window (`translate(0, 32)`), widened golden archway (`138..582`), added curtain gold trim, royal crimson carpet runner with gold lines, warm diya floor pools, and plinth hairline.
+- [EpicSets.tsx](../studio/src/epics/EpicSets.tsx): added warm dawn horizon glow and subtle ground hairline on `MountainSunburstSet`.
+- [EpicShortEngine.tsx](../studio/src/epics/EpicShortEngine.tsx): added soft contact shadows beneath every puppet, `1.12×` heroic mobile framing scale, top/bottom legibility scrims, and moved `EpicTitleCard` to `top="4.8%"` (cleanly above moon window).
+- [batch_generate_50_v2.py](../studio/scripts/batch_generate_50_v2.py): centered 2-char/3-char puppet slots (`(245, 475)` / `(175, 360, 545)`).
+- Verified: `npx tsc --noEmit` exit `0`; rendered `out/v2_b1.png` (`f=45`), `out/v2_b4.png` (`f=660`), combined `out/v2_layout_check.png` (`330K`, inspected visually — zero overlap, balanced framing).
+
 ## Pending / Next Steps
-- Wait for Chatterbox CPU install to complete, then run `batch_generate_50_v2.py --engine chatterbox` for `#51` (re-check) or `#52–#100`, storing MP4s in `studio/out/` on VM.
+- Wait for Chatterbox CPU install to complete, then run `batch_generate_50_v2.py --engine chatterbox` to render Sheet 2 (`#51–#100`) to `studio/out/` on VM.
 - When owner provides Supabase URL/bucket/key: upload rendered MP4s to the new bucket.

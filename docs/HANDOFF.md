@@ -2,6 +2,11 @@
 
 Start here with [workspace instructions](../AGENTS.md). This file records where to resume. The [original brief](project-brief.md) provides the full product requirements. The [Phase 0 assessment](phase-0-assessment.md) has the evaluation, source links, architecture, estimates and milestones. Follow the current workspace instructions for laptop access and Cloud commits wherever the historical brief differs.
 
+## 2026-12-23 · Visual Quality & Layout Upgrade Verified (`v2_layout_check.png`)
+
+- Upgraded [PalaceSet.tsx](../studio/src/epics/PalaceSet.tsx) (lowered moon window, wider arch, royal carpet runner, gold trim, diya floor pools), [EpicSets.tsx](../studio/src/epics/EpicSets.tsx) (dawn horizon glow), and [EpicShortEngine.tsx](../studio/src/epics/EpicShortEngine.tsx) (contact shadows, `1.12×` puppet scale, top/bottom scrims, `top="4.8%"` title).
+- Centered puppet slots in [batch_generate_50_v2.py](../studio/scripts/batch_generate_50_v2.py). Verified `tsc --noEmit` + side-by-side stills (`v2_layout_check.png`, zero overlap). Waiting on Chatterbox CPU install to render Sheet 2.
+
 ## 2026-12-23 · `#51` Approved, Title Fix, Sheet 2 Batch Runner & Chatterbox Install
 
 - Owner approved `#51` (`review_51.md`). Fixed `EpicTitleCard` `top: "9%"` → `"5.5%"` in [ShortsCaptions.tsx](../studio/src/epics/ShortsCaptions.tsx).

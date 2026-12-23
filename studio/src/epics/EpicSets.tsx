@@ -65,10 +65,14 @@ export const MountainSunburstSet: React.FC<{ children?: React.ReactNode }> = ({ 
         <rect x="470" y="340" width="110" height="22" rx="11" />
       </g>
 
+      {/* Warm dawn atmospheric horizon glow */}
+      <ellipse cx="360" cy="870" rx="420" ry="180" fill="#f0c97e" opacity="0.14" />
+
       {/* Clean snowy foreground ridge (characters stand on y=886) */}
       <path d="M0,886 L720,886 L720,960 L0,960 Z" fill="#dce5ec" stroke={INK} strokeWidth="2.2" />
-      <path d="M0,960 L720,960 L720,1280 L0,1280 Z" fill="#152231" />
-      <line x1="0" y1="886" x2={EPICS_W} y2="886" stroke="#fff9eb" strokeWidth="2.6" opacity="0.7" />
+      <path d="M0,960 L720,960 L720,1280 L0,1280 Z" fill="#131f2e" />
+      <line x1="0" y1="886" x2={EPICS_W} y2="886" stroke="#fff9eb" strokeWidth="2.8" opacity="0.78" />
+      <line x1="60" y1="932" x2="660" y2="932" stroke="#f0d998" strokeWidth="1" opacity="0.2" />
 
       {children}
     </svg>

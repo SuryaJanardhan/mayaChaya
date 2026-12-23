@@ -101,24 +101,35 @@ const BeatLayer: React.FC<{
 
       {beat.puppets.map((p, i) => {
         const base = EPIC_PUPPETS[p.preset];
+        const py = p.y ?? 886;
+        const pScale = (p.scale ?? 1.08) * 1.12;
         return (
-          <PuppetFigure
-            key={`${beat.id}-${p.preset}-${i}`}
-            config={{
-              ...base,
-              leftArm: p.leftArm ?? base.leftArm,
-              rightArm: p.rightArm ?? base.rightArm,
-            }}
-            x={p.x}
-            y={p.y ?? 886}
-            scale={p.scale ?? 1.08}
-            t={isSpoken && p.speaking ? t * 1.45 : t}
-            facing={p.facing ?? "front"}
-            avatara={p.avatara}
-            heartGlow={p.heartGlow}
-            action={p.action}
-            actionProgress={Math.min(1, localFrame / Math.max(1, spokenDur * 0.78))}
-          />
+          <React.Fragment key={`${beat.id}-${p.preset}-${i}`}>
+            <ellipse
+              cx={p.x}
+              cy={py + 4}
+              rx={38 * pScale}
+              ry={9 * pScale}
+              fill="#0c0706"
+              opacity={0.42}
+            />
+            <PuppetFigure
+              config={{
+                ...base,
+                leftArm: p.leftArm ?? base.leftArm,
+                rightArm: p.rightArm ?? base.rightArm,
+              }}
+              x={p.x}
+              y={py}
+              scale={pScale}
+              t={isSpoken && p.speaking ? t * 1.45 : t}
+              facing={p.facing ?? "front"}
+              avatara={p.avatara}
+              heartGlow={p.heartGlow}
+              action={p.action}
+              actionProgress={Math.min(1, localFrame / Math.max(1, spokenDur * 0.78))}
+            />
+          </React.Fragment>
         );
       })}
     </SetRenderer>
@@ -243,9 +254,33 @@ export const EpicShortEngine: React.FC<{ story: EpicStoryTiming }> = ({ story })
         })}
       </svg>
 
+      {/* Soft top & bottom legibility scrims for title & subtitle readability */}
+      <div
+        style={{
+          position: "absolute",
+          top: 0,
+          left: 0,
+          right: 0,
+          height: 230,
+          background: "linear-gradient(180deg, rgba(10,6,8,0.68) 0%, rgba(10,6,8,0.22) 58%, rgba(10,6,8,0) 100%)",
+          pointerEvents: "none",
+        }}
+      />
+      <div
+        style={{
+          position: "absolute",
+          bottom: 0,
+          left: 0,
+          right: 0,
+          height: 360,
+          background: "linear-gradient(0deg, rgba(8,5,6,0.72) 0%, rgba(8,5,6,0.28) 62%, rgba(8,5,6,0) 100%)",
+          pointerEvents: "none",
+        }}
+      />
+
       {beat.title ? (
         <div style={{ opacity: titleOpacity }}>
-          <EpicTitleCard title={beat.title} subtitle={beat.subtitle} top="7%" />
+          <EpicTitleCard title={beat.title} subtitle={beat.subtitle} top="4.8%" />
         </div>
       ) : null}
 
