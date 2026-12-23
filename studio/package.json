@@ -1,0 +1,20 @@
+{
+  "name": "mayachaya-studio",
+  "private": true,
+  "version": "2.0.0",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "render:epic": "remotion render src/epics-entry.tsx EpicShortDynamic"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.290",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.290"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.2"
+  }
+}

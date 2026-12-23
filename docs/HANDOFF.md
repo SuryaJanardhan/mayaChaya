@@ -2,6 +2,13 @@
 
 Start here with [workspace instructions](../AGENTS.md). This file records where to resume. The [original brief](project-brief.md) provides the full product requirements. The [Phase 0 assessment](phase-0-assessment.md) has the evaluation, source links, architecture, estimates and milestones. Follow the current workspace instructions for laptop access and Cloud commits wherever the historical brief differs.
 
+## 2026-12-23 · Review Short `#51` Rendered on Cloud VM (`pending_review`)
+
+- Installed `ffmpeg 6.1.1`, Chromium libs, `edge-tts`, `numpy`, and Remotion (`studio/package.json`, `studio/src/epics-entry.tsx`, `tsc --noEmit` PASS).
+- Added [build_epic_story_vm.py](../studio/scripts/build_epic_story_vm.py) (`edge-tts` `en-IN-PrabhatNeural` + original synthesized ambient tanpura/flute bed) and [spec_51_golden_bow.json](../studio/src/epics/stories/spec_51_golden_bow.json).
+- Rendered `studio/out/epic-short-51-golden-bow.mp4` (`1080×1920`, `30 fps`, `1,034` f, `34.47s`, `13.9 MB`, `DECODE_OK`, peak `-2.7 dBFS`). Visual note: `b1` subtitle touches top of `palace_arch_night` moon window.
+- Updated [t3-context-handoff.md](t3-context-handoff.md) and `.gitignore`. Waiting for owner review before batch-generating `#52–#100` or uploading to Supabase.
+
 ## 2026-12-23 · Sheet 2 Catalog (`51–100`) & `t3-context-handoff.md`
 
 - Created [generate_scripts_50_v2.py](../studio/scripts/generate_scripts_50_v2.py) → [scripts_50_v2.json](../studio/src/epics/catalog/scripts_50_v2.json) + [epics-50-scripts-v2.md](epics-50-scripts-v2.md) (`50` unique scripts, `0` title overlap with Sheet 1).

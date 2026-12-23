@@ -4,7 +4,7 @@ Zero-overlap follow-up to [epics-50-scripts.md](epics-50-scripts.md). Source JSO
 
 | ID | Series | Title | Set | Status | Render |
 | --- | --- | --- | --- | --- | --- |
-| 51 | Ramayana | The Golden Bow No One Could Lift | `palace_arch_night` | `not_posted` | — |
+| 51 | Ramayana | The Golden Bow No One Could Lift | `palace_arch_night` | `not_posted` | `studio/out/epic-short-51-golden-bow.mp4` |
 | 52 | Ramayana | The Crow That Tested Rama | `mountain_sunburst` | `not_posted` | — |
 | 53 | Ramayana | Why the Peacock Has Bright Feathers | `mountain_sunburst` | `not_posted` | — |
 | 54 | Ramayana | The Demon Who Asked Rama to Smile | `river_night` | `not_posted` | — |

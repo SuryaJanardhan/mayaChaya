@@ -1,1 +1,5 @@
 __pycache__/
+studio/node_modules/
+studio/out/
+studio/public/assets/*.mp3
+studio/public/assets/*.wav
