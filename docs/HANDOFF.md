@@ -2,6 +2,12 @@
 
 Start here with [workspace instructions](../AGENTS.md). This file records where to resume. The [original brief](project-brief.md) provides the full product requirements. The [Phase 0 assessment](phase-0-assessment.md) has the evaluation, source links, architecture, estimates and milestones. Follow the current workspace instructions for laptop access and Cloud commits wherever the historical brief differs.
 
+## 2026-12-24 · Sheet 2 Complete: `50/50` (`#51–#100`) Rendered on Cloud VM
+
+- Completed all **`50/50`** Chatterbox Multilingual CPU + layout v2 HD Shorts (`1080×1920`, `30 fps`, CRF-16, `ffmpeg -xerror` verified, `0` missing, `509M` total in `studio/out/`).
+- All editable scene sources (`spec_<id>_auto.json`, `epic-short-<id>.json`) are Git-tracked and editable individually via [edit_short.py](../studio/scripts/edit_short.py).
+- Waiting on owner signal + Supabase URL/bucket/key for upload.
+
 ## 2026-12-24 · Per-Scene Editor (`edit_short.py`) Added · Batch at `19/50` (`#51–#69`)
 
 - Added [edit_short.py](../studio/scripts/edit_short.py) for editing any single scene later (`--visual-only` zero-TTS fast re-render, `--regen-beat bN` single-beat WAV cache clear, `--regen-all`) without touching other Shorts.
