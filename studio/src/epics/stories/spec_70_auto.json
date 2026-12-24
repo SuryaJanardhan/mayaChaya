@@ -1,0 +1,202 @@
+{
+  "slug": "epic-short-70",
+  "title": "The Old Man Who Guarded a Lake",
+  "subtitle": "Untold Mahabharata",
+  "bgmOffset": 0.0,
+  "beats": [
+    {
+      "id": "b1",
+      "set": "river_night",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "When Khandava forest blazed toward the sky, the heavens poured rain to stop the fire.",
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ],
+      "title": "THE OLD MAN WHO GUARDED",
+      "subtitle": "UNTOLD MAHABHARATA"
+    },
+    {
+      "id": "b2",
+      "set": "river_night",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "Arjuna built a glittering roof of arrows above the burning trees, never missing a drop.",
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "river_night",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "Not for anger—but to honor the sacred fire god's promise.",
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "river_night",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "From that trial, Arjuna earned the mighty Gandiva bow that would echo across Kurukshetra.",
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "river_night",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.75,
+      "auraAtX": 360,
+      "text": "Big moments never appear overnight; they are forged quietly in small tests.",
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

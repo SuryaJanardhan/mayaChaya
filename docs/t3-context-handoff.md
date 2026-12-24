@@ -70,6 +70,14 @@ Tracks explicit commands, installs, renders, artifacts, and status executed in t
 - `#68` hit a transient `30000ms` headless browser timeout during Remotion setup; added `--timeout=90000` + 2-attempt retry in [batch_generate_50_v2.py](../studio/scripts/batch_generate_50_v2.py).
 - Resuming remaining `33/50` (`#68–#100`) in background logging to `studio/out/batch_50_v2.log` (`#68` WAV cache reused).
 
+### 9. Scene-Level Edit Workflow Added (`19/50` Done: `#51–#69`)
+- Added [edit_short.py](../studio/scripts/edit_short.py) so any scene/beat of any Short can be edited later without touching the other 49:
+  - Visual-only edit (`set`, `puppets`, `pose`, `title`, `auraAtX`): `python3 studio/scripts/edit_short.py <id> --visual-only` (0 TTS regenerated).
+  - One-beat dialogue edit: `.../venv/bin/python studio/scripts/edit_short.py <id> --regen-beat b3` (keeps all other cached WAVs).
+  - Full single-video rebuild: `.../venv/bin/python studio/scripts/edit_short.py <id> --regen-all`.
+- Editable sources stay tracked in Git (`studio/src/epics/stories/spec_<id>_auto.json` + `epic-short-<id>.json`); per-sentence WAV caches stay in `/home/antigravity/mayachaya-tools/chatterbox/lines-epic-short-<id>/`.
+- Batch status: **`19/50`** done (`#51–#69`); `#70` currently generating in background (`studio/out/batch_50_v2.log`).
+
 ## Pending / Next Steps
-- Complete `#68–#100` batch on VM (`studio/out/`).
+- Let `#70–#100` finish on VM (`studio/out/`).
 - When owner provides Supabase URL/bucket/key: upload rendered MP4s to the new bucket.
