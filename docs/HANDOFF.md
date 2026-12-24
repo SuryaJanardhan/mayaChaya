@@ -2,6 +2,11 @@
 
 Start here with [workspace instructions](../AGENTS.md). This file records where to resume. The [original brief](project-brief.md) provides the full product requirements. The [Phase 0 assessment](phase-0-assessment.md) has the evaluation, source links, architecture, estimates and milestones. Follow the current workspace instructions for laptop access and Cloud commits wherever the historical brief differs.
 
+## 2026-12-24 · Sheet 2 Progress `17/50` (`#51–#67`) + Resuming `#68–#100`
+
+- Completed & verified `17/50` Chatterbox HD Shorts (`#51–#67`) in `studio/out/`.
+- `#68` hit a `30000ms` browser startup timeout; added `--timeout=90000` + 2-try retry to [batch_generate_50_v2.py](../studio/scripts/batch_generate_50_v2.py) and resumed `#68–#100` (`studio/out/batch_50_v2.log`).
+
 ## 2026-12-23 · Chatterbox CPU `#51` Verified + Launching Sheet 2 Batch (`#52–#100`)
 
 - Chatterbox Multilingual CPU installed in `/home/antigravity/mayachaya-tools/chatterbox/venv` (`torch 2.6.0+cu124`); weights cached.

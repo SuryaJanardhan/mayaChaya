@@ -1,0 +1,203 @@
+{
+  "slug": "epic-short-54",
+  "title": "The Demon Who Asked Rama to Smile",
+  "subtitle": "Untold Ramayana",
+  "bgmOffset": 0.0,
+  "beats": [
+    {
+      "id": "b1",
+      "set": "river_night",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "In the dark forest stood Kabandha, a giant so terrifying even lions fled his voice.",
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "lakshmana_guard",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ],
+      "title": "THE DEMON WHO ASKED RAMA",
+      "subtitle": "UNTOLD RAMAYANA"
+    },
+    {
+      "id": "b2",
+      "set": "river_night",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "Yet when Rama approached, the giant didn't roar. He cried out in relief.",
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "lakshmana_guard",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "river_night",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "Long ago, a curse trapped my gentle soul inside this broken body, he said.",
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "lakshmana_guard",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "river_night",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "Only the hands of Rama could ever set me free.",
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        },
+        {
+          "preset": "lakshmana_guard",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "river_night",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.75,
+      "auraAtX": 360,
+      "text": "When Rama honored him with fire, a radiant celestial spirit bowed and pointed the way to Sita.",
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "lakshmana_guard",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

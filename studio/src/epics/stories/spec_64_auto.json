@@ -1,0 +1,203 @@
+{
+  "slug": "epic-short-64",
+  "title": "The Monkey Who Refused a Throne",
+  "subtitle": "Untold Ramayana",
+  "bgmOffset": 0.0,
+  "beats": [
+    {
+      "id": "b1",
+      "set": "mountain_sunburst",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "Gold, palaces, even half a kingdom—Rama stood ready to give Hanuman any gift.",
+      "puppets": [
+        {
+          "preset": "guardian_gold",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "lakshmana_guard",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ],
+      "title": "THE MONKEY WHO REFUSED A",
+      "subtitle": "UNTOLD RAMAYANA"
+    },
+    {
+      "id": "b2",
+      "set": "mountain_sunburst",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "Hanuman knelt humbly, folding his palms over his chest.",
+      "puppets": [
+        {
+          "preset": "guardian_gold",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "lakshmana_guard",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "mountain_sunburst",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "I do not want crowns or jewels, Lord.",
+      "puppets": [
+        {
+          "preset": "guardian_gold",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "lakshmana_guard",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "mountain_sunburst",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "Let me stay in this world as long as your story is told, just to hear your name.",
+      "puppets": [
+        {
+          "preset": "guardian_gold",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        },
+        {
+          "preset": "lakshmana_guard",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "mountain_sunburst",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.75,
+      "auraAtX": 360,
+      "text": "Rama embraced him tightly. As long as the sun rises, your devotion will never fade.",
+      "puppets": [
+        {
+          "preset": "guardian_gold",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "lakshmana_guard",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

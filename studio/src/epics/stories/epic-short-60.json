@@ -1,0 +1,219 @@
+{
+  "title": "The Last Gift of a Dying King",
+  "subtitle": "Untold Ramayana",
+  "fps": 30,
+  "durationS": 24.191,
+  "durationInFrames": 726,
+  "audioFile": "assets/epic-short-60.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "palace_arch_night",
+      "text": "Long before Rama was born, young King Dasharatha fired an arrow at the sound of splashing water.",
+      "title": "THE LAST GIFT OF A DYING",
+      "subtitle": "UNTOLD RAMAYANA",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 0.6,
+      "endS": 5.09,
+      "startFrame": 18,
+      "spokenEndFrame": 153,
+      "endFrame": 170,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "palace_arch_night",
+      "text": "He thought it was a deer—but it was Shravana, carrying water to his blind parents.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 5.65,
+      "endS": 10.223,
+      "startFrame": 170,
+      "spokenEndFrame": 307,
+      "endFrame": 323,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "palace_arch_night",
+      "text": "With broken hearts, the parents whispered, One day you will also die longing for your son.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 10.783,
+      "endS": 14.839,
+      "startFrame": 323,
+      "spokenEndFrame": 445,
+      "endFrame": 462,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "mountain_sunburst",
+      "text": "Years later, as Rama left for the forest, the old king finally understood.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 15.399,
+      "endS": 19.196,
+      "startFrame": 462,
+      "spokenEndFrame": 576,
+      "endFrame": 593,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "palace_arch_night",
+      "text": "No crown is higher than the law of karma.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 19.756,
+      "endS": 22.391,
+      "startFrame": 593,
+      "spokenEndFrame": 672,
+      "endFrame": 726,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

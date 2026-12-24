@@ -1,0 +1,220 @@
+{
+  "title": "The Ocean That Bowed to Silence",
+  "subtitle": "Untold Ramayana",
+  "fps": 30,
+  "durationS": 24.298,
+  "durationInFrames": 729,
+  "audioFile": "assets/epic-short-62.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "river_night",
+      "text": "For three quiet nights, Rama sat fasting on the sand, praying to the ocean king for a path.",
+      "title": "THE OCEAN THAT BOWED TO",
+      "subtitle": "UNTOLD RAMAYANA",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 0.6,
+      "endS": 5.463,
+      "startFrame": 18,
+      "spokenEndFrame": 164,
+      "endFrame": 181,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "lakshmana_guard",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "guardian_gold",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "river_night",
+      "text": "The waves crashed loudly without a single answer.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 6.023,
+      "endS": 10.098,
+      "startFrame": 181,
+      "spokenEndFrame": 303,
+      "endFrame": 320,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "lakshmana_guard",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "guardian_gold",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "river_night",
+      "text": "On the fourth morning, Rama's calm eyes lit up with quiet fire as he strung his bow.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 10.658,
+      "endS": 14.563,
+      "startFrame": 320,
+      "spokenEndFrame": 437,
+      "endFrame": 454,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "lakshmana_guard",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "guardian_gold",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "river_night",
+      "text": "Before an arrow left the string, the ocean rose with folded hands.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 15.123,
+      "endS": 18.446,
+      "startFrame": 454,
+      "spokenEndFrame": 553,
+      "endFrame": 570,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        },
+        {
+          "preset": "lakshmana_guard",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        },
+        {
+          "preset": "guardian_gold",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "river_night",
+      "text": "Forgive my pride, Lord. Even gentle water must learn respect.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 19.006,
+      "endS": 22.498,
+      "startFrame": 570,
+      "spokenEndFrame": 675,
+      "endFrame": 729,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "lakshmana_guard",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "guardian_gold",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

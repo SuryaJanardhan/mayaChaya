@@ -1,0 +1,220 @@
+{
+  "title": "The Warrior Who Conquered Sleep and Hunger",
+  "subtitle": "Untold Ramayana",
+  "fps": 30,
+  "durationS": 22.687,
+  "durationInFrames": 681,
+  "audioFile": "assets/epic-short-59.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "mountain_sunburst",
+      "text": "Ravana's son Indrajit held a rare boon: only a man who hadn't slept for fourteen years could defeat him.",
+      "title": "THE WARRIOR WHO",
+      "subtitle": "UNTOLD RAMAYANA",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 0.6,
+      "endS": 5.307,
+      "startFrame": 18,
+      "spokenEndFrame": 159,
+      "endFrame": 176,
+      "puppets": [
+        {
+          "preset": "lakshmana_guard",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "mountain_sunburst",
+      "text": "When the dark clouds parted, everyone looked at Rama.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 5.867,
+      "endS": 8.267,
+      "startFrame": 176,
+      "spokenEndFrame": 248,
+      "endFrame": 265,
+      "puppets": [
+        {
+          "preset": "lakshmana_guard",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "mountain_sunburst",
+      "text": "Instead, Lakshmana stepped forward quietly with his bow drawn.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 8.827,
+      "endS": 11.772,
+      "startFrame": 265,
+      "spokenEndFrame": 353,
+      "endFrame": 370,
+      "puppets": [
+        {
+          "preset": "lakshmana_guard",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "mountain_sunburst",
+      "text": "For fourteen years, he had kept watch every single night without closing his eyes.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 12.332,
+      "endS": 16.085,
+      "startFrame": 370,
+      "spokenEndFrame": 483,
+      "endFrame": 499,
+      "puppets": [
+        {
+          "preset": "lakshmana_guard",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "mountain_sunburst",
+      "text": "Silent discipline won the battle no boastful warrior could touch.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 16.645,
+      "endS": 20.887,
+      "startFrame": 499,
+      "spokenEndFrame": 627,
+      "endFrame": 681,
+      "puppets": [
+        {
+          "preset": "lakshmana_guard",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

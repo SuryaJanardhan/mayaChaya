@@ -1,0 +1,219 @@
+{
+  "title": "The Song of Two Little Princes",
+  "subtitle": "Untold Ramayana",
+  "fps": 30,
+  "durationS": 27.75,
+  "durationInFrames": 832,
+  "audioFile": "assets/epic-short-66.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "palace_arch_night",
+      "text": "In the grand hall of Ayodhya, two young boys stepped up holding simple wooden lutes.",
+      "title": "THE SONG OF TWO LITTLE",
+      "subtitle": "UNTOLD RAMAYANA",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 0.6,
+      "endS": 8.84,
+      "startFrame": 18,
+      "spokenEndFrame": 265,
+      "endFrame": 282,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "palace_arch_night",
+      "text": "Their voices rang pure as they sang the Ramayana from beginning to end.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 9.4,
+      "endS": 12.925,
+      "startFrame": 282,
+      "spokenEndFrame": 388,
+      "endFrame": 405,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "palace_arch_night",
+      "text": "The great king sat frozen on his throne as tears slid quietly down his cheeks.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 13.485,
+      "endS": 17.218,
+      "startFrame": 405,
+      "spokenEndFrame": 517,
+      "endFrame": 533,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "mountain_sunburst",
+      "text": "Everyone felt the secret hanging in the air—Lava and Kusha carried Rama's own eyes.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 17.778,
+      "endS": 22.368,
+      "startFrame": 533,
+      "spokenEndFrame": 671,
+      "endFrame": 688,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "palace_arch_night",
+      "text": "A story meant to teach the world brought a family face to face.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 22.928,
+      "endS": 25.95,
+      "startFrame": 688,
+      "spokenEndFrame": 778,
+      "endFrame": 832,
+      "puppets": [
+        {
+          "preset": "royal_blue_archer",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

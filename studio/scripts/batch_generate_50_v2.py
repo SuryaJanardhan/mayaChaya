@@ -260,14 +260,20 @@ def render_short(timing_json: Path, out_mp4: Path) -> None:
         props_path = tf.name
     try:
         OUT_DIR.mkdir(parents=True, exist_ok=True)
-        subprocess.run(
-            [
-                "npx", "remotion", "render", "src/epics-entry.tsx", "EpicShortDynamic",
-                str(out_mp4), f"--props={props_path}", "--crf=16", "--concurrency=4", "--is-production=false",
-            ],
-            cwd=str(STUDIO),
-            check=True,
-        )
+        cmd = [
+            "npx", "remotion", "render", "src/epics-entry.tsx", "EpicShortDynamic",
+            str(out_mp4), f"--props={props_path}", "--crf=16", "--concurrency=4",
+            "--timeout=90000", "--is-production=false",
+        ]
+        for attempt in range(1, 3):
+            try:
+                subprocess.run(cmd, cwd=str(STUDIO), check=True)
+                break
+            except subprocess.CalledProcessError:
+                if attempt == 2:
+                    raise
+                print(f"RETRY render {out_mp4.name} (attempt {attempt + 1}/2)", flush=True)
+                time.sleep(5)
         subprocess.run(["ffmpeg", "-v", "error", "-xerror", "-i", str(out_mp4), "-f", "null", "-"], check=True)
         sheet = out_mp4.with_name(out_mp4.stem + "-sheet.png")
         dur = max(1.0, float(story["durationS"]))

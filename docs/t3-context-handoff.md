@@ -65,6 +65,11 @@ Tracks explicit commands, installs, renders, artifacts, and status executed in t
 - Rendered `#51` with Chatterbox + layout v2: `studio/out/epic-short-51.mp4` (`14,467,647` bytes, `1080×1920`, `30 fps`, `1,044` f, `34.80s`, `DECODE_OK`, `LRA 4.3 LU`, peak `-1.7 dBFS`, `373.9s` cold).
 - Contact sheet check caught mid-word title slice (`[:26]` → `COUL`); fixed to clean word-boundary wrapping in [batch_generate_50_v2.py](../studio/scripts/batch_generate_50_v2.py).
 
+### 8. Batch Progress (`17/50` Done: `#51–#67`) & Retry Fix
+- Rendered & verified `17/50` (`#51–#67`) in `studio/out/epic-short-*.mp4`.
+- `#68` hit a transient `30000ms` headless browser timeout during Remotion setup; added `--timeout=90000` + 2-attempt retry in [batch_generate_50_v2.py](../studio/scripts/batch_generate_50_v2.py).
+- Resuming remaining `33/50` (`#68–#100`) in background logging to `studio/out/batch_50_v2.log` (`#68` WAV cache reused).
+
 ## Pending / Next Steps
-- Background batch rendering `#52–#100` via `batch_generate_50_v2.py --engine chatterbox`, logging to `studio/out/batch_50_v2.log` (MP4s stored on VM).
+- Complete `#68–#100` batch on VM (`studio/out/`).
 - When owner provides Supabase URL/bucket/key: upload rendered MP4s to the new bucket.

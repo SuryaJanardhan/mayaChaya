@@ -1,0 +1,220 @@
+{
+  "title": "The Sleep That Saved Ayodhya",
+  "subtitle": "Untold Ramayana",
+  "fps": 30,
+  "durationS": 25.496,
+  "durationInFrames": 765,
+  "audioFile": "assets/epic-short-55.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "palace_arch_night",
+      "text": "Kumbhakarna woke to war drums shaking the stone walls of Lanka.",
+      "title": "THE SLEEP THAT SAVED",
+      "subtitle": "UNTOLD RAMAYANA",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 0.6,
+      "endS": 3.711,
+      "startFrame": 18,
+      "spokenEndFrame": 111,
+      "endFrame": 128,
+      "puppets": [
+        {
+          "preset": "guardian_gold",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "palace_arch_night",
+      "text": "He looked straight at Ravana and said, Brother, you stole another man's wife. You are wrong.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 4.271,
+      "endS": 9.268,
+      "startFrame": 128,
+      "spokenEndFrame": 278,
+      "endFrame": 295,
+      "puppets": [
+        {
+          "preset": "guardian_gold",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "palace_arch_night",
+      "text": "Ravana knew he was right—yet begged his younger brother not to abandon him.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 9.828,
+      "endS": 13.449,
+      "startFrame": 295,
+      "spokenEndFrame": 403,
+      "endFrame": 420,
+      "puppets": [
+        {
+          "preset": "guardian_gold",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "mountain_sunburst",
+      "text": "With tears in his eyes, Kumbhakarna walked onto the field knowing he would never return.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 14.009,
+      "endS": 18.961,
+      "startFrame": 420,
+      "spokenEndFrame": 569,
+      "endFrame": 586,
+      "puppets": [
+        {
+          "preset": "guardian_gold",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "hold_bow"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "palace_arch_night",
+      "text": "Sometimes love tests us hardest when the one we love refuses to listen.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 19.521,
+      "endS": 23.696,
+      "startFrame": 586,
+      "spokenEndFrame": 711,
+      "endFrame": 765,
+      "puppets": [
+        {
+          "preset": "guardian_gold",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "royal_blue_archer",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}
