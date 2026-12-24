@@ -1,0 +1,202 @@
+{
+  "slug": "epic-short-88",
+  "title": "The Goddess Born From Silent Light",
+  "subtitle": "Untold Puranas",
+  "bgmOffset": 0.0,
+  "beats": [
+    {
+      "id": "b1",
+      "set": "mountain_sunburst",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "Every great warrior fled in fear as Mahishasura roared across the heavens.",
+      "puppets": [
+        {
+          "preset": "woman_grace",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ],
+      "title": "THE GODDESS BORN FROM",
+      "subtitle": "UNTOLD PURANAS"
+    },
+    {
+      "id": "b2",
+      "set": "mountain_sunburst",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "Exhausted and humbled, the gods realized pride had kept them divided.",
+      "puppets": [
+        {
+          "preset": "woman_grace",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "mountain_sunburst",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "So each poured a beam of pure golden light into one radiant center.",
+      "puppets": [
+        {
+          "preset": "woman_grace",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "mountain_sunburst",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "From that quiet glow stepped Durga—calm, fearless, and shining bright.",
+      "puppets": [
+        {
+          "preset": "woman_grace",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "mountain_sunburst",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.75,
+      "auraAtX": 360,
+      "text": "When courage unites, even the darkest storm loses its power.",
+      "puppets": [
+        {
+          "preset": "woman_grace",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

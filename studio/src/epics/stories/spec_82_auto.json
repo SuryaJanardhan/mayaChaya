@@ -1,0 +1,202 @@
+{
+  "slug": "epic-short-82",
+  "title": "The Ring Around the Fallen Star",
+  "subtitle": "Untold Mahabharata",
+  "bgmOffset": 0.0,
+  "beats": [
+    {
+      "id": "b1",
+      "set": "mountain_sunburst",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "Under the dark midnight sky, giant Ghatotkacha shook the entire enemy camp.",
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ],
+      "title": "THE RING AROUND THE",
+      "subtitle": "UNTOLD MAHABHARATA"
+    },
+    {
+      "id": "b2",
+      "set": "mountain_sunburst",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "Terrified soldiers begged Karna to fire his single invincible divine spear—saved only for Arjuna.",
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "divine_blue",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "mountain_sunburst",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "Karna hesitated, then loosed the blazing lightning straight into the night sky.",
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "mountain_sunburst",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "As Ghatotkacha fell, he smiled happily. His final sacrifice saved Arjuna's life.",
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "mountain_sunburst",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.75,
+      "auraAtX": 360,
+      "text": "True heroes measure life by who they protect, never by how long they stay.",
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

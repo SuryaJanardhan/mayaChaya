@@ -1,0 +1,219 @@
+{
+  "title": "The Man Who Turned Back a River",
+  "subtitle": "Untold Mahabharata",
+  "fps": 30,
+  "durationS": 32.231,
+  "durationInFrames": 967,
+  "audioFile": "assets/epic-short-84.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "river_night",
+      "text": "To see his aging father smile again, young prince Devavrata stepped before a simple fisherman.",
+      "title": "THE MAN WHO TURNED BACK",
+      "subtitle": "UNTOLD MAHABHARATA",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 0.6,
+      "endS": 8.679,
+      "startFrame": 18,
+      "spokenEndFrame": 260,
+      "endFrame": 277,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "river_night",
+      "text": "I promise I will never sit on the throne, he said clearly.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 9.239,
+      "endS": 12.189,
+      "startFrame": 277,
+      "spokenEndFrame": 366,
+      "endFrame": 382,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "woman_grace",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "river_night",
+      "text": "The fisherman hesitated. What if your children fight my daughter's sons?",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 12.749,
+      "endS": 21.493,
+      "startFrame": 382,
+      "spokenEndFrame": 645,
+      "endFrame": 662,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "river_night",
+      "text": "Without blinking, the prince swore a vow of lifelong celibacy and sacrifice.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 22.053,
+      "endS": 25.964,
+      "startFrame": 662,
+      "spokenEndFrame": 779,
+      "endFrame": 796,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "river_night",
+      "text": "Thunder echoed across the sky—and the world forever named him Bhishma, the Terrible.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 26.524,
+      "endS": 30.431,
+      "startFrame": 796,
+      "spokenEndFrame": 913,
+      "endFrame": 967,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "title": "The Curse of the Stolen Water",
+  "subtitle": "Untold Mahabharata",
+  "fps": 30,
+  "durationS": 26.618,
+  "durationInFrames": 799,
+  "audioFile": "assets/epic-short-77.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "river_night",
+      "text": "Inside the peaceful camp, Arjuna whispered the secret of entering the deadly spiral formation.",
+      "title": "THE CURSE OF THE STOLEN",
+      "subtitle": "UNTOLD MAHABHARATA",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 0.6,
+      "endS": 4.927,
+      "startFrame": 18,
+      "spokenEndFrame": 148,
+      "endFrame": 165,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "river_night",
+      "text": "Subhadra listened softly—while unborn Abhimanyu heard every word from inside her womb.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 5.487,
+      "endS": 10.904,
+      "startFrame": 165,
+      "spokenEndFrame": 327,
+      "endFrame": 344,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "woman_grace",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "river_night",
+      "text": "Just before Arjuna explained how to exit the spiral, Subhadra drifted peacefully to sleep.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 11.464,
+      "endS": 15.82,
+      "startFrame": 344,
+      "spokenEndFrame": 475,
+      "endFrame": 491,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "river_night",
+      "text": "Years later, young Abhimanyu smashed straight inside without fear.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 16.38,
+      "endS": 19.632,
+      "startFrame": 491,
+      "spokenEndFrame": 589,
+      "endFrame": 606,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "river_night",
+      "text": "Half the wisdom made him a hero; the missing half made him immortal.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 20.192,
+      "endS": 24.818,
+      "startFrame": 606,
+      "spokenEndFrame": 745,
+      "endFrame": 799,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

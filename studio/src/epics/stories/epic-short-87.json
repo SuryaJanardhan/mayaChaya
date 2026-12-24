@@ -1,0 +1,219 @@
+{
+  "title": "The Ocean That Gave Birth to the Moon",
+  "subtitle": "Untold Puranas",
+  "fps": 30,
+  "durationS": 25.304,
+  "durationInFrames": 759,
+  "audioFile": "assets/epic-short-87.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "river_night",
+      "text": "To recover lost nectar of life, devas and asuras set aside their ancient war.",
+      "title": "THE OCEAN THAT GAVE",
+      "subtitle": "UNTOLD PURANAS",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 0.6,
+      "endS": 4.818,
+      "startFrame": 18,
+      "spokenEndFrame": 145,
+      "endFrame": 161,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "river_night",
+      "text": "They lifted Mount Mandara into the milky ocean and churned with a giant serpent rope.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 5.378,
+      "endS": 9.925,
+      "startFrame": 161,
+      "spokenEndFrame": 298,
+      "endFrame": 315,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "woman_grace",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "river_night",
+      "text": "Out rose the shining moon, a glowing gem, and the gentle goddess of wealth.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 10.485,
+      "endS": 14.4,
+      "startFrame": 315,
+      "spokenEndFrame": 432,
+      "endFrame": 449,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "river_night",
+      "text": "Before the sweet nectar came bitter poison—yet patience turned turmoil into grace.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 14.96,
+      "endS": 19.701,
+      "startFrame": 449,
+      "spokenEndFrame": 591,
+      "endFrame": 608,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "river_night",
+      "text": "Life churns our storms the same way, pulling hidden strength to the surface.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 20.261,
+      "endS": 23.504,
+      "startFrame": 608,
+      "spokenEndFrame": 705,
+      "endFrame": 759,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

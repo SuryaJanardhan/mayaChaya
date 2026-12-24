@@ -1,0 +1,219 @@
+{
+  "title": "The Drum That Warned the World",
+  "subtitle": "Untold Mahabharata",
+  "fps": 30,
+  "durationS": 26.386,
+  "durationInFrames": 792,
+  "audioFile": "assets/epic-short-79.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "mountain_sunburst",
+      "text": "We do not want an empire, Yudhishthira told Krishna gently.",
+      "title": "THE DRUM THAT WARNED THE",
+      "subtitle": "UNTOLD MAHABHARATA",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 0.6,
+      "endS": 3.817,
+      "startFrame": 18,
+      "spokenEndFrame": 115,
+      "endFrame": 131,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "mountain_sunburst",
+      "text": "Just five small villages—one for each brother—so no mother has to weep.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 4.377,
+      "endS": 9.518,
+      "startFrame": 131,
+      "spokenEndFrame": 286,
+      "endFrame": 302,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "mountain_sunburst",
+      "text": "Krishna carried that humble offer straight to Duryodhana's throne.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 10.078,
+      "endS": 12.812,
+      "startFrame": 302,
+      "spokenEndFrame": 384,
+      "endFrame": 401,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "mountain_sunburst",
+      "text": "Duryodhana laughed coldly. I will not give them even the earth on the tip of a sharp needle.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 13.372,
+      "endS": 21.273,
+      "startFrame": 401,
+      "spokenEndFrame": 638,
+      "endFrame": 655,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "mountain_sunburst",
+      "text": "With one arrogant line, the fate of millions was sealed.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 21.833,
+      "endS": 24.586,
+      "startFrame": 655,
+      "spokenEndFrame": 738,
+      "endFrame": 792,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

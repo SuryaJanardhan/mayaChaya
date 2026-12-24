@@ -1,0 +1,219 @@
+{
+  "title": "The Final Walk Through the Snow",
+  "subtitle": "Untold Mahabharata",
+  "fps": 30,
+  "durationS": 23.396,
+  "durationInFrames": 702,
+  "audioFile": "assets/epic-short-86.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "mountain_sunburst",
+      "text": "Leaving their golden crown behind, the brothers and Draupadi walked silently into the snow.",
+      "title": "THE FINAL WALK THROUGH",
+      "subtitle": "UNTOLD MAHABHARATA",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 0.6,
+      "endS": 4.935,
+      "startFrame": 18,
+      "spokenEndFrame": 148,
+      "endFrame": 165,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "mountain_sunburst",
+      "text": "Along the high ridge, each slipped into the mist as their last small flaw surfaced.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 5.495,
+      "endS": 9.094,
+      "startFrame": 165,
+      "spokenEndFrame": 273,
+      "endFrame": 290,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "divine_blue",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "mountain_sunburst",
+      "text": "Only Yudhishthira kept climbing, calm and humble beside a loyal stray dog.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 9.654,
+      "endS": 13.335,
+      "startFrame": 290,
+      "spokenEndFrame": 400,
+      "endFrame": 417,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "mountain_sunburst",
+      "text": "He realized even kings carry nothing upward except their own truth.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 13.895,
+      "endS": 17.422,
+      "startFrame": 417,
+      "spokenEndFrame": 523,
+      "endFrame": 539,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "mountain_sunburst",
+      "text": "Lightness of heart is the only passport at the gates of peace.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 17.982,
+      "endS": 21.596,
+      "startFrame": 539,
+      "spokenEndFrame": 648,
+      "endFrame": 702,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

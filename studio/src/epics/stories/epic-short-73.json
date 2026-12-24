@@ -1,0 +1,219 @@
+{
+  "title": "The Prince Who Refused to Fight His Uncle",
+  "subtitle": "Untold Mahabharata",
+  "fps": 30,
+  "durationS": 29.145,
+  "durationInFrames": 874,
+  "audioFile": "assets/epic-short-73.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "mountain_sunburst",
+      "text": "King Shalya marched gladly to join his nephews, the Pandavas.",
+      "title": "THE PRINCE WHO REFUSED",
+      "subtitle": "UNTOLD MAHABHARATA",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 0.6,
+      "endS": 4.009,
+      "startFrame": 18,
+      "spokenEndFrame": 120,
+      "endFrame": 137,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "mountain_sunburst",
+      "text": "Along the road, grand tents with cool water and warm meals welcomed his tired soldiers.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 4.569,
+      "endS": 9.539,
+      "startFrame": 137,
+      "spokenEndFrame": 286,
+      "endFrame": 303,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "mountain_sunburst",
+      "text": "Shalya blessed his hosts—only to discover Duryodhana had secretly built every tent.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 10.099,
+      "endS": 16.7,
+      "startFrame": 303,
+      "spokenEndFrame": 501,
+      "endFrame": 518,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "mountain_sunburst",
+      "text": "Bound by his word, Shalya sighed and agreed to fight on the opposite side.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 17.26,
+      "endS": 20.559,
+      "startFrame": 518,
+      "spokenEndFrame": 617,
+      "endFrame": 634,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "mountain_sunburst",
+      "text": "Even pride knows how to disguise itself as hospitality.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 21.119,
+      "endS": 27.345,
+      "startFrame": 634,
+      "spokenEndFrame": 820,
+      "endFrame": 874,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

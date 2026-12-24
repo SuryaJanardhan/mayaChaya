@@ -1,0 +1,219 @@
+{
+  "title": "The Teacher Who Chose a Losing Side",
+  "subtitle": "Untold Mahabharata",
+  "fps": 30,
+  "durationS": 24.648,
+  "durationInFrames": 739,
+  "audioFile": "assets/epic-short-71.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "palace_arch_night",
+      "text": "Before the war horns blew, Yudhishthira walked barefoot across the field to touch Drona's feet.",
+      "title": "THE TEACHER WHO CHOSE A",
+      "subtitle": "UNTOLD MAHABHARATA",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 0.6,
+      "endS": 5.031,
+      "startFrame": 18,
+      "spokenEndFrame": 151,
+      "endFrame": 168,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "palace_arch_night",
+      "text": "Master, how can we ever defeat the man who taught us every arrow?",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 5.591,
+      "endS": 9.358,
+      "startFrame": 168,
+      "spokenEndFrame": 281,
+      "endFrame": 298,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "divine_blue",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "palace_arch_night",
+      "text": "Drona's eyes watered. My body belongs to Hastinapura's throne, son—even when my heart is with you.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 9.918,
+      "endS": 15.385,
+      "startFrame": 298,
+      "spokenEndFrame": 462,
+      "endFrame": 478,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "mountain_sunburst",
+      "text": "A man is bound by his food, he whispered sadly, and my blessing stays with dharma.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 15.945,
+      "endS": 19.77,
+      "startFrame": 478,
+      "spokenEndFrame": 593,
+      "endFrame": 610,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "palace_arch_night",
+      "text": "War doesn't just break armies—it breaks the teachers who raised them.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 20.33,
+      "endS": 22.848,
+      "startFrame": 610,
+      "spokenEndFrame": 685,
+      "endFrame": 739,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

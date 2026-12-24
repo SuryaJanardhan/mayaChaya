@@ -1,0 +1,219 @@
+{
+  "title": "The Sage Who Drank the Ocean",
+  "subtitle": "Untold Puranas",
+  "fps": 30,
+  "durationS": 25.595,
+  "durationInFrames": 768,
+  "audioFile": "assets/epic-short-89.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "river_night",
+      "text": "Each night, fierce demons attacked the sky and slipped back beneath the deep sea.",
+      "title": "THE SAGE WHO DRANK THE",
+      "subtitle": "UNTOLD PURANAS",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 0.6,
+      "endS": 4.474,
+      "startFrame": 18,
+      "spokenEndFrame": 134,
+      "endFrame": 151,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "river_night",
+      "text": "Gods stood helpless on the beach until short, gentle sage Agastya arrived.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 5.034,
+      "endS": 11.28,
+      "startFrame": 151,
+      "spokenEndFrame": 338,
+      "endFrame": 355,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "prince_tan",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "river_night",
+      "text": "He cupped his simple palms together and smiled calmly at the roaring ocean.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 11.84,
+      "endS": 15.502,
+      "startFrame": 355,
+      "spokenEndFrame": 465,
+      "endFrame": 482,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "river_night",
+      "text": "In one quiet sip, he gathered the entire sea so truth could finally shine below.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 16.062,
+      "endS": 20.321,
+      "startFrame": 482,
+      "spokenEndFrame": 610,
+      "endFrame": 626,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "river_night",
+      "text": "A steady spirit holds more strength than a thousand towering waves.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 20.881,
+      "endS": 23.795,
+      "startFrame": 626,
+      "spokenEndFrame": 714,
+      "endFrame": 768,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}
