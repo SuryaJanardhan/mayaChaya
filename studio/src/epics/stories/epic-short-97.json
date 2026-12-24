@@ -1,0 +1,219 @@
+{
+  "title": "The Little Boy Who Guarded Shiva's Door",
+  "subtitle": "Untold Puranas",
+  "fps": 30,
+  "durationS": 23.585,
+  "durationInFrames": 708,
+  "audioFile": "assets/epic-short-97.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "palace_arch_night",
+      "text": "Parvati shaped a brave little boy out of fragrant clay and told him, Let no one enter while I rest.",
+      "title": "THE LITTLE BOY WHO",
+      "subtitle": "UNTOLD PURANAS",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 0.6,
+      "endS": 6.033,
+      "startFrame": 18,
+      "spokenEndFrame": 181,
+      "endFrame": 198,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "palace_arch_night",
+      "text": "Minutes later, mighty Shiva returned home and tried to walk straight inside.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 6.593,
+      "endS": 9.55,
+      "startFrame": 198,
+      "spokenEndFrame": 286,
+      "endFrame": 303,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "divine_blue",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "palace_arch_night",
+      "text": "The tiny guard crossed his arms and refused to budge even an inch.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 10.11,
+      "endS": 13.54,
+      "startFrame": 303,
+      "spokenEndFrame": 406,
+      "endFrame": 423,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "mountain_sunburst",
+      "text": "His fearless loyalty amazed every god watching from the clouds.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 14.1,
+      "endS": 17.247,
+      "startFrame": 423,
+      "spokenEndFrame": 517,
+      "endFrame": 534,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "palace_arch_night",
+      "text": "Honored with the elephant head of wisdom, Ganesha became the first name prayed before every journey.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 17.807,
+      "endS": 21.785,
+      "startFrame": 534,
+      "spokenEndFrame": 654,
+      "endFrame": 708,
+      "puppets": [
+        {
+          "preset": "prince_tan",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

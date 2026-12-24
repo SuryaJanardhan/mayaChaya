@@ -1,0 +1,202 @@
+{
+  "slug": "epic-short-99",
+  "title": "The Garland of Ten Thousand Stars",
+  "subtitle": "Untold Puranas",
+  "bgmOffset": 0.0,
+  "beats": [
+    {
+      "id": "b1",
+      "set": "river_night",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "Inside the deep midnight woods, a brave little firefly glowed with all its might.",
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ],
+      "title": "THE GARLAND OF TEN",
+      "subtitle": "UNTOLD PURANAS"
+    },
+    {
+      "id": "b2",
+      "set": "river_night",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "I am keeping the night alive! it told the quiet river below.",
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "river_night",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "When golden dawn rose behind the peaks, the firefly felt tiny and embarrassed.",
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "river_night",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.56,
+      "auraAtX": 360,
+      "text": "The sun smiled warmly down at it. Without your spark at midnight, travelers would have lost the trail.",
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "river_night",
+      "highlightColor": "#ffe48f",
+      "sentencePause": 0.44,
+      "pauseAfter": 0.75,
+      "auraAtX": 360,
+      "text": "Never compare your season to someone else's sky. Just shine where you stand.",
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "sage_elder",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

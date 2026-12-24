@@ -76,8 +76,8 @@ Tracks explicit commands, installs, renders, artifacts, and status executed in t
   - One-beat dialogue edit: `.../venv/bin/python studio/scripts/edit_short.py <id> --regen-beat b3` (keeps all other cached WAVs).
   - Full single-video rebuild: `.../venv/bin/python studio/scripts/edit_short.py <id> --regen-all`.
 - Editable sources stay tracked in Git (`studio/src/epics/stories/spec_<id>_auto.json` + `epic-short-<id>.json`); per-sentence WAV caches stay in `/home/antigravity/mayachaya-tools/chatterbox/lines-epic-short-<id>/`.
-- Batch status: **`43/50`** done (`#51–#93`); `#94` actively generating in background (`studio/out/batch_50_v2.log`).
+- Batch status: **`47/50`** done (`#51–#97`); `#98–#100` actively running in background (`studio/out/batch_50_v2.log`).
 
 ## Pending / Next Steps
-- Let `#94–#100` finish on VM (`studio/out/`).
+- Let `#98–#100` finish on VM (`studio/out/`).
 - When owner provides Supabase URL/bucket/key: upload rendered MP4s to the new bucket.

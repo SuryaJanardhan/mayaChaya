@@ -1,0 +1,219 @@
+{
+  "title": "The Bell Inside the Forest",
+  "subtitle": "Untold Puranas",
+  "fps": 30,
+  "durationS": 27.298,
+  "durationInFrames": 819,
+  "audioFile": "assets/epic-short-98.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "mountain_sunburst",
+      "text": "A tired traveler walked into a silent forest shrine carrying a head full of worry.",
+      "title": "THE BELL INSIDE THE",
+      "subtitle": "UNTOLD PURANAS",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 0.6,
+      "endS": 4.905,
+      "startFrame": 18,
+      "spokenEndFrame": 147,
+      "endFrame": 164,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "mountain_sunburst",
+      "text": "An old priest smiled and pointed to the golden bell hanging gently at the archway.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 5.465,
+      "endS": 9.85,
+      "startFrame": 164,
+      "spokenEndFrame": 296,
+      "endFrame": 312,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "woman_grace",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "mountain_sunburst",
+      "text": "Before you speak to God, ring it once and listen until the last echo fades.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 10.41,
+      "endS": 14.702,
+      "startFrame": 312,
+      "spokenEndFrame": 441,
+      "endFrame": 458,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "mountain_sunburst",
+      "text": "As the warm hum washed across the trees, the traveler's mind grew completely calm.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 15.262,
+      "endS": 19.366,
+      "startFrame": 458,
+      "spokenEndFrame": 581,
+      "endFrame": 598,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "hold_staff",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "mountain_sunburst",
+      "text": "When noise stops inside you, every answer is already waiting.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 19.926,
+      "endS": 25.498,
+      "startFrame": 598,
+      "spokenEndFrame": 765,
+      "endFrame": 819,
+      "puppets": [
+        {
+          "preset": "sage_elder",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "divine_blue",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}

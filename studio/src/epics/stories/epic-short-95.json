@@ -1,0 +1,219 @@
+{
+  "title": "The Flute That Never Asked for Praise",
+  "subtitle": "Untold Puranas",
+  "fps": 30,
+  "durationS": 23.982,
+  "durationInFrames": 719,
+  "audioFile": "assets/epic-short-95.mp3",
+  "beats": [
+    {
+      "id": "b1",
+      "set": "river_night",
+      "text": "Palace musicians proudly offered Krishna harps of gold and drums carved with jewels.",
+      "title": "THE FLUTE THAT NEVER",
+      "subtitle": "UNTOLD PURANAS",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 0.6,
+      "endS": 4.684,
+      "startFrame": 18,
+      "spokenEndFrame": 141,
+      "endFrame": 157,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "set": "river_night",
+      "text": "He smiled gently and picked up an ordinary piece of hollow bamboo from the river bank.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 5.244,
+      "endS": 9.526,
+      "startFrame": 157,
+      "spokenEndFrame": 286,
+      "endFrame": 303,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "speak",
+          "speaking": true
+        },
+        {
+          "preset": "prince_tan",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "set": "river_night",
+      "text": "Before I can play a melody, the bamboo must let go of everything inside it, he said.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 10.086,
+      "endS": 13.982,
+      "startFrame": 303,
+      "spokenEndFrame": 419,
+      "endFrame": 436,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "set": "river_night",
+      "text": "No anger, no noise, no pride—just open space for breath to sing.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 14.542,
+      "endS": 18.364,
+      "startFrame": 436,
+      "spokenEndFrame": 551,
+      "endFrame": 568,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "rest",
+          "rightArm": "rest"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "set": "river_night",
+      "text": "When our heart grows quiet like that flute, every moment turns into song.",
+      "highlightColor": "#ffe48f",
+      "auraAtX": 360,
+      "startS": 18.924,
+      "endS": 22.182,
+      "startFrame": 568,
+      "spokenEndFrame": 665,
+      "endFrame": 719,
+      "puppets": [
+        {
+          "preset": "divine_blue",
+          "x": 175,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        },
+        {
+          "preset": "woman_grace",
+          "x": 360,
+          "y": 888,
+          "scale": 1.02,
+          "facing": "right",
+          "leftArm": "namaste",
+          "rightArm": "namaste",
+          "action": "bow_deep"
+        },
+        {
+          "preset": "prince_tan",
+          "x": 545,
+          "y": 892,
+          "scale": 0.94,
+          "facing": "left",
+          "leftArm": "namaste",
+          "rightArm": "namaste"
+        }
+      ]
+    }
+  ]
+}
