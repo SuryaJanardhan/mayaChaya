@@ -1,0 +1,42 @@
+name: Collect Daily Analytics
+
+on:
+  schedule:
+    # 11:30 PM IST (UTC+5:30) daily
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-analytics
+  cancel-in-progress: false
+
+jobs:
+  analytics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Collect YouTube & Instagram metrics into JSON
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          YT_CHANNEL_ID: ${{ secrets.YT_CHANNEL_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python3 studio/scripts/collect_analytics.py
+
+      - name: Commit updated analytics JSON
+        run: |
+          if [ -n "$(git status --porcelain docs/analytics/data.json)" ]; then
+            git config user.name "mayachaya-bot"
+            git config user.email "mayachaya-bot@users.noreply.github.com"
+            git add docs/analytics/data.json
+            git commit -m "chore(analytics): update daily metrics snapshot"
+            git push
+          fi

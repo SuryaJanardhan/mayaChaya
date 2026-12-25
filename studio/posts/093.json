@@ -1,0 +1,51 @@
+{
+  "id": "093",
+  "script_id": "93",
+  "sheet": 2,
+  "series": "Puranas",
+  "title": "The Seed That Outlived the Flood",
+  "subtitle": "Untold Puranas",
+  "hook": "A tiny fish begged King Manu for just one cup of water. Days later, it grew big enough to save all life.",
+  "catch": "Never ignore small kindnesses—they carry tomorrow's rescue.",
+  "local_render": "studio/out/epic-short-93.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet2",
+    "object_path": "epic-short-93.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Seed That Outlived the Flood | Puranas #Shorts",
+    "description": "A tiny fish begged King Manu for just one cup of water. Days later, it grew big enough to save all life.\n\nNever ignore small kindnesses—they carry tomorrow's rescue.\n\nWhich story should we animate next? Tell me below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Puranas · Episode 093/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Puranas",
+      "IndianMythology",
+      "AncientWisdom",
+      "HinduStories",
+      "Shiva",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Funny how quietly the best lessons arrive.\n\nA tiny fish begged King Manu for just one cup of water. Days later, it grew big enough to save all life.\n\nNever ignore small kindnesses—they carry tomorrow's rescue.\n\nHeard this growing up, or new to you? Tell me below.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

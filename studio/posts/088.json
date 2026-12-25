@@ -1,0 +1,51 @@
+{
+  "id": "088",
+  "script_id": "88",
+  "sheet": 2,
+  "series": "Puranas",
+  "title": "The Goddess Born From Silent Light",
+  "subtitle": "Untold Puranas",
+  "hook": "When no single god could stop the raging buffalo demon, they stopped competing—and merged their light.",
+  "catch": "Unity turns scattered sparks into an unstoppable sun.",
+  "local_render": "studio/out/epic-short-88.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet2",
+    "object_path": "epic-short-88.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Goddess Born From Silent Light | Puranas #Shorts",
+    "description": "When no single god could stop the raging buffalo demon, they stopped competing—and merged their light.\n\nUnity turns scattered sparks into an unstoppable sun.\n\nWhich story should we animate next? Tell me below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Puranas · Episode 088/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Puranas",
+      "IndianMythology",
+      "AncientWisdom",
+      "HinduStories",
+      "Shiva",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "You probably heard the epic, not this detail.\n\nWhen no single god could stop the raging buffalo demon, they stopped competing—and merged their light.\n\nUnity turns scattered sparks into an unstoppable sun.\n\nHeard this growing up, or new to you? Tell me below.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

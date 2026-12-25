@@ -1,0 +1,51 @@
+{
+  "id": "011",
+  "script_id": "11",
+  "sheet": 1,
+  "series": "Ramayana",
+  "title": "The Brother Who Refused the Crown",
+  "subtitle": "Untold Ramayana",
+  "hook": "Bharata was handed the richest throne in the world. He placed wooden sandals on it instead.",
+  "catch": "Leadership is holding a place for dharma, not owning it.",
+  "local_render": null,
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-11.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Brother Who Refused the Crown | Ramayana #Shorts",
+    "description": "Bharata was handed the richest throne in the world. He placed wooden sandals on it instead.\n\nLeadership is holding a place for dharma, not owning it.\n\nWhat part stayed with you most? Let me know in the comments.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Ramayana · Episode 011/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Ramayana",
+      "UntoldRamayana",
+      "Rama",
+      "Hanuman",
+      "Sita",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Most people skip this moment.\n\nBharata was handed the richest throne in the world. He placed wooden sandals on it instead.\n\nLeadership is holding a place for dharma, not owning it.\n\nWhat's your take on this moment? Drop it below.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

@@ -1,0 +1,51 @@
+{
+  "id": "032",
+  "script_id": "32",
+  "sheet": 1,
+  "series": "Mahabharata",
+  "title": "The King Who Lost Everything Twice",
+  "subtitle": "Untold Mahabharata",
+  "hook": "One roll of the dice stole a kingdom, a crown, and thirteen years of freedom.",
+  "catch": "A single moment of pride takes a lifetime to rebuild.",
+  "local_render": null,
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-32.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The King Who Lost Everything Twice | Mahabharata #Shorts",
+    "description": "One roll of the dice stole a kingdom, a crown, and thirteen years of freedom.\n\nA single moment of pride takes a lifetime to rebuild.\n\nHave you heard this version growing up? Drop a note below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 032/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Mahabharata",
+      "UntoldMahabharata",
+      "Krishna",
+      "Arjuna",
+      "Karna",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "This tiny scene stays with you.\n\nOne roll of the dice stole a kingdom, a crown, and thirteen years of freedom.\n\nA single moment of pride takes a lifetime to rebuild.\n\nQuiet reminder for today. Save it if it resonated.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

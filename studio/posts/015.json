@@ -1,0 +1,51 @@
+{
+  "id": "015",
+  "script_id": "15",
+  "sheet": 1,
+  "series": "Ramayana",
+  "title": "The Mountain Hanuman Couldn't Identify",
+  "subtitle": "Untold Ramayana",
+  "hook": "Hanuman had until sunrise to find one healing herb. So he brought the entire mountain.",
+  "catch": "When time runs out, love does whatever it takes.",
+  "local_render": null,
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-15.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Mountain Hanuman Couldn't Identify | Ramayana #Shorts",
+    "description": "Hanuman had until sunrise to find one healing herb. So he brought the entire mountain.\n\nWhen time runs out, love does whatever it takes.\n\nSimple line, deep meaning. Curious how you read it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Ramayana · Episode 015/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Ramayana",
+      "UntoldRamayana",
+      "Rama",
+      "Hanuman",
+      "Sita",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Still thinking about this story today.\n\nHanuman had until sunrise to find one healing herb. So he brought the entire mountain.\n\nWhen time runs out, love does whatever it takes.\n\nSend this to the one friend who loves these stories.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

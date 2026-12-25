@@ -1,0 +1,51 @@
+{
+  "id": "039",
+  "script_id": "39",
+  "sheet": 1,
+  "series": "Puranas",
+  "title": "The Poison No One Else Would Drink",
+  "subtitle": "Untold Puranas",
+  "hook": "When the ocean gave up a deadly poison that threatened all life, everyone ran away. Except one.",
+  "catch": "Why Shiva's throat turned forever blue.",
+  "local_render": null,
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-39.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Poison No One Else Would Drink | Puranas #Shorts",
+    "description": "When the ocean gave up a deadly poison that threatened all life, everyone ran away. Except one.\n\nWhy Shiva's throat turned forever blue.\n\nIf this made you pause for a second, share it with someone who'd appreciate it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Puranas · Episode 039/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Puranas",
+      "IndianMythology",
+      "AncientWisdom",
+      "HinduStories",
+      "Shiva",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "One calm moment from a very loud age.\n\nWhen the ocean gave up a deadly poison that threatened all life, everyone ran away. Except one.\n\nWhy Shiva's throat turned forever blue.\n\nSave this for a quiet minute later. Which story next?\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

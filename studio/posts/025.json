@@ -1,0 +1,51 @@
+{
+  "id": "025",
+  "script_id": "25",
+  "sheet": 1,
+  "series": "Mahabharata",
+  "title": "The Boy Who Walked Into the Spiral",
+  "subtitle": "Untold Mahabharata",
+  "hook": "Abhimanyu only knew how to enter the deadly Chakravyuha—never how to leave it.",
+  "catch": "Sixteen years old, fearless against seven legends.",
+  "local_render": null,
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-25.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Boy Who Walked Into the Spiral | Mahabharata #Shorts",
+    "description": "Abhimanyu only knew how to enter the deadly Chakravyuha—never how to leave it.\n\nSixteen years old, fearless against seven legends.\n\nSimple line, deep meaning. Curious how you read it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 025/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Mahabharata",
+      "UntoldMahabharata",
+      "Krishna",
+      "Arjuna",
+      "Karna",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Still thinking about this story today.\n\nAbhimanyu only knew how to enter the deadly Chakravyuha—never how to leave it.\n\nSixteen years old, fearless against seven legends.\n\nSend this to the one friend who loves these stories.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

@@ -1,0 +1,51 @@
+{
+  "id": "091",
+  "script_id": "91",
+  "sheet": 2,
+  "series": "Puranas",
+  "title": "The Giant Who Forgot How to Wake",
+  "subtitle": "Untold Puranas",
+  "hook": "When the whole universe flooded into silent darkness, Vishnu rested calmly on a single tiny banyan leaf.",
+  "catch": "Even when everything ends, calm awareness begins again.",
+  "local_render": "studio/out/epic-short-91.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet2",
+    "object_path": "epic-short-91.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Giant Who Forgot How to Wake | Puranas #Shorts",
+    "description": "When the whole universe flooded into silent darkness, Vishnu rested calmly on a single tiny banyan leaf.\n\nEven when everything ends, calm awareness begins again.\n\nWhat part stayed with you most? Let me know in the comments.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Puranas · Episode 091/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Puranas",
+      "IndianMythology",
+      "AncientWisdom",
+      "HinduStories",
+      "Shiva",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Most people skip this moment.\n\nWhen the whole universe flooded into silent darkness, Vishnu rested calmly on a single tiny banyan leaf.\n\nEven when everything ends, calm awareness begins again.\n\nWhat's your take on this moment? Drop it below.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

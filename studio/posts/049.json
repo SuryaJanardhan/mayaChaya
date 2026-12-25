@@ -1,0 +1,51 @@
+{
+  "id": "049",
+  "script_id": "49",
+  "sheet": 1,
+  "series": "Puranas",
+  "title": "Why Ganga Fell From Heaven",
+  "subtitle": "Untold Puranas",
+  "hook": "The river of heaven was too wild to touch earth—until Shiva caught the entire flood in his hair.",
+  "catch": "Gentle strength softens even the wildest force.",
+  "local_render": null,
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-49.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "Why Ganga Fell From Heaven | Puranas #Shorts",
+    "description": "The river of heaven was too wild to touch earth—until Shiva caught the entire flood in his hair.\n\nGentle strength softens even the wildest force.\n\nIf this made you pause for a second, share it with someone who'd appreciate it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Puranas · Episode 049/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Puranas",
+      "IndianMythology",
+      "AncientWisdom",
+      "HinduStories",
+      "Shiva",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "One calm moment from a very loud age.\n\nThe river of heaven was too wild to touch earth—until Shiva caught the entire flood in his hair.\n\nGentle strength softens even the wildest force.\n\nSave this for a quiet minute later. Which story next?\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

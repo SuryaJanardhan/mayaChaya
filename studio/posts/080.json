@@ -1,0 +1,51 @@
+{
+  "id": "080",
+  "script_id": "80",
+  "sheet": 2,
+  "series": "Mahabharata",
+  "title": "The Brother Who Refused to Kill His Elder",
+  "subtitle": "Untold Mahabharata",
+  "hook": "During the fierce battle, Karna defeated four Pandava brothers easily—and let every single one walk away alive.",
+  "catch": "A promise to a mother stood stronger than the roar of war.",
+  "local_render": "studio/out/epic-short-80.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet2",
+    "object_path": "epic-short-80.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Brother Who Refused to Kill His Elder | Mahabharata #Shorts",
+    "description": "During the fierce battle, Karna defeated four Pandava brothers easily—and let every single one walk away alive.\n\nA promise to a mother stood stronger than the roar of war.\n\nSimple line, deep meaning. Curious how you read it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 080/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Mahabharata",
+      "UntoldMahabharata",
+      "Krishna",
+      "Arjuna",
+      "Karna",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Worth 40 seconds of your time today.\n\nDuring the fierce battle, Karna defeated four Pandava brothers easily—and let every single one walk away alive.\n\nA promise to a mother stood stronger than the roar of war.\n\nSend this to the one friend who loves these stories.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

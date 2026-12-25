@@ -1,0 +1,51 @@
+{
+  "id": "054",
+  "script_id": "54",
+  "sheet": 2,
+  "series": "Ramayana",
+  "title": "The Demon Who Asked Rama to Smile",
+  "subtitle": "Untold Ramayana",
+  "hook": "A cursed giant begged Rama not to spare him—but to end his nightmare.",
+  "catch": "Even inside a monster's shadow can hide a soul waiting to be freed.",
+  "local_render": "studio/out/epic-short-54.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet2",
+    "object_path": "epic-short-54.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Demon Who Asked Rama to Smile | Ramayana #Shorts",
+    "description": "A cursed giant begged Rama not to spare him—but to end his nightmare.\n\nEven inside a monster's shadow can hide a soul waiting to be freed.\n\nIf this made you pause for a second, share it with someone who'd appreciate it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Ramayana · Episode 054/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Ramayana",
+      "UntoldRamayana",
+      "Rama",
+      "Hanuman",
+      "Sita",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Every time I revisit this one, it hits differently.\n\nA cursed giant begged Rama not to spare him—but to end his nightmare.\n\nEven inside a monster's shadow can hide a soul waiting to be freed.\n\nSave this for a quiet minute later. Which story next?\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

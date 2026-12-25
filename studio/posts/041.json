@@ -1,0 +1,51 @@
+{
+  "id": "041",
+  "script_id": "41",
+  "sheet": 1,
+  "series": "Puranas",
+  "title": "The Three Steps That Won the World",
+  "subtitle": "Untold Puranas",
+  "hook": "A tiny boy asked the richest king in the world for just three small footsteps of land.",
+  "catch": "Pride fell when the third step needed the king's own head.",
+  "local_render": null,
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-41.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Three Steps That Won the World | Puranas #Shorts",
+    "description": "A tiny boy asked the richest king in the world for just three small footsteps of land.\n\nPride fell when the third step needed the king's own head.\n\nWhat part stayed with you most? Let me know in the comments.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Puranas · Episode 041/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Puranas",
+      "IndianMythology",
+      "AncientWisdom",
+      "HinduStories",
+      "Shiva",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Most people skip this moment.\n\nA tiny boy asked the richest king in the world for just three small footsteps of land.\n\nPride fell when the third step needed the king's own head.\n\nWhat's your take on this moment? Drop it below.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

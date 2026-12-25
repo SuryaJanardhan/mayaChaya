@@ -1,0 +1,250 @@
+#!/usr/bin/env python3
+"""
+Unified YouTube Shorts + Instagram Reels publisher for GitHub Actions (3x daily cron).
+Reads studio/posts/001.json .. 100.json, picks the next pending manifest (or --post-id),
+uploads to both platforms via official APIs using env secrets, and updates the manifest JSON.
+
+Required GitHub Secrets / Env Vars:
+  YouTube Shorts (official Data API v3, OAuth2 refresh token):
+    YT_CLIENT_ID
+    YT_CLIENT_SECRET
+    YT_REFRESH_TOKEN
+  Instagram Reels (official Meta Graph API v21.0, requires public HTTPS MP4 URL):
+    IG_USER_ID
+    IG_ACCESS_TOKEN
+  Optional (if manifest storage.video_url is empty, builds signed/public URL from Supabase):
+    SUPABASE_URL
+    SUPABASE_SERVICE_ROLE_KEY   (used only for downloading/signing private bucket objects)
+"""
+import argparse
+import datetime as dt
+import json
+import os
+import sys
+import tempfile
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+POSTS_DIR = ROOT / "studio/posts"
+GRAPH_BASE = "https://graph.facebook.com/v21.0"
+
+
+def now_iso() -> str:
+    return dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
+
+
+def list_manifests() -> list[Path]:
+    return sorted(POSTS_DIR.glob("[0-9][0-9][0-9].json"))
+
+
+def pick_next_manifest(post_id: str | None) -> Path | None:
+    if post_id:
+        p = POSTS_DIR / f"{int(post_id):03d}.json"
+        if not p.exists():
+            sys.exit(f"Manifest not found: {p}")
+        return p
+    for p in list_manifests():
+        m = json.loads(p.read_text(encoding="utf-8"))
+        if not m.get("ready_to_post", False):
+            continue
+        yt_done = m["youtube"]["status"] == "posted"
+        ig_done = m["instagram"]["status"] == "posted"
+        if not (yt_done and ig_done):
+            return p
+    # Fallback preview: first unposted regardless of ready_to_post (for dry-run reporting)
+    return None
+
+
+def resolve_video_url(manifest: dict) -> str | None:
+    st = manifest.get("storage", {})
+    if st.get("video_url"):
+        return st["video_url"]
+    supa_url = os.getenv("SUPABASE_URL", "").rstrip("/")
+    if supa_url and st.get("bucket") and st.get("object_path"):
+        return f"{supa_url}/storage/v1/object/public/{st['bucket']}/{st['object_path']}"
+    return None
+
+
+def download_file(url: str, dest: Path) -> None:
+    req = urllib.request.Request(url, headers={"User-Agent": "mayaChaya-publisher/1.0"})
+    with urllib.request.urlopen(req, timeout=180) as resp, dest.open("wb") as f:
+        while True:
+            chunk = resp.read(1024 * 1024)
+            if not chunk:
+                break
+            f.write(chunk)
+
+
+def http_json(url: str, method: str = "GET", data: dict | None = None, headers: dict | None = None) -> dict:
+    body = urllib.parse.urlencode(data).encode("utf-8") if data is not None else None
+    req = urllib.request.Request(url, data=body, method=method, headers=headers or {})
+    try:
+        with urllib.request.urlopen(req, timeout=90) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        err_txt = e.read().decode("utf-8", errors="replace")[:500]
+        raise RuntimeError(f"HTTP {e.code} {url}: {err_txt}") from e
+
+
+def upload_youtube(manifest: dict, video_url: str) -> tuple[str, str]:
+    client_id = os.getenv("YT_CLIENT_ID")
+    client_secret = os.getenv("YT_CLIENT_SECRET")
+    refresh_token = os.getenv("YT_REFRESH_TOKEN")
+    if not (client_id and client_secret and refresh_token):
+        raise RuntimeError("Missing YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN")
+
+    from google.oauth2.credentials import Credentials
+    from googleapiclient.discovery import build
+    from googleapiclient.http import MediaFileUpload
+
+    creds = Credentials(
+        token=None,
+        refresh_token=refresh_token,
+        token_uri="https://oauth2.googleapis.com/token",
+        client_id=client_id,
+        client_secret=client_secret,
+        scopes=["https://www.googleapis.com/auth/youtube.upload"],
+    )
+    yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
+    y = manifest["youtube"]
+
+    with tempfile.TemporaryDirectory(prefix="mc_yt_") as td:
+        mp4 = Path(td) / f"{manifest['id']}.mp4"
+        download_file(video_url, mp4)
+        body = {
+            "snippet": {
+                "title": y["title"][:100],
+                "description": y["description"],
+                "tags": y.get("tags", []),
+                "categoryId": y.get("category_id", "24"),
+            },
+            "status": {
+                "privacyStatus": y.get("privacy", "public"),
+                "selfDeclaredMadeForKids": False,
+            },
+        }
+        media = MediaFileUpload(str(mp4), mimetype="video/mp4", resumable=True)
+        resp = yt.videos().insert(part="snippet,status", body=body, media_body=media).execute()
+        vid = resp["id"]
+        return vid, f"https://youtube.com/shorts/{vid}"
+
+
+def upload_instagram(manifest: dict, video_url: str) -> tuple[str, str]:
+    ig_user = os.getenv("IG_USER_ID")
+    ig_token = os.getenv("IG_ACCESS_TOKEN")
+    if not (ig_user and ig_token):
+        raise RuntimeError("Missing IG_USER_ID / IG_ACCESS_TOKEN")
+
+    ig = manifest["instagram"]
+    # 1. Create Reels media container
+    create_resp = http_json(
+        f"{GRAPH_BASE}/{ig_user}/media",
+        method="POST",
+        data={
+            "media_type": "REELS",
+            "video_url": video_url,
+            "caption": ig["caption"],
+            "share_to_feed": "true" if ig.get("share_to_feed", True) else "false",
+            "access_token": ig_token,
+        },
+    )
+    creation_id = create_resp["id"]
+
+    # 2. Poll container processing status (up to ~3 min)
+    for _ in range(36):
+        st = http_json(
+            f"{GRAPH_BASE}/{creation_id}?fields=status_code,status&access_token={urllib.parse.quote(ig_token)}"
+        )
+        code = st.get("status_code")
+        if code == "FINISHED":
+            break
+        if code in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"IG container failed ({code}): {st}")
+        time.sleep(5)
+    else:
+        raise RuntimeError(f"IG container timed out: {creation_id}")
+
+    # 3. Publish Reel
+    pub_resp = http_json(
+        f"{GRAPH_BASE}/{ig_user}/media_publish",
+        method="POST",
+        data={"creation_id": creation_id, "access_token": ig_token},
+    )
+    media_id = pub_resp["id"]
+
+    # 4. Fetch permalink
+    perm = http_json(
+        f"{GRAPH_BASE}/{media_id}?fields=permalink&access_token={urllib.parse.quote(ig_token)}"
+    )
+    return media_id, perm.get("permalink", f"https://www.instagram.com/reel/{media_id}/")
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--post-id", default=None, help="Optional specific manifest ID, e.g. 051")
+    ap.add_argument("--dry-run", action="store_true", help="Report next manifest and credentials state without uploading")
+    ap.add_argument("--platform", choices=["both", "youtube", "instagram"], default="both")
+    args = ap.parse_args()
+
+    yt_configured = all(os.getenv(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
+    ig_configured = all(os.getenv(k) for k in ("IG_USER_ID", "IG_ACCESS_TOKEN"))
+
+    mpath = pick_next_manifest(args.post_id)
+    if mpath is None:
+        print(
+            f"NO_READY_MANIFEST (yt_keys={yt_configured}, ig_keys={ig_configured}). "
+            "Upload MP4s to Supabase, set storage.video_url + ready_to_post=true on manifests."
+        )
+        return
+
+    manifest = json.loads(mpath.read_text(encoding="utf-8"))
+    video_url = resolve_video_url(manifest)
+    print(f"TARGET={manifest['id']} title={manifest['title']!r} video_url={bool(video_url)} dry_run={args.dry_run}")
+
+    if args.dry_run or (not yt_configured and not ig_configured):
+        print(f"DRY_RUN_OK: yt_keys={yt_configured}, ig_keys={ig_configured}, manifest={mpath.relative_to(ROOT)}")
+        return
+
+    if not video_url:
+        print(f"SKIP: no video_url configured for {manifest['id']} (set storage.video_url or SUPABASE_URL)")
+        return
+
+    changed = False
+    if args.platform in ("both", "youtube") and manifest["youtube"]["status"] != "posted":
+        if yt_configured:
+            try:
+                vid, url = upload_youtube(manifest, video_url)
+                manifest["youtube"].update({"status": "posted", "video_id": vid, "url": url, "posted_at": now_iso()})
+                print(f"YT_POSTED: {manifest['id']} -> {url}")
+                changed = True
+            except Exception as e:
+                manifest["youtube"]["last_error"] = str(e)[:400]
+                print(f"YT_ERROR: {e}", file=sys.stderr)
+                changed = True
+        else:
+            print("YT_SKIP: missing GitHub secrets")
+
+    if args.platform in ("both", "instagram") and manifest["instagram"]["status"] != "posted":
+        if ig_configured:
+            try:
+                mid, url = upload_instagram(manifest, video_url)
+                manifest["instagram"].update({"status": "posted", "media_id": mid, "url": url, "posted_at": now_iso()})
+                print(f"IG_POSTED: {manifest['id']} -> {url}")
+                changed = True
+            except Exception as e:
+                manifest["instagram"]["last_error"] = str(e)[:400]
+                print(f"IG_ERROR: {e}", file=sys.stderr)
+                changed = True
+        else:
+            print("IG_SKIP: missing GitHub secrets")
+
+    if changed:
+        mpath.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

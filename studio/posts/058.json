@@ -1,0 +1,51 @@
+{
+  "id": "058",
+  "script_id": "58",
+  "sheet": 2,
+  "series": "Ramayana",
+  "title": "The Mirror in Sita's Garden",
+  "subtitle": "Untold Ramayana",
+  "hook": "Hanuman could have carried Sita home on his shoulders that very night. Why did she say no?",
+  "catch": "Dignity matters more than a quick escape.",
+  "local_render": "studio/out/epic-short-58.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet2",
+    "object_path": "epic-short-58.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Mirror in Sita's Garden | Ramayana #Shorts",
+    "description": "Hanuman could have carried Sita home on his shoulders that very night. Why did she say no?\n\nDignity matters more than a quick escape.\n\nWhich story should we animate next? Tell me below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Ramayana · Episode 058/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Ramayana",
+      "UntoldRamayana",
+      "Rama",
+      "Hanuman",
+      "Sita",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "You probably heard the epic, not this detail.\n\nHanuman could have carried Sita home on his shoulders that very night. Why did she say no?\n\nDignity matters more than a quick escape.\n\nHeard this growing up, or new to you? Tell me below.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

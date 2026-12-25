@@ -1,0 +1,51 @@
+{
+  "id": "023",
+  "script_id": "23",
+  "sheet": 1,
+  "series": "Mahabharata",
+  "title": "The Armor Given Away",
+  "subtitle": "Untold Mahabharata",
+  "hook": "Karna knew the beggar at his door was a disguised god coming to steal his life. He still smiled and gave it.",
+  "catch": "Generosity greater than survival itself.",
+  "local_render": null,
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-23.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Armor Given Away | Mahabharata #Shorts",
+    "description": "Karna knew the beggar at his door was a disguised god coming to steal his life. He still smiled and gave it.\n\nGenerosity greater than survival itself.\n\nWhich story should we animate next? Tell me below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 023/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Mahabharata",
+      "UntoldMahabharata",
+      "Krishna",
+      "Arjuna",
+      "Karna",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Funny how quietly the best lessons arrive.\n\nKarna knew the beggar at his door was a disguised god coming to steal his life. He still smiled and gave it.\n\nGenerosity greater than survival itself.\n\nHeard this growing up, or new to you? Tell me below.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

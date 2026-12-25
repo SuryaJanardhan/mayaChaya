@@ -1,0 +1,51 @@
+{
+  "id": "045",
+  "script_id": "45",
+  "sheet": 1,
+  "series": "Puranas",
+  "title": "The Mountain Held on One Little Finger",
+  "subtitle": "Untold Puranas",
+  "hook": "Seven days of roaring rain flooded an entire village. One boy lifted a mountain to keep them dry.",
+  "catch": "Real power is gentle protection for everyone beneath you.",
+  "local_render": null,
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-45.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Mountain Held on One Little Finger | Puranas #Shorts",
+    "description": "Seven days of roaring rain flooded an entire village. One boy lifted a mountain to keep them dry.\n\nReal power is gentle protection for everyone beneath you.\n\nSimple line, deep meaning. Curious how you read it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Puranas · Episode 045/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Puranas",
+      "IndianMythology",
+      "AncientWisdom",
+      "HinduStories",
+      "Shiva",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Still thinking about this story today.\n\nSeven days of roaring rain flooded an entire village. One boy lifted a mountain to keep them dry.\n\nReal power is gentle protection for everyone beneath you.\n\nSend this to the one friend who loves these stories.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

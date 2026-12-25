@@ -1,0 +1,51 @@
+{
+  "id": "007",
+  "script_id": "07",
+  "sheet": 1,
+  "series": "Ramayana",
+  "title": "Why Ravana Kept a Golden Sword",
+  "subtitle": "Untold Ramayana",
+  "hook": "Before Ravana died, Rama told Lakshmana to stand at Ravana's feet—not his head.",
+  "catch": "A dying enemy teaches the greatest lessons of a king.",
+  "local_render": null,
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-07.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "Why Ravana Kept a Golden Sword | Ramayana #Shorts",
+    "description": "Before Ravana died, Rama told Lakshmana to stand at Ravana's feet—not his head.\n\nA dying enemy teaches the greatest lessons of a king.\n\nHave you heard this version growing up? Drop a note below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Ramayana · Episode 007/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Ramayana",
+      "UntoldRamayana",
+      "Rama",
+      "Hanuman",
+      "Sita",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Not a war story — a heart story.\n\nBefore Ravana died, Rama told Lakshmana to stand at Ravana's feet—not his head.\n\nA dying enemy teaches the greatest lessons of a king.\n\nQuiet reminder for today. Save it if it resonated.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

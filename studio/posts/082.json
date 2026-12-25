@@ -1,0 +1,51 @@
+{
+  "id": "082",
+  "script_id": "82",
+  "sheet": 2,
+  "series": "Mahabharata",
+  "title": "The Ring Around the Fallen Star",
+  "subtitle": "Untold Mahabharata",
+  "hook": "Why did Ghatotkacha smile as he fell on the battlefield of Kurukshetra?",
+  "catch": "He gave up his own life so Arjuna could live to see tomorrow.",
+  "local_render": "studio/out/epic-short-82.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet2",
+    "object_path": "epic-short-82.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Ring Around the Fallen Star | Mahabharata #Shorts",
+    "description": "Why did Ghatotkacha smile as he fell on the battlefield of Kurukshetra?\n\nHe gave up his own life so Arjuna could live to see tomorrow.\n\nHave you heard this version growing up? Drop a note below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 082/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Mahabharata",
+      "UntoldMahabharata",
+      "Krishna",
+      "Arjuna",
+      "Karna",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "This tiny scene stays with you.\n\nWhy did Ghatotkacha smile as he fell on the battlefield of Kurukshetra?\n\nHe gave up his own life so Arjuna could live to see tomorrow.\n\nQuiet reminder for today. Save it if it resonated.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

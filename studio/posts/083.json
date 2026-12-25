@@ -1,0 +1,51 @@
+{
+  "id": "083",
+  "script_id": "83",
+  "sheet": 2,
+  "series": "Mahabharata",
+  "title": "The Lamp That Never Went Out",
+  "subtitle": "Untold Mahabharata",
+  "hook": "When every lamp in the Pandava camp went dark on the eighteenth night, one mother's courage sparked the future.",
+  "catch": "Hope survives even when an entire generation falls.",
+  "local_render": "studio/out/epic-short-83.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet2",
+    "object_path": "epic-short-83.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Lamp That Never Went Out | Mahabharata #Shorts",
+    "description": "When every lamp in the Pandava camp went dark on the eighteenth night, one mother's courage sparked the future.\n\nHope survives even when an entire generation falls.\n\nWhich story should we animate next? Tell me below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 083/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Mahabharata",
+      "UntoldMahabharata",
+      "Krishna",
+      "Arjuna",
+      "Karna",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Funny how quietly the best lessons arrive.\n\nWhen every lamp in the Pandava camp went dark on the eighteenth night, one mother's courage sparked the future.\n\nHope survives even when an entire generation falls.\n\nHeard this growing up, or new to you? Tell me below.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

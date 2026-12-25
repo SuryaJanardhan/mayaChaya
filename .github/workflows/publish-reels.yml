@@ -1,0 +1,70 @@
+name: Publish Reels (3x Daily)
+
+on:
+  schedule:
+    # 8:00 AM, 2:00 PM, 8:00 PM IST (UTC+5:30)
+    - cron: "30 2,8,14 * * *"
+  workflow_dispatch:
+    inputs:
+      post_id:
+        description: "Optional manifest ID (e.g. 051). Leave empty for next ready post."
+        required: false
+        default: ""
+      dry_run:
+        description: "Dry run without uploading"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-reels
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install YouTube API client (only if YT secrets exist)
+        env:
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          if [ -n "$YT_REFRESH_TOKEN" ]; then
+            pip install --quiet google-api-python-client google-auth-oauthlib google-auth-httplib2
+          fi
+
+      - name: Publish next Short/Reel to YouTube & Instagram
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          ARGS=""
+          if [ -n "${{ github.event.inputs.post_id }}" ]; then
+            ARGS="$ARGS --post-id ${{ github.event.inputs.post_id }}"
+          fi
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          python3 studio/scripts/publish_social.py $ARGS
+
+      - name: Commit updated post manifest state
+        run: |
+          if [ -n "$(git status --porcelain studio/posts/)" ]; then
+            git config user.name "mayachaya-bot"
+            git config user.email "mayachaya-bot@users.noreply.github.com"
+            git add studio/posts/
+            git commit -m "chore(social): update publish state [skip ci]"
+            git push
+          fi

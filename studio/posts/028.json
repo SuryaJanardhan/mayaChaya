@@ -1,0 +1,51 @@
+{
+  "id": "028",
+  "script_id": "28",
+  "sheet": 1,
+  "series": "Mahabharata",
+  "title": "The Only Truth Krishna Hid",
+  "subtitle": "Untold Mahabharata",
+  "hook": "Why did Krishna choose to be a chariot driver instead of holding a weapon?",
+  "catch": "The wisest guide never steals the hero's battle.",
+  "local_render": null,
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-28.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Only Truth Krishna Hid | Mahabharata #Shorts",
+    "description": "Why did Krishna choose to be a chariot driver instead of holding a weapon?\n\nThe wisest guide never steals the hero's battle.\n\nWhich story should we animate next? Tell me below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 028/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Mahabharata",
+      "UntoldMahabharata",
+      "Krishna",
+      "Arjuna",
+      "Karna",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "You probably heard the epic, not this detail.\n\nWhy did Krishna choose to be a chariot driver instead of holding a weapon?\n\nThe wisest guide never steals the hero's battle.\n\nHeard this growing up, or new to you? Tell me below.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

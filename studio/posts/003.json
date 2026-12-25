@@ -1,0 +1,51 @@
+{
+  "id": "003",
+  "script_id": "03",
+  "sheet": 1,
+  "series": "Ramayana",
+  "title": "The Secret of the Ring",
+  "subtitle": "Untold Ramayana",
+  "hook": "Rama dropped his ring into a deep crack. What Hanuman found at the bottom shocked him.",
+  "catch": "A mountain of identical Rama rings proves time repeats forever.",
+  "local_render": "studio/out/epic-short-03.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-03.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Secret of the Ring | Ramayana #Shorts",
+    "description": "Rama dropped his ring into a deep crack. What Hanuman found at the bottom shocked him.\n\nA mountain of identical Rama rings proves time repeats forever.\n\nWhich story should we animate next? Tell me below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Ramayana · Episode 003/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Ramayana",
+      "UntoldRamayana",
+      "Rama",
+      "Hanuman",
+      "Sita",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Funny how quietly the best lessons arrive.\n\nRama dropped his ring into a deep crack. What Hanuman found at the bottom shocked him.\n\nA mountain of identical Rama rings proves time repeats forever.\n\nHeard this growing up, or new to you? Tell me below.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

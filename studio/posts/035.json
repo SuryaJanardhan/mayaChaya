@@ -1,0 +1,51 @@
+{
+  "id": "035",
+  "script_id": "35",
+  "sheet": 1,
+  "series": "Mahabharata",
+  "title": "The Half-Lie of Yudhishthira",
+  "subtitle": "Untold Mahabharata",
+  "hook": "The man who never lied spoke one whispered truth—and his chariot touched the ground forever.",
+  "catch": "Why even a tiny bend in honesty leaves a lasting mark.",
+  "local_render": null,
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-35.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Half-Lie of Yudhishthira | Mahabharata #Shorts",
+    "description": "The man who never lied spoke one whispered truth—and his chariot touched the ground forever.\n\nWhy even a tiny bend in honesty leaves a lasting mark.\n\nSimple line, deep meaning. Curious how you read it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 035/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Mahabharata",
+      "UntoldMahabharata",
+      "Krishna",
+      "Arjuna",
+      "Karna",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Still thinking about this story today.\n\nThe man who never lied spoke one whispered truth—and his chariot touched the ground forever.\n\nWhy even a tiny bend in honesty leaves a lasting mark.\n\nSend this to the one friend who loves these stories.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

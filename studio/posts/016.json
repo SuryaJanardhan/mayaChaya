@@ -1,0 +1,51 @@
+{
+  "id": "016",
+  "script_id": "16",
+  "sheet": 1,
+  "series": "Ramayana",
+  "title": "The Golden Arrow of Forgiveness",
+  "subtitle": "Untold Ramayana",
+  "hook": "When Vibhishana left his brother Ravana to join Rama, everyone called him a spy.",
+  "catch": "Rama's promise: shelter even an enemy who comes in peace.",
+  "local_render": null,
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-16.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Golden Arrow of Forgiveness | Ramayana #Shorts",
+    "description": "When Vibhishana left his brother Ravana to join Rama, everyone called him a spy.\n\nRama's promise: shelter even an enemy who comes in peace.\n\nWhat part stayed with you most? Let me know in the comments.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Ramayana · Episode 016/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Ramayana",
+      "UntoldRamayana",
+      "Rama",
+      "Hanuman",
+      "Sita",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "A quick pause in the middle of a noisy day.\n\nWhen Vibhishana left his brother Ravana to join Rama, everyone called him a spy.\n\nRama's promise: shelter even an enemy who comes in peace.\n\nWhat's your take on this moment? Drop it below.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

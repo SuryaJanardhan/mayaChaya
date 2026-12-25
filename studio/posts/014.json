@@ -1,0 +1,51 @@
+{
+  "id": "014",
+  "script_id": "14",
+  "sheet": 1,
+  "series": "Ramayana",
+  "title": "Why Hanuman Wears Vermilion",
+  "subtitle": "Untold Ramayana",
+  "hook": "Hanuman saw one red dot on Sita's forehead. The next morning, he covered his entire body in red.",
+  "catch": "If a tiny dot protects Rama, covering himself protects Rama forever.",
+  "local_render": null,
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-14.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "Why Hanuman Wears Vermilion | Ramayana #Shorts",
+    "description": "Hanuman saw one red dot on Sita's forehead. The next morning, he covered his entire body in red.\n\nIf a tiny dot protects Rama, covering himself protects Rama forever.\n\nIf this made you pause for a second, share it with someone who'd appreciate it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Ramayana · Episode 014/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Ramayana",
+      "UntoldRamayana",
+      "Rama",
+      "Hanuman",
+      "Sita",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Every time I revisit this one, it hits differently.\n\nHanuman saw one red dot on Sita's forehead. The next morning, he covered his entire body in red.\n\nIf a tiny dot protects Rama, covering himself protects Rama forever.\n\nSave this for a quiet minute later. Which story next?\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

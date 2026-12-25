@@ -1,0 +1,51 @@
+{
+  "id": "047",
+  "script_id": "47",
+  "sheet": 1,
+  "series": "Puranas",
+  "title": "The Friendship of Two Coins",
+  "subtitle": "Untold Puranas",
+  "hook": "A poor man walked barefoot carrying only a fistful of dry rice to visit the king of Dwarka.",
+  "catch": "True friendship never counts what you bring.",
+  "local_render": null,
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-47.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Friendship of Two Coins | Puranas #Shorts",
+    "description": "A poor man walked barefoot carrying only a fistful of dry rice to visit the king of Dwarka.\n\nTrue friendship never counts what you bring.\n\nHave you heard this version growing up? Drop a note below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Puranas · Episode 047/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Puranas",
+      "IndianMythology",
+      "AncientWisdom",
+      "HinduStories",
+      "Shiva",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Not a war story — a heart story.\n\nA poor man walked barefoot carrying only a fistful of dry rice to visit the king of Dwarka.\n\nTrue friendship never counts what you bring.\n\nQuiet reminder for today. Save it if it resonated.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

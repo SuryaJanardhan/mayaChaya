@@ -1,0 +1,51 @@
+{
+  "id": "061",
+  "script_id": "61",
+  "sheet": 2,
+  "series": "Ramayana",
+  "title": "The Three Promises Rama Never Broke",
+  "subtitle": "Untold Ramayana",
+  "hook": "Rama was offered the throne twice on the same day. Why did he choose the forest?",
+  "catch": "He protected his father's word more than his own comfort.",
+  "local_render": "studio/out/epic-short-61.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet2",
+    "object_path": "epic-short-61.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Three Promises Rama Never Broke | Ramayana #Shorts",
+    "description": "Rama was offered the throne twice on the same day. Why did he choose the forest?\n\nHe protected his father's word more than his own comfort.\n\nWhat part stayed with you most? Let me know in the comments.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Ramayana · Episode 061/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Ramayana",
+      "UntoldRamayana",
+      "Rama",
+      "Hanuman",
+      "Sita",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Most people skip this moment.\n\nRama was offered the throne twice on the same day. Why did he choose the forest?\n\nHe protected his father's word more than his own comfort.\n\nWhat's your take on this moment? Drop it below.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

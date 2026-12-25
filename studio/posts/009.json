@@ -1,0 +1,51 @@
+{
+  "id": "009",
+  "script_id": "09",
+  "sheet": 1,
+  "series": "Ramayana",
+  "title": "Hanuman Forgot His Own Power",
+  "subtitle": "Untold Ramayana",
+  "hook": "The strongest warrior in the Ramayana couldn't jump across the ocean. Until someone reminded him who he was.",
+  "catch": "Everyone needs one friend who remembers their strength when they forget.",
+  "local_render": null,
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-09.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "Hanuman Forgot His Own Power | Ramayana #Shorts",
+    "description": "The strongest warrior in the Ramayana couldn't jump across the ocean. Until someone reminded him who he was.\n\nEveryone needs one friend who remembers their strength when they forget.\n\nIf this made you pause for a second, share it with someone who'd appreciate it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Ramayana · Episode 009/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Ramayana",
+      "UntoldRamayana",
+      "Rama",
+      "Hanuman",
+      "Sita",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "One calm moment from a very loud age.\n\nThe strongest warrior in the Ramayana couldn't jump across the ocean. Until someone reminded him who he was.\n\nEveryone needs one friend who remembers their strength when they forget.\n\nSave this for a quiet minute later. Which story next?\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

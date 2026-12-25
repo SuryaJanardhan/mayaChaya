@@ -78,6 +78,14 @@ Tracks explicit commands, installs, renders, artifacts, and status executed in t
 - Editable sources stay tracked in Git (`studio/src/epics/stories/spec_<id>_auto.json` + `epic-short-<id>.json`); per-sentence WAV caches stay in `/home/antigravity/mayachaya-tools/chatterbox/lines-epic-short-<id>/`.
 - Batch status: **`50/50` COMPLETE** (`#51–#100`, `0` missing, `509M` in `studio/out/`, all `ffmpeg -xerror` verified).
 
+### 10. GitHub Actions YT+IG Automation (3× Daily) & Static Analytics Dashboard
+- Added [build_post_manifests_100.py](../studio/scripts/build_post_manifests_100.py) → generated **`100`** per-video JSON manifests (`studio/posts/001.json`..`100.json`) with varied human-like YT/IG captions, descriptions, hashtags, Supabase slots, and publish state tracking.
+- Added [publish_social.py](../studio/scripts/publish_social.py) (YT Data API v3 + Meta Graph API v21.0, safe dry-run without secrets) & [collect_analytics.py](../studio/scripts/collect_analytics.py) (math-only daily/weekly/monthly deltas → [data.json](analytics/data.json), `mode: "awaiting_keys"`, zero fake metrics).
+- Added 3 workflows: [publish-reels.yml](../.github/workflows/publish-reels.yml) (`30 2,8,14 * * *` UTC = 8 AM, 2 PM, 8 PM IST), [collect-analytics.yml](../.github/workflows/collect-analytics.yml) (`0 18 * * *` UTC = 11:30 PM IST), [deploy-pages.yml](../.github/workflows/deploy-pages.yml).
+- Added single-file dashboard [index.html](index.html) (works locally & live on GitHub Pages) + [social-automation-setup.md](social-automation-setup.md).
+- Verified: `py_compile` PASS, `publish_social.py --post-id 051 --dry-run` → `DRY_RUN_OK`, `collect_analytics.py` → `100` manifests, `59` local renders ready, `mode=awaiting_keys`.
+
 ## Pending / Next Steps
-- Optional per-scene edits anytime via [edit_short.py](../studio/scripts/edit_short.py).
-- When owner provides Supabase URL/bucket/key: upload all 50 rendered MP4s (`studio/out/epic-short-{51..100}.mp4`) to the target bucket.
+- Enable GitHub Pages (`Settings → Pages → Source: GitHub Actions`).
+- Add YT/IG/Supabase secrets in GitHub Repo Settings per [social-automation-setup.md](social-automation-setup.md).
+- Upload MP4s to Supabase Storage, fill `storage.video_url` (or `SUPABASE_URL`), and flip `"ready_to_post": true` on manifests.

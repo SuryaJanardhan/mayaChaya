@@ -1,0 +1,51 @@
+{
+  "id": "075",
+  "script_id": "75",
+  "sheet": 2,
+  "series": "Mahabharata",
+  "title": "The Secret Name of the Forest Exile",
+  "subtitle": "Untold Mahabharata",
+  "hook": "The mighty Pandavas had to hide in plain sight for one full year. One tiny slip meant twelve more years of exile.",
+  "catch": "True power knows how to stay invisible until the right hour.",
+  "local_render": "studio/out/epic-short-75.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet2",
+    "object_path": "epic-short-75.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Secret Name of the Forest Exile | Mahabharata #Shorts",
+    "description": "The mighty Pandavas had to hide in plain sight for one full year. One tiny slip meant twelve more years of exile.\n\nTrue power knows how to stay invisible until the right hour.\n\nSimple line, deep meaning. Curious how you read it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 075/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Mahabharata",
+      "UntoldMahabharata",
+      "Krishna",
+      "Arjuna",
+      "Karna",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Still thinking about this story today.\n\nThe mighty Pandavas had to hide in plain sight for one full year. One tiny slip meant twelve more years of exile.\n\nTrue power knows how to stay invisible until the right hour.\n\nSend this to the one friend who loves these stories.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

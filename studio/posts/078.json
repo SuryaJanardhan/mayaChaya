@@ -1,0 +1,51 @@
+{
+  "id": "078",
+  "script_id": "78",
+  "sheet": 2,
+  "series": "Mahabharata",
+  "title": "The Messenger Who Refused Royal Gold",
+  "subtitle": "Untold Mahabharata",
+  "hook": "Duryodhana prepared a palace feast for Krishna. Instead, Krishna walked straight to a simple mud hut.",
+  "catch": "Love sits where the heart is honest, not where the plates are gold.",
+  "local_render": "studio/out/epic-short-78.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet2",
+    "object_path": "epic-short-78.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Messenger Who Refused Royal Gold | Mahabharata #Shorts",
+    "description": "Duryodhana prepared a palace feast for Krishna. Instead, Krishna walked straight to a simple mud hut.\n\nLove sits where the heart is honest, not where the plates are gold.\n\nWhich story should we animate next? Tell me below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 078/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Mahabharata",
+      "UntoldMahabharata",
+      "Krishna",
+      "Arjuna",
+      "Karna",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "You probably heard the epic, not this detail.\n\nDuryodhana prepared a palace feast for Krishna. Instead, Krishna walked straight to a simple mud hut.\n\nLove sits where the heart is honest, not where the plates are gold.\n\nHeard this growing up, or new to you? Tell me below.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

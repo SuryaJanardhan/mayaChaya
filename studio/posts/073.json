@@ -1,0 +1,51 @@
+{
+  "id": "073",
+  "script_id": "73",
+  "sheet": 2,
+  "series": "Mahabharata",
+  "title": "The Prince Who Refused to Fight His Uncle",
+  "subtitle": "Untold Mahabharata",
+  "hook": "Shalya was the Pandavas' own uncle—yet he drove Karna's chariot. How did that happen?",
+  "catch": "One small act of kindness can win an entire army before dawn.",
+  "local_render": "studio/out/epic-short-73.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet2",
+    "object_path": "epic-short-73.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Prince Who Refused to Fight His Uncle | Mahabharata #Shorts",
+    "description": "Shalya was the Pandavas' own uncle—yet he drove Karna's chariot. How did that happen?\n\nOne small act of kindness can win an entire army before dawn.\n\nWhich story should we animate next? Tell me below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 073/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Mahabharata",
+      "UntoldMahabharata",
+      "Krishna",
+      "Arjuna",
+      "Karna",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Funny how quietly the best lessons arrive.\n\nShalya was the Pandavas' own uncle—yet he drove Karna's chariot. How did that happen?\n\nOne small act of kindness can win an entire army before dawn.\n\nHeard this growing up, or new to you? Tell me below.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

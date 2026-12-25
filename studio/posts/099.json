@@ -1,0 +1,51 @@
+{
+  "id": "099",
+  "script_id": "99",
+  "sheet": 2,
+  "series": "Puranas",
+  "title": "The Garland of Ten Thousand Stars",
+  "subtitle": "Untold Puranas",
+  "hook": "One tiny firefly thought it could light up the whole dark forest—until it met the morning sun.",
+  "catch": "Every small light matters, especially when we stay humble.",
+  "local_render": "studio/out/epic-short-99.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet2",
+    "object_path": "epic-short-99.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Garland of Ten Thousand Stars | Puranas #Shorts",
+    "description": "One tiny firefly thought it could light up the whole dark forest—until it met the morning sun.\n\nEvery small light matters, especially when we stay humble.\n\nIf this made you pause for a second, share it with someone who'd appreciate it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Puranas · Episode 099/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Puranas",
+      "IndianMythology",
+      "AncientWisdom",
+      "HinduStories",
+      "Shiva",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "One calm moment from a very loud age.\n\nOne tiny firefly thought it could light up the whole dark forest—until it met the morning sun.\n\nEvery small light matters, especially when we stay humble.\n\nSave this for a quiet minute later. Which story next?\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

@@ -1,0 +1,51 @@
+{
+  "id": "056",
+  "script_id": "56",
+  "sheet": 2,
+  "series": "Ramayana",
+  "title": "The Stone That Remembered",
+  "subtitle": "Untold Ramayana",
+  "hook": "Everyone called Ahalya a stone. She wasn't cursed to be forgotten—she was waiting to be seen.",
+  "catch": "Grace sees the human soul beneath the dust of years.",
+  "local_render": "studio/out/epic-short-56.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet2",
+    "object_path": "epic-short-56.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Stone That Remembered | Ramayana #Shorts",
+    "description": "Everyone called Ahalya a stone. She wasn't cursed to be forgotten—she was waiting to be seen.\n\nGrace sees the human soul beneath the dust of years.\n\nWhat part stayed with you most? Let me know in the comments.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Ramayana · Episode 056/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Ramayana",
+      "UntoldRamayana",
+      "Rama",
+      "Hanuman",
+      "Sita",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "A quick pause in the middle of a noisy day.\n\nEveryone called Ahalya a stone. She wasn't cursed to be forgotten—she was waiting to be seen.\n\nGrace sees the human soul beneath the dust of years.\n\nWhat's your take on this moment? Drop it below.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

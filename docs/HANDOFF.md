@@ -2,6 +2,13 @@
 
 Start here with [workspace instructions](../AGENTS.md). This file records where to resume. The [original brief](project-brief.md) provides the full product requirements. The [Phase 0 assessment](phase-0-assessment.md) has the evaluation, source links, architecture, estimates and milestones. Follow the current workspace instructions for laptop access and Cloud commits wherever the historical brief differs.
 
+## 2026-12-25 · GitHub Actions YT+IG Automation (3× Daily) & Static Analytics Dashboard
+
+- **Setup reality:** Neither YouTube nor Instagram API secrets are configured yet — all workflows safely dry-run until secrets are added ([social-automation-setup.md](social-automation-setup.md)).
+- Generated **`100`** per-video JSON manifests (`studio/posts/001.json`..`100.json`) via [build_post_manifests_100.py](../studio/scripts/build_post_manifests_100.py) with varied human-like YT/IG captions & independent publish tracking.
+- Added [publish_social.py](../studio/scripts/publish_social.py), [collect_analytics.py](../studio/scripts/collect_analytics.py) (`docs/analytics/data.json`, pure math daily/weekly/monthly deltas, `mode=awaiting_keys`), [index.html](index.html) (single-file GitHub Pages dashboard), and `.github/workflows/{publish-reels,collect-analytics,deploy-pages}.yml`.
+- Next: enable GitHub Pages (`Source: GitHub Actions`), add YT/IG/Supabase secrets, upload MP4s to Supabase, and set `ready_to_post: true`.
+
 ## 2026-12-24 · Sheet 2 Complete: `50/50` (`#51–#100`) Rendered on Cloud VM
 
 - Completed all **`50/50`** Chatterbox Multilingual CPU + layout v2 HD Shorts (`1080×1920`, `30 fps`, CRF-16, `ffmpeg -xerror` verified, `0` missing, `509M` total in `studio/out/`).

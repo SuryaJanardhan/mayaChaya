@@ -1,0 +1,51 @@
+{
+  "id": "070",
+  "script_id": "70",
+  "sheet": 2,
+  "series": "Mahabharata",
+  "title": "The Old Man Who Guarded a Lake",
+  "subtitle": "Untold Mahabharata",
+  "hook": "A burning forest, a deadly serpent, and the one friend who stayed right by Arjuna's side.",
+  "catch": "Real courage is standing tall before the fire even begins.",
+  "local_render": "studio/out/epic-short-70.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet2",
+    "object_path": "epic-short-70.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Old Man Who Guarded a Lake | Mahabharata #Shorts",
+    "description": "A burning forest, a deadly serpent, and the one friend who stayed right by Arjuna's side.\n\nReal courage is standing tall before the fire even begins.\n\nSimple line, deep meaning. Curious how you read it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 070/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Mahabharata",
+      "UntoldMahabharata",
+      "Krishna",
+      "Arjuna",
+      "Karna",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Worth 40 seconds of your time today.\n\nA burning forest, a deadly serpent, and the one friend who stayed right by Arjuna's side.\n\nReal courage is standing tall before the fire even begins.\n\nSend this to the one friend who loves these stories.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

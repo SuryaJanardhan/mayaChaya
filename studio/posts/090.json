@@ -1,0 +1,51 @@
+{
+  "id": "090",
+  "script_id": "90",
+  "sheet": 2,
+  "series": "Puranas",
+  "title": "The Pearl Inside the Lotus",
+  "subtitle": "Untold Puranas",
+  "hook": "Why does Lakshmi always stand on a lotus blooming right out of muddy water?",
+  "catch": "True beauty rises cleanly above the noise without hating the mud.",
+  "local_render": "studio/out/epic-short-90.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet2",
+    "object_path": "epic-short-90.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Pearl Inside the Lotus | Puranas #Shorts",
+    "description": "Why does Lakshmi always stand on a lotus blooming right out of muddy water?\n\nTrue beauty rises cleanly above the noise without hating the mud.\n\nSimple line, deep meaning. Curious how you read it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Puranas · Episode 090/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Puranas",
+      "IndianMythology",
+      "AncientWisdom",
+      "HinduStories",
+      "Shiva",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Worth 40 seconds of your time today.\n\nWhy does Lakshmi always stand on a lotus blooming right out of muddy water?\n\nTrue beauty rises cleanly above the noise without hating the mud.\n\nSend this to the one friend who loves these stories.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

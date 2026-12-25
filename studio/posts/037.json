@@ -1,0 +1,51 @@
+{
+  "id": "037",
+  "script_id": "37",
+  "sheet": 1,
+  "series": "Puranas",
+  "title": "The Ash of Desire",
+  "subtitle": "Untold Puranas",
+  "hook": "The god of love shot one flower arrow at meditating Shiva. And turned to ash in one blink.",
+  "catch": "Sometimes love sacrifices itself to wake the universe.",
+  "local_render": "studio/out/epic-short-06-divine.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-06-divine.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Ash of Desire | Puranas #Shorts",
+    "description": "The god of love shot one flower arrow at meditating Shiva. And turned to ash in one blink.\n\nSometimes love sacrifices itself to wake the universe.\n\nHave you heard this version growing up? Drop a note below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Puranas · Episode 037/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Puranas",
+      "IndianMythology",
+      "AncientWisdom",
+      "HinduStories",
+      "Shiva",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Not a war story — a heart story.\n\nThe god of love shot one flower arrow at meditating Shiva. And turned to ash in one blink.\n\nSometimes love sacrifices itself to wake the universe.\n\nQuiet reminder for today. Save it if it resonated.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

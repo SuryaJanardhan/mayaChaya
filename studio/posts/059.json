@@ -1,0 +1,51 @@
+{
+  "id": "059",
+  "script_id": "59",
+  "sheet": 2,
+  "series": "Ramayana",
+  "title": "The Warrior Who Conquered Sleep and Hunger",
+  "subtitle": "Untold Ramayana",
+  "hook": "Why did Indrajit's defeat belong only to Lakshmana—and not even to Rama?",
+  "catch": "Every great battle has a champion quietly shaped for that single moment.",
+  "local_render": "studio/out/epic-short-59.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet2",
+    "object_path": "epic-short-59.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Warrior Who Conquered Sleep and Hunger | Ramayana #Shorts",
+    "description": "Why did Indrajit's defeat belong only to Lakshmana—and not even to Rama?\n\nEvery great battle has a champion quietly shaped for that single moment.\n\nIf this made you pause for a second, share it with someone who'd appreciate it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Ramayana · Episode 059/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Ramayana",
+      "UntoldRamayana",
+      "Rama",
+      "Hanuman",
+      "Sita",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "One calm moment from a very loud age.\n\nWhy did Indrajit's defeat belong only to Lakshmana—and not even to Rama?\n\nEvery great battle has a champion quietly shaped for that single moment.\n\nSave this for a quiet minute later. Which story next?\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

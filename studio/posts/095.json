@@ -1,0 +1,51 @@
+{
+  "id": "095",
+  "script_id": "95",
+  "sheet": 2,
+  "series": "Puranas",
+  "title": "The Flute That Never Asked for Praise",
+  "subtitle": "Untold Puranas",
+  "hook": "Why did Krishna choose a simple hollow bamboo flute over every golden instrument in the palace?",
+  "catch": "When the ego empties out, music flows effortlessly.",
+  "local_render": "studio/out/epic-short-95.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet2",
+    "object_path": "epic-short-95.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Flute That Never Asked for Praise | Puranas #Shorts",
+    "description": "Why did Krishna choose a simple hollow bamboo flute over every golden instrument in the palace?\n\nWhen the ego empties out, music flows effortlessly.\n\nSimple line, deep meaning. Curious how you read it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Puranas · Episode 095/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Puranas",
+      "IndianMythology",
+      "AncientWisdom",
+      "HinduStories",
+      "Shiva",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Still thinking about this story today.\n\nWhy did Krishna choose a simple hollow bamboo flute over every golden instrument in the palace?\n\nWhen the ego empties out, music flows effortlessly.\n\nSend this to the one friend who loves these stories.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

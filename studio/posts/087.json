@@ -1,0 +1,51 @@
+{
+  "id": "087",
+  "script_id": "87",
+  "sheet": 2,
+  "series": "Puranas",
+  "title": "The Ocean That Gave Birth to the Moon",
+  "subtitle": "Untold Puranas",
+  "hook": "Gods and demons worked side by side for one day—stirring an entire ocean with a golden mountain.",
+  "catch": "Even great rivals must pull together to discover hidden treasures.",
+  "local_render": "studio/out/epic-short-87.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet2",
+    "object_path": "epic-short-87.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Ocean That Gave Birth to the Moon | Puranas #Shorts",
+    "description": "Gods and demons worked side by side for one day—stirring an entire ocean with a golden mountain.\n\nEven great rivals must pull together to discover hidden treasures.\n\nHave you heard this version growing up? Drop a note below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Puranas · Episode 087/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Puranas",
+      "IndianMythology",
+      "AncientWisdom",
+      "HinduStories",
+      "Shiva",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Not a war story — a heart story.\n\nGods and demons worked side by side for one day—stirring an entire ocean with a golden mountain.\n\nEven great rivals must pull together to discover hidden treasures.\n\nQuiet reminder for today. Save it if it resonated.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

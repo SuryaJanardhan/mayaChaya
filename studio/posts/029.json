@@ -1,0 +1,51 @@
+{
+  "id": "029",
+  "script_id": "29",
+  "sheet": 1,
+  "series": "Mahabharata",
+  "title": "The Broken Clay Cup of Vidura",
+  "subtitle": "Untold Mahabharata",
+  "hook": "Krishna refused Duryodhana's royal gold feast to eat banana peels at a poor man's hut.",
+  "catch": "God is hungry for love, never luxury.",
+  "local_render": null,
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-29.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Broken Clay Cup of Vidura | Mahabharata #Shorts",
+    "description": "Krishna refused Duryodhana's royal gold feast to eat banana peels at a poor man's hut.\n\nGod is hungry for love, never luxury.\n\nIf this made you pause for a second, share it with someone who'd appreciate it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 029/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Mahabharata",
+      "UntoldMahabharata",
+      "Krishna",
+      "Arjuna",
+      "Karna",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "One calm moment from a very loud age.\n\nKrishna refused Duryodhana's royal gold feast to eat banana peels at a poor man's hut.\n\nGod is hungry for love, never luxury.\n\nSave this for a quiet minute later. Which story next?\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

@@ -1,0 +1,51 @@
+{
+  "id": "069",
+  "script_id": "69",
+  "sheet": 2,
+  "series": "Mahabharata",
+  "title": "The Feast for a Hundred Hungry Hearts",
+  "subtitle": "Untold Mahabharata",
+  "hook": "Angry sage Durvasa arrived with ten thousand starving students—and Draupadi's pot was completely empty.",
+  "catch": "One tiny grain offered with love can feed the universe.",
+  "local_render": "studio/out/epic-short-69.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet2",
+    "object_path": "epic-short-69.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Feast for a Hundred Hungry Hearts | Mahabharata #Shorts",
+    "description": "Angry sage Durvasa arrived with ten thousand starving students—and Draupadi's pot was completely empty.\n\nOne tiny grain offered with love can feed the universe.\n\nIf this made you pause for a second, share it with someone who'd appreciate it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 069/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Mahabharata",
+      "UntoldMahabharata",
+      "Krishna",
+      "Arjuna",
+      "Karna",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "One calm moment from a very loud age.\n\nAngry sage Durvasa arrived with ten thousand starving students—and Draupadi's pot was completely empty.\n\nOne tiny grain offered with love can feed the universe.\n\nSave this for a quiet minute later. Which story next?\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

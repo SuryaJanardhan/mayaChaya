@@ -1,0 +1,51 @@
+{
+  "id": "018",
+  "script_id": "18",
+  "sheet": 1,
+  "series": "Mahabharata",
+  "title": "Why Arjuna Dropped His Bow",
+  "subtitle": "Geethopadesam",
+  "hook": "The strongest warrior alive just dropped his bow. Right before the war began.",
+  "catch": "Cosmic Avatar Krishna rises in the middle to reveal the soul never dies.",
+  "local_render": "studio/out/epic-short-07-60s-v2.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-07-60s-v2.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "Why Arjuna Dropped His Bow | Mahabharata #Shorts",
+    "description": "The strongest warrior alive just dropped his bow. Right before the war began.\n\nCosmic Avatar Krishna rises in the middle to reveal the soul never dies.\n\nWhich story should we animate next? Tell me below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 018/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Mahabharata",
+      "UntoldMahabharata",
+      "Krishna",
+      "Arjuna",
+      "Karna",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "You probably heard the epic, not this detail.\n\nThe strongest warrior alive just dropped his bow. Right before the war began.\n\nCosmic Avatar Krishna rises in the middle to reveal the soul never dies.\n\nHeard this growing up, or new to you? Tell me below.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

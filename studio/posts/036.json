@@ -1,0 +1,51 @@
+{
+  "id": "036",
+  "script_id": "36",
+  "sheet": 1,
+  "series": "Mahabharata",
+  "title": "The Last Message of the Gita",
+  "subtitle": "Geethopadesam",
+  "hook": "If you forget every verse of the Gita, remember just one line Krishna gave Arjuna.",
+  "catch": "Action with peace, never chained to fear.",
+  "local_render": null,
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-36.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Last Message of the Gita | Mahabharata #Shorts",
+    "description": "If you forget every verse of the Gita, remember just one line Krishna gave Arjuna.\n\nAction with peace, never chained to fear.\n\nWhat part stayed with you most? Let me know in the comments.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 036/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Mahabharata",
+      "UntoldMahabharata",
+      "Krishna",
+      "Arjuna",
+      "Karna",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "A quick pause in the middle of a noisy day.\n\nIf you forget every verse of the Gita, remember just one line Krishna gave Arjuna.\n\nAction with peace, never chained to fear.\n\nWhat's your take on this moment? Drop it below.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

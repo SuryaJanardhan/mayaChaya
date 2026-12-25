@@ -1,0 +1,51 @@
+{
+  "id": "010",
+  "script_id": "10",
+  "sheet": 1,
+  "series": "Ramayana",
+  "title": "The Shadow That Refused to Burn",
+  "subtitle": "Untold Ramayana",
+  "hook": "Ravana set Hanuman's tail on fire. Minutes later, his entire golden city burned instead.",
+  "catch": "What tries to hurt pure courage often destroys arrogance.",
+  "local_render": null,
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-sheet1",
+    "object_path": "epic-short-10.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Shadow That Refused to Burn | Ramayana #Shorts",
+    "description": "Ravana set Hanuman's tail on fire. Minutes later, his entire golden city burned instead.\n\nWhat tries to hurt pure courage often destroys arrogance.\n\nSimple line, deep meaning. Curious how you read it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Ramayana · Episode 010/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #Shorts #IndianEpics #Mythology",
+    "tags": [
+      "Ramayana",
+      "UntoldRamayana",
+      "Rama",
+      "Hanuman",
+      "Sita",
+      "IndianEpics",
+      "Storytelling",
+      "Animation",
+      "Kathputli",
+      "DailyWisdom",
+      "Shorts"
+    ],
+    "category_id": "24",
+    "privacy": "public",
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Worth 40 seconds of your time today.\n\nRavana set Hanuman's tail on fire. Minutes later, his entire golden city burned instead.\n\nWhat tries to hurt pure courage often destroys arrogance.\n\nSend this to the one friend who loves these stories.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}
