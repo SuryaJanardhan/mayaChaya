@@ -204,6 +204,8 @@ def build_audio_chatterbox(spec: dict, model, ref_wav: str | None, bgm_path: Pat
                 **({"subtitle": beat["subtitle"]} if "subtitle" in beat else {}),
                 "highlightColor": beat.get("highlightColor", "#ffe48f"),
                 **({"auraAtX": beat["auraAtX"]} if "auraAtX" in beat else {}),
+                **({"camera": beat["camera"]} if "camera" in beat else {}),
+                **({"vfx": beat["vfx"]} if "vfx" in beat else {}),
                 "startS": start_s,
                 "endS": end_s,
                 "startFrame": int(round(start_s * FPS)),

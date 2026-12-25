@@ -2,6 +2,12 @@
 
 Start here with [workspace instructions](../AGENTS.md). This file records where to resume. The [original brief](project-brief.md) provides the full product requirements. The [Phase 0 assessment](phase-0-assessment.md) has the evaluation, source links, architecture, estimates and milestones. Follow the current workspace instructions for laptop access and Cloud commits wherever the historical brief differs.
 
+## 2026-12-25 · Visual Engine Upgrade (`EpicVfx`, 3 New Sets, Per-Beat Camera)
+
+- Existing 50 MP4s in `studio/out/` left untouched; upgrades apply cleanly to future renders.
+- Added [EpicVfx.tsx](../studio/src/epics/EpicVfx.tsx) (`petals`, `sparks`, `embers`, `rain`, `lightning`, `rays`, `glow_burst`, `bow_snap` + shake), 3 sets in [EpicSets.tsx](../studio/src/epics/EpicSets.tsx) (`forest_ashram`, `battlefield_dusk`, `ocean_shore`), and optional per-beat `camera` + `vfx` in [EpicShortEngine.tsx](../studio/src/epics/EpicShortEngine.tsx).
+- Preserved `camera`/`vfx` in [edit_short.py](../studio/scripts/edit_short.py) and [batch_generate_50_v2.py](../studio/scripts/batch_generate_50_v2.py). Verified `tsc --noEmit` + `py_compile` PASS.
+
 ## 2026-12-25 · GitHub Actions YT+IG Automation (3× Daily) & Static Analytics Dashboard
 
 - **Setup reality:** Neither YouTube nor Instagram API secrets are configured yet — all workflows safely dry-run until secrets are added ([social-automation-setup.md](social-automation-setup.md)).

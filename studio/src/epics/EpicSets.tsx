@@ -182,3 +182,148 @@ export const RiverNightSet: React.FC<{ children?: React.ReactNode }> = ({ childr
     />
   </div>
 );
+
+/**
+ * Set #4: Forest Ashram (banyan canopy, warm golden sun shafts, hanging roots, mossy stone dais).
+ */
+export const ForestAshramSet: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
+  <div style={{ position: "relative", width: EPICS_W, height: EPICS_H, overflow: "hidden", backgroundColor: "#142119" }}>
+    <svg width={EPICS_W} height={EPICS_H} viewBox={`0 0 ${EPICS_W} ${EPICS_H}`}>
+      <defs>
+        <linearGradient id="fa-sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#1c3528" />
+          <stop offset="55%" stopColor="#355e42" />
+          <stop offset="100%" stopColor="#6a8559" />
+        </linearGradient>
+        <linearGradient id="fa-shaft" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#ffe7a8" stopOpacity="0.28" />
+          <stop offset="100%" stopColor="#ffe7a8" stopOpacity="0" />
+        </linearGradient>
+      </defs>
+
+      <rect width={EPICS_W} height={EPICS_H} fill="url(#fa-sky)" />
+
+      {/* Warm golden sunlight shafts */}
+      <polygon points="210,0 320,0 440,886 150,886" fill="url(#fa-shaft)" />
+      <polygon points="430,0 525,0 640,886 410,886" fill="url(#fa-shaft)" />
+
+      {/* Far soft tree trunks */}
+      <rect x="85" y="210" width="42" height="676" fill="#2c241b" stroke={INK} strokeWidth="2" />
+      <rect x="595" y="190" width="46" height="696" fill="#261f17" stroke={INK} strokeWidth="2" />
+      <rect x="260" y="340" width="24" height="546" fill="#2e2a20" opacity="0.55" />
+      <rect x="465" y="330" width="26" height="556" fill="#2e2a20" opacity="0.55" />
+
+      {/* Banyan canopy silhouettes */}
+      <ellipse cx="140" cy="215" rx="185" ry="95" fill="#1b3a26" stroke={INK} strokeWidth="2" />
+      <ellipse cx="585" cy="205" rx="190" ry="100" fill="#1b3a26" stroke={INK} strokeWidth="2" />
+      <ellipse cx="360" cy="145" rx="260" ry="88" fill="#163020" stroke={INK} strokeWidth="2" />
+
+      {/* Hanging aerial roots */}
+      {[120, 155, 560, 600].map((rx, i) => (
+        <line key={i} x1={rx} y1={240} x2={rx + (i % 2 === 0 ? 6 : -6)} y2={760} stroke="#4b3a29" strokeWidth="4" opacity="0.72" />
+      ))}
+
+      {/* Quiet moss & stone forest ground */}
+      <path d="M0,886 L720,886 L720,960 L0,960 Z" fill="#3a4c32" stroke={INK} strokeWidth="2.2" />
+      <path d="M0,960 L720,960 L720,1280 L0,1280 Z" fill="#141e15" />
+      <line x1="0" y1="886" x2={EPICS_W} y2="886" stroke="#d9c68a" strokeWidth="2.2" opacity="0.6" />
+
+      {children}
+    </svg>
+    <div style={{ position: "absolute", inset: 0, pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 44%, rgba(8,14,10,0.48) 100%)" }} />
+  </div>
+);
+
+/**
+ * Set #5: Battlefield Dusk (amber-crimson sky, distant war banners & spears, dust ridge).
+ */
+export const BattlefieldDuskSet: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
+  <div style={{ position: "relative", width: EPICS_W, height: EPICS_H, overflow: "hidden", backgroundColor: "#24110f" }}>
+    <svg width={EPICS_W} height={EPICS_H} viewBox={`0 0 ${EPICS_W} ${EPICS_H}`}>
+      <defs>
+        <linearGradient id="bd-sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#2b1218" />
+          <stop offset="48%" stopColor="#8a3324" />
+          <stop offset="82%" stopColor="#d97b38" />
+          <stop offset="100%" stopColor="#f0b65c" />
+        </linearGradient>
+      </defs>
+
+      <rect width={EPICS_W} height={EPICS_H} fill="url(#bd-sky)" />
+
+      {/* Low setting crimson sun */}
+      <circle cx="360" cy="610" r="118" fill="#ffe194" opacity="0.22" />
+      <circle cx="360" cy="610" r="82" fill="#f7ca72" opacity="0.88" />
+
+      {/* Distant rolling ridge */}
+      <path d="M0,740 Q180,680 360,720 Q540,760 720,700 L720,886 L0,886 Z" fill="#4f1e1a" stroke={INK} strokeWidth="2" />
+
+      {/* Silhouetted war standards & spears */}
+      {[78, 128, 592, 646].map((bx, i) => (
+        <g key={i} transform={`translate(${bx}, 610)`} opacity="0.85">
+          <line x1="0" y1="0" x2="0" y2="276" stroke="#1f0d0c" strokeWidth="4" />
+          <polygon points="0,8 38,24 0,46" fill={i % 2 === 0 ? "#a3221c" : "#cf7a26"} stroke={INK} strokeWidth="1.4" />
+        </g>
+      ))}
+
+      {/* Dusty ochre battlefield ground */}
+      <path d="M0,886 L720,886 L720,960 L0,960 Z" fill="#5e3222" stroke={INK} strokeWidth="2.2" />
+      <path d="M0,960 L720,960 L720,1280 L0,1280 Z" fill="#1e0f0c" />
+      <line x1="0" y1="886" x2={EPICS_W} y2="886" stroke="#f0b65c" strokeWidth="2.4" opacity="0.7" />
+
+      {children}
+    </svg>
+    <div style={{ position: "absolute", inset: 0, pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 42%, rgba(18,6,6,0.52) 100%)" }} />
+  </div>
+);
+
+/**
+ * Set #6: Ocean Shore (deep indigo twilight sky, glowing moon path, stylized waves, sandy shore).
+ */
+export const OceanShoreSet: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
+  <div style={{ position: "relative", width: EPICS_W, height: EPICS_H, overflow: "hidden", backgroundColor: "#0c192b" }}>
+    <svg width={EPICS_W} height={EPICS_H} viewBox={`0 0 ${EPICS_W} ${EPICS_H}`}>
+      <defs>
+        <linearGradient id="os-sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#091326" />
+          <stop offset="65%" stopColor="#163259" />
+          <stop offset="100%" stopColor="#264f78" />
+        </linearGradient>
+        <linearGradient id="os-sea" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#1d5685" />
+          <stop offset="100%" stopColor="#0e2c4d" />
+        </linearGradient>
+      </defs>
+
+      <rect width={EPICS_W} height={EPICS_H} fill="url(#os-sky)" />
+      {[[110, 140], [210, 95], [330, 175], [460, 110], [600, 185], [160, 290], [520, 285]].map(([sx, sy], i) => (
+        <circle key={i} cx={sx} cy={sy} r={i % 2 === 0 ? 2.4 : 1.5} fill="#fff4d8" opacity="0.88" />
+      ))}
+
+      {/* Large serene moon over horizon */}
+      <circle cx="360" cy="430" r="64" fill="#f7e8bc" opacity="0.14" />
+      <circle cx="360" cy="430" r="38" fill="#f7e8bc" />
+
+      {/* Ocean band & stylized wave crests */}
+      <rect x="0" y="610" width={EPICS_W} height="276" fill="url(#os-sea)" stroke={INK} strokeWidth="2" />
+      {[655, 705, 755, 805, 848].map((wy, i) => (
+        <path
+          key={wy}
+          d={`M0,${wy} Q180,${wy - 10} 360,${wy} Q540,${wy + 10} 720,${wy}`}
+          fill="none"
+          stroke={i < 2 ? "#f5e3b3" : "#7ec0e6"}
+          strokeWidth={2.2 - i * 0.2}
+          opacity={0.45 - i * 0.05}
+        />
+      ))}
+
+      {/* Sandy twilight shore dais */}
+      <path d="M0,886 L720,886 L720,960 L0,960 Z" fill="#8f7859" stroke={INK} strokeWidth="2.2" />
+      <path d="M0,960 L720,960 L720,1280 L0,1280 Z" fill="#121c29" />
+      <line x1="0" y1="886" x2={EPICS_W} y2="886" stroke="#f5e3b3" strokeWidth="2.4" opacity="0.6" />
+
+      {children}
+    </svg>
+    <div style={{ position: "absolute", inset: 0, pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 44%, rgba(6,10,20,0.5) 100%)" }} />
+  </div>
+);

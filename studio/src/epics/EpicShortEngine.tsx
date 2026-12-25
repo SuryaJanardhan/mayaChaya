@@ -1,11 +1,37 @@
 import React from "react";
 import { Audio, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { PalaceArchSet } from "./PalaceSet";
-import { MountainSunburstSet, RiverNightSet } from "./EpicSets";
+import {
+  BattlefieldDuskSet,
+  ForestAshramSet,
+  MountainSunburstSet,
+  OceanShoreSet,
+  RiverNightSet,
+} from "./EpicSets";
 import { ArmPose, EPIC_PUPPETS, PuppetAction, PuppetFigure, PuppetPreset } from "./PuppetFigure";
 import { DivineFrameBorder, DivineProgressBar, EpicTitleCard, ShortsCaptions } from "./ShortsCaptions";
+import { computeVfxShake, EpicVfxConfig, EpicVfxLayer } from "./EpicVfx";
 
-export type EpicSetId = "palace_arch_night" | "mountain_sunburst" | "river_night";
+export type EpicSetId =
+  | "palace_arch_night"
+  | "mountain_sunburst"
+  | "river_night"
+  | "forest_ashram"
+  | "battlefield_dusk"
+  | "ocean_shore";
+
+export interface EpicCameraSpec {
+  /** Zoom multiplier for this beat (default 1.0, e.g. 1.25 for medium, 1.45 for close-up). */
+  zoom?: number;
+  /** Focus X origin percentage 0..100 (default 50). */
+  originX?: number;
+  /** Focus Y origin percentage 0..100 (default 58). */
+  originY?: number;
+  /** Horizontal drift in px across the beat (default 0). */
+  panX?: number;
+  /** Vertical drift in px across the beat (default 0). */
+  panY?: number;
+}
 
 export interface EpicPuppetPlacement {
   preset: PuppetPreset;
@@ -29,6 +55,8 @@ export interface EpicBeat {
   subtitle?: string;
   highlightColor?: string;
   auraAtX?: number;
+  camera?: EpicCameraSpec;
+  vfx?: EpicVfxConfig[];
   startS: number;
   endS: number;
   startFrame: number;
@@ -53,6 +81,12 @@ const SetRenderer: React.FC<{ set: EpicSetId; children: React.ReactNode }> = ({ 
       return <MountainSunburstSet>{children}</MountainSunburstSet>;
     case "river_night":
       return <RiverNightSet>{children}</RiverNightSet>;
+    case "forest_ashram":
+      return <ForestAshramSet>{children}</ForestAshramSet>;
+    case "battlefield_dusk":
+      return <BattlefieldDuskSet>{children}</BattlefieldDuskSet>;
+    case "ocean_shore":
+      return <OceanShoreSet>{children}</OceanShoreSet>;
     case "palace_arch_night":
     default:
       return <PalaceArchSet>{children}</PalaceArchSet>;
@@ -133,6 +167,7 @@ const BeatLayer: React.FC<{
         );
       })}
     </SetRenderer>
+    <EpicVfxLayer vfx={beat.vfx} localFrame={localFrame} t={t} />
   </div>
 );
 
@@ -168,12 +203,21 @@ export const EpicShortEngine: React.FC<{ story: EpicStoryTiming }> = ({ story })
       : 1;
   const xfade = rawXfade * rawXfade * (3 - 2 * rawXfade);
 
-  // Continuous unbroken cinematic camera drift across the ENTIRE video (no jump-cut resets!)
+  // Continuous unbroken cinematic camera drift + optional per-beat camera framing
+  const beatDur = Math.max(1, beat.endFrame - beat.startFrame);
+  const beatProg = Math.max(0, Math.min(1, localFrame / beatDur));
+  const beatEase = beatProg * beatProg * (3 - 2 * beatProg);
   const globalZoom = interpolate(frame, [0, story.durationInFrames], [1.0, 1.055], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
   const globalPanY = Math.sin(t * 0.42) * 3.0;
+  const camZoom = beat.camera?.zoom ?? 1.0;
+  const camOriginX = beat.camera?.originX ?? 50;
+  const camOriginY = beat.camera?.originY ?? 58;
+  const camPanX = (beat.camera?.panX ?? 0) * beatEase;
+  const camPanY = (beat.camera?.panY ?? 0) * beatEase;
+  const shake = computeVfxShake(beat.vfx, localFrame, t);
 
   const masterFade = interpolate(
     frame,
@@ -203,8 +247,8 @@ export const EpicShortEngine: React.FC<{ story: EpicStoryTiming }> = ({ story })
           position: "relative",
           width: 720,
           height: 1280,
-          transform: `translateY(${globalPanY}px) scale(${globalZoom})`,
-          transformOrigin: "50% 58%",
+          transform: `translate(${(camPanX + shake.x).toFixed(2)}px, ${(globalPanY + camPanY + shake.y).toFixed(2)}px) scale(${(globalZoom * camZoom).toFixed(4)})`,
+          transformOrigin: `${camOriginX}% ${camOriginY}%`,
         }}
       >
         {prevBeat && xfade < 1 ? (

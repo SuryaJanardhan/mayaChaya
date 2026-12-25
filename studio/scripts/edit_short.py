@@ -44,10 +44,10 @@ def sync_visuals_only(spec_path: Path, timing_path: Path) -> None:
     timing["title"] = spec["title"]
     timing["subtitle"] = spec["subtitle"]
     for sb, tb in zip(spec["beats"], timing["beats"]):
-        for key in ("set", "puppets", "highlightColor", "auraAtX", "title", "subtitle"):
+        for key in ("set", "puppets", "highlightColor", "auraAtX", "title", "subtitle", "camera", "vfx"):
             if key in sb:
                 tb[key] = sb[key]
-            elif key in tb and key in ("auraAtX", "title", "subtitle"):
+            elif key in tb and key in ("auraAtX", "title", "subtitle", "camera", "vfx"):
                 tb.pop(key, None)
     timing_path.write_text(json.dumps(timing, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 

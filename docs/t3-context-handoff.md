@@ -85,6 +85,14 @@ Tracks explicit commands, installs, renders, artifacts, and status executed in t
 - Added single-file dashboard [index.html](index.html) (works locally & live on GitHub Pages) + [social-automation-setup.md](social-automation-setup.md).
 - Verified: `py_compile` PASS, `publish_social.py --post-id 051 --dry-run` → `DRY_RUN_OK`, `collect_analytics.py` → `100` manifests, `59` local renders ready, `mode=awaiting_keys`.
 
+### 11. Visual Engine Upgrade for Future Renders (`EpicVfx`, 3 New Sets, Per-Beat Camera)
+- Existing 50 rendered MP4s in `studio/out/` left **completely untouched**.
+- Added [EpicVfx.tsx](../studio/src/epics/EpicVfx.tsx) (deterministic `petals`, `sparks`, `embers`, `rain`, `lightning`, `rays`, `glow_burst`, `bow_snap` + `computeVfxShake`).
+- Extended [EpicSets.tsx](../studio/src/epics/EpicSets.tsx) with 3 new reusable sets: `forest_ashram`, `battlefield_dusk`, `ocean_shore`.
+- Extended [EpicShortEngine.tsx](../studio/src/epics/EpicShortEngine.tsx) with optional per-beat `camera` (`zoom`, `originX`, `originY`, `panX`, `panY`), `vfx`, impact shake, and new `EpicSetId` cases (100% backwards-compatible).
+- Preserved `camera` & `vfx` passthrough in [edit_short.py](../studio/scripts/edit_short.py) and [batch_generate_50_v2.py](../studio/scripts/batch_generate_50_v2.py).
+- Verified: `npx tsc --noEmit` + `py_compile` exit `0`.
+
 ## Pending / Next Steps
 - Enable GitHub Pages (`Settings → Pages → Source: GitHub Actions`).
 - Add YT/IG/Supabase secrets in GitHub Repo Settings per [social-automation-setup.md](social-automation-setup.md).
