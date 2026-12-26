@@ -10,8 +10,8 @@
   "local_render": "studio/out/epic-short-01.mp4",
   "storage": {
     "provider": "supabase",
-    "bucket": "mayachaya-sheet1",
-    "object_path": "epic-short-01.mp4",
+    "bucket": "mayachaya-shorts",
+    "object_path": "untold-indian-epics/v1/01-0feaa78df00e0b1f56e0c84423d8dfc9be02a5c1cb3f22b75ea23b2e16ff495b.mp4",
     "video_url": null
   },
   "youtube": {
@@ -45,7 +45,7 @@
     "url": null,
     "posted_at": null
   },
-  "ready_to_post": false,
+  "ready_to_post": true,
   "scheduled_slot": "morning",
   "notes": ""
 }

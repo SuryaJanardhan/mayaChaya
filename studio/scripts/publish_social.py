@@ -64,9 +64,33 @@ def resolve_video_url(manifest: dict) -> str | None:
     if st.get("video_url"):
         return st["video_url"]
     supa_url = os.getenv("SUPABASE_URL", "").rstrip("/")
-    if supa_url and st.get("bucket") and st.get("object_path"):
-        return f"{supa_url}/storage/v1/object/public/{st['bucket']}/{st['object_path']}"
-    return None
+    bucket = st.get("bucket")
+    obj = st.get("object_path")
+    if not (supa_url and bucket and obj):
+        return None
+    service_key = os.getenv("SUPABASE_SERVICE_ROLE_KEY")
+    if service_key:
+        sign_url = f"{supa_url}/storage/v1/object/sign/{bucket}/{urllib.parse.quote(obj, safe='/')}"
+        payload = json.dumps({"expiresIn": 3600}).encode("utf-8")
+        req = urllib.request.Request(
+            sign_url,
+            data=payload,
+            method="POST",
+            headers={
+                "apikey": service_key,
+                "Authorization": f"Bearer {service_key}",
+                "Content-Type": "application/json",
+            },
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            signed = data.get("signedURL") or data.get("signedUrl")
+            if signed:
+                return signed if signed.startswith("http") else f"{supa_url}/storage/v1{signed}"
+        except urllib.error.HTTPError as e:
+            print(f"WARN: sign URL failed HTTP {e.code} for {bucket}/{obj}; falling back to public URL", file=sys.stderr)
+    return f"{supa_url}/storage/v1/object/public/{bucket}/{obj}"
 
 
 def download_file(url: str, dest: Path) -> None:

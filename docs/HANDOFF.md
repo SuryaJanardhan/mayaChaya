@@ -2,6 +2,13 @@
 
 Start here with [workspace instructions](../AGENTS.md). This file records where to resume. The [original brief](project-brief.md) provides the full product requirements. The [Phase 0 assessment](phase-0-assessment.md) has the evaluation, source links, architecture, estimates and milestones. Follow the current workspace instructions for laptop access and Cloud commits wherever the historical brief differs.
 
+## 2026-12-26 · GitHub Pages Live, Supabase Secrets Wired, Sheet 1 Ready & Sheet 2 Bucket Created
+
+- **GitHub Pages enabled** (`build_type: workflow`) at `https://suryajanardhan.github.io/mayaChaya/` (`deploy-pages.yml` dispatched).
+- **GitHub Actions secrets configured** (from authorized Dreams `.env`): `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`. Still pending owner confirmation/input: `YT_API_KEY`, `YT_CHANNEL_ID`, `IG_USER_ID`, `IG_ACCESS_TOKEN`, and confirming whether to reuse Dreams YouTube OAuth (`YT_CLIENT_ID`/`SECRET`/`REFRESH_TOKEN`) for the same channel.
+- **Private Supabase bucket created:** `mayachaya-shorts-s2` (`public=False`; existing `vedious`, `videos`, and `mayachaya-shorts` untouched). Sheet 2 MP4s (`#51–#100`, `509M`) are on the **Cloud VM** (not laptop) and need uploading from the Cloud VM into `mayachaya-shorts-s2`.
+- **Publisher & manifests fixed:** Added Supabase **signed URL** support (`POST /storage/v1/object/sign/...`, 1 h expiry) to [publish_social.py](../studio/scripts/publish_social.py) for private buckets. Remapped Sheet 1 (`001.json..050.json`) from `mayachaya-sheet1` → `mayachaya-shorts` with exact hashed paths (`untold-indian-epics/v1/<object>`) from `storage-index.json` and set `ready_to_post: true`. Remapped Sheet 2 (`051.json..100.json`) to `mayachaya-shorts-s2` (kept `ready_to_post: false` until Cloud VM upload completes).
+
 ## 2026-12-25 · Visual Engine Upgrade (`EpicVfx`, 3 New Sets, Per-Beat Camera)
 
 - Existing 50 MP4s in `studio/out/` left untouched; upgrades apply cleanly to future renders.

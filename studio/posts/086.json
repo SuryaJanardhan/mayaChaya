@@ -10,7 +10,7 @@
   "local_render": "studio/out/epic-short-86.mp4",
   "storage": {
     "provider": "supabase",
-    "bucket": "mayachaya-sheet2",
+    "bucket": "mayachaya-shorts-s2",
     "object_path": "epic-short-86.mp4",
     "video_url": null
   },

@@ -10,8 +10,8 @@
   "local_render": "studio/out/epic-short-08-rama-hanuman-60s.mp4",
   "storage": {
     "provider": "supabase",
-    "bucket": "mayachaya-sheet1",
-    "object_path": "epic-short-08-rama-hanuman-60s.mp4",
+    "bucket": "mayachaya-shorts",
+    "object_path": "untold-indian-epics/v1/02-911de3ddcabfc5748d0417dab93f79efdb90a93a8ea7d86cc74858042005bc58.mp4",
     "video_url": null
   },
   "youtube": {
@@ -45,7 +45,7 @@
     "url": null,
     "posted_at": null
   },
-  "ready_to_post": false,
+  "ready_to_post": true,
   "scheduled_slot": "afternoon",
   "notes": ""
 }
