@@ -2,6 +2,14 @@
 
 Start here with [workspace instructions](../AGENTS.md). This file records where to resume. The [original brief](project-brief.md) provides the full product requirements. The [Phase 0 assessment](phase-0-assessment.md) has the evaluation, source links, architecture, estimates and milestones. Follow the current workspace instructions for laptop access and Cloud commits wherever the historical brief differs.
 
+## 2026-12-27 · Deployed to Cloud Run Starter Tier (`https://mayachaya.cloud.run`)
+
+- Provisioned free Starter Tier project **`pure-stream-86t0w`** (`chintalajanardhan2004@gmail.com`, canonical region `us-east1`, no billing).
+- Deployed `deploy/cloudrun/` (`mayachaya`, `Ready: True`, `--max=1 --no-cpu-boost`, `python313` no-build):
+  - **Custom URL:** `https://mayachaya.cloud.run`
+  - **Default URL:** `https://mayachaya-665319984158.us-east1.run.app`
+- No Google Sign-In / Firebase Auth used in the static dashboard.
+
 ## 2026-12-26 · GitHub Pages Live, Supabase Secrets Wired, Sheet 1 Ready & Sheet 2 Bucket Created
 
 - **GitHub Pages enabled** (`build_type: workflow`) at `https://suryajanardhan.github.io/mayaChaya/` (`deploy-pages.yml` dispatched).

@@ -93,7 +93,15 @@ Tracks explicit commands, installs, renders, artifacts, and status executed in t
 - Preserved `camera` & `vfx` passthrough in [edit_short.py](../studio/scripts/edit_short.py) and [batch_generate_50_v2.py](../studio/scripts/batch_generate_50_v2.py).
 - Verified: `npx tsc --noEmit` + `py_compile` exit `0`.
 
+### 12. Cloud Run Starter Tier Deployment (`mayachaya.cloud.run`)
+- Provisioned Starter Tier project **`pure-stream-86t0w`** (no billing, canonical region `us-east1`). Synced `.firebaserc`.
+- Added minimal zero-dependency server [deploy/cloudrun/server.py](../deploy/cloudrun/server.py), `Procfile`, `.gcloudignore`, and staged `index.html` + `analytics/data.json`.
+- Deployed `mayachaya` (`revision mayachaya-00001-54t`, `100%` traffic, `Ready: True`):
+  - Default URL: `https://mayachaya-665319984158.us-east1.run.app`
+  - Custom URL: `https://mayachaya.cloud.run` (`✔` mapped)
+- Firebase Auth: not configured (static read-only dashboard; no Google Sign-In in app).
+
 ## Pending / Next Steps
-- Enable GitHub Pages (`Settings → Pages → Source: GitHub Actions`).
 - Add YT/IG/Supabase secrets in GitHub Repo Settings per [social-automation-setup.md](social-automation-setup.md).
 - Upload MP4s to Supabase Storage, fill `storage.video_url` (or `SUPABASE_URL`), and flip `"ready_to_post": true` on manifests.
+- Optional: enable GitHub Pages (`Settings → Pages → Source: GitHub Actions`) as a secondary host for `docs/`.

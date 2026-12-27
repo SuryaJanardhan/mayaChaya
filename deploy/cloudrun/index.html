@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>mayaChaya · Analytics Dashboard</title>
+  <style>
+    :root {
+      --bg: #0c0a0d;
+      --card: #151117;
+      --card-2: #1c161f;
+      --border: rgba(242, 207, 120, 0.18);
+      --gold: #f2cf78;
+      --gold-dim: #a98b44;
+      --text: #f8f3e8;
+      --muted: #a69b90;
+      --yt: #ff5b5b;
+      --ig: #e066ff;
+      --ok: #46d39a;
+      --warn: #f5b942;
+      --bad: #ff6b6b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #1d141a 0%, var(--bg) 52%);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    .wrap { max-width: 1240px; margin: 0 auto; padding: 24px 18px 60px; }
+    header {
+      display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between;
+      border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 20px;
+    }
+    h1 { margin: 0; font-size: 22px; letter-spacing: 0.04em; color: var(--gold); }
+    .sub { font-size: 12px; color: var(--muted); margin-top: 4px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .badge {
+      font-size: 11px; padding: 4px 10px; border-radius: 999px;
+      border: 1px solid var(--border); background: var(--card); color: var(--muted);
+    }
+    .badge.ok { border-color: rgba(70,211,154,0.45); color: var(--ok); }
+    .badge.warn { border-color: rgba(245,185,66,0.45); color: var(--warn); }
+    .banner {
+      background: rgba(245, 185, 66, 0.08); border: 1px solid rgba(245, 185, 66, 0.32);
+      border-radius: 12px; padding: 12px 16px; margin-bottom: 18px; font-size: 13px; color: #f6e1ad;
+      display: none; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+    }
+    .banner code { background: rgba(0,0,0,0.35); padding: 2px 6px; border-radius: 5px; font-size: 12px; }
+    .kpis {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 18px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px;
+    }
+    .kpi-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+    .kpi-val { font-size: 28px; font-weight: 700; margin: 6px 0 2px; font-variant-numeric: tabular-nums; }
+    .kpi-sub { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+    .pos { color: var(--ok); } .neg { color: var(--bad); }
+    .tabs { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; align-items: center; }
+    button.tab, button.btn {
+      background: var(--card); color: var(--muted); border: 1px solid var(--border);
+      padding: 7px 14px; border-radius: 999px; cursor: pointer; font-size: 12px; font-weight: 600;
+    }
+    button.tab.active { background: var(--gold); color: #16100d; border-color: var(--gold); }
+    .window-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin-bottom: 18px;
+    }
+    .wbox { background: var(--card-2); border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; padding: 12px; }
+    .wbox .lbl { font-size: 11px; color: var(--muted); }
+    .wbox .val { font-size: 20px; font-weight: 700; margin-top: 4px; font-variant-numeric: tabular-nums; }
+    .charts {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; margin-bottom: 20px;
+    }
+    .chart-title { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); margin: 0 0 10px; }
+    svg.chart { width: 100%; height: 210px; display: block; }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; align-items: center; }
+    input[type="search"], select {
+      background: var(--card-2); color: var(--text); border: 1px solid var(--border);
+      padding: 7px 12px; border-radius: 8px; font-size: 12px;
+    }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    th, td { padding: 9px 10px; border-bottom: 1px solid rgba(255,255,255,0.06); text-align: left; }
+    th { color: var(--gold); font-weight: 600; cursor: pointer; white-space: nowrap; user-select: none; }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .pill {
+      display: inline-block; font-size: 10px; padding: 2px 7px; border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.12); color: var(--muted);
+    }
+    .pill.posted { color: var(--ok); border-color: rgba(70,211,154,0.45); }
+    .empty { text-align: center; color: var(--muted); padding: 48px 10px; font-size: 13px; }
+    footer { margin-top: 26px; font-size: 11px; color: var(--muted); text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>mayaChaya · Analytics</h1>
+        <div class="sub" id="updatedAt">Loading <code>./analytics/data.json</code>...</div>
+      </div>
+      <div class="badges" id="badges"></div>
+    </header>
+
+    <div class="banner" id="banner">
+      <span id="bannerText"></span>
+      <label class="btn" style="cursor:pointer;">Load data.json<input id="fileInput" type="file" accept=".json" hidden /></label>
+    </div>
+
+    <section class="kpis" id="kpis"></section>
+
+    <section class="card" style="margin-bottom:18px;">
+      <div class="tabs">
+        <span class="chart-title" style="margin:0 8px 0 0;">Time Report (Math Only)</span>
+        <button class="tab active" data-win="daily">Daily (Prev Day)</button>
+        <button class="tab" data-win="weekly">Weekly (7d)</button>
+        <button class="tab" data-win="monthly">Monthly (30d)</button>
+      </div>
+      <div class="window-grid" id="windowGrid"></div>
+    </section>
+
+    <section class="charts">
+      <div class="card">
+        <div class="chart-title">Cumulative Views</div>
+        <div id="chartViews"></div>
+      </div>
+      <div class="card">
+        <div class="chart-title">Daily Views Delta</div>
+        <div id="chartDaily"></div>
+      </div>
+      <div class="card">
+        <div class="chart-title">Subscribers (YT) &amp; Followers (IG)</div>
+        <div id="chartSubs"></div>
+      </div>
+      <div class="card">
+        <div class="chart-title">Platform &amp; Series Breakdown</div>
+        <div id="chartSplit"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="controls">
+        <span class="chart-title" style="margin:0 auto 0 0;">All 100 Videos</span>
+        <input id="search" type="search" placeholder="Search title / ID..." />
+        <select id="sheetFilter">
+          <option value="all">All Sheets</option>
+          <option value="1">Sheet 1 (001–050)</option>
+          <option value="2">Sheet 2 (051–100)</option>
+        </select>
+        <select id="statusFilter">
+          <option value="all">All Status</option>
+          <option value="posted">Posted</option>
+          <option value="pending">Pending</option>
+        </select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-sort="id">ID</th>
+              <th data-sort="title">Title</th>
+              <th data-sort="series">Series</th>
+              <th>YT</th>
+              <th>IG</th>
+              <th class="num" data-sort="total_views">Views</th>
+              <th class="num" data-sort="total_likes">Likes</th>
+              <th class="num" data-sort="total_comments">Comments</th>
+              <th class="num" data-sort="engagement_pct">Eng %</th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>Pure static HTML + JSON (`docs/analytics/data.json`) · Zero tracking · Zero fake metrics · GitHub Pages ready</footer>
+  </div>
+
+  <script>
+    const fmt = (n) => Number(n || 0).toLocaleString("en-US");
+    const fmtSigned = (n) => (n > 0 ? "+" : "") + fmt(n);
+    const fmtPct = (p) => (p === null || p === undefined ? "—" : `${p > 0 ? "+" : ""}${p.toFixed(1)}%`);
+
+    let DATA = null;
+    let ACTIVE_WIN = "daily";
+    let SORT_KEY = "total_views";
+    let SORT_DIR = -1;
+
+    function lineChart(el, points, seriesList) {
+      if (!points || points.length === 0) {
+        el.innerHTML = `<div class="empty">No live snapshots yet. Connect YT/IG secrets in GitHub Actions to populate math trends.</div>`;
+        return;
+      }
+      const W = 520, H = 200, P = 34;
+      const allVals = seriesList.flatMap(s => points.map(p => Number(p[s.key] || 0)));
+      const maxV = Math.max(1, ...allVals);
+      const minV = 0;
+      const xAt = (i) => points.length === 1 ? W / 2 : P + (i / (points.length - 1)) * (W - P * 1.4);
+      const yAt = (v) => (H - P) - ((v - minV) / (maxV - minV)) * (H - P * 1.5);
+
+      let grid = "";
+      for (let g = 0; g <= 4; g++) {
+        const y = (H - P) - (g / 4) * (H - P * 1.5);
+        const val = Math.round((g / 4) * maxV);
+        grid += `<line x1="${P}" y1="${y}" x2="${W - 12}" y2="${y}" stroke="rgba(255,255,255,0.07)" />`;
+        grid += `<text x="${P - 6}" y="${y + 4}" text-anchor="end" font-size="9" fill="#a69b90">${fmt(val)}</text>`;
+      }
+
+      const paths = seriesList.map(s => {
+        const d = points.map((p, i) => `${i === 0 ? "M" : "L"}${xAt(i).toFixed(1)},${yAt(p[s.key] || 0).toFixed(1)}`).join(" ");
+        const dots = points.map((p, i) => `<circle cx="${xAt(i).toFixed(1)}" cy="${yAt(p[s.key] || 0).toFixed(1)}" r="2.6" fill="${s.color}"><title>${p.date}: ${s.label} ${fmt(p[s.key])}</title></circle>`).join("");
+        return `<path d="${d}" fill="none" stroke="${s.color}" stroke-width="2.2" />${dots}`;
+      }).join("");
+
+      const legend = seriesList.map((s, i) => `<g transform="translate(${P + i * 115}, 12)"><rect width="10" height="3" y="-4" fill="${s.color}"/><text x="14" font-size="10" fill="#d9d0c3">${s.label}</text></g>`).join("");
+      const firstLbl = points[0].date.slice(5);
+      const lastLbl = points[points.length - 1].date.slice(5);
+      el.innerHTML = `<svg class="chart" viewBox="0 0 ${W} ${H}">${grid}${paths}${legend}
+        <text x="${P}" y="${H - 10}" font-size="9" fill="#a69b90">${firstLbl}</text>
+        <text x="${W - 14}" y="${H - 10}" text-anchor="end" font-size="9" fill="#a69b90">${lastLbl}</text>
+      </svg>`;
+    }
+
+    function barChart(el, history) {
+      if (!history || history.length < 2) {
+        el.innerHTML = `<div class="empty">Needs at least 2 daily snapshots to compute daily deltas.</div>`;
+        return;
+      }
+      const deltas = [];
+      for (let i = 1; i < history.length; i++) {
+        deltas.push({ date: history[i].date, val: history[i].total_views - history[i - 1].total_views });
+      }
+      const recent = deltas.slice(-14);
+      const W = 520, H = 200, P = 34;
+      const maxAbs = Math.max(1, ...recent.map(d => Math.abs(d.val)));
+      const bw = (W - P * 1.6) / recent.length;
+      const bars = recent.map((d, i) => {
+        const h = (Math.abs(d.val) / maxAbs) * (H - P * 1.8);
+        const x = P + i * bw + 3;
+        const y = d.val >= 0 ? (H - P - h) : (H - P);
+        const fill = d.val >= 0 ? "#f2cf78" : "#ff6b6b";
+        return `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${Math.max(4, bw - 6).toFixed(1)}" height="${Math.max(2, h).toFixed(1)}" rx="2" fill="${fill}"><title>${d.date}: ${fmtSigned(d.val)} views</title></rect>`;
+      }).join("");
+      el.innerHTML = `<svg class="chart" viewBox="0 0 ${W} ${H}">
+        <line x1="${P}" y1="${H - P}" x2="${W - 12}" y2="${H - P}" stroke="rgba(255,255,255,0.14)" />
+        <text x="${P - 6}" y="22" text-anchor="end" font-size="9" fill="#a69b90">${fmt(maxAbs)}</text>
+        ${bars}
+        <text x="${P}" y="${H - 10}" font-size="9" fill="#a69b90">${recent[0].date.slice(5)}</text>
+        <text x="${W - 14}" y="${H - 10}" text-anchor="end" font-size="9" fill="#a69b90">${recent[recent.length - 1].date.slice(5)}</text>
+      </svg>`;
+    }
+
+    function splitChart(el, data) {
+      const counts = {};
+      for (const v of data.videos) counts[v.series] = (counts[v.series] || 0) + 1;
+      const entries = Object.entries(counts);
+      const maxC = Math.max(1, ...entries.map(e => e[1]));
+      const t = data.totals;
+      const ytShare = t.total_views > 0 ? Math.round((t.yt_views / t.total_views) * 100) : 0;
+      const igShare = t.total_views > 0 ? 100 - ytShare : 0;
+      const rows = entries.map(([name, c]) => {
+        const w = (c / maxC) * 100;
+        return `<div style="margin:8px 0;">
+          <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px;"><span>${name}</span><span style="color:#a69b90">${c} videos</span></div>
+          <div style="height:8px;background:rgba(255,255,255,0.07);border-radius:999px;overflow:hidden;"><div style="width:${w}%;height:100%;background:linear-gradient(90deg,#a98b44,#f2cf78);"></div></div>
+        </div>`;
+      }).join("");
+      el.innerHTML = `<div style="padding-top:6px;">
+        <div style="display:flex;gap:12px;font-size:12px;margin-bottom:14px;">
+          <span style="color:var(--yt)">● YouTube Views: ${fmt(t.yt_views)} (${ytShare}%)</span>
+          <span style="color:var(--ig)">● Instagram Views: ${fmt(t.ig_views)} (${igShare}%)</span>
+        </div>
+        ${rows}
+      </div>`;
+    }
+
+    function renderWindow() {
+      const w = DATA.windows[ACTIVE_WIN];
+      const cls = (n) => n > 0 ? "pos" : (n < 0 ? "neg" : "");
+      document.getElementById("windowGrid").innerHTML = `
+        <div class="wbox"><div class="lbl">Views Delta (${w.days}d)</div><div class="val ${cls(w.views_delta)}">${fmtSigned(w.views_delta)}</div></div>
+        <div class="wbox"><div class="lbl">vs Prior Window</div><div class="val ${w.views_pct > 0 ? 'pos' : w.views_pct < 0 ? 'neg' : ''}">${fmtPct(w.views_pct)}</div></div>
+        <div class="wbox"><div class="lbl">Avg Views / Day</div><div class="val">${fmt(w.avg_daily_views)}</div></div>
+        <div class="wbox"><div class="lbl">YT Subs Delta</div><div class="val ${cls(w.yt_subs_delta)}">${fmtSigned(w.yt_subs_delta)}</div></div>
+        <div class="wbox"><div class="lbl">IG Followers Delta</div><div class="val ${cls(w.ig_followers_delta)}">${fmtSigned(w.ig_followers_delta)}</div></div>
+        <div class="wbox"><div class="lbl">Posts Published</div><div class="val">${fmt(w.posts_in_window)}</div></div>
+      `;
+    }
+
+    function renderTable() {
+      const q = document.getElementById("search").value.toLowerCase().trim();
+      const sf = document.getElementById("sheetFilter").value;
+      const stf = document.getElementById("statusFilter").value;
+      let rows = DATA.videos.filter(v => {
+        if (sf !== "all" && String(v.sheet) !== sf) return false;
+        const posted = v.yt_status === "posted" || v.ig_status === "posted";
+        if (stf === "posted" && !posted) return false;
+        if (stf === "pending" && posted) return false;
+        if (q && !`${v.id} ${v.title} ${v.series}`.toLowerCase().includes(q)) return false;
+        return true;
+      });
+      rows.sort((a, b) => {
+        const av = a[SORT_KEY], bv = b[SORT_KEY];
+        if (typeof av === "number" && typeof bv === "number") return (av - bv) * SORT_DIR;
+        return String(av || "").localeCompare(String(bv || "")) * SORT_DIR;
+      });
+      document.getElementById("tbody").innerHTML = rows.map(v => `
+        <tr>
+          <td><code>${v.id}</code></td>
+          <td>${v.title}</td>
+          <td style="color:var(--muted)">${v.series}</td>
+          <td>${v.yt_url ? `<a class="pill posted" href="${v.yt_url}" target="_blank">live</a>` : `<span class="pill">${v.yt_status}</span>`}</td>
+          <td>${v.ig_url ? `<a class="pill posted" href="${v.ig_url}" target="_blank">live</a>` : `<span class="pill">${v.ig_status}</span>`}</td>
+          <td class="num">${fmt(v.total_views)}</td>
+          <td class="num">${fmt(v.total_likes)}</td>
+          <td class="num">${fmt(v.total_comments)}</td>
+          <td class="num">${v.engagement_pct.toFixed(2)}%</td>
+        </tr>
+      `).join("");
+    }
+
+    function render(data) {
+      DATA = data;
+      const t = data.totals;
+      document.getElementById("updatedAt").textContent = `Updated: ${data.updated_at} · Mode: ${data.mode}`;
+      document.getElementById("badges").innerHTML = `
+        <span class="badge ${data.connections.youtube ? 'ok' : 'warn'}">YouTube: ${data.connections.youtube ? 'Connected' : 'Awaiting keys'}</span>
+        <span class="badge ${data.connections.instagram ? 'ok' : 'warn'}">Instagram: ${data.connections.instagram ? 'Connected' : 'Awaiting keys'}</span>
+        <span class="badge ok">Manifests: ${t.manifests_total}</span>
+      `;
+      const banner = document.getElementById("banner");
+      if (data.mode !== "live") {
+        banner.style.display = "flex";
+        document.getElementById("bannerText").innerHTML =
+          `No live API keys connected yet — showing real manifest/render counts only (zero fake metrics). Add secrets per <code>docs/social-automation-setup.md</code>.`;
+      } else {
+        banner.style.display = "none";
+      }
+
+      document.getElementById("kpis").innerHTML = `
+        <div class="card"><div class="kpi-label">YT Subscribers</div><div class="kpi-val">${fmt(t.yt_subs)}</div><div class="kpi-sub">Posted: ${t.yt_posted}/100</div></div>
+        <div class="card"><div class="kpi-label">IG Followers</div><div class="kpi-val">${fmt(t.ig_followers)}</div><div class="kpi-sub">Posted: ${t.ig_posted}/100</div></div>
+        <div class="card"><div class="kpi-label">Total Views</div><div class="kpi-val">${fmt(t.total_views)}</div><div class="kpi-sub">YT ${fmt(t.yt_views)} · IG ${fmt(t.ig_views)}</div></div>
+        <div class="card"><div class="kpi-label">Total Likes</div><div class="kpi-val">${fmt(t.total_likes)}</div><div class="kpi-sub">Comments: ${fmt(t.total_comments)}</div></div>
+        <div class="card"><div class="kpi-label">Avg Engagement</div><div class="kpi-val">${t.avg_engagement_pct.toFixed(2)}%</div><div class="kpi-sub">Local renders: ${t.local_renders_ready}/100</div></div>
+      `;
+
+      renderWindow();
+      lineChart(document.getElementById("chartViews"), data.history, [{ key: "total_views", label: "Total Views", color: "#f2cf78" }]);
+      barChart(document.getElementById("chartDaily"), data.history);
+      lineChart(document.getElementById("chartSubs"), data.history, [
+        { key: "yt_subs", label: "YT Subs", color: "#ff5b5b" },
+        { key: "ig_followers", label: "IG Followers", color: "#e066ff" },
+      ]);
+      splitChart(document.getElementById("chartSplit"), data);
+      renderTable();
+    }
+
+    document.querySelectorAll(".tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        ACTIVE_WIN = btn.dataset.win;
+        if (DATA) renderWindow();
+      });
+    });
+    ["search", "sheetFilter", "statusFilter"].forEach(id =>
+      document.getElementById(id).addEventListener("input", () => DATA && renderTable())
+    );
+    document.querySelectorAll("th[data-sort]").forEach(th => {
+      th.addEventListener("click", () => {
+        const k = th.dataset.sort;
+        if (SORT_KEY === k) SORT_DIR *= -1; else { SORT_KEY = k; SORT_DIR = -1; }
+        if (DATA) renderTable();
+      });
+    });
+    document.getElementById("fileInput").addEventListener("change", (e) => {
+      const f = e.target.files[0];
+      if (!f) return;
+      f.text().then(txt => render(JSON.parse(txt)));
+    });
+
+    fetch("./analytics/data.json?_=" + Date.now())
+      .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(render)
+      .catch(() => {
+        document.getElementById("banner").style.display = "flex";
+        document.getElementById("bannerText").innerHTML =
+          `Opened locally without HTTP server — click <b>Load data.json</b> and select <code>docs/analytics/data.json</code>.`;
+      });
+  </script>
+</body>
+</html>
