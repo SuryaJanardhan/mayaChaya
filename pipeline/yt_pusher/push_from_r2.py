@@ -42,14 +42,21 @@ def download_episode_from_r2(client, bucket: str, episode_id: str, dest: Path) -
     for fname in ["final.mp4", "captions.srt", "metadata.json"]:
         key = f"queue/{episode_id}/{fname}"
         client.download_file(bucket, key, str(dest / fname))
+    try:
+        client.download_file(bucket, f"queue/{episode_id}/thumbnail.png", str(dest / "thumbnail.png"))
+    except Exception:
+        pass
 
 
 def mark_published_in_r2(client, bucket: str, episode_id: str) -> None:
-    for fname in ["final.mp4", "captions.srt", "metadata.json"]:
+    for fname in ["final.mp4", "thumbnail.png", "captions.srt", "metadata.json"]:
         src_key = f"queue/{episode_id}/{fname}"
         dst_key = f"published/{episode_id}/{fname}"
-        client.copy_object(Bucket=bucket, CopySource={"Bucket": bucket, "Key": src_key}, Key=dst_key)
-        client.delete_object(Bucket=bucket, Key=src_key)
+        try:
+            client.copy_object(Bucket=bucket, CopySource={"Bucket": bucket, "Key": src_key}, Key=dst_key)
+            client.delete_object(Bucket=bucket, Key=src_key)
+        except Exception:
+            pass
 
 
 def build_youtube_service():
@@ -109,6 +116,13 @@ def upload_video_and_captions(yt, work_dir: Path) -> str:
                 }
             },
             media_body=cap_media,
+        ).execute()
+
+    thumb_path = work_dir / "thumbnail.png"
+    if thumb_path.exists():
+        yt.thumbnails().set(
+            videoId=video_id,
+            media_body=MediaFileUpload(str(thumb_path), mimetype="image/png"),
         ).execute()
 
     return video_id

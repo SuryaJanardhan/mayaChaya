@@ -25,6 +25,8 @@ sys.path.insert(0, str(ROOT))
 from shared.schema import EpisodeSpec  # noqa: E402
 from reviewers.gatekeeper import run_gatekeeper  # noqa: E402
 from video_gen.copyright_check import enforce_copyright_fallback  # noqa: E402
+from video_gen.intro_outro import build_intro, build_outro  # noqa: E402
+from video_gen.thumbnail_gen import generate_thumbnail  # noqa: E402
 
 WIDTH, HEIGHT = 1920, 1080
 
@@ -95,7 +97,7 @@ def upload_to_r2(local_dir: Path, episode_id: str) -> None:
         aws_secret_access_key=os.environ["R2_SECRET_ACCESS_KEY"],
         region_name="auto",
     )
-    for fname in ["final.mp4", "captions.srt", "metadata.json"]:
+    for fname in ["final.mp4", "thumbnail.png", "captions.srt", "metadata.json"]:
         fpath = local_dir / fname
         if fpath.exists():
             key = f"queue/{episode_id}/{fname}"
@@ -108,6 +110,8 @@ def main() -> None:
     parser.add_argument("--episode", required=True)
     parser.add_argument("--audio-dir", required=True)
     parser.add_argument("--out-dir", required=True)
+    parser.add_argument("--channel-name", default="THE REAL LEDGER")
+    parser.add_argument("--with-intro-outro", action="store_true", help="Prepend generic intro and append outro")
     parser.add_argument("--upload-r2", action="store_true")
     parser.add_argument("--allow-silent-mock", action="store_true")
     parser.add_argument("--skip-review", action="store_true")
@@ -177,7 +181,7 @@ def main() -> None:
         check=True,
     )
 
-    final_mp4 = out_dir / "final.mp4"
+    body_mp4 = out_dir / "body.mp4"
     subprocess.run(
         [
             "ffmpeg",
@@ -195,10 +199,29 @@ def main() -> None:
             "-b:a",
             "192k",
             "-shortest",
-            str(final_mp4),
+            str(body_mp4),
         ],
         check=True,
     )
+
+    final_mp4 = out_dir / "final.mp4"
+    if args.with_intro_outro:
+        intro_mp4 = build_intro(args.channel_name, "Politics • Business • Tech — Real Math", clips_dir / "intro.mp4")
+        outro_mp4 = build_outro(args.channel_name, "Question the headline. Follow the numbers.", clips_dir / "outro.mp4")
+        wrap_txt = out_dir / "wrap_concat.txt"
+        wrap_txt.write_text(
+            f"file '{intro_mp4.resolve()}'\nfile '{body_mp4.resolve()}'\nfile '{outro_mp4.resolve()}'\n",
+            encoding="utf-8",
+        )
+        subprocess.run(
+            ["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(wrap_txt), "-c", "copy", str(final_mp4)],
+            check=True,
+        )
+    else:
+        final_mp4.write_bytes(body_mp4.read_bytes())
+
+    hook_text = spec.title.split("—")[0].strip()
+    generate_thumbnail(hook_text, args.channel_name, out_dir / "thumbnail.png")
 
     (out_dir / "captions.srt").write_text((audio_dir / "captions.srt").read_text(encoding="utf-8"), encoding="utf-8")
     metadata = {
