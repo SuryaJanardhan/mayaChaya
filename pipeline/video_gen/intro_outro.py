@@ -64,15 +64,15 @@ def _render_clip_from_png(png_path: Path, out_mp4: Path, duration: float, fade_s
 
 def build_intro(channel_name: str, tagline: str, out_mp4: Path, duration: float = 3.5) -> Path:
     png = out_mp4.with_suffix(".png")
-    img = Image.new("RGB", (WIDTH, HEIGHT), (10, 12, 18))
+    img = Image.new("RGB", (WIDTH, HEIGHT), (248, 247, 243))
     draw = ImageDraw.Draw(img)
 
     title_font = load_font(84)
     sub_font = load_font(34)
 
-    draw.rectangle([720, 410, 1200, 418], fill=(239, 68, 68))
-    draw.text((WIDTH // 2, 465), channel_name.upper(), fill=(248, 250, 252), font=title_font, anchor="mm")
-    draw.text((WIDTH // 2, 555), tagline, fill=(148, 163, 184), font=sub_font, anchor="mm")
+    draw.rectangle([720, 405, 1200, 415], fill=(220, 38, 38))
+    draw.text((WIDTH // 2, 465), channel_name.upper(), fill=(17, 24, 39), font=title_font, anchor="mm")
+    draw.text((WIDTH // 2, 555), tagline, fill=(71, 85, 105), font=sub_font, anchor="mm")
 
     png.parent.mkdir(parents=True, exist_ok=True)
     img.save(png)
@@ -83,19 +83,19 @@ def build_intro(channel_name: str, tagline: str, out_mp4: Path, duration: float 
 
 def build_outro(channel_name: str, cta_text: str, out_mp4: Path, duration: float = 5.0) -> Path:
     png = out_mp4.with_suffix(".png")
-    img = Image.new("RGB", (WIDTH, HEIGHT), (12, 15, 22))
+    img = Image.new("RGB", (WIDTH, HEIGHT), (248, 247, 243))
     draw = ImageDraw.Draw(img)
 
     title_font = load_font(52)
     small_font = load_font(28)
 
-    draw.text((WIDTH // 2, 140), cta_text, fill=(248, 250, 252), font=title_font, anchor="mm")
+    draw.text((WIDTH // 2, 140), cta_text, fill=(17, 24, 39), font=title_font, anchor="mm")
     # Two YouTube End-Screen safe boxes (left: Next Video, right: Subscribe / Playlist)
-    draw.rectangle([220, 280, 860, 640], outline=(71, 85, 105), width=3)
-    draw.text((540, 460), "NEXT CASE STUDY", fill=(148, 163, 184), font=small_font, anchor="mm")
+    draw.rectangle([220, 280, 860, 640], fill=(255, 255, 255), outline=(203, 213, 225), width=4)
+    draw.text((540, 460), "NEXT CASE STUDY", fill=(71, 85, 105), font=small_font, anchor="mm")
 
-    draw.rectangle([1060, 280, 1700, 640], outline=(239, 68, 68), width=3)
-    draw.text((1380, 460), f"SUBSCRIBE • {channel_name.upper()}", fill=(254, 240, 138), font=small_font, anchor="mm")
+    draw.rectangle([1060, 280, 1700, 640], fill=(254, 249, 195), outline=(220, 38, 38), width=4)
+    draw.text((1380, 460), f"SUBSCRIBE • {channel_name.upper()}", fill=(17, 24, 39), font=small_font, anchor="mm")
 
     draw.text((WIDTH // 2, 920), "Sources & citations in description • Think beyond the headline.", fill=(100, 116, 139), font=small_font, anchor="mm")
 

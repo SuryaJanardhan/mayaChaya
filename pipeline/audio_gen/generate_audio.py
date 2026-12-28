@@ -122,12 +122,25 @@ def format_srt_time(seconds: float) -> str:
 
 
 def write_srt(timed: list[TimedSegment], out_srt: Path) -> None:
+    """Split each spoken segment into crisp 6-word caption chunks so subtitles stay 1 line."""
     lines: list[str] = []
-    for idx, seg in enumerate(timed, start=1):
-        lines.append(f"{idx}")
-        lines.append(f"{format_srt_time(seg.start_sec)} --> {format_srt_time(seg.end_sec)}")
-        lines.append(seg.narration.strip())
-        lines.append("")
+    idx = 1
+    for seg in timed:
+        words = seg.narration.strip().split()
+        if not words:
+            continue
+        chunks = [" ".join(words[i : i + 6]) for i in range(0, len(words), 6)]
+        seg_dur = max(0.5, seg.end_sec - seg.start_sec)
+        total_words = len(words)
+        cur = seg.start_sec
+        for ch in chunks:
+            ch_dur = seg_dur * (len(ch.split()) / total_words)
+            lines.append(f"{idx}")
+            lines.append(f"{format_srt_time(cur)} --> {format_srt_time(cur + ch_dur)}")
+            lines.append(ch)
+            lines.append("")
+            cur += ch_dur
+            idx += 1
     out_srt.write_text("\n".join(lines), encoding="utf-8")
 
 
