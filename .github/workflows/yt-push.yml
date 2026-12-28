@@ -1,0 +1,44 @@
+name: YouTube R2 Pusher
+
+on:
+  schedule:
+    # 3 times daily (UTC) — adjust to match your target audience timezone
+    - cron: "0 4,11,17 * * *"
+  workflow_dispatch:
+    inputs:
+      episode_id:
+        description: "Optional specific episode_id from R2 queue/"
+        required: false
+        default: ""
+
+jobs:
+  push-one:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install pusher dependencies
+        run: pip install boto3 google-api-python-client google-auth-oauthlib
+
+      - name: Pull 1 video from R2, push to YouTube, and email summary
+        env:
+          R2_ENDPOINT_URL: ${{ secrets.R2_ENDPOINT_URL }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          SMTP_FROM: ${{ secrets.SMTP_FROM }}
+          SMTP_TO: ${{ secrets.SMTP_TO }}
+        run: |
+          python pipeline/yt_pusher/push_from_r2.py \
+            ${{ inputs.episode_id && format('--episode-id {0}', inputs.episode_id) || '' }}

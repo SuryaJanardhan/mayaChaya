@@ -1,0 +1,11 @@
+# Core (video_gen + r2 upload + yt_pusher)
+boto3>=1.34.0
+google-api-python-client>=2.120.0
+google-auth-oauthlib>=1.2.0
+pillow>=10.0.0
+requests>=2.31.0
+
+# Optional local audio_gen (install in local venv only, NOT needed on GitHub Actions pusher)
+# openai-whisper>=20231117
+# edge-tts>=6.1.10
+# chatterbox-tts
