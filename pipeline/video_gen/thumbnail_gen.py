@@ -77,7 +77,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Generate a 1280x720 editorial thumbnail.")
     parser.add_argument("--episode", default="", help="Optional episode.json to derive hook/channel")
     parser.add_argument("--hook", default="", help="Override thumbnail hook text")
-    parser.add_argument("--channel-name", default="THE REAL LEDGER")
+    parser.add_argument("--channel-name", default="SuryaTeaches")
     parser.add_argument("--badge", default="CASE STUDY")
     parser.add_argument("--bg-image", default="")
     parser.add_argument("--out", required=True)
