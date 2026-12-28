@@ -110,7 +110,7 @@ def main() -> None:
     parser.add_argument("--episode", required=True)
     parser.add_argument("--audio-dir", required=True)
     parser.add_argument("--out-dir", required=True)
-    parser.add_argument("--channel-name", default="SuryaTeaches")
+    parser.add_argument("--channel-name", default="SuryaEcos")
     parser.add_argument("--with-intro-outro", action="store_true", help="Prepend generic intro and append outro")
     parser.add_argument("--upload-r2", action="store_true")
     parser.add_argument("--allow-silent-mock", action="store_true")

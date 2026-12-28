@@ -108,7 +108,7 @@ def build_outro(channel_name: str, cta_text: str, out_mp4: Path, duration: float
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Build generic channel intro.mp4 and outro.mp4.")
-    parser.add_argument("--channel-name", default="SuryaTeaches")
+    parser.add_argument("--channel-name", default="SuryaEcos")
     parser.add_argument("--tagline", default="Politics • Business • Tech — Explained With Real Math")
     parser.add_argument("--cta", default="Question the headline. Follow the numbers.")
     parser.add_argument("--out-dir", required=True)

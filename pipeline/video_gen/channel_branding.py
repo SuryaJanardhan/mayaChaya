@@ -80,7 +80,7 @@ def make_banner(channel_name: str, tagline: str, lang_tag: str, out_png: Path) -
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Generate YouTube channel icon and banner PNGs.")
-    parser.add_argument("--channel-name", default="SuryaTeaches")
+    parser.add_argument("--channel-name", default="SuryaEcos")
     parser.add_argument("--lang-tag", default="", help="e.g. Telugu, Hindi, or empty for English")
     parser.add_argument("--tagline", default="Politics  •  Business  •  Tech  —  Explained Clearly")
     parser.add_argument("--out-dir", required=True)
