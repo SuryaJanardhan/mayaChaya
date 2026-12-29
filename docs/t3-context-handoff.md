@@ -112,7 +112,13 @@ Tracks explicit commands, installs, renders, artifacts, and status executed in t
 - Pulled `origin/main` (`8caa891`, includes `e9dc640` caption fix); verified `51` cached MP3s + `edit_short.py` compile OK.
 - Started background job: `for i in $(seq 51 100); do python3 studio/scripts/edit_short.py "$i" --visual-only; ... x-upsert ...; done` → `studio/out/rerender_51_100.log`.
 
+### 15. Sheet 1-Parity Full Rebuild of `#51–#100` Running
+- Downloaded `dreams-base-ref-24k.wav` (`293,486` B) and `bansuri-e-bass-pd.ogg` (`694,377` B, `99.27s`) from private Supabase bucket `mayachaya-audio-ref` → `/home/antigravity/mayachaya-tools/audio-lib/`.
+- Cancelled prior visual-only job (`task-506`). Fixed `#51` title clip in `spec_51_auto.json` (`THE GOLDEN BOW`).
+- Added [rebuild_sheet2_s1_audio.py](../studio/scripts/rebuild_sheet2_s1_audio.py) implementing exact Sheet 1 Chatterbox params, runaway retry, `0.46s`/`0.78s`/`1.8s` pacing, looping real PD bansuri BGM, caption fix `e9dc640`, CRF-16 `1080×1920` render, `ffmpeg -xerror` verify, and Supabase `x-upsert` into `mayachaya-shorts-s2`.
+- Running `#51–#100` in background → `studio/out/rebuild_s2_s1audio.log`.
+
 ## Pending / Next Steps
-- Confirm `RERENDER_AND_UPLOAD_DONE 50/50` in `studio/out/rerender_51_100.log`.
+- Confirm `ALL_DONE rendered=50/50 uploaded=50/50` in `studio/out/rebuild_s2_s1audio.log` + sample `#51` duration.
 - Add YT/IG secrets (`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`, `YT_API_KEY`, `YT_CHANNEL_ID`, `IG_USER_ID`, `IG_ACCESS_TOKEN`) in GitHub Repo Settings per [social-automation-setup.md](social-automation-setup.md).
 - Rotate the Supabase service role key whenever convenient (it was pasted in chat during upload).

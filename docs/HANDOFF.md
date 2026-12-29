@@ -2,6 +2,13 @@
 
 Start here with [workspace instructions](../AGENTS.md). This file records where to resume. The [original brief](project-brief.md) provides the full product requirements. The [Phase 0 assessment](phase-0-assessment.md) has the evaluation, source links, architecture, estimates and milestones. Follow the current workspace instructions for laptop access and Cloud commits wherever the historical brief differs.
 
+## 2026-12-29 · Rebuilding Sheet 2 (`#51–#100`) with Sheet 1 Audio Engine + Real PD Bansuri
+
+- Cancelled old visual-only re-render (`e9dc640` only). Downloaded `dreams-base-ref-24k.wav` and `bansuri-e-bass-pd.ogg` from private bucket `mayachaya-audio-ref` to `/home/antigravity/mayachaya-tools/audio-lib/`.
+- Fixed `#51` clipped title (`THE GOLDEN BOW NO ONE COUL` → `THE GOLDEN BOW`).
+- Added [rebuild_sheet2_s1_audio.py](../studio/scripts/rebuild_sheet2_s1_audio.py) (exact Sheet 1 Chatterbox params, `prepare_conditionals`, runaway retry `temp=0.55`/`rep_pen=2.0`, `atempo=0.94`, `0.46s`/`0.78s`/`1.8s` pauses, looping real PD bansuri `bgm_offset=(id*9)%72`, `loudnorm=I=-15.5`, caption fix `e9dc640`, `x-upsert: true` → `mayachaya-shorts-s2`).
+- Running `#51–#100` in background → `studio/out/rebuild_s2_s1audio.log`.
+
 ## 2026-12-29 · Next-Agent Handoff Pack & Sheet 2 Visual-Only Re-Render Running
 
 - Added complete, secret-free agent handoff doc: [next-agent-handoff-sheet2.md](next-agent-handoff-sheet2.md) (paths, Supabase layout, Cloud Run & Pages URLs, Actions crons, editing CLI, visual upgrades, blockers).
