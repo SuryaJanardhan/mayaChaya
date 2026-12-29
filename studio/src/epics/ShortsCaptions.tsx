@@ -14,11 +14,11 @@ export const ShortsCaptions: React.FC<{
   highlightColor?: string;
   top?: string;
 }> = ({ words, activeIndex, highlightColor = "#f7d982", top = "77%" }) => {
-  if (words.length === 0) return null;
-  const safeIdx = activeIndex >= 0 ? Math.min(activeIndex, words.length - 1) : 0;
+  if (words.length === 0 || activeIndex < 0) return null;
+  const safeIdx = Math.min(activeIndex, words.length - 1);
   const chunkStart = Math.floor(safeIdx / WORDS_PER_LINE) * WORDS_PER_LINE;
   const chunkWords = words.slice(chunkStart, chunkStart + WORDS_PER_LINE);
-  const localActive = activeIndex >= 0 ? activeIndex - chunkStart : -1;
+  const localActive = activeIndex - chunkStart;
 
   return (
     <div
