@@ -15,30 +15,25 @@
     "video_url": null
   },
   "youtube": {
-    "title": "The Three Promises Rama Never Broke | Ramayana #Shorts",
-    "description": "Rama was offered the throne twice on the same day. Why did he choose the forest?\n\nHe protected his father's word more than his own comfort.\n\nWhat part stayed with you most? Let me know in the comments.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Ramayana · Episode 061/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #Shorts #IndianEpics #Mythology",
-    "tags": [
-      "Ramayana",
-      "UntoldRamayana",
-      "Rama",
-      "Hanuman",
-      "Sita",
-      "IndianEpics",
-      "Storytelling",
-      "Animation",
-      "Kathputli",
-      "DailyWisdom",
-      "Shorts"
-    ],
+    "title": "The Three Promises Rama Never Broke | Ramayana",
+    "description": "Rama was offered the throne twice on the same day. Why did he choose the forest? He protected his father's.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
     "category_id": "24",
     "privacy": "public",
     "status": "pending",
     "video_id": null,
     "url": null,
-    "posted_at": null
+    "posted_at": null,
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true
   },
   "instagram": {
-    "caption": "Most people skip this moment.\n\nRama was offered the throne twice on the same day. Why did he choose the forest?\n\nHe protected his father's word more than his own comfort.\n\nWhat's your take on this moment? Drop it below.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "caption": "Rama was offered the throne twice on the same day. Why did he choose the forest? He protected his father's.",
     "share_to_feed": true,
     "status": "pending",
     "media_id": null,

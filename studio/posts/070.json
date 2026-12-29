@@ -15,30 +15,25 @@
     "video_url": null
   },
   "youtube": {
-    "title": "The Old Man Who Guarded a Lake | Mahabharata #Shorts",
-    "description": "A burning forest, a deadly serpent, and the one friend who stayed right by Arjuna's side.\n\nReal courage is standing tall before the fire even begins.\n\nSimple line, deep meaning. Curious how you read it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 070/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
-    "tags": [
-      "Mahabharata",
-      "UntoldMahabharata",
-      "Krishna",
-      "Arjuna",
-      "Karna",
-      "IndianEpics",
-      "Storytelling",
-      "Animation",
-      "Kathputli",
-      "DailyWisdom",
-      "Shorts"
-    ],
+    "title": "The Old Man Who Guarded a Lake | Mahabharata",
+    "description": "A burning forest, a deadly serpent, and the one friend who stayed right by Arjuna's side.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
     "category_id": "24",
     "privacy": "public",
     "status": "pending",
     "video_id": null,
     "url": null,
-    "posted_at": null
+    "posted_at": null,
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true
   },
   "instagram": {
-    "caption": "Worth 40 seconds of your time today.\n\nA burning forest, a deadly serpent, and the one friend who stayed right by Arjuna's side.\n\nReal courage is standing tall before the fire even begins.\n\nSend this to the one friend who loves these stories.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "caption": "A burning forest, a deadly serpent, and the one friend who stayed right by Arjuna's side.",
     "share_to_feed": true,
     "status": "pending",
     "media_id": null,

@@ -15,30 +15,25 @@
     "video_url": null
   },
   "youtube": {
-    "title": "Why Arjuna Dropped His Bow | Mahabharata #Shorts",
-    "description": "The strongest warrior alive just dropped his bow. Right before the war began.\n\nCosmic Avatar Krishna rises in the middle to reveal the soul never dies.\n\nWhich story should we animate next? Tell me below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 018/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
-    "tags": [
-      "Mahabharata",
-      "UntoldMahabharata",
-      "Krishna",
-      "Arjuna",
-      "Karna",
-      "IndianEpics",
-      "Storytelling",
-      "Animation",
-      "Kathputli",
-      "DailyWisdom",
-      "Shorts"
-    ],
+    "title": "Why Arjuna Dropped His Bow | Mahabharata",
+    "description": "The strongest warrior alive just dropped his bow. Right before the war began. Cosmic Avatar Krishna rises in the middle.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
     "category_id": "24",
     "privacy": "public",
     "status": "pending",
     "video_id": null,
     "url": null,
-    "posted_at": null
+    "posted_at": null,
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true
   },
   "instagram": {
-    "caption": "You probably heard the epic, not this detail.\n\nThe strongest warrior alive just dropped his bow. Right before the war began.\n\nCosmic Avatar Krishna rises in the middle to reveal the soul never dies.\n\nHeard this growing up, or new to you? Tell me below.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "caption": "The strongest warrior alive just dropped his bow. Right before the war began. Cosmic Avatar Krishna rises in the middle.",
     "share_to_feed": true,
     "status": "pending",
     "media_id": null,

@@ -15,30 +15,25 @@
     "video_url": null
   },
   "youtube": {
-    "title": "The Elephant Who Called for Help | Puranas #Shorts",
-    "description": "A mighty elephant fought a crocodile for a thousand years. He lost—until he lifted one lotus.\n\nHelp arrives the instant we stop relying only on pride.\n\nWhich story should we animate next? Tell me below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Puranas · Episode 043/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #Shorts #IndianEpics #Mythology",
-    "tags": [
-      "Puranas",
-      "IndianMythology",
-      "AncientWisdom",
-      "HinduStories",
-      "Shiva",
-      "IndianEpics",
-      "Storytelling",
-      "Animation",
-      "Kathputli",
-      "DailyWisdom",
-      "Shorts"
-    ],
+    "title": "The Elephant Who Called for Help | Puranas",
+    "description": "A mighty elephant fought a crocodile for a thousand years. He lost—until he lifted one lotus. Help arrives the instant.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
     "category_id": "24",
     "privacy": "public",
     "status": "pending",
     "video_id": null,
     "url": null,
-    "posted_at": null
+    "posted_at": null,
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true
   },
   "instagram": {
-    "caption": "Funny how quietly the best lessons arrive.\n\nA mighty elephant fought a crocodile for a thousand years. He lost—until he lifted one lotus.\n\nHelp arrives the instant we stop relying only on pride.\n\nHeard this growing up, or new to you? Tell me below.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "caption": "A mighty elephant fought a crocodile for a thousand years. He lost—until he lifted one lotus. Help arrives the instant.",
     "share_to_feed": true,
     "status": "pending",
     "media_id": null,

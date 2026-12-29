@@ -15,30 +15,25 @@
     "video_url": null
   },
   "youtube": {
-    "title": "The Seed That Outlived the Flood | Puranas #Shorts",
-    "description": "A tiny fish begged King Manu for just one cup of water. Days later, it grew big enough to save all life.\n\nNever ignore small kindnesses—they carry tomorrow's rescue.\n\nWhich story should we animate next? Tell me below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Puranas · Episode 093/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #Shorts #IndianEpics #Mythology",
-    "tags": [
-      "Puranas",
-      "IndianMythology",
-      "AncientWisdom",
-      "HinduStories",
-      "Shiva",
-      "IndianEpics",
-      "Storytelling",
-      "Animation",
-      "Kathputli",
-      "DailyWisdom",
-      "Shorts"
-    ],
+    "title": "The Seed That Outlived the Flood | Puranas",
+    "description": "A tiny fish begged King Manu for just one cup of water. Days later, it grew big enough to save.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
     "category_id": "24",
     "privacy": "public",
     "status": "pending",
     "video_id": null,
     "url": null,
-    "posted_at": null
+    "posted_at": null,
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true
   },
   "instagram": {
-    "caption": "Funny how quietly the best lessons arrive.\n\nA tiny fish begged King Manu for just one cup of water. Days later, it grew big enough to save all life.\n\nNever ignore small kindnesses—they carry tomorrow's rescue.\n\nHeard this growing up, or new to you? Tell me below.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "caption": "A tiny fish begged King Manu for just one cup of water. Days later, it grew big enough to save.",
     "share_to_feed": true,
     "status": "pending",
     "media_id": null,

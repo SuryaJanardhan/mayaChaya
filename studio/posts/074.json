@@ -15,30 +15,25 @@
     "video_url": null
   },
   "youtube": {
-    "title": "The Shadow on the Flag | Mahabharata #Shorts",
-    "description": "Every warrior stared at Arjuna's chariot banner—because someone invincible sat quietly on top.\n\nWhen Hanuman guards your flag, even thunder holds its breath.\n\nIf this made you pause for a second, share it with someone who'd appreciate it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 074/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
-    "tags": [
-      "Mahabharata",
-      "UntoldMahabharata",
-      "Krishna",
-      "Arjuna",
-      "Karna",
-      "IndianEpics",
-      "Storytelling",
-      "Animation",
-      "Kathputli",
-      "DailyWisdom",
-      "Shorts"
-    ],
+    "title": "The Shadow on the Flag | Mahabharata",
+    "description": "Every warrior stared at Arjuna's chariot banner—because someone invincible sat quietly on top. When Hanuman guards your flag, even thunder.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
     "category_id": "24",
     "privacy": "public",
     "status": "pending",
     "video_id": null,
     "url": null,
-    "posted_at": null
+    "posted_at": null,
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true
   },
   "instagram": {
-    "caption": "Every time I revisit this one, it hits differently.\n\nEvery warrior stared at Arjuna's chariot banner—because someone invincible sat quietly on top.\n\nWhen Hanuman guards your flag, even thunder holds its breath.\n\nSave this for a quiet minute later. Which story next?\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "caption": "Every warrior stared at Arjuna's chariot banner—because someone invincible sat quietly on top. When Hanuman guards your flag, even thunder.",
     "share_to_feed": true,
     "status": "pending",
     "media_id": null,

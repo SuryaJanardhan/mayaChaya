@@ -15,30 +15,25 @@
     "video_url": null
   },
   "youtube": {
-    "title": "The Bridge Built of Floating Names | Ramayana #Shorts",
-    "description": "Heavy rocks sank to the bottom of the sea. Until someone wrote a single name on every stone.\n\nFaith carries what strength alone cannot hold.\n\nHave you heard this version growing up? Drop a note below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Ramayana · Episode 057/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #Shorts #IndianEpics #Mythology",
-    "tags": [
-      "Ramayana",
-      "UntoldRamayana",
-      "Rama",
-      "Hanuman",
-      "Sita",
-      "IndianEpics",
-      "Storytelling",
-      "Animation",
-      "Kathputli",
-      "DailyWisdom",
-      "Shorts"
-    ],
+    "title": "The Bridge Built of Floating Names | Ramayana",
+    "description": "Heavy rocks sank to the bottom of the sea. Until someone wrote a single name on every stone. Faith carries.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
     "category_id": "24",
     "privacy": "public",
     "status": "pending",
     "video_id": null,
     "url": null,
-    "posted_at": null
+    "posted_at": null,
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true
   },
   "instagram": {
-    "caption": "Not a war story — a heart story.\n\nHeavy rocks sank to the bottom of the sea. Until someone wrote a single name on every stone.\n\nFaith carries what strength alone cannot hold.\n\nQuiet reminder for today. Save it if it resonated.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "caption": "Heavy rocks sank to the bottom of the sea. Until someone wrote a single name on every stone. Faith carries.",
     "share_to_feed": true,
     "status": "pending",
     "media_id": null,

@@ -15,30 +15,25 @@
     "video_url": null
   },
   "youtube": {
-    "title": "The Bell Inside the Forest | Puranas #Shorts",
-    "description": "Why do temples ring a brass bell right before offering a quiet prayer?\n\nOne clear ring sweeps scattered thoughts into stillness.\n\nWhich story should we animate next? Tell me below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Puranas · Episode 098/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #Shorts #IndianEpics #Mythology",
-    "tags": [
-      "Puranas",
-      "IndianMythology",
-      "AncientWisdom",
-      "HinduStories",
-      "Shiva",
-      "IndianEpics",
-      "Storytelling",
-      "Animation",
-      "Kathputli",
-      "DailyWisdom",
-      "Shorts"
-    ],
+    "title": "The Bell Inside the Forest | Puranas",
+    "description": "Why do temples ring a brass bell right before offering a quiet prayer? One clear ring sweeps scattered thoughts into stillness.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
     "category_id": "24",
     "privacy": "public",
     "status": "pending",
     "video_id": null,
     "url": null,
-    "posted_at": null
+    "posted_at": null,
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true
   },
   "instagram": {
-    "caption": "You probably heard the epic, not this detail.\n\nWhy do temples ring a brass bell right before offering a quiet prayer?\n\nOne clear ring sweeps scattered thoughts into stillness.\n\nHeard this growing up, or new to you? Tell me below.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "caption": "Why do temples ring a brass bell right before offering a quiet prayer? One clear ring sweeps scattered thoughts into stillness.",
     "share_to_feed": true,
     "status": "pending",
     "media_id": null,

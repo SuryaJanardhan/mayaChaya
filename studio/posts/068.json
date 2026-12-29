@@ -15,30 +15,25 @@
     "video_url": null
   },
   "youtube": {
-    "title": "The Arrow That Never Missed Its Mark | Mahabharata #Shorts",
-    "description": "When Arjuna aimed for the spinning fish's eye, he didn't even look up at the target.\n\nFocus sees the reflection clearly when the mind stops shaking.\n\nWhich story should we animate next? Tell me below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 068/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
-    "tags": [
-      "Mahabharata",
-      "UntoldMahabharata",
-      "Krishna",
-      "Arjuna",
-      "Karna",
-      "IndianEpics",
-      "Storytelling",
-      "Animation",
-      "Kathputli",
-      "DailyWisdom",
-      "Shorts"
-    ],
+    "title": "The Arrow That Never Missed Its Mark | Mahabharata",
+    "description": "When Arjuna aimed for the spinning fish's eye, he didn't even look up at the target.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
     "category_id": "24",
     "privacy": "public",
     "status": "pending",
     "video_id": null,
     "url": null,
-    "posted_at": null
+    "posted_at": null,
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true
   },
   "instagram": {
-    "caption": "You probably heard the epic, not this detail.\n\nWhen Arjuna aimed for the spinning fish's eye, he didn't even look up at the target.\n\nFocus sees the reflection clearly when the mind stops shaking.\n\nHeard this growing up, or new to you? Tell me below.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "caption": "When Arjuna aimed for the spinning fish's eye, he didn't even look up at the target.",
     "share_to_feed": true,
     "status": "pending",
     "media_id": null,

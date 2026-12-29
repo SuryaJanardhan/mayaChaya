@@ -15,30 +15,25 @@
     "video_url": null
   },
   "youtube": {
-    "title": "The Tears of Gandhari | Mahabharata #Shorts",
-    "description": "A blindfolded queen cursed the god of the universe. And Krishna smiled and accepted it.\n\nEven the divine bows to a mother's true grief.\n\nIf this made you pause for a second, share it with someone who'd appreciate it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 034/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
-    "tags": [
-      "Mahabharata",
-      "UntoldMahabharata",
-      "Krishna",
-      "Arjuna",
-      "Karna",
-      "IndianEpics",
-      "Storytelling",
-      "Animation",
-      "Kathputli",
-      "DailyWisdom",
-      "Shorts"
-    ],
+    "title": "The Tears of Gandhari | Mahabharata",
+    "description": "A blindfolded queen cursed the god of the universe. And Krishna smiled and accepted it. Even the divine bows to.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
     "category_id": "24",
     "privacy": "public",
     "status": "pending",
     "video_id": null,
     "url": null,
-    "posted_at": null
+    "posted_at": null,
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true
   },
   "instagram": {
-    "caption": "Every time I revisit this one, it hits differently.\n\nA blindfolded queen cursed the god of the universe. And Krishna smiled and accepted it.\n\nEven the divine bows to a mother's true grief.\n\nSave this for a quiet minute later. Which story next?\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "caption": "A blindfolded queen cursed the god of the universe. And Krishna smiled and accepted it. Even the divine bows to.",
     "share_to_feed": true,
     "status": "pending",
     "media_id": null,

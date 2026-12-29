@@ -15,30 +15,25 @@
     "video_url": null
   },
   "youtube": {
-    "title": "The Mountain Held on One Little Finger | Puranas #Shorts",
-    "description": "Seven days of roaring rain flooded an entire village. One boy lifted a mountain to keep them dry.\n\nReal power is gentle protection for everyone beneath you.\n\nSimple line, deep meaning. Curious how you read it.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Puranas · Episode 045/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #Shorts #IndianEpics #Mythology",
-    "tags": [
-      "Puranas",
-      "IndianMythology",
-      "AncientWisdom",
-      "HinduStories",
-      "Shiva",
-      "IndianEpics",
-      "Storytelling",
-      "Animation",
-      "Kathputli",
-      "DailyWisdom",
-      "Shorts"
-    ],
+    "title": "The Mountain Held on One Little Finger | Puranas",
+    "description": "Seven days of roaring rain flooded an entire village. One boy lifted a mountain to keep them dry. Real power.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
     "category_id": "24",
     "privacy": "public",
     "status": "pending",
     "video_id": null,
     "url": null,
-    "posted_at": null
+    "posted_at": null,
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true
   },
   "instagram": {
-    "caption": "Still thinking about this story today.\n\nSeven days of roaring rain flooded an entire village. One boy lifted a mountain to keep them dry.\n\nReal power is gentle protection for everyone beneath you.\n\nSend this to the one friend who loves these stories.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "caption": "Seven days of roaring rain flooded an entire village. One boy lifted a mountain to keep them dry. Real power.",
     "share_to_feed": true,
     "status": "pending",
     "media_id": null,

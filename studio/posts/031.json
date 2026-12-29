@@ -15,30 +15,25 @@
     "video_url": null
   },
   "youtube": {
-    "title": "The Unseen Arrow of Barbarika | Mahabharata #Shorts",
-    "description": "One warrior could end the entire eighteen-day war in sixty seconds. With just three arrows.\n\nWhy Krishna stopped him from ever joining Kurukshetra.\n\nWhat part stayed with you most? Let me know in the comments.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 031/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
-    "tags": [
-      "Mahabharata",
-      "UntoldMahabharata",
-      "Krishna",
-      "Arjuna",
-      "Karna",
-      "IndianEpics",
-      "Storytelling",
-      "Animation",
-      "Kathputli",
-      "DailyWisdom",
-      "Shorts"
-    ],
+    "title": "The Unseen Arrow of Barbarika | Mahabharata",
+    "description": "One warrior could end the entire eighteen-day war in sixty seconds. With just three arrows. Why Krishna stopped him from.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
     "category_id": "24",
     "privacy": "public",
     "status": "pending",
     "video_id": null,
     "url": null,
-    "posted_at": null
+    "posted_at": null,
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true
   },
   "instagram": {
-    "caption": "Most people skip this moment.\n\nOne warrior could end the entire eighteen-day war in sixty seconds. With just three arrows.\n\nWhy Krishna stopped him from ever joining Kurukshetra.\n\nWhat's your take on this moment? Drop it below.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "caption": "One warrior could end the entire eighteen-day war in sixty seconds. With just three arrows. Why Krishna stopped him from.",
     "share_to_feed": true,
     "status": "pending",
     "media_id": null,

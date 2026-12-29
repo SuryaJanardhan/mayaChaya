@@ -15,30 +15,25 @@
     "video_url": null
   },
   "youtube": {
-    "title": "The Question That Saved Four Lives | Mahabharata #Shorts",
-    "description": "All four of Yudhishthira's brothers lay dead by a glowing lake. One answer could bring only one back.\n\nWisdom chooses fairness over personal favorite.\n\nWhat part stayed with you most? Let me know in the comments.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 026/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
-    "tags": [
-      "Mahabharata",
-      "UntoldMahabharata",
-      "Krishna",
-      "Arjuna",
-      "Karna",
-      "IndianEpics",
-      "Storytelling",
-      "Animation",
-      "Kathputli",
-      "DailyWisdom",
-      "Shorts"
-    ],
+    "title": "The Question That Saved Four Lives | Mahabharata",
+    "description": "All four of Yudhishthira's brothers lay dead by a glowing lake. One answer could bring only one back. Wisdom chooses.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
     "category_id": "24",
     "privacy": "public",
     "status": "pending",
     "video_id": null,
     "url": null,
-    "posted_at": null
+    "posted_at": null,
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true
   },
   "instagram": {
-    "caption": "A quick pause in the middle of a noisy day.\n\nAll four of Yudhishthira's brothers lay dead by a glowing lake. One answer could bring only one back.\n\nWisdom chooses fairness over personal favorite.\n\nWhat's your take on this moment? Drop it below.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "caption": "All four of Yudhishthira's brothers lay dead by a glowing lake. One answer could bring only one back. Wisdom chooses.",
     "share_to_feed": true,
     "status": "pending",
     "media_id": null,

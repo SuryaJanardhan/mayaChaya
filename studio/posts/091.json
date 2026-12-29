@@ -15,30 +15,25 @@
     "video_url": null
   },
   "youtube": {
-    "title": "The Giant Who Forgot How to Wake | Puranas #Shorts",
-    "description": "When the whole universe flooded into silent darkness, Vishnu rested calmly on a single tiny banyan leaf.\n\nEven when everything ends, calm awareness begins again.\n\nWhat part stayed with you most? Let me know in the comments.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Puranas · Episode 091/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #Shorts #IndianEpics #Mythology",
-    "tags": [
-      "Puranas",
-      "IndianMythology",
-      "AncientWisdom",
-      "HinduStories",
-      "Shiva",
-      "IndianEpics",
-      "Storytelling",
-      "Animation",
-      "Kathputli",
-      "DailyWisdom",
-      "Shorts"
-    ],
+    "title": "The Giant Who Forgot How to Wake | Puranas",
+    "description": "When the whole universe flooded into silent darkness, Vishnu rested calmly on a single tiny banyan leaf.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
     "category_id": "24",
     "privacy": "public",
     "status": "pending",
     "video_id": null,
     "url": null,
-    "posted_at": null
+    "posted_at": null,
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true
   },
   "instagram": {
-    "caption": "Most people skip this moment.\n\nWhen the whole universe flooded into silent darkness, Vishnu rested calmly on a single tiny banyan leaf.\n\nEven when everything ends, calm awareness begins again.\n\nWhat's your take on this moment? Drop it below.\n\n#Puranas #IndianMythology #AncientWisdom #HinduStories #Shiva #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "caption": "When the whole universe flooded into silent darkness, Vishnu rested calmly on a single tiny banyan leaf.",
     "share_to_feed": true,
     "status": "pending",
     "media_id": null,

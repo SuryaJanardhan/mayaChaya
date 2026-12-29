@@ -15,30 +15,25 @@
     "video_url": null
   },
   "youtube": {
-    "title": "The Mirror in Sita's Garden | Ramayana #Shorts",
-    "description": "Hanuman could have carried Sita home on his shoulders that very night. Why did she say no?\n\nDignity matters more than a quick escape.\n\nWhich story should we animate next? Tell me below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Ramayana · Episode 058/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #Shorts #IndianEpics #Mythology",
-    "tags": [
-      "Ramayana",
-      "UntoldRamayana",
-      "Rama",
-      "Hanuman",
-      "Sita",
-      "IndianEpics",
-      "Storytelling",
-      "Animation",
-      "Kathputli",
-      "DailyWisdom",
-      "Shorts"
-    ],
+    "title": "The Mirror in Sita's Garden | Ramayana",
+    "description": "Hanuman could have carried Sita home on his shoulders that very night. Why did she say no? Dignity matters more.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
     "category_id": "24",
     "privacy": "public",
     "status": "pending",
     "video_id": null,
     "url": null,
-    "posted_at": null
+    "posted_at": null,
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true
   },
   "instagram": {
-    "caption": "You probably heard the epic, not this detail.\n\nHanuman could have carried Sita home on his shoulders that very night. Why did she say no?\n\nDignity matters more than a quick escape.\n\nHeard this growing up, or new to you? Tell me below.\n\n#Ramayana #UntoldRamayana #Rama #Hanuman #Sita #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "caption": "Hanuman could have carried Sita home on his shoulders that very night. Why did she say no? Dignity matters more.",
     "share_to_feed": true,
     "status": "pending",
     "media_id": null,

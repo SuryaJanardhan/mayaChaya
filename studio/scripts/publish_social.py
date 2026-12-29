@@ -139,20 +139,33 @@ def upload_youtube(manifest: dict, video_url: str) -> tuple[str, str]:
     with tempfile.TemporaryDirectory(prefix="mc_yt_") as td:
         mp4 = Path(td) / f"{manifest['id']}.mp4"
         download_file(video_url, mp4)
+        snippet = {
+            "title": y["title"][:100],
+            "description": y["description"],
+            "categoryId": y.get("category_id", "24"),
+            "defaultLanguage": y.get("default_language", "en"),
+            "defaultAudioLanguage": y.get("default_audio_language", "en"),
+        }
+        if y.get("tags"):
+            snippet["tags"] = y["tags"]
         body = {
-            "snippet": {
-                "title": y["title"][:100],
-                "description": y["description"],
-                "tags": y.get("tags", []),
-                "categoryId": y.get("category_id", "24"),
-            },
+            "snippet": snippet,
             "status": {
                 "privacyStatus": y.get("privacy", "public"),
+                "license": y.get("license", "youtube"),
+                "embeddable": bool(y.get("embeddable", True)),
+                "publicStatsViewable": bool(y.get("public_stats_viewable", True)),
                 "selfDeclaredMadeForKids": False,
+                "containsSyntheticMedia": bool(y.get("contains_synthetic_media", False)),
             },
         }
         media = MediaFileUpload(str(mp4), mimetype="video/mp4", resumable=True)
-        resp = yt.videos().insert(part="snippet,status", body=body, media_body=media).execute()
+        resp = yt.videos().insert(
+            part="snippet,status",
+            body=body,
+            media_body=media,
+            notifySubscribers=bool(y.get("notify_subscribers", True)),
+        ).execute()
         vid = resp["id"]
         return vid, f"https://youtube.com/shorts/{vid}"
 

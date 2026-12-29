@@ -15,30 +15,25 @@
     "video_url": null
   },
   "youtube": {
-    "title": "The Armor Given Away | Mahabharata #Shorts",
-    "description": "Karna knew the beggar at his door was a disguised god coming to steal his life. He still smiled and gave it.\n\nGenerosity greater than survival itself.\n\nWhich story should we animate next? Tell me below.\n\n—\nOriginal 2D Kathputli-style animation crafted in-house for mayaChaya.\nSeries: Mahabharata · Episode 023/100\nAudio: Locally synthesized narration + original/public-domain ambient music.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #Shorts #IndianEpics #Mythology",
-    "tags": [
-      "Mahabharata",
-      "UntoldMahabharata",
-      "Krishna",
-      "Arjuna",
-      "Karna",
-      "IndianEpics",
-      "Storytelling",
-      "Animation",
-      "Kathputli",
-      "DailyWisdom",
-      "Shorts"
-    ],
+    "title": "The Armor Given Away | Mahabharata",
+    "description": "Karna knew the beggar at his door was a disguised god coming to steal his life.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
     "category_id": "24",
     "privacy": "public",
     "status": "pending",
     "video_id": null,
     "url": null,
-    "posted_at": null
+    "posted_at": null,
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true
   },
   "instagram": {
-    "caption": "Funny how quietly the best lessons arrive.\n\nKarna knew the beggar at his door was a disguised god coming to steal his life. He still smiled and gave it.\n\nGenerosity greater than survival itself.\n\nHeard this growing up, or new to you? Tell me below.\n\n#Mahabharata #UntoldMahabharata #Krishna #Arjuna #Karna #IndianEpics #Storytelling #Animation #Kathputli #Reels #Explore",
+    "caption": "Karna knew the beggar at his door was a disguised god coming to steal his life.",
     "share_to_feed": true,
     "status": "pending",
     "media_id": null,
