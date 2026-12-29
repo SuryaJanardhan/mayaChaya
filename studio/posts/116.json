@@ -1,0 +1,46 @@
+{
+  "id": "116",
+  "script_id": "116",
+  "sheet": 3,
+  "series": "Ramayana",
+  "title": "The Wife Who Warned a Proud King",
+  "subtitle": "Untold Ramayana",
+  "hook": "Even the wisest queen in Lanka knew that brilliance without humility eventually turns every palace into dust.",
+  "catch": "Listen hardest to the person who loves you enough to say no.",
+  "local_render": "studio/out/sheet3/epic-short-116.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s3",
+    "object_path": "epic-short-116.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Wife Who Warned a Proud King | Ramayana",
+    "description": "Even the wisest queen in Lanka knew that brilliance without humility eventually turns every palace into dust. Listen hardest to.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Even the wisest queen in Lanka knew that brilliance without humility eventually turns every palace into dust. Listen hardest to.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

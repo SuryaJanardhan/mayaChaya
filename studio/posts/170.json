@@ -1,0 +1,46 @@
+{
+  "id": "170",
+  "script_id": "170",
+  "sheet": 4,
+  "series": "Mahabharata",
+  "title": "The Minister Who Left No Bitter Word",
+  "subtitle": "Untold Mahabharata",
+  "hook": "Years later in deep forest stillness, aging Vidura closed his eyes peacefully having spoken truth without hatred.",
+  "catch": "Speak clearly, stay kind, and let go of whether the room agrees.",
+  "local_render": "studio/out/sheet4/epic-short-170.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s4",
+    "object_path": "epic-short-170.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Minister Who Left No Bitter Word | Mahabharata",
+    "description": "Years later in deep forest stillness, aging Vidura closed his eyes peacefully having spoken truth without hatred. Speak clearly, stay.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Years later in deep forest stillness, aging Vidura closed his eyes peacefully having spoken truth without hatred. Speak clearly, stay.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

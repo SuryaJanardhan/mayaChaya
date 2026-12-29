@@ -1,0 +1,2355 @@
+{
+  "version": 1,
+  "sheet": 3,
+  "bucket": "mayachaya-shorts-s3",
+  "total": 50,
+  "scripts": [
+    {
+      "id": "101",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Sundara Kanda",
+      "partBadge": "PART 1/5",
+      "title": "Before the Leap Across the Sea",
+      "subtitle": "Untold Ramayana",
+      "set": "ocean_shore",
+      "characters": [
+        "guardian_gold",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "HANUMAN",
+        "JAMBAVAN"
+      ],
+      "props": [
+        "gada_gold",
+        "diya_stand"
+      ],
+      "vfx": [
+        "water_ripples",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 45
+      },
+      "dialogues": [
+        "Standing at the edge of the endless ocean, Hanuman forgot how wide his own wings of faith truly were.",
+        "Jambavan spoke softly about the day young Hanuman reached for the rising sun without fear.",
+        "One calm breath later, the hesitation vanished and the ocean looked small enough to cross.",
+        "Remind someone of their quiet strength before they doubt themselves."
+      ],
+      "caption_20w": "Standing at the edge of the endless ocean, Hanuman forgot how wide his own wings of faith truly were. Remind."
+    },
+    {
+      "id": "102",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Sundara Kanda",
+      "partBadge": "PART 2/5",
+      "title": "The Golden Mountain in the Waves",
+      "subtitle": "Untold Ramayana",
+      "set": "ocean_shore",
+      "characters": [
+        "guardian_gold",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "HANUMAN",
+        "MAINAKA"
+      ],
+      "props": [
+        "floating_stone"
+      ],
+      "vfx": [
+        "water_ripples",
+        "sparks"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 54
+      },
+      "dialogues": [
+        "Midway over the dark ocean, a golden mountain rose from the waves and offered Hanuman a quiet place to rest.",
+        "Mainaka remembered old kindness shown to his father and begged Hanuman to stay just a moment.",
+        "Hanuman touched the peak respectfully with one hand and flew on, saying rest waits until duty is done.",
+        "Gratitude is honoring kindness without losing sight of your promise."
+      ],
+      "caption_20w": "Midway over the dark ocean, a golden mountain rose from the waves and offered Hanuman a quiet place to rest."
+    },
+    {
+      "id": "103",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Sundara Kanda",
+      "partBadge": "PART 3/5",
+      "title": "The Test of the Expanding Mouth",
+      "subtitle": "Untold Ramayana",
+      "set": "ocean_shore",
+      "characters": [
+        "guardian_gold",
+        "warrior_dark_bronze"
+      ],
+      "nameTags": [
+        "HANUMAN",
+        "SURASA"
+      ],
+      "props": [
+        "gada_gold"
+      ],
+      "vfx": [
+        "glow_burst",
+        "water_ripples"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 63
+      },
+      "dialogues": [
+        "A giant shadow blocked Hanuman's flight above the sea, demanding he pass through her mouth before continuing.",
+        "Every time Hanuman grew taller, Surasa opened her jaws twice as wide to swallow him whole.",
+        "With a quiet smile he shrank to the size of a thumb, slipped in and out, and earned her blessing.",
+        "Wisdom wins faster than raw strength when a gentle mind stays calm."
+      ],
+      "caption_20w": "A giant shadow blocked Hanuman's flight above the sea, demanding he pass through her mouth before continuing. Wisdom wins faster."
+    },
+    {
+      "id": "104",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Sundara Kanda",
+      "partBadge": "PART 4/5",
+      "title": "The Gatekeeper Who Bowed First",
+      "subtitle": "Untold Ramayana",
+      "set": "golden_citadel",
+      "characters": [
+        "guardian_gold",
+        "fierce_goddess"
+      ],
+      "nameTags": [
+        "HANUMAN",
+        "LANKINI"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "sparks",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 0
+      },
+      "dialogues": [
+        "At midnight before the golden walls of Lanka, a fierce guardian stopped Hanuman from taking a single step inside.",
+        "Lankini swung her heavy arm to defend the citadel, yet felt her strength fade at Hanuman's steady blow.",
+        "She remembered an ancient prophecy: the day a humble messenger defeats her, pride's reign begins to end.",
+        "Sometimes a defeat is really the sign that truth has finally arrived."
+      ],
+      "caption_20w": "At midnight before the golden walls of Lanka, a fierce guardian stopped Hanuman from taking a single step inside. Sometimes."
+    },
+    {
+      "id": "105",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Sundara Kanda",
+      "partBadge": "PART 5/5",
+      "title": "Hope Found Under the Ashoka Tree",
+      "subtitle": "Untold Ramayana",
+      "set": "forest_ashram",
+      "characters": [
+        "guardian_gold",
+        "woman_grace"
+      ],
+      "nameTags": [
+        "HANUMAN",
+        "SITA"
+      ],
+      "props": [
+        "banyan_tree",
+        "diya_stand"
+      ],
+      "vfx": [
+        "petals",
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 9
+      },
+      "dialogues": [
+        "Hidden among flowering branches at dawn, Hanuman whispered Rama's quiet name to a captive queen who refused to lose hope.",
+        "Sita looked up through gentle tears, afraid the song might be only another cruel dream of Lanka.",
+        "When the humble messenger bowed softly below, sorrow slowly turned into the first spark of courage.",
+        "One small voice of truth can keep a heavy heart alive through darkness."
+      ],
+      "caption_20w": "Hidden among flowering branches at dawn, Hanuman whispered Rama's quiet name to a captive queen who refused to lose hope."
+    },
+    {
+      "id": "106",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Kishkindha",
+      "partBadge": "PART 1/5",
+      "title": "The Hermit's Simple Prayer",
+      "subtitle": "Untold Ramayana",
+      "set": "forest_ashram",
+      "characters": [
+        "royal_blue_archer",
+        "elder_queen"
+      ],
+      "nameTags": [
+        "RAMA",
+        "SHABARI"
+      ],
+      "props": [
+        "bow_gold",
+        "diya_stand"
+      ],
+      "vfx": [
+        "petals",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 18
+      },
+      "dialogues": [
+        "For decades an elderly woman swept a forest path every sunrise, trusting a single promise from her departed teacher.",
+        "No royal trumpets announced Rama's arrival, only warm dust under tired feet and the scent of wild flowers.",
+        "Shabari folded her trembling hands in gratitude and realized a lifetime of quiet waiting had been enough.",
+        "True devotion does not build palaces; it simply keeps the doorway ready."
+      ],
+      "caption_20w": "For decades an elderly woman swept a forest path every sunrise, trusting a single promise from her departed teacher. True."
+    },
+    {
+      "id": "107",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Kishkindha",
+      "partBadge": "PART 2/5",
+      "title": "The Broken Friendship of Two Kings",
+      "subtitle": "Untold Ramayana",
+      "set": "mountain_sunburst",
+      "characters": [
+        "guardian_gold",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "HANUMAN",
+        "SUGRIVA"
+      ],
+      "props": [
+        "gada_gold"
+      ],
+      "vfx": [
+        "sand_drift"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 27
+      },
+      "dialogues": [
+        "Two brothers who once shared every burden turned into bitter rivals over a single misunderstanding inside a dark cave.",
+        "One brother waited outside believing the worst; the other returned believing he had been betrayed.",
+        "Before anger divides two loyal hearts, a single honest conversation could have saved an entire kingdom.",
+        "Silence after a mistake grows louder than the mistake itself."
+      ],
+      "caption_20w": "Two brothers who once shared every burden turned into bitter rivals over a single misunderstanding inside a dark cave. Silence."
+    },
+    {
+      "id": "108",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Kishkindha",
+      "partBadge": "PART 3/5",
+      "title": "Seven Palms in One Breath",
+      "subtitle": "Untold Ramayana",
+      "set": "forest_ashram",
+      "characters": [
+        "royal_blue_archer",
+        "lakshmana_guard"
+      ],
+      "nameTags": [
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "props": [
+        "bow_gold"
+      ],
+      "vfx": [
+        "rays",
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 36
+      },
+      "dialogues": [
+        "Sugriva doubted whether a gentle exiled prince could ever stand against a warrior who shook mountains with his roar.",
+        "Rama lifted his golden bow without a word and loosed one steady arrow toward seven ancient palm trees.",
+        "The arrow swept straight through every trunk, circled the earth softly, and returned gently to his quiver.",
+        "Quiet strength never boasts; it answers doubt with a single calm act."
+      ],
+      "caption_20w": "Sugriva doubted whether a gentle exiled prince could ever stand against a warrior who shook mountains with his roar. Quiet."
+    },
+    {
+      "id": "109",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Kishkindha",
+      "partBadge": "PART 4/5",
+      "title": "The Rainy Season of Waiting",
+      "subtitle": "Untold Ramayana",
+      "set": "mountain_sunburst",
+      "characters": [
+        "royal_blue_archer",
+        "lakshmana_guard"
+      ],
+      "nameTags": [
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "props": [
+        "bow_gold"
+      ],
+      "vfx": [
+        "rain",
+        "lightning"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 45
+      },
+      "dialogues": [
+        "When monsoon clouds drowned every forest road, Rama sat on a silent cliff counting raindrops and waiting for a promise.",
+        "Lakshmana urged him to demand answers at once as lightning split the night sky across the peaks.",
+        "Rama laid a calm hand on his brother's shoulder, trusting that loyal friends remember when the rain clears.",
+        "Patience during silence tests love more deeply than action during battle."
+      ],
+      "caption_20w": "When monsoon clouds drowned every forest road, Rama sat on a silent cliff counting raindrops and waiting for a promise."
+    },
+    {
+      "id": "110",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Kishkindha",
+      "partBadge": "PART 5/5",
+      "title": "The Wings That Returned at the Shore",
+      "subtitle": "Untold Ramayana",
+      "set": "ocean_shore",
+      "characters": [
+        "winged_messenger",
+        "guardian_gold"
+      ],
+      "nameTags": [
+        "SAMPATI",
+        "HANUMAN"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "rays",
+        "water_ripples"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 54
+      },
+      "dialogues": [
+        "An old wingless bird sitting quietly on a sea cliff heard Rama's story and felt a miracle stir inside him.",
+        "Long ago Sampati burned his own wings shielding his younger brother from the blazing midday sun.",
+        "The moment he pointed across the waves toward Lanka, fresh golden feathers began to grow along his back.",
+        "Helping someone else's purpose can heal wounds you thought would stay forever."
+      ],
+      "caption_20w": "An old wingless bird sitting quietly on a sea cliff heard Rama's story and felt a miracle stir inside him."
+    },
+    {
+      "id": "111",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Vibhishana",
+      "partBadge": "PART 1/5",
+      "title": "One Honest Voice in a Loud Court",
+      "subtitle": "Untold Ramayana",
+      "set": "golden_citadel",
+      "characters": [
+        "warrior_dark_bronze",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "RAVANA",
+        "VIBHISHANA"
+      ],
+      "props": [
+        "sword_curved",
+        "diya_stand"
+      ],
+      "vfx": [
+        "embers"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 63
+      },
+      "dialogues": [
+        "Inside a hall cheering for pride, one younger brother stood alone and begged the king to choose peace over ruin.",
+        "Every advisor promised victory against two forest princes; only Vibhishana spoke of dharma and mercy.",
+        "The king laughed louder than ever, proving that pride goes deaf long before it falls.",
+        "Honesty is rarest when the entire room rewards applause."
+      ],
+      "caption_20w": "Inside a hall cheering for pride, one younger brother stood alone and begged the king to choose peace over ruin."
+    },
+    {
+      "id": "112",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Vibhishana",
+      "partBadge": "PART 2/5",
+      "title": "Walking Away From a Golden Palace",
+      "subtitle": "Untold Ramayana",
+      "set": "golden_citadel",
+      "characters": [
+        "sage_elder",
+        "warrior_dark_bronze"
+      ],
+      "nameTags": [
+        "VIBHISHANA",
+        "RAVANA"
+      ],
+      "props": [
+        "royal_crown"
+      ],
+      "vfx": [
+        "sparks"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 0
+      },
+      "dialogues": [
+        "When counsel was met with insult, Vibhishana set down his royal privilege and walked out into the dark night sky.",
+        "He glanced back once at the glowing spires where he had grown up, praying his brother would still listen.",
+        "Nothing shone brighter than his calm step forward into an uncertain sea.",
+        "Leaving comfort for conscience takes more courage than winning a throne."
+      ],
+      "caption_20w": "When counsel was met with insult, Vibhishana set down his royal privilege and walked out into the dark night sky."
+    },
+    {
+      "id": "113",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Vibhishana",
+      "partBadge": "PART 3/5",
+      "title": "The Spy Who Asked for Shelter",
+      "subtitle": "Untold Ramayana",
+      "set": "ocean_shore",
+      "characters": [
+        "royal_blue_archer",
+        "lakshmana_guard"
+      ],
+      "nameTags": [
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "props": [
+        "bow_gold"
+      ],
+      "vfx": [
+        "water_ripples",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 9
+      },
+      "dialogues": [
+        "Every captain warned Rama not to shelter the brother of their enemy at the shore before crossing to Lanka.",
+        "Voices argued fiercely about traps and spies until the sea breeze fell strangely quiet around Rama.",
+        "He answered simply: whoever comes seeking refuge with open hands is already under my protection.",
+        "Compassion sees the person asking for help, not just the camp they left."
+      ],
+      "caption_20w": "Every captain warned Rama not to shelter the brother of their enemy at the shore before crossing to Lanka. Compassion."
+    },
+    {
+      "id": "114",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Vibhishana",
+      "partBadge": "PART 4/5",
+      "title": "The Promise Made Before Victory",
+      "subtitle": "Untold Ramayana",
+      "set": "ocean_shore",
+      "characters": [
+        "royal_blue_archer",
+        "guardian_gold"
+      ],
+      "nameTags": [
+        "RAMA",
+        "HANUMAN"
+      ],
+      "props": [
+        "royal_crown",
+        "kalash_pot"
+      ],
+      "vfx": [
+        "divine_aura_rings"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 18
+      },
+      "dialogues": [
+        "Before a single bridge stone touched the ocean, Rama poured sacred seawater over Vibhishana and named him king of Lanka.",
+        "Warriors blinked in surprise, asking how a throne could be given while its walls still stood undefeated.",
+        "Rama smiled: when righteousness walks ahead, victory simply follows the path.",
+        "True leaders honor loyalty before the reward is even safe to hold."
+      ],
+      "caption_20w": "Before a single bridge stone touched the ocean, Rama poured sacred seawater over Vibhishana and named him king of Lanka."
+    },
+    {
+      "id": "115",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Vibhishana",
+      "partBadge": "PART 5/5",
+      "title": "A Brother's Quiet Last Respect",
+      "subtitle": "Untold Ramayana",
+      "set": "battlefield_dusk",
+      "characters": [
+        "sage_elder",
+        "royal_blue_archer"
+      ],
+      "nameTags": [
+        "VIBHISHANA",
+        "RAMA"
+      ],
+      "props": [
+        "homa_fire"
+      ],
+      "vfx": [
+        "embers"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 27
+      },
+      "dialogues": [
+        "After the battle ended, Vibhishana hesitated beside the silent king, unsure whether an enemy deserved sacred final rites.",
+        "Memories of harsh words and broken counsel lingered heavy in the smoky twilight air.",
+        "Rama stepped beside him softly: enmities end at death; honor your brother now as kin.",
+        "When anger ends with life, only dignity and mercy should remain."
+      ],
+      "caption_20w": "After the battle ended, Vibhishana hesitated beside the silent king, unsure whether an enemy deserved sacred final rites. When anger."
+    },
+    {
+      "id": "116",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Lanka Before War",
+      "partBadge": "PART 1/5",
+      "title": "The Wife Who Warned a Proud King",
+      "subtitle": "Untold Ramayana",
+      "set": "golden_citadel",
+      "characters": [
+        "elder_queen",
+        "warrior_dark_bronze"
+      ],
+      "nameTags": [
+        "MANDODARI",
+        "RAVANA"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "embers"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 36
+      },
+      "dialogues": [
+        "Even the wisest queen in Lanka knew that brilliance without humility eventually turns every palace into dust.",
+        "Mandodari bowed softly beside the golden pillar and reminded the king of all he already possessed.",
+        "Her voice carried no anger, only grief for a noble scholar captured by his own stubbornness.",
+        "Listen hardest to the person who loves you enough to say no."
+      ],
+      "caption_20w": "Even the wisest queen in Lanka knew that brilliance without humility eventually turns every palace into dust. Listen hardest to."
+    },
+    {
+      "id": "117",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Lanka Before War",
+      "partBadge": "PART 2/5",
+      "title": "The Golden City Built of Fear",
+      "subtitle": "Untold Ramayana",
+      "set": "golden_citadel",
+      "characters": [
+        "warrior_dark_bronze",
+        "guardian_gold"
+      ],
+      "nameTags": [
+        "RAVANA",
+        "HANUMAN"
+      ],
+      "props": [
+        "sword_curved"
+      ],
+      "vfx": [
+        "sparks"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 45
+      },
+      "dialogues": [
+        "Lanka glittered with gold taller than clouds, yet its guards trembled behind high walls at the sight of one calm visitor.",
+        "Wealth dressed every balcony and jewel lit every road, yet no song inside the hall sounded peaceful.",
+        "Hanuman stood unbound in spirit, proving freedom lives inside the heart long before chains break.",
+        "Anything built on fear starts shaking the moment courage knocks."
+      ],
+      "caption_20w": "Lanka glittered with gold taller than clouds, yet its guards trembled behind high walls at the sight of one calm."
+    },
+    {
+      "id": "118",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Lanka Before War",
+      "partBadge": "PART 3/5",
+      "title": "The Messenger Who Burned No Innocents",
+      "subtitle": "Untold Ramayana",
+      "set": "golden_citadel",
+      "characters": [
+        "guardian_gold",
+        "warrior_dark_bronze"
+      ],
+      "nameTags": [
+        "HANUMAN",
+        "RAVANA"
+      ],
+      "props": [
+        "gada_gold"
+      ],
+      "vfx": [
+        "embers",
+        "sparks"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 54
+      },
+      "dialogues": [
+        "Even when flames leaped across the arrogant towers of Lanka, Hanuman checked anxiously to make sure one quiet grove stayed safe.",
+        "He hurried straight back to the ashoka garden, relieved to see the cool green leaves untouched.",
+        "Destroying pride never requires harming the gentle souls trapped inside it.",
+        "Real power always remembers whom to protect even inside a storm."
+      ],
+      "caption_20w": "Even when flames leaped across the arrogant towers of Lanka, Hanuman checked anxiously to make sure one quiet grove stayed."
+    },
+    {
+      "id": "119",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Lanka Before War",
+      "partBadge": "PART 4/5",
+      "title": "The Brother Who Asked for Sleep",
+      "subtitle": "Untold Ramayana",
+      "set": "golden_citadel",
+      "characters": [
+        "warrior_dark_bronze",
+        "elder_queen"
+      ],
+      "nameTags": [
+        "KUMBHAKARNA",
+        "MANDODARI"
+      ],
+      "props": [
+        "royal_crown"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 63
+      },
+      "dialogues": [
+        "Giant Kumbhakarna knew his elder brother's path was wrong, yet still rose quietly from slumber when called to protect his family.",
+        "He begged the king one last time to return Sita and save the city from pointless sorrow.",
+        "When refused, he lowered his massive head and walked out to meet fate without bitterness.",
+        "Loyalty without wisdom becomes the saddest kind of tragedy."
+      ],
+      "caption_20w": "Giant Kumbhakarna knew his elder brother's path was wrong, yet still rose quietly from slumber when called to protect his."
+    },
+    {
+      "id": "120",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Lanka Before War",
+      "partBadge": "PART 5/5",
+      "title": "The Morning Before the Final Arrow",
+      "subtitle": "Untold Ramayana",
+      "set": "battlefield_dusk",
+      "characters": [
+        "royal_blue_archer",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "RAMA",
+        "AGASTYA"
+      ],
+      "props": [
+        "bow_gold",
+        "scroll_granth"
+      ],
+      "vfx": [
+        "rays",
+        "sand_drift"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 0
+      },
+      "dialogues": [
+        "Exhausted before the decisive duel, Rama paused in silence as Sage Agastya offered him a sunlit hymn of inner steadiness.",
+        "No steel sparkled in the sage's hands, only three slow breaths and an ancient prayer to the dawn.",
+        "Warm light brushed Rama's shoulders, reminding him victory begins calmly inside.",
+        "Before facing the hardest storm, steady your mind before lifting your weapon."
+      ],
+      "caption_20w": "Exhausted before the decisive duel, Rama paused in silence as Sage Agastya offered him a sunlit hymn of inner steadiness."
+    },
+    {
+      "id": "121",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Return to Ayodhya",
+      "partBadge": "PART 1/5",
+      "title": "Counting Every Day of Exile",
+      "subtitle": "Untold Ramayana",
+      "set": "banyan_village",
+      "characters": [
+        "prince_tan",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "BHARATA",
+        "VASISHTHA"
+      ],
+      "props": [
+        "paduka_sandals",
+        "diya_stand"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 9
+      },
+      "dialogues": [
+        "Fourteen long years passed in a simple mud hut just outside Ayodhya while a golden throne waited untouched inside.",
+        "Every dusk Bharata bowed before his brother's wooden sandals and asked whether the people were safe.",
+        "Never once did he wear the crown that everyone around him begged him to claim.",
+        "Selfless love counts days not for reward, only to welcome another home."
+      ],
+      "caption_20w": "Fourteen long years passed in a simple mud hut just outside Ayodhya while a golden throne waited untouched inside. Selfless."
+    },
+    {
+      "id": "122",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Return to Ayodhya",
+      "partBadge": "PART 2/5",
+      "title": "First Lamp Lit Across the River",
+      "subtitle": "Untold Ramayana",
+      "set": "river_night",
+      "characters": [
+        "woman_grace",
+        "royal_blue_archer"
+      ],
+      "nameTags": [
+        "SITA",
+        "RAMA"
+      ],
+      "props": [
+        "diya_stand",
+        "lotus_pedestal"
+      ],
+      "vfx": [
+        "petals",
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 18
+      },
+      "dialogues": [
+        "As twilight settled along the quiet Sarayu bank, thousands of tiny earthen lamps welcomed weary travelers back home.",
+        "Every doorway from humble cottage to royal arch placed its brightest flame toward the road.",
+        "Darkness lasted fourteen long years, yet gentle light needed only one evening to return.",
+        "A single lamp lights the room; a thousand warm hearts light the world."
+      ],
+      "caption_20w": "As twilight settled along the quiet Sarayu bank, thousands of tiny earthen lamps welcomed weary travelers back home. A single."
+    },
+    {
+      "id": "123",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Return to Ayodhya",
+      "partBadge": "PART 3/5",
+      "title": "The Reunion No Crown Could Buy",
+      "subtitle": "Untold Ramayana",
+      "set": "palace_arch_night",
+      "characters": [
+        "royal_blue_archer",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "RAMA",
+        "BHARATA"
+      ],
+      "props": [
+        "paduka_sandals",
+        "royal_crown"
+      ],
+      "vfx": [
+        "petals",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 27
+      },
+      "dialogues": [
+        "Before stepping inside the palace hall, Rama embraced the younger brother who had guarded every citizen like his own.",
+        "Tears washed away dust from fourteen years of forests and quiet waiting.",
+        "Bharata placed the sandals back before Rama's feet, smiling like a traveler who had finally reached shore.",
+        "A bond without jealousy shines richer than any kingdom on earth."
+      ],
+      "caption_20w": "Before stepping inside the palace hall, Rama embraced the younger brother who had guarded every citizen like his own. A."
+    },
+    {
+      "id": "124",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Return to Ayodhya",
+      "partBadge": "PART 4/5",
+      "title": "A Throne Built on Duty",
+      "subtitle": "Untold Ramayana",
+      "set": "palace_arch_night",
+      "characters": [
+        "royal_blue_archer",
+        "woman_grace"
+      ],
+      "nameTags": [
+        "RAMA",
+        "SITA"
+      ],
+      "props": [
+        "royal_crown",
+        "kalash_pot"
+      ],
+      "vfx": [
+        "divine_aura_rings"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 36
+      },
+      "dialogues": [
+        "When the royal crown finally rested upon Rama's brow, his first question was not about glory, only about who still hungered.",
+        "Sacred water from gentle rivers shimmered beneath warm palace lamps.",
+        "That quiet evening Ayodhya cheered not for a conqueror, but for a gentle keeper of dharma.",
+        "Greatness is measured by who sleeps peacefully under your care."
+      ],
+      "caption_20w": "When the royal crown finally rested upon Rama's brow, his first question was not about glory, only about who still."
+    },
+    {
+      "id": "125",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Return to Ayodhya",
+      "partBadge": "PART 5/5",
+      "title": "The Gift of the Pearl Necklace",
+      "subtitle": "Untold Ramayana",
+      "set": "palace_arch_night",
+      "characters": [
+        "woman_grace",
+        "guardian_gold"
+      ],
+      "nameTags": [
+        "SITA",
+        "HANUMAN"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "glow_burst",
+        "petals"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 45
+      },
+      "dialogues": [
+        "In the joy of celebration, Sita gave Hanuman a priceless pearl necklace — and watched him gently inspect every single bead.",
+        "The court gasped when he set aside pearls that shimmered brighter than moonlight.",
+        "Asked what he was searching for, he smiled softly: I looked only for Rama's name inside.",
+        "What carries no trace of love holds no true value at all."
+      ],
+      "caption_20w": "In the joy of celebration, Sita gave Hanuman a priceless pearl necklace — and watched him gently inspect every single."
+    },
+    {
+      "id": "126",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "The Sage Who Forgave His Own Curse",
+      "subtitle": "Untold Ramayana",
+      "set": "forest_ashram",
+      "characters": [
+        "sage_elder",
+        "woman_grace"
+      ],
+      "nameTags": [
+        "GAUTAMA",
+        "AHALYA"
+      ],
+      "props": [
+        "homa_fire",
+        "banyan_tree"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 54
+      },
+      "dialogues": [
+        "Years of bitter silence melted in one forest clearing the moment anger gave way to quiet forgiveness.",
+        "Gautama stood quietly beside the sacred fire while ancient dust settled into calm ash.",
+        "When humble grace returned, the hermitage bloomed greener than it had ever been.",
+        "Forgiveness frees the one who spoke the curse just as much as the one who carried it."
+      ],
+      "caption_20w": "Years of bitter silence melted in one forest clearing the moment anger gave way to quiet forgiveness. Forgiveness frees the."
+    },
+    {
+      "id": "127",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "Why Jatayu Chose a Battle He Couldn't Win",
+      "subtitle": "Untold Ramayana",
+      "set": "mountain_sunburst",
+      "characters": [
+        "winged_messenger",
+        "warrior_dark_bronze"
+      ],
+      "nameTags": [
+        "JATAYU",
+        "RAVANA"
+      ],
+      "props": [
+        "sword_curved"
+      ],
+      "vfx": [
+        "sparks",
+        "sand_drift"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 63
+      },
+      "dialogues": [
+        "An aging bird saw a hopeless fight in the clouds above him — and spread his tired wings anyway.",
+        "Jatayu had no army behind him, only devotion and a fierce refusal to look away.",
+        "Though he fell to the dusty ridge, his final breath guided Rama straight toward hope.",
+        "Standing for right matters most when victory is not guaranteed."
+      ],
+      "caption_20w": "An aging bird saw a hopeless fight in the clouds above him — and spread his tired wings anyway. Standing."
+    },
+    {
+      "id": "128",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "The Brother Who Slept in a Palace Alone",
+      "subtitle": "Untold Ramayana",
+      "set": "palace_arch_night",
+      "characters": [
+        "elder_queen",
+        "lakshmana_guard"
+      ],
+      "nameTags": [
+        "URMILA",
+        "LAKSHMANA"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 0
+      },
+      "dialogues": [
+        "While everyone praised the warrior standing guard in the forest, his quiet wife carried his share of silence inside the palace.",
+        "Urmila kept no complaints through fourteen lonely winters and fourteen silent summers.",
+        "Her steady devotion gave her husband the strength to stay awake through every dark watch.",
+        "The sacrifices no one applauds are often the ones holding everything together."
+      ],
+      "caption_20w": "While everyone praised the warrior standing guard in the forest, his quiet wife carried his share of silence inside the."
+    },
+    {
+      "id": "129",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "The River That Guided Two Lost Brothers",
+      "subtitle": "Untold Ramayana",
+      "set": "river_night",
+      "characters": [
+        "royal_blue_archer",
+        "lakshmana_guard"
+      ],
+      "nameTags": [
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "props": [
+        "bow_gold"
+      ],
+      "vfx": [
+        "water_ripples"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 9
+      },
+      "dialogues": [
+        "When dense jungle hid every familiar trail, two brothers paused quietly beside a moonlit river and listened.",
+        "The gentle current reflected crisp stars above as shadows drifted away from their feet.",
+        "Following its quiet song led them straight toward friends waiting downstream.",
+        "When answers disappear, stillness becomes your clearest compass."
+      ],
+      "caption_20w": "When dense jungle hid every familiar trail, two brothers paused quietly beside a moonlit river and listened. When answers disappear."
+    },
+    {
+      "id": "130",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "A Quiet Lesson From a Fallen Foe",
+      "subtitle": "Untold Ramayana",
+      "set": "battlefield_dusk",
+      "characters": [
+        "royal_blue_archer",
+        "warrior_dark_bronze"
+      ],
+      "nameTags": [
+        "RAMA",
+        "RAVANA"
+      ],
+      "props": [
+        "bow_gold",
+        "scroll_granth"
+      ],
+      "vfx": [
+        "embers",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 18
+      },
+      "dialogues": [
+        "Before the war ended, Rama sent his brother to learn humility from the dying scholar who had lost everything to pride.",
+        "Lakshmana stood silently near the feet instead of the crown, bowing softly as a student.",
+        "Three whispered truths floated into dusk: do good today, never underestimate others, and guard secrets wisely.",
+        "Never waste a chance to learn wisdom, even from someone who opposed you."
+      ],
+      "caption_20w": "Before the war ended, Rama sent his brother to learn humility from the dying scholar who had lost everything to."
+    },
+    {
+      "id": "131",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "The Hermit's Lamp in the Deep Woods",
+      "subtitle": "Untold Ramayana",
+      "set": "forest_ashram",
+      "characters": [
+        "sage_elder",
+        "royal_blue_archer"
+      ],
+      "nameTags": [
+        "ATRI",
+        "RAMA"
+      ],
+      "props": [
+        "diya_stand",
+        "banyan_tree"
+      ],
+      "vfx": [
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 27
+      },
+      "dialogues": [
+        "Far past the kingdom's last lantern, a tiny flame burning outside an ashram welcomed weary travelers without a question.",
+        "Sage Atri offered cool fruit, gentle shade, and a blessing that stayed long after sunset.",
+        "Even gods bowed low before the peace found inside a humble hut.",
+        "Small hospitality leaves warmer memories than grand feasts."
+      ],
+      "caption_20w": "Far past the kingdom's last lantern, a tiny flame burning outside an ashram welcomed weary travelers without a question. Small."
+    },
+    {
+      "id": "132",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "Why Sugriva Feared His Own Shadow",
+      "subtitle": "Untold Ramayana",
+      "set": "mountain_sunburst",
+      "characters": [
+        "prince_tan",
+        "guardian_gold"
+      ],
+      "nameTags": [
+        "SUGRIVA",
+        "HANUMAN"
+      ],
+      "props": [
+        "gada_gold"
+      ],
+      "vfx": [
+        "sand_drift"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 36
+      },
+      "dialogues": [
+        "Hiding high on a wind-swept peak, a frightened prince mistook every drifting cloud for another enemy coming closer.",
+        "Hanuman stayed patient beside him, offering steady humor and quiet companionship.",
+        "When trust returned, the trembling exile stood tall enough to lead an army.",
+        "Fear shrinks the courage of even a noble heart until a true friend stands beside it."
+      ],
+      "caption_20w": "Hiding high on a wind-swept peak, a frightened prince mistook every drifting cloud for another enemy coming closer. Fear shrinks."
+    },
+    {
+      "id": "133",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "The Bird That Watched From the High Cliff",
+      "subtitle": "Untold Ramayana",
+      "set": "ocean_shore",
+      "characters": [
+        "winged_messenger",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "SAMPATI",
+        "ANGADA"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "rays",
+        "water_ripples"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 45
+      },
+      "dialogues": [
+        "Even with broken wings, patience on a lonely rock turned one old watcher into the key that unlocked an impossible search.",
+        "Angada bowed respectfully to the weary elder instead of walking past him in haste.",
+        "One careful conversation revealed what hundreds of fast scouts had missed.",
+        "Every quiet role in a story matters more than it looks."
+      ],
+      "caption_20w": "Even with broken wings, patience on a lonely rock turned one old watcher into the key that unlocked an impossible."
+    },
+    {
+      "id": "134",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "When a Monkey Carried the Sun's Name",
+      "subtitle": "Untold Ramayana",
+      "set": "celestial_cosmos",
+      "characters": [
+        "child_devotee",
+        "divine_blue"
+      ],
+      "nameTags": [
+        "HANUMAN",
+        "SURYA"
+      ],
+      "props": [],
+      "vfx": [
+        "rays",
+        "glow_burst",
+        "divine_aura_rings"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 54
+      },
+      "dialogues": [
+        "A fearless young child leaped straight toward the glowing sun, thinking it was the sweetest mango ripe in the sky.",
+        "The sky smiled gently at his innocence and gifted him lasting wisdom and clarity.",
+        "From that morning on, curiosity stayed his brightest strength.",
+        "Childlike wonder sees possibility everywhere adults see walls."
+      ],
+      "caption_20w": "A fearless young child leaped straight toward the glowing sun, thinking it was the sweetest mango ripe in the sky."
+    },
+    {
+      "id": "135",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "The Vow of the Quiet Charioteer",
+      "subtitle": "Untold Ramayana",
+      "set": "banyan_village",
+      "characters": [
+        "sage_elder",
+        "royal_blue_archer"
+      ],
+      "nameTags": [
+        "SUMANTRA",
+        "RAMA"
+      ],
+      "props": [
+        "chariot_wheel",
+        "scroll_granth"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 63
+      },
+      "dialogues": [
+        "Driving an exiled prince out of Ayodhya, old Sumantra wept softly while keeping the horses steady along the dusty lane.",
+        "He turned the wheel slowly, hoping a last gentle breeze would call them back home.",
+        "Yet duty stayed louder than sorrow, and he honored the promise completely.",
+        "True service stays steady even when your own heart is breaking."
+      ],
+      "caption_20w": "Driving an exiled prince out of Ayodhya, old Sumantra wept softly while keeping the horses steady along the dusty lane."
+    },
+    {
+      "id": "136",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "The Stone Bridge That Outlived an Empire",
+      "subtitle": "Untold Ramayana",
+      "set": "ocean_shore",
+      "characters": [
+        "royal_blue_archer",
+        "guardian_gold"
+      ],
+      "nameTags": [
+        "RAMA",
+        "HANUMAN"
+      ],
+      "props": [
+        "floating_stone"
+      ],
+      "vfx": [
+        "water_ripples",
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 0
+      },
+      "dialogues": [
+        "Every heavy stone sank until quiet teamwork and humble faith laid them across the tide side by side.",
+        "Builders, birds, and tiny squirrels shared the same moonlit shoreline without pride.",
+        "By dawn, what seemed uncrossable shimmered quietly beneath everyone's feet.",
+        "Impossible crossings become walkable one patient step at a time."
+      ],
+      "caption_20w": "Every heavy stone sank until quiet teamwork and humble faith laid them across the tide side by side. Impossible crossings."
+    },
+    {
+      "id": "137",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "Why Ayodhya's Gates Stayed Open at Dusk",
+      "subtitle": "Untold Ramayana",
+      "set": "palace_arch_night",
+      "characters": [
+        "prince_tan",
+        "woman_grace"
+      ],
+      "nameTags": [
+        "BHARATA",
+        "MANDAVI"
+      ],
+      "props": [
+        "diya_stand",
+        "kalash_pot"
+      ],
+      "vfx": [
+        "petals"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 9
+      },
+      "dialogues": [
+        "No tall lock ever greeted a hungry stranger walking into Ayodhya before nightfall.",
+        "Soft brass lanterns warmed every archway so no traveler felt forgotten.",
+        "Even in simple times, generosity made the city shine brighter than gold.",
+        "Safety built on trust outlasts walls built on suspicion."
+      ],
+      "caption_20w": "No tall lock ever greeted a hungry stranger walking into Ayodhya before nightfall. Safety built on trust outlasts walls built on suspicion."
+    },
+    {
+      "id": "138",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "The Two Young Singers in the Forest",
+      "subtitle": "Untold Ramayana",
+      "set": "forest_ashram",
+      "characters": [
+        "child_devotee",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "LAVA",
+        "VALMIKI"
+      ],
+      "props": [
+        "scroll_granth",
+        "banyan_tree"
+      ],
+      "vfx": [
+        "petals",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 18
+      },
+      "dialogues": [
+        "Growing up far from marble halls, two bright boys learned kindness, rhythm, and truth beneath rustling banyan leaves.",
+        "Sage Valmiki taught them every verse softly beside a glowing evening lamp.",
+        "Soon their clear voices carried across kingdoms without a single sword.",
+        "Stories taught with love travel farther than crowns ever do."
+      ],
+      "caption_20w": "Growing up far from marble halls, two bright boys learned kindness, rhythm, and truth beneath rustling banyan leaves. Stories taught."
+    },
+    {
+      "id": "139",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "The Arrow That Spared a Sleeping City",
+      "subtitle": "Untold Ramayana",
+      "set": "golden_citadel",
+      "characters": [
+        "lakshmana_guard",
+        "royal_blue_archer"
+      ],
+      "nameTags": [
+        "LAKSHMANA",
+        "RAMA"
+      ],
+      "props": [
+        "bow_gold"
+      ],
+      "vfx": [
+        "sparks"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 27
+      },
+      "dialogues": [
+        "When anger whispered to unleash a weapon capable of ending everything, one calm elder voice asked a single question: who else sleeps there?",
+        "Lakshmana lowered the glowing bow slowly and let his breathing grow steady again.",
+        "Real courage protects even those who do not know your name.",
+        "Restraint is the highest mark of a disciplined warrior."
+      ],
+      "caption_20w": "When anger whispered to unleash a weapon capable of ending everything, one calm elder voice asked a single question: who."
+    },
+    {
+      "id": "140",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "The Mother Who Asked Only for Kindness",
+      "subtitle": "Untold Ramayana",
+      "set": "banyan_village",
+      "characters": [
+        "elder_queen",
+        "child_devotee"
+      ],
+      "nameTags": [
+        "ANJANA",
+        "HANUMAN"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "petals"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 36
+      },
+      "dialogues": [
+        "Every evening a gentle mother blessed her restless son with one wish: stay brave, yet stay soft to the weak.",
+        "Young Hanuman folded his hands quietly and carried that simple rule across oceans.",
+        "Years later, even his greatest leaps served only love.",
+        "Strength guided by gentleness becomes a blessing to the world."
+      ],
+      "caption_20w": "Every evening a gentle mother blessed her restless son with one wish: stay brave, yet stay soft to the weak."
+    },
+    {
+      "id": "141",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "A Queen's Silence in the Marble Hall",
+      "subtitle": "Untold Ramayana",
+      "set": "palace_arch_night",
+      "characters": [
+        "woman_grace",
+        "elder_queen"
+      ],
+      "nameTags": [
+        "SITA",
+        "KAUSALYA"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 45
+      },
+      "dialogues": [
+        "When harsh fate arrived without warning, one quiet glance between two graceful women carried more strength than a hundred speeches.",
+        "Kausalya wiped away a single tear and blessed the road ahead with warmth.",
+        "Calm dignity turned sorrow into lasting respect.",
+        "Grace under unfairness speaks louder than anger ever can."
+      ],
+      "caption_20w": "When harsh fate arrived without warning, one quiet glance between two graceful women carried more strength than a hundred speeches."
+    },
+    {
+      "id": "142",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "The First Prayer Spoken at Dawn",
+      "subtitle": "Untold Ramayana",
+      "set": "river_night",
+      "characters": [
+        "sage_elder",
+        "divine_blue"
+      ],
+      "nameTags": [
+        "VASHISHTHA",
+        "RAMA"
+      ],
+      "props": [
+        "shankha_shell",
+        "lotus_pedestal"
+      ],
+      "vfx": [
+        "water_ripples",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 54
+      },
+      "dialogues": [
+        "Before the sun cleared the eastern spires, one clear conch note drifted across cool river water and woke every quiet home.",
+        "Ripples widened softly across golden reflections as birds lifted into the blue sky.",
+        "A steady mind greeted every challenge before it even arrived.",
+        "How you begin your morning shapes how peacefully you carry the day."
+      ],
+      "caption_20w": "Before the sun cleared the eastern spires, one clear conch note drifted across cool river water and woke every quiet."
+    },
+    {
+      "id": "143",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "The Warrior Who Refused an Unfair Fight",
+      "subtitle": "Untold Ramayana",
+      "set": "battlefield_dusk",
+      "characters": [
+        "lakshmana_guard",
+        "warrior_dark_bronze"
+      ],
+      "nameTags": [
+        "LAKSHMANA",
+        "INDRAJIT"
+      ],
+      "props": [
+        "bow_gold",
+        "sword_curved"
+      ],
+      "vfx": [
+        "sparks"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 63
+      },
+      "dialogues": [
+        "In the heat of dusk, honor whispered louder than urgency: never strike a weary foe before he stands ready.",
+        "Dust drifted slowly across the silent field while bows rested steady at their sides.",
+        "True dharma holds steady even when no referee is watching.",
+        "Victory without fairness leaves a bitter shadow behind."
+      ],
+      "caption_20w": "In the heat of dusk, honor whispered louder than urgency: never strike a weary foe before he stands ready. Victory."
+    },
+    {
+      "id": "144",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "The Flower Garden That Refused to Fade",
+      "subtitle": "Untold Ramayana",
+      "set": "forest_ashram",
+      "characters": [
+        "woman_grace",
+        "guardian_gold"
+      ],
+      "nameTags": [
+        "SITA",
+        "HANUMAN"
+      ],
+      "props": [
+        "banyan_tree",
+        "diya_stand"
+      ],
+      "vfx": [
+        "petals",
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 0
+      },
+      "dialogues": [
+        "Surrounded by high stone walls, one small corner of green leaves kept blooming simply because hope refused to leave.",
+        "Soft pink petals floated down each dawn like quiet letters from home.",
+        "Hanuman bowed softly and realized courage takes many gentle forms.",
+        "Peace inside the heart keeps beauty alive even in hard seasons."
+      ],
+      "caption_20w": "Surrounded by high stone walls, one small corner of green leaves kept blooming simply because hope refused to leave. Peace."
+    },
+    {
+      "id": "145",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "The Oath Whispered Beside the Fire",
+      "subtitle": "Untold Ramayana",
+      "set": "river_night",
+      "characters": [
+        "royal_blue_archer",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "RAMA",
+        "SUGRIVA"
+      ],
+      "props": [
+        "homa_fire"
+      ],
+      "vfx": [
+        "embers",
+        "water_ripples"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 9
+      },
+      "dialogues": [
+        "Beside a crackling river fire, two strangers shook hands and promised to carry each other's sorrow like their own.",
+        "Warm sparks lifted toward the crescent moon as both pledged honest loyalty.",
+        "That single evening changed the fate of two entire worlds.",
+        "Real friendship is tested in the winter before spring ever arrives."
+      ],
+      "caption_20w": "Beside a crackling river fire, two strangers shook hands and promised to carry each other's sorrow like their own. Real."
+    },
+    {
+      "id": "146",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "The Guard Who Never Raised His Voice",
+      "subtitle": "Untold Ramayana",
+      "set": "palace_arch_night",
+      "characters": [
+        "lakshmana_guard",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "LAKSHMANA",
+        "VISWAMITRA"
+      ],
+      "props": [
+        "bow_gold"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 18
+      },
+      "dialogues": [
+        "Walking calmly behind his elder brother and sage, young Lakshmana learned that protecting silence is itself a sacred duty.",
+        "He watched every corner of the moonlit trail without asking for praise.",
+        "When peace was needed most, his steady bow stood quietly ready.",
+        "Dependable presence says more than loud promises."
+      ],
+      "caption_20w": "Walking calmly behind his elder brother and sage, young Lakshmana learned that protecting silence is itself a sacred duty. Dependable."
+    },
+    {
+      "id": "147",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "Why Hanuman Only Asked for One Place to Sit",
+      "subtitle": "Untold Ramayana",
+      "set": "palace_arch_night",
+      "characters": [
+        "guardian_gold",
+        "royal_blue_archer"
+      ],
+      "nameTags": [
+        "HANUMAN",
+        "RAMA"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "glow_burst",
+        "divine_aura_rings"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 27
+      },
+      "dialogues": [
+        "Offered gold, palaces, and honored thrones, Hanuman simply folded his hands and chose a quiet seat beside the doorway.",
+        "The whole court watched in wonder as grandeur faded beside pure humility.",
+        "Even today, wherever Rama's story is told, a small empty seat waits for him.",
+        "True devotion asks for closeness, never status."
+      ],
+      "caption_20w": "Offered gold, palaces, and honored thrones, Hanuman simply folded his hands and chose a quiet seat beside the doorway. True."
+    },
+    {
+      "id": "148",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "The Boat That Carried No Gold",
+      "subtitle": "Untold Ramayana",
+      "set": "river_night",
+      "characters": [
+        "prince_tan",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "GUHA",
+        "SUMANTRA"
+      ],
+      "props": [
+        "kalash_pot",
+        "diya_stand"
+      ],
+      "vfx": [
+        "water_ripples"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 36
+      },
+      "dialogues": [
+        "A humble wooden boat crossing moonlit water carried zero jewels — yet held more honor than any gilded barge.",
+        "Gentle oars dipped smoothly into silver ripples beneath silent stars.",
+        "Simple hearts often leave the deepest footprints in history.",
+        "Kindness weighs more than treasure on life's crossing."
+      ],
+      "caption_20w": "A humble wooden boat crossing moonlit water carried zero jewels — yet held more honor than any gilded barge. Kindness."
+    },
+    {
+      "id": "149",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "",
+      "title": "The Crown Left Outside the Door",
+      "subtitle": "Untold Ramayana",
+      "set": "banyan_village",
+      "characters": [
+        "prince_tan",
+        "elder_queen"
+      ],
+      "nameTags": [
+        "BHARATA",
+        "KAIKEYI"
+      ],
+      "props": [
+        "royal_crown",
+        "paduka_sandals"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 45
+      },
+      "dialogues": [
+        "Leaving royal silk and heavy gold behind the gate, Bharata walked softly beneath a village banyan to govern with calm hands.",
+        "People came freely without hesitation because their ruler lived just like them.",
+        "The throne stayed respected precisely because he refused to cling to it.",
+        "Humility makes authority trusted instead of feared."
+      ],
+      "caption_20w": "Leaving royal silk and heavy gold behind the gate, Bharata walked softly beneath a village banyan to govern with calm."
+    },
+    {
+      "id": "150",
+      "sheet": 3,
+      "bucket": "mayachaya-shorts-s3",
+      "series": "Ramayana",
+      "arc": "Ramayana",
+      "partBadge": "FINALE",
+      "title": "The Map of Every Hero in Ramayana",
+      "subtitle": "Untold Ramayana",
+      "set": "tree_grid_stage",
+      "characters": [
+        "royal_blue_archer",
+        "woman_grace"
+      ],
+      "nameTags": [
+        "RAMA",
+        "SITA"
+      ],
+      "props": [
+        "scroll_granth",
+        "lotus_pedestal"
+      ],
+      "vfx": [
+        "divine_aura_rings",
+        "petals"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 54
+      },
+      "dialogues": [
+        "From Ayodhya's lamps to Lanka's shores, every hero in the Ramayana taught one quiet lesson about love, duty, and patience.",
+        "Brothers, friends, elders, and tiny squirrels each held a vital piece of the bridge.",
+        "Remember their stillness the next time life tests your own vow.",
+        "Every great epic lives inside the everyday choices we make today."
+      ],
+      "caption_20w": "From Ayodhya's lamps to Lanka's shores, every hero in the Ramayana taught one quiet lesson about love, duty, and patience."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "140",
+  "script_id": "140",
+  "sheet": 3,
+  "series": "Ramayana",
+  "title": "The Mother Who Asked Only for Kindness",
+  "subtitle": "Untold Ramayana",
+  "hook": "Every evening a gentle mother blessed her restless son with one wish: stay brave, yet stay soft to the weak.",
+  "catch": "Strength guided by gentleness becomes a blessing to the world.",
+  "local_render": "studio/out/sheet3/epic-short-140.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s3",
+    "object_path": "epic-short-140.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Mother Who Asked Only for Kindness | Ramayana",
+    "description": "Every evening a gentle mother blessed her restless son with one wish: stay brave, yet stay soft to the weak.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Every evening a gentle mother blessed her restless son with one wish: stay brave, yet stay soft to the weak.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "149",
+  "script_id": "149",
+  "sheet": 3,
+  "series": "Ramayana",
+  "title": "The Crown Left Outside the Door",
+  "subtitle": "Untold Ramayana",
+  "hook": "Leaving royal silk and heavy gold behind the gate, Bharata walked softly beneath a village banyan to govern with calm hands.",
+  "catch": "Humility makes authority trusted instead of feared.",
+  "local_render": "studio/out/sheet3/epic-short-149.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s3",
+    "object_path": "epic-short-149.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Crown Left Outside the Door | Ramayana",
+    "description": "Leaving royal silk and heavy gold behind the gate, Bharata walked softly beneath a village banyan to govern with calm.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Leaving royal silk and heavy gold behind the gate, Bharata walked softly beneath a village banyan to govern with calm.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

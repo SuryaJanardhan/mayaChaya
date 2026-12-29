@@ -1,0 +1,46 @@
+{
+  "id": "228",
+  "script_id": "228",
+  "sheet": 5,
+  "series": "Puranas",
+  "title": "The Two Friends and a Handful of Rice",
+  "subtitle": "Untold Puranas",
+  "hook": "Ashamed of bringing only flattened rice in a worn cloth, Sudama wept when Krishna welcomed it like the finest royal feast.",
+  "catch": "True friendship remembers the heart, never the gift wrap.",
+  "local_render": "studio/out/sheet5/epic-short-228.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s5",
+    "object_path": "epic-short-228.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Two Friends and a Handful of Rice | Puranas",
+    "description": "Ashamed of bringing only flattened rice in a worn cloth, Sudama wept when Krishna welcomed it like the finest royal.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Ashamed of bringing only flattened rice in a worn cloth, Sudama wept when Krishna welcomed it like the finest royal.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

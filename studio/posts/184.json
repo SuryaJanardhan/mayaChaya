@@ -1,0 +1,46 @@
+{
+  "id": "184",
+  "script_id": "184",
+  "sheet": 4,
+  "series": "Mahabharata",
+  "title": "The King Who Balanced a Dove on Scales",
+  "subtitle": "Untold Mahabharata",
+  "hook": "To save one trembling dove from a hungry hawk, King Shibi stepped quietly onto the brass scales himself.",
+  "catch": "Compassion counts every small life as precious.",
+  "local_render": "studio/out/sheet4/epic-short-184.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s4",
+    "object_path": "epic-short-184.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The King Who Balanced a Dove on Scales | Mahabharata",
+    "description": "To save one trembling dove from a hungry hawk, King Shibi stepped quietly onto the brass scales himself. Compassion counts.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "To save one trembling dove from a hungry hawk, King Shibi stepped quietly onto the brass scales himself. Compassion counts.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "156",
+  "script_id": "156",
+  "sheet": 4,
+  "series": "Mahabharata",
+  "title": "The Boy Who Offered His Own Head",
+  "subtitle": "Untold Mahabharata",
+  "hook": "A quiet young archer carrying only three arrows promised to end the entire great war in less than a minute.",
+  "catch": "Sometimes wisdom asks a hero to step aside for the greater balance.",
+  "local_render": "studio/out/sheet4/epic-short-156.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s4",
+    "object_path": "epic-short-156.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Boy Who Offered His Own Head | Mahabharata",
+    "description": "A quiet young archer carrying only three arrows promised to end the entire great war in less than a minute.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "A quiet young archer carrying only three arrows promised to end the entire great war in less than a minute.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

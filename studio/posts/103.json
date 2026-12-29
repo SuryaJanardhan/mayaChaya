@@ -1,0 +1,46 @@
+{
+  "id": "103",
+  "script_id": "103",
+  "sheet": 3,
+  "series": "Ramayana",
+  "title": "The Test of the Expanding Mouth",
+  "subtitle": "Untold Ramayana",
+  "hook": "A giant shadow blocked Hanuman's flight above the sea, demanding he pass through her mouth before continuing.",
+  "catch": "Wisdom wins faster than raw strength when a gentle mind stays calm.",
+  "local_render": "studio/out/sheet3/epic-short-103.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s3",
+    "object_path": "epic-short-103.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Test of the Expanding Mouth | Ramayana",
+    "description": "A giant shadow blocked Hanuman's flight above the sea, demanding he pass through her mouth before continuing. Wisdom wins faster.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "A giant shadow blocked Hanuman's flight above the sea, demanding he pass through her mouth before continuing. Wisdom wins faster.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

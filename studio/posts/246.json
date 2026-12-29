@@ -1,0 +1,46 @@
+{
+  "id": "246",
+  "script_id": "246",
+  "sheet": 5,
+  "series": "Puranas",
+  "title": "The Night Lamp Left for Late Travelers",
+  "subtitle": "Untold Puranas",
+  "hook": "Even after locking up for sleep, a kind grandmother kept one earthen wick glowing outside the doorway just in case.",
+  "catch": "Small mercies turn strangers into family.",
+  "local_render": "studio/out/sheet5/epic-short-246.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s5",
+    "object_path": "epic-short-246.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Night Lamp Left for Late Travelers | Puranas",
+    "description": "Even after locking up for sleep, a kind grandmother kept one earthen wick glowing outside the doorway just in case.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Even after locking up for sleep, a kind grandmother kept one earthen wick glowing outside the doorway just in case.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

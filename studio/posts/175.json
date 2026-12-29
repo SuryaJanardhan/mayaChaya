@@ -1,0 +1,46 @@
+{
+  "id": "175",
+  "script_id": "175",
+  "sheet": 4,
+  "series": "Mahabharata",
+  "title": "The Gate That Opens Only to Kindness",
+  "subtitle": "Untold Mahabharata",
+  "hook": "Above clouds and snow, the final gate recognized not victory or crowns, only a heart that refused to leave love behind.",
+  "catch": "Heaven is never higher than the compassion you refuse to drop.",
+  "local_render": "studio/out/sheet4/epic-short-175.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s4",
+    "object_path": "epic-short-175.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Gate That Opens Only to Kindness | Mahabharata",
+    "description": "Above clouds and snow, the final gate recognized not victory or crowns, only a heart that refused to leave love.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Above clouds and snow, the final gate recognized not victory or crowns, only a heart that refused to leave love.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

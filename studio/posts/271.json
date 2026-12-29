@@ -1,0 +1,46 @@
+{
+  "id": "271",
+  "script_id": "271",
+  "sheet": 6,
+  "series": "Daily Wisdom",
+  "title": "Why Patience Multiplies Small Effort",
+  "subtitle": "Daily Wisdom",
+  "hook": "Nobody sees bamboo roots growing quietly underground for years — then sudden skyward growth amazes the room.",
+  "catch": "Keep watering quiet habits before results show.",
+  "local_render": "studio/out/sheet6/epic-short-271.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s6",
+    "object_path": "epic-short-271.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "Why Patience Multiplies Small Effort | Daily Wisdom",
+    "description": "Nobody sees bamboo roots growing quietly underground for years — then sudden skyward growth amazes the room. Keep watering quiet.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Nobody sees bamboo roots growing quietly underground for years — then sudden skyward growth amazes the room. Keep watering quiet.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

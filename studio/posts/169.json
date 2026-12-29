@@ -1,0 +1,46 @@
+{
+  "id": "169",
+  "script_id": "169",
+  "sheet": 4,
+  "series": "Mahabharata",
+  "title": "Why Humble Food Tastes Sweetest",
+  "subtitle": "Untold Mahabharata",
+  "hook": "Skipping gilded banquets packed with hidden motives, Krishna walked straight to a simple mud home for humble greens.",
+  "catch": "Love on a plain plate outshines pride on a golden tray.",
+  "local_render": "studio/out/sheet4/epic-short-169.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s4",
+    "object_path": "epic-short-169.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "Why Humble Food Tastes Sweetest | Mahabharata",
+    "description": "Skipping gilded banquets packed with hidden motives, Krishna walked straight to a simple mud home for humble greens. Love on.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Skipping gilded banquets packed with hidden motives, Krishna walked straight to a simple mud home for humble greens. Love on.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

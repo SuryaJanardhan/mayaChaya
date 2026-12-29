@@ -1,0 +1,46 @@
+{
+  "id": "153",
+  "script_id": "153",
+  "sheet": 4,
+  "series": "Mahabharata",
+  "title": "The Forgotten Chant in the Dust",
+  "subtitle": "Untold Mahabharata",
+  "hook": "High on the dusty field when he needed mastery most, Karna realized a single hidden mistake had faded his sacred mantra.",
+  "catch": "Foundations built on half-truths tremble under the heaviest weight.",
+  "local_render": "studio/out/sheet4/epic-short-153.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s4",
+    "object_path": "epic-short-153.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Forgotten Chant in the Dust | Mahabharata",
+    "description": "High on the dusty field when he needed mastery most, Karna realized a single hidden mistake had faded his sacred.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "High on the dusty field when he needed mastery most, Karna realized a single hidden mistake had faded his sacred.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

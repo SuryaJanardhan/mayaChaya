@@ -1,0 +1,46 @@
+{
+  "id": "180",
+  "script_id": "180",
+  "sheet": 4,
+  "series": "Mahabharata",
+  "title": "The Queen Who Followed Death With Questions",
+  "subtitle": "Untold Mahabharata",
+  "hook": "When shadows claimed her beloved husband beneath a forest tree, Savitri walked calmly behind Death itself without fear.",
+  "catch": "Calm wisdom speaks persuasively even to the darkest hour.",
+  "local_render": "studio/out/sheet4/epic-short-180.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s4",
+    "object_path": "epic-short-180.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Queen Who Followed Death With Questions | Mahabharata",
+    "description": "When shadows claimed her beloved husband beneath a forest tree, Savitri walked calmly behind Death itself without fear. Calm wisdom.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "When shadows claimed her beloved husband beneath a forest tree, Savitri walked calmly behind Death itself without fear. Calm wisdom.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

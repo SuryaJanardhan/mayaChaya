@@ -1,0 +1,46 @@
+{
+  "id": "282",
+  "script_id": "282",
+  "sheet": 6,
+  "series": "Traditions",
+  "title": "Why We Ring the Temple Bell",
+  "subtitle": "Traditions",
+  "hook": "The clear bronze hum clears racing thoughts for seven calm seconds, inviting the mind to arrive fully present.",
+  "catch": "Sound gently calls scattered attention home.",
+  "local_render": "studio/out/sheet6/epic-short-282.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s6",
+    "object_path": "epic-short-282.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "Why We Ring the Temple Bell | Traditions",
+    "description": "The clear bronze hum clears racing thoughts for seven calm seconds, inviting the mind to arrive fully present. Sound gently.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "The clear bronze hum clears racing thoughts for seven calm seconds, inviting the mind to arrive fully present. Sound gently.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

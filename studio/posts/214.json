@@ -1,0 +1,46 @@
+{
+  "id": "214",
+  "script_id": "214",
+  "sheet": 5,
+  "series": "Puranas",
+  "title": "The Healer Carrying the Golden Vessel",
+  "subtitle": "Untold Puranas",
+  "hook": "After long patience, Dhanvantari emerged holding the glowing nectar vessel — reminding us health is humanity's quietest wealth.",
+  "catch": "Balance of body and calm mind unlocks every other gift.",
+  "local_render": "studio/out/sheet5/epic-short-214.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s5",
+    "object_path": "epic-short-214.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Healer Carrying the Golden Vessel | Puranas",
+    "description": "After long patience, Dhanvantari emerged holding the glowing nectar vessel — reminding us health is humanity's quietest wealth. Balance of.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "After long patience, Dhanvantari emerged holding the glowing nectar vessel — reminding us health is humanity's quietest wealth. Balance of.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "250",
+  "script_id": "250",
+  "sheet": 5,
+  "series": "Puranas",
+  "title": "The Ten Avatars Timeline",
+  "subtitle": "Untold Puranas",
+  "hook": "From tiny fish in calm water to human wisdom on Kurukshetra, the ten avatars trace one unfolding story of awareness.",
+  "catch": "Evolution of courage always moves from survival toward compassion.",
+  "local_render": "studio/out/sheet5/epic-short-250.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s5",
+    "object_path": "epic-short-250.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Ten Avatars Timeline | Puranas",
+    "description": "From tiny fish in calm water to human wisdom on Kurukshetra, the ten avatars trace one unfolding story of awareness.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "From tiny fish in calm water to human wisdom on Kurukshetra, the ten avatars trace one unfolding story of awareness.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "266",
+  "script_id": "266",
+  "sheet": 6,
+  "series": "Daily Wisdom",
+  "title": "Walking Through Quiet Grief",
+  "subtitle": "Daily Wisdom",
+  "hook": "Grief is not weakness; it is love with nowhere left to land — let it soften slowly instead of fighting it.",
+  "catch": "Healing breathes in patient waves, never straight lines.",
+  "local_render": "studio/out/sheet6/epic-short-266.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s6",
+    "object_path": "epic-short-266.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "Walking Through Quiet Grief | Daily Wisdom",
+    "description": "Grief is not weakness; it is love with nowhere left to land — let it soften slowly instead of fighting.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Grief is not weakness; it is love with nowhere left to land — let it soften slowly instead of fighting.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

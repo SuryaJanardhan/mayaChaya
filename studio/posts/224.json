@@ -1,0 +1,46 @@
+{
+  "id": "224",
+  "script_id": "224",
+  "sheet": 5,
+  "series": "Puranas",
+  "title": "The Ocean That Learned Humility",
+  "subtitle": "Untold Puranas",
+  "hook": "Even a vast roaring ocean remembered humility the moment quiet wisdom stood unafraid along its shoreline.",
+  "catch": "Size never outranks discipline and steady focus.",
+  "local_render": "studio/out/sheet5/epic-short-224.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s5",
+    "object_path": "epic-short-224.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Ocean That Learned Humility | Puranas",
+    "description": "Even a vast roaring ocean remembered humility the moment quiet wisdom stood unafraid along its shoreline. Size never outranks discipline.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Even a vast roaring ocean remembered humility the moment quiet wisdom stood unafraid along its shoreline. Size never outranks discipline.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

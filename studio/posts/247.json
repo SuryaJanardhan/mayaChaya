@@ -1,0 +1,46 @@
+{
+  "id": "247",
+  "script_id": "247",
+  "sheet": 5,
+  "series": "Puranas",
+  "title": "The Sage Who Smiled at a Storm",
+  "subtitle": "Untold Puranas",
+  "hook": "While heavy thunder scattered crowds in panic, the calm ascetic stayed seated unbothered until blue sky returned.",
+  "catch": "You cannot control the weather, only the steadiness inside your chest.",
+  "local_render": "studio/out/sheet5/epic-short-247.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s5",
+    "object_path": "epic-short-247.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Sage Who Smiled at a Storm | Puranas",
+    "description": "While heavy thunder scattered crowds in panic, the calm ascetic stayed seated unbothered until blue sky returned. You cannot control.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "While heavy thunder scattered crowds in panic, the calm ascetic stayed seated unbothered until blue sky returned. You cannot control.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

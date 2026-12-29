@@ -1,0 +1,46 @@
+{
+  "id": "206",
+  "script_id": "206",
+  "sheet": 5,
+  "series": "Puranas",
+  "title": "The Smallest Guest Who Asked for Three Steps",
+  "subtitle": "Untold Puranas",
+  "hook": "Proud King Bali smiled kindly at a humble little visitor asking for nothing more than three tiny paces of earth.",
+  "catch": "True humility sees infinity inside the smallest frame.",
+  "local_render": "studio/out/sheet5/epic-short-206.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s5",
+    "object_path": "epic-short-206.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Smallest Guest Who Asked for Three Steps | Puranas",
+    "description": "Proud King Bali smiled kindly at a humble little visitor asking for nothing more than three tiny paces of earth.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Proud King Bali smiled kindly at a humble little visitor asking for nothing more than three tiny paces of earth.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

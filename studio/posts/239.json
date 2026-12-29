@@ -1,0 +1,46 @@
+{
+  "id": "239",
+  "script_id": "239",
+  "sheet": 5,
+  "series": "Puranas",
+  "title": "The Gift of a Single Tulsi Leaf",
+  "subtitle": "Untold Puranas",
+  "hook": "Piles of heavy gold failed to tip the sacred scales until one tiny tulsi leaf offered with love balanced everything instantly.",
+  "catch": "Pure intention outweighs grand display every time.",
+  "local_render": "studio/out/sheet5/epic-short-239.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s5",
+    "object_path": "epic-short-239.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Gift of a Single Tulsi Leaf | Puranas",
+    "description": "Piles of heavy gold failed to tip the sacred scales until one tiny tulsi leaf offered with love balanced everything.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Piles of heavy gold failed to tip the sacred scales until one tiny tulsi leaf offered with love balanced everything.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

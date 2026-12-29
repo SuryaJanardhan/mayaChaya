@@ -1,0 +1,46 @@
+{
+  "id": "158",
+  "script_id": "158",
+  "sheet": 4,
+  "series": "Mahabharata",
+  "title": "Why Watching Needed More Courage",
+  "subtitle": "Untold Mahabharata",
+  "hook": "Granted one final wish before the battle began, the young warrior asked only to witness the truth from a high hill.",
+  "catch": "A clear witness sees what fighters blinded by dust can never notice.",
+  "local_render": "studio/out/sheet4/epic-short-158.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s4",
+    "object_path": "epic-short-158.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "Why Watching Needed More Courage | Mahabharata",
+    "description": "Granted one final wish before the battle began, the young warrior asked only to witness the truth from a high.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Granted one final wish before the battle began, the young warrior asked only to witness the truth from a high.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

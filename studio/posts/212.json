@@ -1,0 +1,46 @@
+{
+  "id": "212",
+  "script_id": "212",
+  "sheet": 5,
+  "series": "Puranas",
+  "title": "The Jewel That Lit the Heart",
+  "subtitle": "Untold Puranas",
+  "hook": "Rising serene over shimmering ripples came Kaustubha — a soft gem reminding us inner purity outshines outer shine.",
+  "catch": "Calm clarity stays priceless in every storm.",
+  "local_render": "studio/out/sheet5/epic-short-212.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s5",
+    "object_path": "epic-short-212.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Jewel That Lit the Heart | Puranas",
+    "description": "Rising serene over shimmering ripples came Kaustubha — a soft gem reminding us inner purity outshines outer shine. Calm clarity.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Rising serene over shimmering ripples came Kaustubha — a soft gem reminding us inner purity outshines outer shine. Calm clarity.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

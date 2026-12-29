@@ -1,0 +1,46 @@
+{
+  "id": "257",
+  "script_id": "257",
+  "sheet": 6,
+  "series": "Family Trees",
+  "title": "The Fourteen Lokas Map",
+  "subtitle": "Family Trees",
+  "hook": "Seven bright worlds above and seven deep realms below — here is the poetic map ancient storytellers used for the cosmos.",
+  "catch": "Inner peace lifts your perspective higher than fear.",
+  "local_render": "studio/out/sheet6/epic-short-257.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s6",
+    "object_path": "epic-short-257.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Fourteen Lokas Map | Family Trees",
+    "description": "Seven bright worlds above and seven deep realms below — here is the poetic map ancient storytellers used for the.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Seven bright worlds above and seven deep realms below — here is the poetic map ancient storytellers used for the.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

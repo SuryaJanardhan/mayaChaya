@@ -1,0 +1,2353 @@
+{
+  "version": 1,
+  "sheet": 4,
+  "bucket": "mayachaya-shorts-s4",
+  "total": 50,
+  "scripts": [
+    {
+      "id": "151",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Karna's 5 Tests",
+      "partBadge": "PART 1/5",
+      "title": "The Charity Test in Disguise",
+      "subtitle": "Untold Mahabharata",
+      "set": "river_night",
+      "characters": [
+        "warrior_dark_bronze",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "KARNA",
+        "INDRA"
+      ],
+      "props": [
+        "kalash_pot",
+        "diya_stand"
+      ],
+      "vfx": [
+        "water_ripples",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 63
+      },
+      "dialogues": [
+        "Every dawn after praying beside the river, Karna promised never to turn away a single seeker who asked for help.",
+        "Even warned in a quiet dream that a disguised guest sought his very shield, Karna kept his vow.",
+        "He offered the gift without a tremor, valuing his word above survival.",
+        "Generosity shines brightest when giving hurts the giver."
+      ],
+      "caption_20w": "Every dawn after praying beside the river, Karna promised never to turn away a single seeker who asked for help."
+    },
+    {
+      "id": "152",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Karna's 5 Tests",
+      "partBadge": "PART 2/5",
+      "title": "The Secret Revealed on the Riverbank",
+      "subtitle": "Untold Mahabharata",
+      "set": "river_night",
+      "characters": [
+        "elder_queen",
+        "warrior_dark_bronze"
+      ],
+      "nameTags": [
+        "KUNTI",
+        "KARNA"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "water_ripples",
+        "sand_drift"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 0
+      },
+      "dialogues": [
+        "Standing alone on a quiet riverbank at dusk, a trembling mother finally told a proud warrior who he truly was.",
+        "Karna listened in silence as every unanswered question of his youth fell sharply into place.",
+        "Yet he refused to betray the friend who stood beside him when no one else would.",
+        "Delayed truth breaks harder than early honesty."
+      ],
+      "caption_20w": "Standing alone on a quiet riverbank at dusk, a trembling mother finally told a proud warrior who he truly was."
+    },
+    {
+      "id": "153",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Karna's 5 Tests",
+      "partBadge": "PART 3/5",
+      "title": "The Forgotten Chant in the Dust",
+      "subtitle": "Untold Mahabharata",
+      "set": "battlefield_dusk",
+      "characters": [
+        "warrior_dark_bronze",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "KARNA",
+        "PARASHURAMA"
+      ],
+      "props": [
+        "bow_gold",
+        "chariot_wheel"
+      ],
+      "vfx": [
+        "sand_drift",
+        "embers"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 9
+      },
+      "dialogues": [
+        "High on the dusty field when he needed mastery most, Karna realized a single hidden mistake had faded his sacred mantra.",
+        "He remembered his teacher's calm eyes the day the secret slipped out through sheer pain.",
+        "Strength stays reliable only when honesty holds every corner together.",
+        "Foundations built on half-truths tremble under the heaviest weight."
+      ],
+      "caption_20w": "High on the dusty field when he needed mastery most, Karna realized a single hidden mistake had faded his sacred."
+    },
+    {
+      "id": "154",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Karna's 5 Tests",
+      "partBadge": "PART 4/5",
+      "title": "The Wheel That Refused to Move",
+      "subtitle": "Untold Mahabharata",
+      "set": "battlefield_dusk",
+      "characters": [
+        "warrior_dark_bronze",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "KARNA",
+        "ARJUNA"
+      ],
+      "props": [
+        "chariot_wheel",
+        "bow_gold"
+      ],
+      "vfx": [
+        "embers",
+        "sand_drift"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 18
+      },
+      "dialogues": [
+        "When his golden chariot wheel sank deep into Kurukshetra mud, Karna climbed down unarmed and asked for a fair pause.",
+        "Dust drifted slowly across the silent field between two rival archers staring across memory.",
+        "In that breathless stillness, pride and dharma collided louder than any war drum.",
+        "Destiny often echoes the quiet kindnesses and mistakes we forgot long ago."
+      ],
+      "caption_20w": "When his golden chariot wheel sank deep into Kurukshetra mud, Karna climbed down unarmed and asked for a fair pause."
+    },
+    {
+      "id": "155",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Karna's 5 Tests",
+      "partBadge": "PART 5/5",
+      "title": "The Sun Setting Behind a Proud Warrior",
+      "subtitle": "Untold Mahabharata",
+      "set": "battlefield_dusk",
+      "characters": [
+        "warrior_dark_bronze",
+        "divine_blue"
+      ],
+      "nameTags": [
+        "KARNA",
+        "KRISHNA"
+      ],
+      "props": [
+        "chariot_wheel"
+      ],
+      "vfx": [
+        "rays",
+        "embers"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 27
+      },
+      "dialogues": [
+        "As the amber sun slipped behind the ridge, even rivals lowered their bows in quiet respect for Karna's unmatched generosity.",
+        "A final hush swept over the torn banners and glowing embers of dusk.",
+        "True nobility outlives every flaw when a heart keeps giving till the end.",
+        "People may forget who won a duel, but they remember who stayed generous."
+      ],
+      "caption_20w": "As the amber sun slipped behind the ridge, even rivals lowered their bows in quiet respect for Karna's unmatched generosity."
+    },
+    {
+      "id": "156",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Barbarika's 3 Arrows",
+      "partBadge": "PART 1/5",
+      "title": "The Boy Who Offered His Own Head",
+      "subtitle": "Untold Mahabharata",
+      "set": "banyan_village",
+      "characters": [
+        "child_devotee",
+        "divine_blue"
+      ],
+      "nameTags": [
+        "BARBARIKA",
+        "KRISHNA"
+      ],
+      "props": [
+        "bow_gold"
+      ],
+      "vfx": [
+        "rays",
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 36
+      },
+      "dialogues": [
+        "A quiet young archer carrying only three arrows promised to end the entire great war in less than a minute.",
+        "When Krishna asked which side he would support, Barbarika answered: always the weaker side.",
+        "Krishna smiled gently, seeing instantly how a noble promise would trap itself forever.",
+        "Sometimes wisdom asks a hero to step aside for the greater balance."
+      ],
+      "caption_20w": "A quiet young archer carrying only three arrows promised to end the entire great war in less than a minute."
+    },
+    {
+      "id": "157",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Barbarika's 3 Arrows",
+      "partBadge": "PART 2/5",
+      "title": "One Arrow to Mark Every Friend",
+      "subtitle": "Untold Mahabharata",
+      "set": "forest_ashram",
+      "characters": [
+        "child_devotee",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "BARBARIKA",
+        "ARJUNA"
+      ],
+      "props": [
+        "bow_gold",
+        "banyan_tree"
+      ],
+      "vfx": [
+        "sparks"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 45
+      },
+      "dialogues": [
+        "To test the young stranger's boast, Krishna asked him to pierce every single leaf on a towering sacred banyan tree.",
+        "Barbarika released one shining arrow that darted smoothly past every branch, marking even a leaf hidden under Krishna's foot.",
+        "Arjuna lowered his bow in hushed astonishment at the precision before him.",
+        "Quiet mastery needs no noise to prove itself."
+      ],
+      "caption_20w": "To test the young stranger's boast, Krishna asked him to pierce every single leaf on a towering sacred banyan tree."
+    },
+    {
+      "id": "158",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Barbarika's 3 Arrows",
+      "partBadge": "PART 3/5",
+      "title": "Why Watching Needed More Courage",
+      "subtitle": "Untold Mahabharata",
+      "set": "mountain_sunburst",
+      "characters": [
+        "child_devotee",
+        "divine_blue"
+      ],
+      "nameTags": [
+        "BARBARIKA",
+        "KRISHNA"
+      ],
+      "props": [],
+      "vfx": [
+        "rays",
+        "divine_aura_rings"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 54
+      },
+      "dialogues": [
+        "Granted one final wish before the battle began, the young warrior asked only to witness the truth from a high hill.",
+        "From the quiet ridge above Kurukshetra, every shout softened into one larger design.",
+        "Sometimes stepping back reveals the whole story.",
+        "A clear witness sees what fighters blinded by dust can never notice."
+      ],
+      "caption_20w": "Granted one final wish before the battle began, the young warrior asked only to witness the truth from a high."
+    },
+    {
+      "id": "159",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Barbarika's 3 Arrows",
+      "partBadge": "PART 4/5",
+      "title": "Who Really Won the Eighteen Days",
+      "subtitle": "Untold Mahabharata",
+      "set": "mountain_sunburst",
+      "characters": [
+        "prince_tan",
+        "child_devotee"
+      ],
+      "nameTags": [
+        "ARJUNA",
+        "BARBARIKA"
+      ],
+      "props": [
+        "chariot_wheel"
+      ],
+      "vfx": [
+        "glow_burst",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 63
+      },
+      "dialogues": [
+        "When proud princes argued over who truly won the war, they climbed the silent hill to ask the only witness above them all.",
+        "One calm answer hushed every boast around the mountain fire.",
+        "Barbarika smiled: I saw neither sword nor hero, only a golden disc guiding dharma forward.",
+        "Ego takes credit for victories that grace quietly made possible."
+      ],
+      "caption_20w": "When proud princes argued over who truly won the war, they climbed the silent hill to ask the only witness."
+    },
+    {
+      "id": "160",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Barbarika's 3 Arrows",
+      "partBadge": "PART 5/5",
+      "title": "The Hilltop Shrine of Quiet Devotion",
+      "subtitle": "Untold Mahabharata",
+      "set": "banyan_village",
+      "characters": [
+        "child_devotee",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "BARBARIKA",
+        "SAGE"
+      ],
+      "props": [
+        "diya_stand",
+        "kalash_pot"
+      ],
+      "vfx": [
+        "petals",
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 0
+      },
+      "dialogues": [
+        "Long after armies vanished into memory, pilgrims lit simple brass lamps for the generous youth who gave without clinging.",
+        "Soft incense drifted upward under calm dusk stars.",
+        "Humility turned one short life into a timeless blessing.",
+        "What you surrender for truth becomes your lasting legacy."
+      ],
+      "caption_20w": "Long after armies vanished into memory, pilgrims lit simple brass lamps for the generous youth who gave without clinging. What."
+    },
+    {
+      "id": "161",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Ghatotkacha's Night",
+      "partBadge": "PART 1/5",
+      "title": "The Midnight Battle Nobody Wanted",
+      "subtitle": "Untold Mahabharata",
+      "set": "battlefield_dusk",
+      "characters": [
+        "warrior_dark_bronze",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "GHATOTKACHA",
+        "BHIMA"
+      ],
+      "props": [
+        "gada_gold"
+      ],
+      "vfx": [
+        "embers",
+        "lightning"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 9
+      },
+      "dialogues": [
+        "When tired warriors prayed for sleep under dark clouds, one loyal son stepped gladly into the dangerous night watch.",
+        "Thunder rolled over dusty banners as he smiled bravely at his anxious father.",
+        "No hesitation dimmed his stride into the shadows.",
+        "Love shields those you care about before thinking of tomorrow."
+      ],
+      "caption_20w": "When tired warriors prayed for sleep under dark clouds, one loyal son stepped gladly into the dangerous night watch. Love."
+    },
+    {
+      "id": "162",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Ghatotkacha's Night",
+      "partBadge": "PART 2/5",
+      "title": "The Weapon Saved for One Target",
+      "subtitle": "Untold Mahabharata",
+      "set": "battlefield_dusk",
+      "characters": [
+        "warrior_dark_bronze",
+        "warrior_dark_bronze"
+      ],
+      "nameTags": [
+        "GHATOTKACHA",
+        "KARNA"
+      ],
+      "props": [
+        "vel_spear"
+      ],
+      "vfx": [
+        "sparks",
+        "lightning"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 18
+      },
+      "dialogues": [
+        "Karna held a divine spear saved exclusively for Arjuna, yet the night storm forced an impossible choice.",
+        "Sparks lit the dark ridge as frantic cries begged Karna to save the army.",
+        "With a heavy sigh, he raised the gleaming spear into the thunder.",
+        "Protecting the present sometimes costs a carefully guarded plan."
+      ],
+      "caption_20w": "Karna held a divine spear saved exclusively for Arjuna, yet the night storm forced an impossible choice. Protecting the present."
+    },
+    {
+      "id": "163",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Ghatotkacha's Night",
+      "partBadge": "PART 3/5",
+      "title": "A Father's Silent Tears at Dawn",
+      "subtitle": "Untold Mahabharata",
+      "set": "battlefield_dusk",
+      "characters": [
+        "prince_tan",
+        "divine_blue"
+      ],
+      "nameTags": [
+        "BHIMA",
+        "KRISHNA"
+      ],
+      "props": [
+        "gada_gold"
+      ],
+      "vfx": [
+        "embers"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 27
+      },
+      "dialogues": [
+        "When dawn broke calm again, mighty Bhima sat motionless on the ground unable to speak a single word.",
+        "Krishna stood quietly beside him, knowing no clever speech could rush sorrow away.",
+        "Duty sometimes demands a price far heavier than victory.",
+        "Even the strongest shoulders grow heavy when grief knocks."
+      ],
+      "caption_20w": "When dawn broke calm again, mighty Bhima sat motionless on the ground unable to speak a single word. Even the."
+    },
+    {
+      "id": "164",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Ghatotkacha's Night",
+      "partBadge": "PART 4/5",
+      "title": "Why Krishna Smiled Through Tears",
+      "subtitle": "Untold Mahabharata",
+      "set": "battlefield_dusk",
+      "characters": [
+        "divine_blue",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "KRISHNA",
+        "ARJUNA"
+      ],
+      "props": [
+        "chakra_disc"
+      ],
+      "vfx": [
+        "rays",
+        "embers"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 36
+      },
+      "dialogues": [
+        "Arjuna trembled with confusion seeing Krishna quietly grateful even after a painful sacrifice.",
+        "Krishna spoke gently about the deadly spear now spent forever.",
+        "Heavy choices often carry hidden mercies unseen in the dark.",
+        "Wisdom looks ahead to the lives saved tomorrow, even while mourning today."
+      ],
+      "caption_20w": "Arjuna trembled with confusion seeing Krishna quietly grateful even after a painful sacrifice. Wisdom looks ahead to the lives saved."
+    },
+    {
+      "id": "165",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Ghatotkacha's Night",
+      "partBadge": "PART 5/5",
+      "title": "The Lamp Lit for a Loyal Son",
+      "subtitle": "Untold Mahabharata",
+      "set": "river_night",
+      "characters": [
+        "elder_queen",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "HIDIMBA",
+        "BHIMA"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "water_ripples",
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 45
+      },
+      "dialogues": [
+        "Beside quiet night water, a tiny glowing lamp drifted downstream in memory of a fearless child who protected his kin.",
+        "Silver ripples carried the warm spark slowly beneath silent stars.",
+        "Courage given for love never truly fades.",
+        "Gratitude keeps bright souls alive long after dusk."
+      ],
+      "caption_20w": "Beside quiet night water, a tiny glowing lamp drifted downstream in memory of a fearless child who protected his kin."
+    },
+    {
+      "id": "166",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Vidura's Counsel",
+      "partBadge": "PART 1/5",
+      "title": "The Counsel That Kept a King Awake",
+      "subtitle": "Untold Mahabharata",
+      "set": "palace_arch_night",
+      "characters": [
+        "sage_elder",
+        "elder_queen"
+      ],
+      "nameTags": [
+        "VIDURA",
+        "DHRITARASHTRA"
+      ],
+      "props": [
+        "scroll_granth",
+        "diya_stand"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 54
+      },
+      "dialogues": [
+        "Unable to sleep on a silk bed of worry, a restless king summoned his wisest minister at midnight.",
+        "Vidura spoke calmly without flattery: wealth, pride, and partiality steal every hour of peace.",
+        "Truth delivered gently heals more than comfort built on denial.",
+        "A heavy conscience stays louder than the softest pillow."
+      ],
+      "caption_20w": "Unable to sleep on a silk bed of worry, a restless king summoned his wisest minister at midnight. A heavy."
+    },
+    {
+      "id": "167",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Vidura's Counsel",
+      "partBadge": "PART 2/5",
+      "title": "Six Signs of a Peaceful Mind",
+      "subtitle": "Untold Mahabharata",
+      "set": "banyan_village",
+      "characters": [
+        "sage_elder",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "VIDURA",
+        "YUDHISHTHIRA"
+      ],
+      "props": [
+        "scroll_granth",
+        "banyan_tree"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 63
+      },
+      "dialogues": [
+        "Sitting beneath quiet leaves, Vidura shared a simple measure of true success: stay steady in praise and calm in blame.",
+        "No royal decree was needed, only honest reflection every single evening.",
+        "A steady mind owns more freedom than a nervous emperor.",
+        "Self-control turns ordinary days into quiet peace."
+      ],
+      "caption_20w": "Sitting beneath quiet leaves, Vidura shared a simple measure of true success: stay steady in praise and calm in blame."
+    },
+    {
+      "id": "168",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Vidura's Counsel",
+      "partBadge": "PART 3/5",
+      "title": "The Danger of Calling Wrong Right",
+      "subtitle": "Untold Mahabharata",
+      "set": "golden_citadel",
+      "characters": [
+        "sage_elder",
+        "warrior_dark_bronze"
+      ],
+      "nameTags": [
+        "VIDURA",
+        "DURYODHANA"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "embers"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 0
+      },
+      "dialogues": [
+        "In a hall eager to please power, Vidura warned softly that silence in front of injustice harms everyone inside.",
+        "No loud shout left his lips, only steady clarity against proud laughter.",
+        "Later, every single word returned to echo inside empty marble walls.",
+        "What you tolerate silently eventually becomes your home."
+      ],
+      "caption_20w": "In a hall eager to please power, Vidura warned softly that silence in front of injustice harms everyone inside. What."
+    },
+    {
+      "id": "169",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Vidura's Counsel",
+      "partBadge": "PART 4/5",
+      "title": "Why Humble Food Tastes Sweetest",
+      "subtitle": "Untold Mahabharata",
+      "set": "banyan_village",
+      "characters": [
+        "divine_blue",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "KRISHNA",
+        "VIDURA"
+      ],
+      "props": [
+        "kalash_pot",
+        "diya_stand"
+      ],
+      "vfx": [
+        "glow_burst",
+        "petals"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 9
+      },
+      "dialogues": [
+        "Skipping gilded banquets packed with hidden motives, Krishna walked straight to a simple mud home for humble greens.",
+        "Vidura's home glowed warm with sincerity rather than spectacle.",
+        "Where the heart is clean, even simple meals feel sacred.",
+        "Love on a plain plate outshines pride on a golden tray."
+      ],
+      "caption_20w": "Skipping gilded banquets packed with hidden motives, Krishna walked straight to a simple mud home for humble greens. Love on."
+    },
+    {
+      "id": "170",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Vidura's Counsel",
+      "partBadge": "PART 5/5",
+      "title": "The Minister Who Left No Bitter Word",
+      "subtitle": "Untold Mahabharata",
+      "set": "forest_ashram",
+      "characters": [
+        "sage_elder",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "VIDURA",
+        "YUDHISHTHIRA"
+      ],
+      "props": [
+        "scroll_granth"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 18
+      },
+      "dialogues": [
+        "Years later in deep forest stillness, aging Vidura closed his eyes peacefully having spoken truth without hatred.",
+        "Warm morning light drifted across quiet hermitage leaves.",
+        "A clean conscience needs zero monuments.",
+        "Speak clearly, stay kind, and let go of whether the room agrees."
+      ],
+      "caption_20w": "Years later in deep forest stillness, aging Vidura closed his eyes peacefully having spoken truth without hatred. Speak clearly, stay."
+    },
+    {
+      "id": "171",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Final Walk North",
+      "partBadge": "PART 1/5",
+      "title": "The First Step Toward the Snow Peaks",
+      "subtitle": "Untold Mahabharata",
+      "set": "mountain_sunburst",
+      "characters": [
+        "prince_tan",
+        "woman_grace"
+      ],
+      "nameTags": [
+        "YUDHISHTHIRA",
+        "DRAUPADI"
+      ],
+      "props": [
+        "royal_crown"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 27
+      },
+      "dialogues": [
+        "After ruling well for decades, five brothers set down their crowns quietly and walked north toward the snowy horizon.",
+        "No golden trumpets followed them up the cool mountain trail.",
+        "Peace awaited only those willing to travel light.",
+        "Knowing when to let go completes every great journey."
+      ],
+      "caption_20w": "After ruling well for decades, five brothers set down their crowns quietly and walked north toward the snowy horizon. Knowing."
+    },
+    {
+      "id": "172",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Final Walk North",
+      "partBadge": "PART 2/5",
+      "title": "Why Pride Slipped First on the Ice",
+      "subtitle": "Untold Mahabharata",
+      "set": "mountain_sunburst",
+      "characters": [
+        "prince_tan",
+        "woman_grace"
+      ],
+      "nameTags": [
+        "YUDHISHTHIRA",
+        "DRAUPADI"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "sand_drift"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 36
+      },
+      "dialogues": [
+        "One by one along the high ridge, tiny hidden attachments slowed proud travelers from reaching the summit.",
+        "The wind blew crisp and honest across pale white slopes.",
+        "Each gentle pause asked one question: what did your heart still hold?",
+        "What we cling to quietly decides how far we can climb."
+      ],
+      "caption_20w": "One by one along the high ridge, tiny hidden attachments slowed proud travelers from reaching the summit. What we cling."
+    },
+    {
+      "id": "173",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Final Walk North",
+      "partBadge": "PART 3/5",
+      "title": "The Strength That Couldn't Carry Ego",
+      "subtitle": "Untold Mahabharata",
+      "set": "mountain_sunburst",
+      "characters": [
+        "prince_tan",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "BHIMA",
+        "YUDHISHTHIRA"
+      ],
+      "props": [
+        "gada_gold"
+      ],
+      "vfx": [
+        "sand_drift"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 45
+      },
+      "dialogues": [
+        "Even mighty Bhima wondered aloud why sheer strength alone could not carry a traveler safely to the top.",
+        "The quiet elder brother answered softly without turning back or judging.",
+        "True steadiness grows from humility, never boasting.",
+        "Kindness weighs less on the soul than pride ever does."
+      ],
+      "caption_20w": "Even mighty Bhima wondered aloud why sheer strength alone could not carry a traveler safely to the top. Kindness weighs."
+    },
+    {
+      "id": "174",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Final Walk North",
+      "partBadge": "PART 4/5",
+      "title": "One Faithful Companion Left Beside Him",
+      "subtitle": "Untold Mahabharata",
+      "set": "mountain_sunburst",
+      "characters": [
+        "prince_tan",
+        "guardian_gold"
+      ],
+      "nameTags": [
+        "YUDHISHTHIRA",
+        "DHARMA"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "rays",
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 54
+      },
+      "dialogues": [
+        "At the final sparkling step, only one quiet stray companion remained loyal beside the weary king.",
+        "Asked to abandon his faithful friend to enter heaven alone, Yudhishthira refused at once.",
+        "In that instant, every test turned into quiet light.",
+        "Loyalty asks for nothing back when the crowd goes home."
+      ],
+      "caption_20w": "At the final sparkling step, only one quiet stray companion remained loyal beside the weary king. Loyalty asks for nothing."
+    },
+    {
+      "id": "175",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Final Walk North",
+      "partBadge": "PART 5/5",
+      "title": "The Gate That Opens Only to Kindness",
+      "subtitle": "Untold Mahabharata",
+      "set": "celestial_cosmos",
+      "characters": [
+        "prince_tan",
+        "divine_blue"
+      ],
+      "nameTags": [
+        "YUDHISHTHIRA",
+        "KRISHNA"
+      ],
+      "props": [],
+      "vfx": [
+        "rays",
+        "glow_burst",
+        "divine_aura_rings"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 63
+      },
+      "dialogues": [
+        "Above clouds and snow, the final gate recognized not victory or crowns, only a heart that refused to leave love behind.",
+        "Golden rings opened softly across the deep indigo sky.",
+        "Duty finished gently where mercy stayed unbroken.",
+        "Heaven is never higher than the compassion you refuse to drop."
+      ],
+      "caption_20w": "Above clouds and snow, the final gate recognized not victory or crowns, only a heart that refused to leave love."
+    },
+    {
+      "id": "176",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The Oath That Changed a Kingdom's Line",
+      "subtitle": "Untold Mahabharata",
+      "set": "river_night",
+      "characters": [
+        "sage_elder",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "BHISHMA",
+        "SHANTANU"
+      ],
+      "props": [
+        "homa_fire"
+      ],
+      "vfx": [
+        "water_ripples"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 0
+      },
+      "dialogues": [
+        "Seeing his aging father lonely beside the river, young Devavrata gave away his own throne and future without hesitation.",
+        "The sky hushed softly when the solemn vow echoed over moonlit water.",
+        "From that day forward, everyone called him Bhishma — keeper of the great vow.",
+        "Love sometimes chooses sacrifice silently without expecting applause."
+      ],
+      "caption_20w": "Seeing his aging father lonely beside the river, young Devavrata gave away his own throne and future without hesitation. Love."
+    },
+    {
+      "id": "177",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The Fisherman's Daughter Who Asked Wisely",
+      "subtitle": "Untold Mahabharata",
+      "set": "river_night",
+      "characters": [
+        "elder_queen",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "SATYAVATI",
+        "PARASHARA"
+      ],
+      "props": [
+        "kalash_pot",
+        "diya_stand"
+      ],
+      "vfx": [
+        "water_ripples"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 9
+      },
+      "dialogues": [
+        "Far from golden courts, a wise young woman asked questions sharper than royal ministers before sealing her promise.",
+        "Gentle evening oars drifted past silver river reflections.",
+        "Her steady foresight shaped an entire dynasty.",
+        "Clarity before a commitment prevents regret after it."
+      ],
+      "caption_20w": "Far from golden courts, a wise young woman asked questions sharper than royal ministers before sealing her promise. Clarity before."
+    },
+    {
+      "id": "178",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The Princess Who Never Forgot an Injustice",
+      "subtitle": "Untold Mahabharata",
+      "set": "forest_ashram",
+      "characters": [
+        "woman_grace",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "AMBA",
+        "BHISHMA"
+      ],
+      "props": [
+        "homa_fire"
+      ],
+      "vfx": [
+        "embers"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 18
+      },
+      "dialogues": [
+        "When every royal court refused to help her, Amba stood alone in quiet patience until fate itself answered.",
+        "Sacred firelight flickered softly across her unblinking gaze.",
+        "Forgotten wrongs often return in unexpected forms.",
+        "Unresolved hurt waits patiently until truth balances the scale."
+      ],
+      "caption_20w": "When every royal court refused to help her, Amba stood alone in quiet patience until fate itself answered. Unresolved hurt."
+    },
+    {
+      "id": "179",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The King Who Asked for His Youth Back",
+      "subtitle": "Untold Mahabharata",
+      "set": "palace_arch_night",
+      "characters": [
+        "sage_elder",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "YAYATI",
+        "PURU"
+      ],
+      "props": [
+        "royal_crown"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 27
+      },
+      "dialogues": [
+        "Borrowing a thousand years of borrowed youth, King Yayati finally discovered that desire never fills by feeding it.",
+        "One quiet evening he returned the youthful vigor with humble regret.",
+        "True peace arrived the exact moment he stopped craving.",
+        "Chasing more is like pouring oil onto a glowing fire."
+      ],
+      "caption_20w": "Borrowing a thousand years of borrowed youth, King Yayati finally discovered that desire never fills by feeding it. Chasing more."
+    },
+    {
+      "id": "180",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The Queen Who Followed Death With Questions",
+      "subtitle": "Untold Mahabharata",
+      "set": "forest_ashram",
+      "characters": [
+        "woman_grace",
+        "warrior_dark_bronze"
+      ],
+      "nameTags": [
+        "SAVITRI",
+        "YAMA"
+      ],
+      "props": [
+        "banyan_tree",
+        "diya_stand"
+      ],
+      "vfx": [
+        "rays",
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 36
+      },
+      "dialogues": [
+        "When shadows claimed her beloved husband beneath a forest tree, Savitri walked calmly behind Death itself without fear.",
+        "Her gentle, honest answers won respect with every quiet step.",
+        "By dusk, steadfast devotion brought life home again.",
+        "Calm wisdom speaks persuasively even to the darkest hour."
+      ],
+      "caption_20w": "When shadows claimed her beloved husband beneath a forest tree, Savitri walked calmly behind Death itself without fear. Calm wisdom."
+    },
+    {
+      "id": "181",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The Boy Who Knocked on Yama's Door",
+      "subtitle": "Untold Mahabharata",
+      "set": "celestial_cosmos",
+      "characters": [
+        "child_devotee",
+        "warrior_dark_bronze"
+      ],
+      "nameTags": [
+        "NACHIKETA",
+        "YAMA"
+      ],
+      "props": [
+        "scroll_granth"
+      ],
+      "vfx": [
+        "divine_aura_rings",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 45
+      },
+      "dialogues": [
+        "Offered gold, kingdoms, and endless comforts, young Nachiketa politely refused them all for one honest answer about life.",
+        "Lord Yama smiled brightly at a child unbothered by shiny distractions.",
+        "That fearless dialogue became the timeless Upanishad of inner peace.",
+        "Curious hearts ask questions that outlast every temporary treasure."
+      ],
+      "caption_20w": "Offered gold, kingdoms, and endless comforts, young Nachiketa politely refused them all for one honest answer about life. Curious hearts."
+    },
+    {
+      "id": "182",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The Serpent King Humbled by Two Words",
+      "subtitle": "Untold Mahabharata",
+      "set": "mountain_sunburst",
+      "characters": [
+        "sage_elder",
+        "warrior_dark_bronze"
+      ],
+      "nameTags": [
+        "YUDHISHTHIRA",
+        "NAHUSHA"
+      ],
+      "props": [
+        "scroll_granth"
+      ],
+      "vfx": [
+        "sand_drift"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 54
+      },
+      "dialogues": [
+        "A proud ruler cursed into a giant serpent learned that power without humility falls harder than dust.",
+        "Trapped until a calm stranger answered his hardest riddle, Nahusha bowed in silence.",
+        "Yudhishthira's gentle honesty freed them both.",
+        "Never look down on wisdom wrapped in simple clothes."
+      ],
+      "caption_20w": "A proud ruler cursed into a giant serpent learned that power without humility falls harder than dust. Never look down."
+    },
+    {
+      "id": "183",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The Wise Boy With Eight Curves",
+      "subtitle": "Untold Mahabharata",
+      "set": "palace_arch_night",
+      "characters": [
+        "child_devotee",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "ASHTAVAKRA",
+        "JANAKA"
+      ],
+      "props": [
+        "scroll_granth",
+        "diya_stand"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 63
+      },
+      "dialogues": [
+        "A royal court laughed at a young scholar's bent body until he reminded them a crooked pot never bends sweet honey inside.",
+        "Silence settled over the proud scholars as the room listened intently.",
+        "King Janaka stepped down softly to learn at the boy's feet.",
+        "Judge wisdom by clarity of mind, never outer appearance."
+      ],
+      "caption_20w": "A royal court laughed at a young scholar's bent body until he reminded them a crooked pot never bends sweet."
+    },
+    {
+      "id": "184",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The King Who Balanced a Dove on Scales",
+      "subtitle": "Untold Mahabharata",
+      "set": "banyan_village",
+      "characters": [
+        "prince_tan",
+        "winged_messenger"
+      ],
+      "nameTags": [
+        "SHIBI",
+        "INDRA"
+      ],
+      "props": [
+        "diya_stand",
+        "kalash_pot"
+      ],
+      "vfx": [
+        "rays",
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 0
+      },
+      "dialogues": [
+        "To save one trembling dove from a hungry hawk, King Shibi stepped quietly onto the brass scales himself.",
+        "No royal minister could persuade him to hand over the frightened bird.",
+        "His selfless grace turned a harsh test into pure blessing.",
+        "Compassion counts every small life as precious."
+      ],
+      "caption_20w": "To save one trembling dove from a hungry hawk, King Shibi stepped quietly onto the brass scales himself. Compassion counts."
+    },
+    {
+      "id": "185",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The Last Cup of Water in the Desert",
+      "subtitle": "Untold Mahabharata",
+      "set": "battlefield_dusk",
+      "characters": [
+        "sage_elder",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "RANTIDEVA",
+        "GUEST"
+      ],
+      "props": [
+        "kalash_pot"
+      ],
+      "vfx": [
+        "sand_drift",
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 9
+      },
+      "dialogues": [
+        "After forty-eight thirsty days, King Rantideva shared his very last drop of water with a stranger without a pause.",
+        "Each time he lifted the brass cup, another tired traveler appeared beside his door.",
+        "He smiled in quiet contentment, happy simply to ease someone else's thirst.",
+        "Kindness given from scarcity weighs more than wealth given from excess."
+      ],
+      "caption_20w": "After forty-eight thirsty days, King Rantideva shared his very last drop of water with a stranger without a pause. Kindness."
+    },
+    {
+      "id": "186",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The Student Who Chose Loyalty Over Fame",
+      "subtitle": "Untold Mahabharata",
+      "set": "forest_ashram",
+      "characters": [
+        "child_devotee",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "ARUNI",
+        "DHAUMYA"
+      ],
+      "props": [
+        "banyan_tree",
+        "scroll_granth"
+      ],
+      "vfx": [
+        "rain"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 18
+      },
+      "dialogues": [
+        "When heavy rain breached the ashram dike, young Aruni lay down across the muddy gap himself to save the crop.",
+        "Morning found him chilled yet smiling calmly at his grateful teacher.",
+        "Greatness often grows silently in ordinary duties.",
+        "Quiet dependability builds character stronger than loud talent."
+      ],
+      "caption_20w": "When heavy rain breached the ashram dike, young Aruni lay down across the muddy gap himself to save the crop."
+    },
+    {
+      "id": "187",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The Messenger Who Refused to Lie",
+      "subtitle": "Untold Mahabharata",
+      "set": "palace_arch_night",
+      "characters": [
+        "sage_elder",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "SANJAYA",
+        "DHRITARASHTRA"
+      ],
+      "props": [
+        "scroll_granth"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 27
+      },
+      "dialogues": [
+        "Given clear sight of every sorrow on the battlefield, Sanjaya reported truth gently without softening harsh reality.",
+        "Night after night his calm voice carried difficult updates without anger.",
+        "Honesty kept his own soul steady through grief.",
+        "Real loyalty protects you with truth, never sweet illusions."
+      ],
+      "caption_20w": "Given clear sight of every sorrow on the battlefield, Sanjaya reported truth gently without softening harsh reality. Real loyalty protects."
+    },
+    {
+      "id": "188",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The Swan That Carried a Love Letter",
+      "subtitle": "Untold Mahabharata",
+      "set": "river_night",
+      "characters": [
+        "winged_messenger",
+        "woman_grace"
+      ],
+      "nameTags": [
+        "HAMSA",
+        "DAMAYANTI"
+      ],
+      "props": [
+        "lotus_pedestal"
+      ],
+      "vfx": [
+        "petals",
+        "water_ripples"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 36
+      },
+      "dialogues": [
+        "Gliding silently over a lotus pond at twilight, a golden swan carried a quiet message between two honest hearts.",
+        "Soft ripples shimmered across the calm palace garden water.",
+        "Even in tangled fate, patience finds a graceful bridge.",
+        "Goodness travels effortlessly when pride stays out of the way."
+      ],
+      "caption_20w": "Gliding silently over a lotus pond at twilight, a golden swan carried a quiet message between two honest hearts. Goodness."
+    },
+    {
+      "id": "189",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The Lost King Who Learned to Cook",
+      "subtitle": "Untold Mahabharata",
+      "set": "banyan_village",
+      "characters": [
+        "prince_tan",
+        "woman_grace"
+      ],
+      "nameTags": [
+        "NALA",
+        "DAMAYANTI"
+      ],
+      "props": [
+        "homa_fire",
+        "kalash_pot"
+      ],
+      "vfx": [
+        "embers"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 45
+      },
+      "dialogues": [
+        "Stripped of crown and royal name, King Nala stayed humble enough to serve quietly in a stranger's kitchen.",
+        "Years of patient humility eventually healed every old mistake.",
+        "Faithful love recognized him beneath every disguise.",
+        "Your true dignity never disappears when your title changes."
+      ],
+      "caption_20w": "Stripped of crown and royal name, King Nala stayed humble enough to serve quietly in a stranger's kitchen. Your true."
+    },
+    {
+      "id": "190",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The Promise Kept Through a Forest Storm",
+      "subtitle": "Untold Mahabharata",
+      "set": "forest_ashram",
+      "characters": [
+        "prince_tan",
+        "woman_grace"
+      ],
+      "nameTags": [
+        "YUDHISHTHIRA",
+        "DRAUPADI"
+      ],
+      "props": [
+        "diya_stand",
+        "banyan_tree"
+      ],
+      "vfx": [
+        "rain",
+        "lightning"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 54
+      },
+      "dialogues": [
+        "Even soaked by freezing exile rain, Draupadi stood firm beside her vows while anger begged for shortcuts.",
+        "Warm sparks danced weakly under dripping forest leaves.",
+        "Patience carried them through darkness into bright dawn.",
+        "Integrity holds its value even when no reward is visible."
+      ],
+      "caption_20w": "Even soaked by freezing exile rain, Draupadi stood firm beside her vows while anger begged for shortcuts. Integrity holds its."
+    },
+    {
+      "id": "191",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The Teacher Who Guarded One Small Lamp",
+      "subtitle": "Untold Mahabharata",
+      "set": "forest_ashram",
+      "characters": [
+        "sage_elder",
+        "child_devotee"
+      ],
+      "nameTags": [
+        "KRIPA",
+        "PARIKSHIT"
+      ],
+      "props": [
+        "diya_stand",
+        "scroll_granth"
+      ],
+      "vfx": [
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 63
+      },
+      "dialogues": [
+        "Long after old heroes rested, quiet teachers passed timeless wisdom gently to the next small generation.",
+        "A single golden flame reflected in bright curious eyes.",
+        "The epic stayed alive not through swords, but through stories.",
+        "One careful teacher keeps a century of light alive."
+      ],
+      "caption_20w": "Long after old heroes rested, quiet teachers passed timeless wisdom gently to the next small generation. One careful teacher keeps."
+    },
+    {
+      "id": "192",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The Friend Who Shared Half a Kingdom",
+      "subtitle": "Untold Mahabharata",
+      "set": "palace_arch_night",
+      "characters": [
+        "prince_tan",
+        "warrior_dark_bronze"
+      ],
+      "nameTags": [
+        "DURYODHANA",
+        "KARNA"
+      ],
+      "props": [
+        "royal_crown"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 0
+      },
+      "dialogues": [
+        "When everyone mocked Karna's humble birth inside the arena, one outstretched hand gifted him respect and a crown.",
+        "That single act of friendship won loyalty deeper than gold.",
+        "Yet even loyalty needs wisdom to stay safe.",
+        "Never forget how powerfully dignity changes a person's life."
+      ],
+      "caption_20w": "When everyone mocked Karna's humble birth inside the arena, one outstretched hand gifted him respect and a crown. Never forget."
+    },
+    {
+      "id": "193",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The Queen Who Chose Truth Over Silence",
+      "subtitle": "Untold Mahabharata",
+      "set": "palace_arch_night",
+      "characters": [
+        "elder_queen",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "KUNTI",
+        "YUDHISHTHIRA"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 9
+      },
+      "dialogues": [
+        "Bearing lifelong secrets calmly, Kunti finally reminded her sons that peace outranks every bitter memory.",
+        "Warm lamplight softened the quiet lines along her brow.",
+        "True victory tastes sweetest when hearts let go.",
+        "Holding anger after a storm only keeps the storm alive."
+      ],
+      "caption_20w": "Bearing lifelong secrets calmly, Kunti finally reminded her sons that peace outranks every bitter memory. Holding anger after a storm."
+    },
+    {
+      "id": "194",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The Flute Beside the Silent Battlefield",
+      "subtitle": "Untold Mahabharata",
+      "set": "battlefield_dusk",
+      "characters": [
+        "divine_blue",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "KRISHNA",
+        "ARJUNA"
+      ],
+      "props": [
+        "bansuri_flute",
+        "chariot_wheel"
+      ],
+      "vfx": [
+        "rays",
+        "embers"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 18
+      },
+      "dialogues": [
+        "Even before the loudest clash in history, Krishna reminded Arjuna to listen for the quiet stillness inside his own breath.",
+        "A soft golden glow brushed the weathered chariot wheel in dusk.",
+        "Clarity speaks softer than thunder yet guides much further.",
+        "Calm inside makes every action clearer outside."
+      ],
+      "caption_20w": "Even before the loudest clash in history, Krishna reminded Arjuna to listen for the quiet stillness inside his own breath."
+    },
+    {
+      "id": "195",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The River That Kept Its Ancient Vow",
+      "subtitle": "Untold Mahabharata",
+      "set": "river_night",
+      "characters": [
+        "woman_grace",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "GANGA",
+        "BHISHMA"
+      ],
+      "props": [
+        "lotus_pedestal",
+        "diya_stand"
+      ],
+      "vfx": [
+        "water_ripples",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 27
+      },
+      "dialogues": [
+        "Silently flowing past proud dynasties, Ganga cradled both triumph and sorrow with the exact same cool grace.",
+        "Floating lamps drifted brightly along her mirrored surface.",
+        "Empires rise and fade, yet quiet grace continues flowing.",
+        "Stay steady like water: gentle in shape, unstoppable in patience."
+      ],
+      "caption_20w": "Silently flowing past proud dynasties, Ganga cradled both triumph and sorrow with the exact same cool grace. Stay steady like."
+    },
+    {
+      "id": "196",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The Bow That Rested After Peace",
+      "subtitle": "Untold Mahabharata",
+      "set": "river_night",
+      "characters": [
+        "prince_tan",
+        "divine_blue"
+      ],
+      "nameTags": [
+        "ARJUNA",
+        "KRISHNA"
+      ],
+      "props": [
+        "bow_gold"
+      ],
+      "vfx": [
+        "water_ripples",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 36
+      },
+      "dialogues": [
+        "When duty finally ended, Arjuna gently set down the mighty Gandiva bow instead of clinging to old battles.",
+        "Moonlight reflected calmly across quiet ripples beneath his feet.",
+        "Wisdom knows both when to lift a bow and when to lay it down.",
+        "A tool meant for protection deserves rest once peace returns."
+      ],
+      "caption_20w": "When duty finally ended, Arjuna gently set down the mighty Gandiva bow instead of clinging to old battles. A tool."
+    },
+    {
+      "id": "197",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The Quiet Lesson of One Grain of Rice",
+      "subtitle": "Untold Mahabharata",
+      "set": "forest_ashram",
+      "characters": [
+        "divine_blue",
+        "woman_grace"
+      ],
+      "nameTags": [
+        "KRISHNA",
+        "DRAUPADI"
+      ],
+      "props": [
+        "kalash_pot",
+        "diya_stand"
+      ],
+      "vfx": [
+        "glow_burst",
+        "petals"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 45
+      },
+      "dialogues": [
+        "When an empty cooking pot threatened humiliation, one tiny leftover grain of rice was enough for grace to feed a crowd.",
+        "Krishna smiled warmly as the exhausted queen offered what little remained.",
+        "Love multiplies even the smallest drop of kindness.",
+        "Never despise a small offering given with a sincere heart."
+      ],
+      "caption_20w": "When an empty cooking pot threatened humiliation, one tiny leftover grain of rice was enough for grace to feed a."
+    },
+    {
+      "id": "198",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The Uncle Who Kept a Quiet Grudge",
+      "subtitle": "Untold Mahabharata",
+      "set": "golden_citadel",
+      "characters": [
+        "warrior_dark_bronze",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "SHAKUNI",
+        "DURYODHANA"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "embers"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 54
+      },
+      "dialogues": [
+        "Nursing one bitter memory through decades, Shakuni built clever traps that eventually burned his own house too.",
+        "Golden dice glimmered darkly beside flickering palace lamps.",
+        "Letting go early costs far less than winning anger.",
+        "Revenge quietly consumes the hands that craft it."
+      ],
+      "caption_20w": "Nursing one bitter memory through decades, Shakuni built clever traps that eventually burned his own house too. Revenge quietly consumes."
+    },
+    {
+      "id": "199",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "",
+      "title": "The Boy Who Learned Calm Before Aiming",
+      "subtitle": "Untold Mahabharata",
+      "set": "banyan_village",
+      "characters": [
+        "child_devotee",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "ABHIMANYU",
+        "KRISHNA"
+      ],
+      "props": [
+        "bow_gold",
+        "banyan_tree"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 63
+      },
+      "dialogues": [
+        "Before learning how to release an arrow, young Abhimanyu first learned to listen completely to the stillness around him.",
+        "Sunlight filtered warmly across young shoulders and steady hands.",
+        "Preparation always shines brighter under pressure.",
+        "Deep focus turns hard skills into quiet rhythm."
+      ],
+      "caption_20w": "Before learning how to release an arrow, young Abhimanyu first learned to listen completely to the stillness around him. Deep."
+    },
+    {
+      "id": "200",
+      "sheet": 4,
+      "bucket": "mayachaya-shorts-s4",
+      "series": "Mahabharata",
+      "arc": "Mahabharata",
+      "partBadge": "FINALE",
+      "title": "The Lineage Map of Kurukshetra",
+      "subtitle": "Untold Mahabharata",
+      "set": "tree_grid_stage",
+      "characters": [
+        "divine_blue",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "KRISHNA",
+        "ARJUNA"
+      ],
+      "props": [
+        "chariot_wheel",
+        "scroll_granth"
+      ],
+      "vfx": [
+        "divine_aura_rings",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 0
+      },
+      "dialogues": [
+        "From Shantanu's vow to Parikshit's dawn, every branching family tie in the Mahabharata reflects one timeless mirror of human nature.",
+        "Courage, pride, mercy, and silence intertwined across five generations.",
+        "Understand their motives and you understand your own heart better.",
+        "Every character inside the epic still walks somewhere in our own choices."
+      ],
+      "caption_20w": "From Shantanu's vow to Parikshit's dawn, every branching family tie in the Mahabharata reflects one timeless mirror of human nature."
+    }
+  ]
+}

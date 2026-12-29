@@ -1,0 +1,46 @@
+{
+  "id": "123",
+  "script_id": "123",
+  "sheet": 3,
+  "series": "Ramayana",
+  "title": "The Reunion No Crown Could Buy",
+  "subtitle": "Untold Ramayana",
+  "hook": "Before stepping inside the palace hall, Rama embraced the younger brother who had guarded every citizen like his own.",
+  "catch": "A bond without jealousy shines richer than any kingdom on earth.",
+  "local_render": "studio/out/sheet3/epic-short-123.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s3",
+    "object_path": "epic-short-123.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Reunion No Crown Could Buy | Ramayana",
+    "description": "Before stepping inside the palace hall, Rama embraced the younger brother who had guarded every citizen like his own. A.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Before stepping inside the palace hall, Rama embraced the younger brother who had guarded every citizen like his own. A.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

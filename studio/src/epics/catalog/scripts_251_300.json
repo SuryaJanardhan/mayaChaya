@@ -1,0 +1,2356 @@
+{
+  "version": 1,
+  "sheet": 6,
+  "bucket": "mayachaya-shorts-s6",
+  "total": 50,
+  "scripts": [
+    {
+      "id": "251",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Family Trees",
+      "arc": "Family Trees",
+      "partBadge": "TREE 1/10",
+      "title": "Mahabharata Family Tree Simplified",
+      "subtitle": "Family Trees",
+      "set": "tree_grid_stage",
+      "characters": [
+        "sage_elder",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "SHANTANU",
+        "ARJUNA"
+      ],
+      "props": [
+        "scroll_granth"
+      ],
+      "vfx": [
+        "divine_aura_rings"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 27
+      },
+      "dialogues": [
+        "Confused by all the cousins, kings, and vows in the Mahabharata? Follow five clean generations in sixty calm seconds.",
+        "From Shantanu and Satyavati branch Bhishma, Pandu, and Dhritarashtra — turning love into difficult choices.",
+        "Save this clean map so every future episode clicks effortlessly.",
+        "Every epic conflict starts as a simple family story."
+      ],
+      "caption_20w": "Confused by all the cousins, kings, and vows in the Mahabharata? Follow five clean generations in sixty calm seconds. Every."
+    },
+    {
+      "id": "252",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Family Trees",
+      "arc": "Family Trees",
+      "partBadge": "TREE 2/10",
+      "title": "Ramayana Family Tree Simplified",
+      "subtitle": "Family Trees",
+      "set": "tree_grid_stage",
+      "characters": [
+        "royal_blue_archer",
+        "woman_grace"
+      ],
+      "nameTags": [
+        "RAMA",
+        "SITA"
+      ],
+      "props": [
+        "scroll_granth",
+        "lotus_pedestal"
+      ],
+      "vfx": [
+        "petals",
+        "divine_aura_rings"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 36
+      },
+      "dialogues": [
+        "How are Rama, Bharata, Lakshmana, and Shatrughna connected across Ayodhya? Here is the whole royal family at one glance.",
+        "Three wise mothers guided them while Janaka's court gifted Sita's steady grace.",
+        "Keep this clean tree handy as you watch every hidden chapter.",
+        "Four brothers raised in harmony set the standard for loyalty."
+      ],
+      "caption_20w": "How are Rama, Bharata, Lakshmana, and Shatrughna connected across Ayodhya? Here is the whole royal family at one glance. Four."
+    },
+    {
+      "id": "253",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Family Trees",
+      "arc": "Family Trees",
+      "partBadge": "TREE 3/10",
+      "title": "The Seven Chiranjeevis Who Still Walk",
+      "subtitle": "Family Trees",
+      "set": "celestial_cosmos",
+      "characters": [
+        "guardian_gold",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "HANUMAN",
+        "VYASA"
+      ],
+      "props": [
+        "gada_gold",
+        "scroll_granth"
+      ],
+      "vfx": [
+        "divine_aura_rings",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 45
+      },
+      "dialogues": [
+        "Why do ancient Indian epics speak of seven timeless immortals still guiding humanity quietly through every age?",
+        "Hanuman, Vyasa, Ashwatthama, Bali, Vibhishana, Kripa, and Parashurama each carry one distinct lesson.",
+        "Notice how humility and duty sit at the heart of the lasting ones.",
+        "True immortality is carrying living wisdom across generations."
+      ],
+      "caption_20w": "Why do ancient Indian epics speak of seven timeless immortals still guiding humanity quietly through every age? True immortality is."
+    },
+    {
+      "id": "254",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Family Trees",
+      "arc": "Family Trees",
+      "partBadge": "TREE 4/10",
+      "title": "The Five Pancha Kanyas Explained",
+      "subtitle": "Family Trees",
+      "set": "tree_grid_stage",
+      "characters": [
+        "woman_grace",
+        "elder_queen"
+      ],
+      "nameTags": [
+        "SITA",
+        "DRAUPADI"
+      ],
+      "props": [
+        "lotus_pedestal",
+        "diya_stand"
+      ],
+      "vfx": [
+        "petals",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 54
+      },
+      "dialogues": [
+        "Five unforgettable women from our oldest epics — each tested unfairly, each remembered for unbreakable dignity.",
+        "Ahalya, Draupadi, Kunti, Tara, and Mandodari taught patience, truth, and steady clarity.",
+        "Honoring their stories deepens our respect for resilience.",
+        "Courage often wears calm grace instead of loud armor."
+      ],
+      "caption_20w": "Five unforgettable women from our oldest epics — each tested unfairly, each remembered for unbreakable dignity. Courage often wears calm."
+    },
+    {
+      "id": "255",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Family Trees",
+      "arc": "Family Trees",
+      "partBadge": "TREE 5/10",
+      "title": "Weapons of the Epics Compared",
+      "subtitle": "Family Trees",
+      "set": "tree_grid_stage",
+      "characters": [
+        "royal_blue_archer",
+        "warrior_dark_bronze"
+      ],
+      "nameTags": [
+        "RAMA",
+        "SHIVA"
+      ],
+      "props": [
+        "bow_gold",
+        "gada_gold",
+        "trishul",
+        "chakra_disc"
+      ],
+      "vfx": [
+        "sparks",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 63
+      },
+      "dialogues": [
+        "Bow, mace, trident, and solar disc — why did every ancient deity carry a completely different symbol of strength?",
+        "The bow represents steady focus; the mace guards balance; the chakra spins away illusion.",
+        "True mastery starts inside before anything lifts.",
+        "Every sacred weapon mirrors a discipline of the mind."
+      ],
+      "caption_20w": "Bow, mace, trident, and solar disc — why did every ancient deity carry a completely different symbol of strength? Every."
+    },
+    {
+      "id": "256",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Family Trees",
+      "arc": "Family Trees",
+      "partBadge": "TREE 6/10",
+      "title": "The Four Yugas Timeline",
+      "subtitle": "Family Trees",
+      "set": "celestial_cosmos",
+      "characters": [
+        "divine_blue",
+        "ascetic_ash"
+      ],
+      "nameTags": [
+        "VISHNU",
+        "SHIVA"
+      ],
+      "props": [
+        "chariot_wheel"
+      ],
+      "vfx": [
+        "rays",
+        "divine_aura_rings"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 0
+      },
+      "dialogues": [
+        "Satya, Treta, Dwapara, and Kali — how do the four great cosmic ages measure human honesty and kindness?",
+        "Like four steady legs of dharma, each cycle asks us to hold kindness a little closer.",
+        "Even in a noisy age, one honest home creates its own Satya Yuga.",
+        "Every age shifts by how carefully we protect simple truth."
+      ],
+      "caption_20w": "Satya, Treta, Dwapara, and Kali — how do the four great cosmic ages measure human honesty and kindness? Every age."
+    },
+    {
+      "id": "257",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Family Trees",
+      "arc": "Family Trees",
+      "partBadge": "TREE 7/10",
+      "title": "The Fourteen Lokas Map",
+      "subtitle": "Family Trees",
+      "set": "celestial_cosmos",
+      "characters": [
+        "divine_blue",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "BRAHMA",
+        "NARADA"
+      ],
+      "props": [
+        "lotus_pedestal",
+        "scroll_granth"
+      ],
+      "vfx": [
+        "divine_aura_rings"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 9
+      },
+      "dialogues": [
+        "Seven bright worlds above and seven deep realms below — here is the poetic map ancient storytellers used for the cosmos.",
+        "Every realm symbolizes a state of awareness, from restless noise up toward calm stillness.",
+        "Where your mind dwells daily shapes the world you experience.",
+        "Inner peace lifts your perspective higher than fear."
+      ],
+      "caption_20w": "Seven bright worlds above and seven deep realms below — here is the poetic map ancient storytellers used for the."
+    },
+    {
+      "id": "258",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Family Trees",
+      "arc": "Family Trees",
+      "partBadge": "TREE 8/10",
+      "title": "The Nine Navagrahas at a Glance",
+      "subtitle": "Family Trees",
+      "set": "celestial_cosmos",
+      "characters": [
+        "divine_blue",
+        "winged_messenger"
+      ],
+      "nameTags": [
+        "SURYA",
+        "CHANDRA"
+      ],
+      "props": [
+        "chakra_disc",
+        "diya_stand"
+      ],
+      "vfx": [
+        "rays",
+        "divine_aura_rings"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 18
+      },
+      "dialogues": [
+        "Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu, and Ketu — nine cosmic rhythms shaping ancient calendars.",
+        "Each orbit reminds us that change arrives on a steady rhythm, never randomly.",
+        "Work cleanly today and let the seasons unfold.",
+        "Timing and patience move gracefully like seasons in the sky."
+      ],
+      "caption_20w": "Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu, and Ketu — nine cosmic rhythms shaping ancient calendars. Timing and patience."
+    },
+    {
+      "id": "259",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Family Trees",
+      "arc": "Family Trees",
+      "partBadge": "TREE 9/10",
+      "title": "Charioteer vs Warrior Explained",
+      "subtitle": "Family Trees",
+      "set": "battlefield_dusk",
+      "characters": [
+        "divine_blue",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "KRISHNA",
+        "ARJUNA"
+      ],
+      "props": [
+        "chariot_wheel",
+        "bow_gold"
+      ],
+      "vfx": [
+        "rays",
+        "embers"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 27
+      },
+      "dialogues": [
+        "Why did Krishna choose to hold the reins instead of lifting a weapon during the greatest battle ever told?",
+        "Without steady reins, even the sharpest archer loses focus in swirling dust.",
+        "Keep clarity in the front seat of your daily choices.",
+        "Wisdom guides the direction; effort executes the step."
+      ],
+      "caption_20w": "Why did Krishna choose to hold the reins instead of lifting a weapon during the greatest battle ever told? Wisdom."
+    },
+    {
+      "id": "260",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Family Trees",
+      "arc": "Family Trees",
+      "partBadge": "TREE 10/10",
+      "title": "Gita Chapters Mapped Simply",
+      "subtitle": "Family Trees",
+      "set": "tree_grid_stage",
+      "characters": [
+        "divine_blue",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "KRISHNA",
+        "VYASA"
+      ],
+      "props": [
+        "scroll_granth",
+        "bansuri_flute"
+      ],
+      "vfx": [
+        "divine_aura_rings",
+        "petals"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 36
+      },
+      "dialogues": [
+        "Eighteen chapters of the Bhagavad Gita grouped into three calm steps: honest action, steady wisdom, and warm devotion.",
+        "Work wholeheartedly, calm your restless mind, and offer your effort without anxiety.",
+        "One calm verse practiced beats a hundred verses rushed.",
+        "You do not need to memorize Sanskrit to live peacefully."
+      ],
+      "caption_20w": "Eighteen chapters of the Bhagavad Gita grouped into three calm steps: honest action, steady wisdom, and warm devotion. You do."
+    },
+    {
+      "id": "261",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Daily Wisdom",
+      "arc": "Daily Wisdom",
+      "partBadge": "",
+      "title": "How to Quiet Sudden Anger",
+      "subtitle": "Daily Wisdom",
+      "set": "banyan_village",
+      "characters": [
+        "divine_blue",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "KRISHNA",
+        "ARJUNA"
+      ],
+      "props": [
+        "bansuri_flute"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 45
+      },
+      "dialogues": [
+        "The Gita warned that anger blurs memory first, then judgment — pause for three slow breaths before answering a sharp word.",
+        "Notice the heat rising in your chest like passing weather instead of obeying it.",
+        "Calm answers always outlast loud ones.",
+        "Three calm seconds can save three years of regret."
+      ],
+      "caption_20w": "The Gita warned that anger blurs memory first, then judgment — pause for three slow breaths before answering a sharp."
+    },
+    {
+      "id": "262",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Daily Wisdom",
+      "arc": "Daily Wisdom",
+      "partBadge": "",
+      "title": "Why Comparison Steals Your Joy",
+      "subtitle": "Daily Wisdom",
+      "set": "mountain_sunburst",
+      "characters": [
+        "sage_elder",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "VIDURA",
+        "YUDHISHTHIRA"
+      ],
+      "props": [
+        "scroll_granth"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 54
+      },
+      "dialogues": [
+        "Living your own duty imperfectly brings deeper peace than copying someone else's path flawlessly.",
+        "When eyes lock onto another's yard, your own garden dries silently.",
+        "Tend the exact plot placed in your hands.",
+        "Flowers never compete with the blossom next door — they simply bloom."
+      ],
+      "caption_20w": "Living your own duty imperfectly brings deeper peace than copying someone else's path flawlessly. Flowers never compete with the blossom."
+    },
+    {
+      "id": "263",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Daily Wisdom",
+      "arc": "Daily Wisdom",
+      "partBadge": "",
+      "title": "Letting Go of Overthinking",
+      "subtitle": "Daily Wisdom",
+      "set": "river_night",
+      "characters": [
+        "divine_blue",
+        "child_devotee"
+      ],
+      "nameTags": [
+        "KRISHNA",
+        "SEEKER"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "water_ripples",
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 63
+      },
+      "dialogues": [
+        "You own the honesty of your effort today, never the final applause tomorrow.",
+        "An anxious mind races ten miles ahead while peace waits quietly right here.",
+        "Take the very next honest step.",
+        "Do clean work and gently release the scoreboard."
+      ],
+      "caption_20w": "You own the honesty of your effort today, never the final applause tomorrow. Do clean work and gently release the scoreboard."
+    },
+    {
+      "id": "264",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Daily Wisdom",
+      "arc": "Daily Wisdom",
+      "partBadge": "",
+      "title": "The Power of Choosing Silence",
+      "subtitle": "Daily Wisdom",
+      "set": "forest_ashram",
+      "characters": [
+        "sage_elder",
+        "warrior_dark_bronze"
+      ],
+      "nameTags": [
+        "VIDURA",
+        "KING"
+      ],
+      "props": [
+        "banyan_tree"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 0
+      },
+      "dialogues": [
+        "Not every unfair comment deserves a debate; calm silence keeps your energy safe for things that matter.",
+        "Let hasty words pass right by like wind through tall leaves.",
+        "Guard your quiet mind carefully.",
+        "Peace grows expensive the moment you argue with noise."
+      ],
+      "caption_20w": "Not every unfair comment deserves a debate; calm silence keeps your energy safe for things that matter. Peace grows expensive."
+    },
+    {
+      "id": "265",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Daily Wisdom",
+      "arc": "Daily Wisdom",
+      "partBadge": "",
+      "title": "Doing Duty Without Burning Out",
+      "subtitle": "Daily Wisdom",
+      "set": "banyan_village",
+      "characters": [
+        "divine_blue",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "KRISHNA",
+        "ARJUNA"
+      ],
+      "props": [
+        "chariot_wheel"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 9
+      },
+      "dialogues": [
+        "Steady balance beats frantic sprints — rest, discipline, and kindness belong in the very same schedule.",
+        "Work warmly while it is day; lay worry down gently at dusk.",
+        "Consistency always outlasts exhaustion.",
+        "A bow left strung forever eventually loses its curve."
+      ],
+      "caption_20w": "Steady balance beats frantic sprints — rest, discipline, and kindness belong in the very same schedule. A bow left strung."
+    },
+    {
+      "id": "266",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Daily Wisdom",
+      "arc": "Daily Wisdom",
+      "partBadge": "",
+      "title": "Walking Through Quiet Grief",
+      "subtitle": "Daily Wisdom",
+      "set": "river_night",
+      "characters": [
+        "prince_tan",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "ARJUNA",
+        "KRISHNA"
+      ],
+      "props": [
+        "diya_stand",
+        "lotus_pedestal"
+      ],
+      "vfx": [
+        "water_ripples"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 18
+      },
+      "dialogues": [
+        "Grief is not weakness; it is love with nowhere left to land — let it soften slowly instead of fighting it.",
+        "Sit beside kind listeners and take one sunrise at a time.",
+        "Heavy evenings still give way to gentle dawns.",
+        "Healing breathes in patient waves, never straight lines."
+      ],
+      "caption_20w": "Grief is not weakness; it is love with nowhere left to land — let it soften slowly instead of fighting."
+    },
+    {
+      "id": "267",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Daily Wisdom",
+      "arc": "Daily Wisdom",
+      "partBadge": "",
+      "title": "Forgiving Someone Who Never Apologized",
+      "subtitle": "Daily Wisdom",
+      "set": "forest_ashram",
+      "characters": [
+        "woman_grace",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "SITA",
+        "SAGE"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "petals",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 27
+      },
+      "dialogues": [
+        "Forgiveness is not excusing unfairness; it is refusing to keep carrying another person's heavy stone in your chest.",
+        "Peace returns the moment you stop rehearsing old hurts.",
+        "Free yourself first.",
+        "Drop the hot coal so your own hands can finally cool."
+      ],
+      "caption_20w": "Forgiveness is not excusing unfairness; it is refusing to keep carrying another person's heavy stone in your chest. Drop the."
+    },
+    {
+      "id": "268",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Daily Wisdom",
+      "arc": "Daily Wisdom",
+      "partBadge": "",
+      "title": "Facing Fear One Inch at a Time",
+      "subtitle": "Daily Wisdom",
+      "set": "ocean_shore",
+      "characters": [
+        "guardian_gold",
+        "child_devotee"
+      ],
+      "nameTags": [
+        "HANUMAN",
+        "CHILD"
+      ],
+      "props": [
+        "gada_gold"
+      ],
+      "vfx": [
+        "water_ripples",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 36
+      },
+      "dialogues": [
+        "Courage is rarely the absence of fear — it is taking one honest step forward while knees still shake.",
+        "Every wide sea looks impossible until your feet touch the edge.",
+        "Start smaller than your doubt.",
+        "Small brave moves shrink giant shadows quickly."
+      ],
+      "caption_20w": "Courage is rarely the absence of fear — it is taking one honest step forward while knees still shake. Small."
+    },
+    {
+      "id": "269",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Daily Wisdom",
+      "arc": "Daily Wisdom",
+      "partBadge": "",
+      "title": "How Ego Hides Inside Success",
+      "subtitle": "Daily Wisdom",
+      "set": "golden_citadel",
+      "characters": [
+        "sage_elder",
+        "warrior_dark_bronze"
+      ],
+      "nameTags": [
+        "VIDURA",
+        "KING"
+      ],
+      "props": [
+        "royal_crown"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 45
+      },
+      "dialogues": [
+        "Failure hurts pride loudly, yet sudden success tests humility far more quietly.",
+        "Gratitude keeps achievements sweet instead of sharp.",
+        "Remember everyone who helped steady your ladder.",
+        "Stay kind on the way up so you stay grounded at the top."
+      ],
+      "caption_20w": "Failure hurts pride loudly, yet sudden success tests humility far more quietly. Stay kind on the way up so you."
+    },
+    {
+      "id": "270",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Daily Wisdom",
+      "arc": "Daily Wisdom",
+      "partBadge": "",
+      "title": "Spotting True Loyalty Early",
+      "subtitle": "Daily Wisdom",
+      "set": "banyan_village",
+      "characters": [
+        "prince_tan",
+        "guardian_gold"
+      ],
+      "nameTags": [
+        "RAMA",
+        "HANUMAN"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "petals"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 54
+      },
+      "dialogues": [
+        "True friends stay steady when your name brings zero advantage — listen to who stands quiet beside you in winter.",
+        "Shared hardship reveals loyal hearts faster than loud parties.",
+        "Treasure steady companionship.",
+        "Presence beats flattery every single time."
+      ],
+      "caption_20w": "True friends stay steady when your name brings zero advantage — listen to who stands quiet beside you in winter."
+    },
+    {
+      "id": "271",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Daily Wisdom",
+      "arc": "Daily Wisdom",
+      "partBadge": "",
+      "title": "Why Patience Multiplies Small Effort",
+      "subtitle": "Daily Wisdom",
+      "set": "banyan_village",
+      "characters": [
+        "sage_elder",
+        "child_devotee"
+      ],
+      "nameTags": [
+        "VYASA",
+        "CHILD"
+      ],
+      "props": [
+        "banyan_tree"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 63
+      },
+      "dialogues": [
+        "Nobody sees bamboo roots growing quietly underground for years — then sudden skyward growth amazes the room.",
+        "Tiny daily integrity compounds silently into trust.",
+        "Stay patient with your own becoming.",
+        "Keep watering quiet habits before results show."
+      ],
+      "caption_20w": "Nobody sees bamboo roots growing quietly underground for years — then sudden skyward growth amazes the room. Keep watering quiet."
+    },
+    {
+      "id": "272",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Daily Wisdom",
+      "arc": "Daily Wisdom",
+      "partBadge": "",
+      "title": "Loving People Without Controlling Them",
+      "subtitle": "Daily Wisdom",
+      "set": "river_night",
+      "characters": [
+        "divine_blue",
+        "woman_grace"
+      ],
+      "nameTags": [
+        "KRISHNA",
+        "RADHA"
+      ],
+      "props": [
+        "bansuri_flute",
+        "lotus_pedestal"
+      ],
+      "vfx": [
+        "petals",
+        "water_ripples"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 0
+      },
+      "dialogues": [
+        "Care deeply without clutching tightly — open hands hold genuine affection far longer than tight fists.",
+        "Let others grow at their own honest pace.",
+        "Gentle respect keeps bonds unbroken.",
+        "Trust gives love fresh air to stay warm."
+      ],
+      "caption_20w": "Care deeply without clutching tightly — open hands hold genuine affection far longer than tight fists. Trust gives love fresh."
+    },
+    {
+      "id": "273",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Daily Wisdom",
+      "arc": "Daily Wisdom",
+      "partBadge": "",
+      "title": "What Real Strength Actually Looks Like",
+      "subtitle": "Daily Wisdom",
+      "set": "battlefield_dusk",
+      "characters": [
+        "prince_tan",
+        "elder_queen"
+      ],
+      "nameTags": [
+        "BHISHMA",
+        "KUNTI"
+      ],
+      "props": [
+        "bow_gold"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 9
+      },
+      "dialogues": [
+        "Anyone can shout loudly when angry; real strength stays calm, fair, and protective under pressure.",
+        "True courage lifts the weak instead of scaring the room.",
+        "Protect peace wherever you stand.",
+        "Gentle restraint outshines reckless force."
+      ],
+      "caption_20w": "Anyone can shout loudly when angry; real strength stays calm, fair, and protective under pressure. Gentle restraint outshines reckless force."
+    },
+    {
+      "id": "274",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Daily Wisdom",
+      "arc": "Daily Wisdom",
+      "partBadge": "",
+      "title": "The Habit of Quiet Gratitude",
+      "subtitle": "Daily Wisdom",
+      "set": "banyan_village",
+      "characters": [
+        "elder_queen",
+        "child_devotee"
+      ],
+      "nameTags": [
+        "ELDER",
+        "CHILD"
+      ],
+      "props": [
+        "kalash_pot",
+        "diya_stand"
+      ],
+      "vfx": [
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 18
+      },
+      "dialogues": [
+        "Counting three simple blessings each evening rewires a tired mind faster than chasing ten new upgrades.",
+        "Warm meals, safe roofs, and kind voices deserve daily thanks.",
+        "Appreciation opens space for joy.",
+        "Gratitude turns enough into a quiet feast."
+      ],
+      "caption_20w": "Counting three simple blessings each evening rewires a tired mind faster than chasing ten new upgrades. Gratitude turns enough into."
+    },
+    {
+      "id": "275",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Daily Wisdom",
+      "arc": "Daily Wisdom",
+      "partBadge": "",
+      "title": "Choosing Honest Friends Over Easy Crowds",
+      "subtitle": "Daily Wisdom",
+      "set": "forest_ashram",
+      "characters": [
+        "sage_elder",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "VIDURA",
+        "YUDHISHTHIRA"
+      ],
+      "props": [
+        "scroll_granth"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 27
+      },
+      "dialogues": [
+        "Surround yourself with people who kindly correct your drift instead of clapping while you wander off trail.",
+        "One wise companion beats a noisy room of yes-men.",
+        "Keep truth welcome at your table.",
+        "Honest mirrors save long journeys."
+      ],
+      "caption_20w": "Surround yourself with people who kindly correct your drift instead of clapping while you wander off trail. Honest mirrors save long journeys."
+    },
+    {
+      "id": "276",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Daily Wisdom",
+      "arc": "Daily Wisdom",
+      "partBadge": "",
+      "title": "Telling Truth Without Cruelty",
+      "subtitle": "Daily Wisdom",
+      "set": "palace_arch_night",
+      "characters": [
+        "royal_blue_archer",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "RAMA",
+        "VASHISHTHA"
+      ],
+      "props": [
+        "scroll_granth",
+        "diya_stand"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 36
+      },
+      "dialogues": [
+        "Ancient wisdom kept two simple gates for speech: is it true, and is it spoken kindly enough to help?",
+        "Pause gently until both gates stand open.",
+        "Your tone decides whether wisdom lands.",
+        "Truth without kindness becomes a blade; kindness without truth becomes fog."
+      ],
+      "caption_20w": "Ancient wisdom kept two simple gates for speech: is it true, and is it spoken kindly enough to help? Truth."
+    },
+    {
+      "id": "277",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Daily Wisdom",
+      "arc": "Daily Wisdom",
+      "partBadge": "",
+      "title": "Why Enough Beats Endless Greed",
+      "subtitle": "Daily Wisdom",
+      "set": "golden_citadel",
+      "characters": [
+        "sage_elder",
+        "warrior_dark_bronze"
+      ],
+      "nameTags": [
+        "VIDURA",
+        "KING"
+      ],
+      "props": [
+        "kalash_pot"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 45
+      },
+      "dialogues": [
+        "Contentment is not giving up ambition — it is refusing to trade your peace and health for hollow extras.",
+        "Simple calm nights outshine anxious gilded palaces.",
+        "Enough is a peaceful superpower.",
+        "Know what actually matters before chasing more."
+      ],
+      "caption_20w": "Contentment is not giving up ambition — it is refusing to trade your peace and health for hollow extras. Know."
+    },
+    {
+      "id": "278",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Daily Wisdom",
+      "arc": "Daily Wisdom",
+      "partBadge": "",
+      "title": "Staying Humble When Everyone Praises You",
+      "subtitle": "Daily Wisdom",
+      "set": "palace_arch_night",
+      "characters": [
+        "guardian_gold",
+        "divine_blue"
+      ],
+      "nameTags": [
+        "HANUMAN",
+        "KRISHNA"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "petals",
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 54
+      },
+      "dialogues": [
+        "When applause gets loud, take one quiet bow and remember the countless teachers who lighted your path.",
+        "Humility keeps doors open for deeper learning.",
+        "Stay a student always.",
+        "Credit shared warmly comes back doubled."
+      ],
+      "caption_20w": "When applause gets loud, take one quiet bow and remember the countless teachers who lighted your path. Credit shared warmly."
+    },
+    {
+      "id": "279",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Daily Wisdom",
+      "arc": "Daily Wisdom",
+      "partBadge": "",
+      "title": "Protecting Your Focus From Noise",
+      "subtitle": "Daily Wisdom",
+      "set": "forest_ashram",
+      "characters": [
+        "prince_tan",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "ARJUNA",
+        "DRONA"
+      ],
+      "props": [
+        "bow_gold",
+        "banyan_tree"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 63
+      },
+      "dialogues": [
+        "Just like aiming at the bird's eye, deep clarity arrives the moment you ignore ninety distracting leaves around it.",
+        "Silence small distractions before beginning important work.",
+        "Give this hour your full calm heart.",
+        "One finished craft beats ten half-started sparks."
+      ],
+      "caption_20w": "Just like aiming at the bird's eye, deep clarity arrives the moment you ignore ninety distracting leaves around it. One."
+    },
+    {
+      "id": "280",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Daily Wisdom",
+      "arc": "Daily Wisdom",
+      "partBadge": "",
+      "title": "Starting Over Without Shame",
+      "subtitle": "Daily Wisdom",
+      "set": "mountain_sunburst",
+      "characters": [
+        "divine_blue",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "KRISHNA",
+        "ARJUNA"
+      ],
+      "props": [
+        "chariot_wheel"
+      ],
+      "vfx": [
+        "rays",
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 0
+      },
+      "dialogues": [
+        "No sincere effort is ever truly wasted — even after falling short, yesterday's lesson walks gently beside tomorrow's start.",
+        "Brush off the dust cleanly and step back onto the trail.",
+        "Fresh grace meets brave restarts.",
+        "Every sunrise lets you begin wiser, not smaller."
+      ],
+      "caption_20w": "No sincere effort is ever truly wasted — even after falling short, yesterday's lesson walks gently beside tomorrow's start. Every."
+    },
+    {
+      "id": "281",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Traditions",
+      "arc": "Traditions",
+      "partBadge": "",
+      "title": "Why We Light a Diya at Dusk",
+      "subtitle": "Traditions",
+      "set": "banyan_village",
+      "characters": [
+        "woman_grace",
+        "child_devotee"
+      ],
+      "nameTags": [
+        "MOTHER",
+        "CHILD"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "glow_burst",
+        "petals"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 9
+      },
+      "dialogues": [
+        "A tiny flame placed at twilight honors awareness: inviting calm clarity into the house just as shadows arrive.",
+        "Warm golden oil lamps remind families to pause and soften.",
+        "Simple beauty turns evenings sacred.",
+        "Light symbolizes curiosity pushing back carelessness."
+      ],
+      "caption_20w": "A tiny flame placed at twilight honors awareness: inviting calm clarity into the house just as shadows arrive. Light symbolizes."
+    },
+    {
+      "id": "282",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Traditions",
+      "arc": "Traditions",
+      "partBadge": "",
+      "title": "Why We Ring the Temple Bell",
+      "subtitle": "Traditions",
+      "set": "palace_arch_night",
+      "characters": [
+        "ascetic_ash",
+        "child_devotee"
+      ],
+      "nameTags": [
+        "DEVOTEE",
+        "CHILD"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "rays",
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 18
+      },
+      "dialogues": [
+        "The clear bronze hum clears racing thoughts for seven calm seconds, inviting the mind to arrive fully present.",
+        "Its steady echo blends focus with quiet serenity.",
+        "Pause until the ring fades completely.",
+        "Sound gently calls scattered attention home."
+      ],
+      "caption_20w": "The clear bronze hum clears racing thoughts for seven calm seconds, inviting the mind to arrive fully present. Sound gently."
+    },
+    {
+      "id": "283",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Traditions",
+      "arc": "Traditions",
+      "partBadge": "",
+      "title": "Why We Blow the Conch Shell",
+      "subtitle": "Traditions",
+      "set": "river_night",
+      "characters": [
+        "sage_elder",
+        "divine_blue"
+      ],
+      "nameTags": [
+        "PRIEST",
+        "KRISHNA"
+      ],
+      "props": [
+        "shankha_shell"
+      ],
+      "vfx": [
+        "water_ripples",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 27
+      },
+      "dialogues": [
+        "Deep conch resonance gathers everyone's attention into one shared breath of courage and auspicious beginning.",
+        "Sound waves ripple gently across morning air.",
+        "Start meaningful moments mindfully.",
+        "A clear opening sets a calm tone for the whole gathering."
+      ],
+      "caption_20w": "Deep conch resonance gathers everyone's attention into one shared breath of courage and auspicious beginning. A clear opening sets a."
+    },
+    {
+      "id": "284",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Traditions",
+      "arc": "Traditions",
+      "partBadge": "",
+      "title": "Why Marigold Garlands Greet Guests",
+      "subtitle": "Traditions",
+      "set": "palace_arch_night",
+      "characters": [
+        "woman_grace",
+        "elder_queen"
+      ],
+      "nameTags": [
+        "HOST",
+        "ELDER"
+      ],
+      "props": [
+        "kalash_pot",
+        "diya_stand"
+      ],
+      "vfx": [
+        "petals"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 36
+      },
+      "dialogues": [
+        "Bright saffron blossoms welcome weary visitors with warmth, vibrancy, and natural scent straight from the garden.",
+        "Handmade garlands remind us care sits in simple details.",
+        "Welcome others like bright daylight.",
+        "Hospitality honors the joy inside every arrival."
+      ],
+      "caption_20w": "Bright saffron blossoms welcome weary visitors with warmth, vibrancy, and natural scent straight from the garden. Hospitality honors the joy."
+    },
+    {
+      "id": "285",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Traditions",
+      "arc": "Traditions",
+      "partBadge": "",
+      "title": "Why We Wear a Tilak on the Forehead",
+      "subtitle": "Traditions",
+      "set": "banyan_village",
+      "characters": [
+        "sage_elder",
+        "child_devotee"
+      ],
+      "nameTags": [
+        "SAGE",
+        "CHILD"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 45
+      },
+      "dialogues": [
+        "That tiny cooling dot marks the quiet center of attention — reminding us to think calmly before reacting hastily.",
+        "Sandalwood cools restlessness while vermilion recalls courage.",
+        "Small reminders shape steady habits.",
+        "Keep composure centered right between busy brows."
+      ],
+      "caption_20w": "That tiny cooling dot marks the quiet center of attention — reminding us to think calmly before reacting hastily. Keep."
+    },
+    {
+      "id": "286",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Traditions",
+      "arc": "Traditions",
+      "partBadge": "",
+      "title": "Why We Break a Coconut Before Starting",
+      "subtitle": "Traditions",
+      "set": "banyan_village",
+      "characters": [
+        "prince_tan",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "SEEKER",
+        "SAGE"
+      ],
+      "props": [
+        "kalash_pot"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 54
+      },
+      "dialogues": [
+        "Cracking the hard outer shell reveals pure sweet water inside — a humble symbol of setting ego aside before new work.",
+        "Offer effort cleanly without arrogance.",
+        "Fresh beginnings thrive on humility.",
+        "Soft sincerity lives beneath tough outer pride."
+      ],
+      "caption_20w": "Cracking the hard outer shell reveals pure sweet water inside — a humble symbol of setting ego aside before new."
+    },
+    {
+      "id": "287",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Traditions",
+      "arc": "Traditions",
+      "partBadge": "",
+      "title": "Why We Touch Elders' Feet",
+      "subtitle": "Traditions",
+      "set": "banyan_village",
+      "characters": [
+        "child_devotee",
+        "elder_queen"
+      ],
+      "nameTags": [
+        "CHILD",
+        "ELDER"
+      ],
+      "props": [
+        "paduka_sandals"
+      ],
+      "vfx": [
+        "petals",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 63
+      },
+      "dialogues": [
+        "Bowing low honors decades of quiet sacrifice and invites warmth, patience, and blessing into the next generation.",
+        "Lowering pride for a moment lifts both hearts.",
+        "Gratitude keeps families tightly woven.",
+        "Respect bridges youth's energy with age's wisdom."
+      ],
+      "caption_20w": "Bowing low honors decades of quiet sacrifice and invites warmth, patience, and blessing into the next generation. Respect bridges youth's."
+    },
+    {
+      "id": "288",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Traditions",
+      "arc": "Traditions",
+      "partBadge": "",
+      "title": "Why a Tulsi Plant Stands at Home",
+      "subtitle": "Traditions",
+      "set": "banyan_village",
+      "characters": [
+        "woman_grace",
+        "elder_queen"
+      ],
+      "nameTags": [
+        "MOTHER",
+        "ELDER"
+      ],
+      "props": [
+        "banyan_tree",
+        "diya_stand"
+      ],
+      "vfx": [
+        "petals",
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 0
+      },
+      "dialogues": [
+        "Loving care for a single fragrant green plant brings fresh air, daily stillness, and grounding rhythm to the courtyard.",
+        "Morning water turns routine into quiet gratitude.",
+        "Small green corners heal tired eyes.",
+        "Nature kept close keeps the home calmer."
+      ],
+      "caption_20w": "Loving care for a single fragrant green plant brings fresh air, daily stillness, and grounding rhythm to the courtyard. Nature."
+    },
+    {
+      "id": "289",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Traditions",
+      "arc": "Traditions",
+      "partBadge": "",
+      "title": "Why Kolam Patterns Welcome Dawn",
+      "subtitle": "Traditions",
+      "set": "banyan_village",
+      "characters": [
+        "woman_grace",
+        "child_devotee"
+      ],
+      "nameTags": [
+        "ARTIST",
+        "CHILD"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "petals",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 9
+      },
+      "dialogues": [
+        "Drawn fresh at sunrise with rice flour, graceful doorways greet both neighbors and tiny ants with generosity.",
+        "Even patterns that fade by noon leave joy behind.",
+        "Creativity celebrates the present morning.",
+        "Art shared freely turns ordinary thresholds sacred."
+      ],
+      "caption_20w": "Drawn fresh at sunrise with rice flour, graceful doorways greet both neighbors and tiny ants with generosity. Art shared freely."
+    },
+    {
+      "id": "290",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Traditions",
+      "arc": "Traditions",
+      "partBadge": "",
+      "title": "Why Quiet Fasting Resets the Mind",
+      "subtitle": "Traditions",
+      "set": "forest_ashram",
+      "characters": [
+        "ascetic_ash",
+        "sage_elder"
+      ],
+      "nameTags": [
+        "HERMIT",
+        "SAGE"
+      ],
+      "props": [
+        "kalash_pot"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 18
+      },
+      "dialogues": [
+        "Giving the body a simple pause teaches gentle discipline and sharpens gratitude for everyday food.",
+        "Less clutter creates wider stillness inside.",
+        "Simplicity strengthens willpower gently.",
+        "Intentional restraint refreshes both focus and appreciation."
+      ],
+      "caption_20w": "Giving the body a simple pause teaches gentle discipline and sharpens gratitude for everyday food. Intentional restraint refreshes both focus and appreciation."
+    },
+    {
+      "id": "291",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Traditions",
+      "arc": "Traditions",
+      "partBadge": "",
+      "title": "Why Sharing Prasad Matters",
+      "subtitle": "Traditions",
+      "set": "palace_arch_night",
+      "characters": [
+        "woman_grace",
+        "child_devotee"
+      ],
+      "nameTags": [
+        "HOST",
+        "CHILD"
+      ],
+      "props": [
+        "kalash_pot",
+        "diya_stand"
+      ],
+      "vfx": [
+        "petals",
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 27
+      },
+      "dialogues": [
+        "What begins as a simple sincere offering ends divided equally among everyone standing in line — rich or poor alike.",
+        "Tiny handfuls carry quiet warmth and belonging.",
+        "Community grows around open trays.",
+        "Grace feels sweetest when shared equally."
+      ],
+      "caption_20w": "What begins as a simple sincere offering ends divided equally among everyone standing in line — rich or poor alike."
+    },
+    {
+      "id": "292",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Traditions",
+      "arc": "Traditions",
+      "partBadge": "",
+      "title": "The Real Meaning Behind Namaste",
+      "subtitle": "Traditions",
+      "set": "palace_arch_night",
+      "characters": [
+        "royal_blue_archer",
+        "woman_grace"
+      ],
+      "nameTags": [
+        "RAMA",
+        "SITA"
+      ],
+      "props": [
+        "lotus_pedestal"
+      ],
+      "vfx": [
+        "rays",
+        "petals"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 36
+      },
+      "dialogues": [
+        "Folding both palms together quietly says: the calm goodness inside me greets the calm goodness inside you.",
+        "Both hands unite heart and mind in one simple bow.",
+        "Peace begins in how we greet strangers.",
+        "Respect dissolves ego before a single word is spoken."
+      ],
+      "caption_20w": "Folding both palms together quietly says: the calm goodness inside me greets the calm goodness inside you. Respect dissolves ego."
+    },
+    {
+      "id": "293",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Traditions",
+      "arc": "Traditions",
+      "partBadge": "",
+      "title": "Why Sacred Ash Reminds Us to Stay Humble",
+      "subtitle": "Traditions",
+      "set": "mountain_sunburst",
+      "characters": [
+        "ascetic_ash",
+        "prince_tan"
+      ],
+      "nameTags": [
+        "SHIVA",
+        "WARRIOR"
+      ],
+      "props": [
+        "trishul"
+      ],
+      "vfx": [
+        "sand_drift",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 45
+      },
+      "dialogues": [
+        "Fine white ash remembers what endures after pride fades — inspiring gentle detachment and fearless honesty.",
+        "Focus on kindness that lasts past titles.",
+        "Humility frees heavy hearts.",
+        "Knowing life is brief keeps love urgent and petty grudges small."
+      ],
+      "caption_20w": "Fine white ash remembers what endures after pride fades — inspiring gentle detachment and fearless honesty. Knowing life is brief."
+    },
+    {
+      "id": "294",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Traditions",
+      "arc": "Traditions",
+      "partBadge": "",
+      "title": "Why Camphor Flame Fades Without Smoke",
+      "subtitle": "Traditions",
+      "set": "palace_arch_night",
+      "characters": [
+        "sage_elder",
+        "woman_grace"
+      ],
+      "nameTags": [
+        "SAGE",
+        "DEVOTEE"
+      ],
+      "props": [
+        "diya_stand"
+      ],
+      "vfx": [
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 54
+      },
+      "dialogues": [
+        "Burning cleanly until zero dark residue stays behind, camphor pictures a generous mind letting go of ego gracefully.",
+        "Bright clarity vanishes cleanly once service finishes.",
+        "Live light and leave kindness.",
+        "Leave warmth behind instead of smoke."
+      ],
+      "caption_20w": "Burning cleanly until zero dark residue stays behind, camphor pictures a generous mind letting go of ego gracefully. Leave warmth."
+    },
+    {
+      "id": "295",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Traditions",
+      "arc": "Traditions",
+      "partBadge": "",
+      "title": "Why Walking in a Circle Grounds Us",
+      "subtitle": "Traditions",
+      "set": "banyan_village",
+      "characters": [
+        "child_devotee",
+        "elder_queen"
+      ],
+      "nameTags": [
+        "CHILD",
+        "ELDER"
+      ],
+      "props": [
+        "banyan_tree",
+        "diya_stand"
+      ],
+      "vfx": [
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 63
+      },
+      "dialogues": [
+        "Taking slow peaceful steps around a sacred center reminds busy feet that life stays calmest when anchored around truth.",
+        "Each unhurried circle calms restless breath.",
+        "Return gently to what matters most.",
+        "Keep your center steady while circumstances spin."
+      ],
+      "caption_20w": "Taking slow peaceful steps around a sacred center reminds busy feet that life stays calmest when anchored around truth. Keep."
+    },
+    {
+      "id": "296",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Traditions",
+      "arc": "Traditions",
+      "partBadge": "",
+      "title": "Why Turmeric Symbolizes Warmth and Care",
+      "subtitle": "Traditions",
+      "set": "banyan_village",
+      "characters": [
+        "woman_grace",
+        "elder_queen"
+      ],
+      "nameTags": [
+        "MOTHER",
+        "ELDER"
+      ],
+      "props": [
+        "kalash_pot"
+      ],
+      "vfx": [
+        "petals",
+        "glow_burst"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 0
+      },
+      "dialogues": [
+        "Trusted for centuries as both natural healer and bright golden blessing, turmeric weaves health right into celebration.",
+        "Golden warmth honors both wellness and welcome.",
+        "Wisdom protects what it celebrates.",
+        "Ancient traditions often hid practical care inside beauty."
+      ],
+      "caption_20w": "Trusted for centuries as both natural healer and bright golden blessing, turmeric weaves health right into celebration. Ancient traditions often."
+    },
+    {
+      "id": "297",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Traditions",
+      "arc": "Traditions",
+      "partBadge": "",
+      "title": "Why Eating on a Banana Leaf Feels Special",
+      "subtitle": "Traditions",
+      "set": "banyan_village",
+      "characters": [
+        "prince_tan",
+        "woman_grace"
+      ],
+      "nameTags": [
+        "GUEST",
+        "HOST"
+      ],
+      "props": [
+        "kalash_pot"
+      ],
+      "vfx": [
+        "petals"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 9
+      },
+      "dialogues": [
+        "Fresh, clean, biodegradable, and rooted straight in the earth — simple banana leaves keep gratitude grounded in nature.",
+        "Warm food meets natural aroma with zero leftover plastic.",
+        "Respect for earth starts at the plate.",
+        "Celebration never needs wasteful clutter."
+      ],
+      "caption_20w": "Fresh, clean, biodegradable, and rooted straight in the earth — simple banana leaves keep gratitude grounded in nature. Celebration never."
+    },
+    {
+      "id": "298",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Traditions",
+      "arc": "Traditions",
+      "partBadge": "",
+      "title": "Why Peacock Feathers Crown Quiet Grace",
+      "subtitle": "Traditions",
+      "set": "forest_ashram",
+      "characters": [
+        "divine_blue",
+        "child_devotee"
+      ],
+      "nameTags": [
+        "KRISHNA",
+        "CHILD"
+      ],
+      "props": [
+        "bansuri_flute"
+      ],
+      "vfx": [
+        "petals",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 18
+      },
+      "dialogues": [
+        "Colors born naturally without vanity sit gently beside a smile, reminding us beauty needs no sharp arrogance.",
+        "Natural wonder outshines forced glitter.",
+        "Keep joy playful and humble.",
+        "Stay vibrant yet soft-hearted."
+      ],
+      "caption_20w": "Colors born naturally without vanity sit gently beside a smile, reminding us beauty needs no sharp arrogance. Stay vibrant yet soft-hearted."
+    },
+    {
+      "id": "299",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Traditions",
+      "arc": "Traditions",
+      "partBadge": "",
+      "title": "Why Copper Vessels Hold Morning Water",
+      "subtitle": "Traditions",
+      "set": "banyan_village",
+      "characters": [
+        "sage_elder",
+        "child_devotee"
+      ],
+      "nameTags": [
+        "SAGE",
+        "CHILD"
+      ],
+      "props": [
+        "kalash_pot"
+      ],
+      "vfx": [
+        "water_ripples",
+        "rays"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 27
+      },
+      "dialogues": [
+        "Resting cool water overnight inside simple copper pairs quiet mindfulness with an ancient everyday wellness habit.",
+        "Simplicity lasts longest when it respects nature.",
+        "Care for the ordinary moments.",
+        "Small morning rituals anchor healthy days."
+      ],
+      "caption_20w": "Resting cool water overnight inside simple copper pairs quiet mindfulness with an ancient everyday wellness habit. Small morning rituals anchor healthy days."
+    },
+    {
+      "id": "300",
+      "sheet": 6,
+      "bucket": "mayachaya-shorts-s6",
+      "series": "Traditions",
+      "arc": "Traditions",
+      "partBadge": "FINALE",
+      "title": "Why Every Epic Ends With Peace",
+      "subtitle": "Traditions",
+      "set": "tree_grid_stage",
+      "characters": [
+        "royal_blue_archer",
+        "divine_blue"
+      ],
+      "nameTags": [
+        "RAMA",
+        "KRISHNA"
+      ],
+      "props": [
+        "diya_stand",
+        "lotus_pedestal",
+        "scroll_granth"
+      ],
+      "vfx": [
+        "divine_aura_rings",
+        "petals"
+      ],
+      "audio": {
+        "engine": "chatterbox_multilingual",
+        "language_id": "en",
+        "ref_wav": "dreams-base-ref-24k.wav",
+        "bgm": "bansuri-e-bass-pd.ogg",
+        "exaggeration": 0.46,
+        "cfg_weight": 0.5,
+        "temperature": 0.68,
+        "repetition_penalty": 1.8,
+        "atempo": 0.94,
+        "bgm_volume": 0.38,
+        "loudnorm": "I=-15.5:TP=-1.5:LRA=9",
+        "bgm_offset": 36
+      },
+      "dialogues": [
+        "Across three hundred stories of bows, vows, oceans, and lamps, every single tale points back to one quiet ending: peace inside.",
+        "Carry one small flame of patience, honesty, or kindness into your week.",
+        "Thank you for walking through mayaChaya's timeless world.",
+        "Wisdom is never meant for shelves — it is meant for tomorrow morning."
+      ],
+      "caption_20w": "Across three hundred stories of bows, vows, oceans, and lamps, every single tale points back to one quiet ending: peace."
+    }
+  ]
+}

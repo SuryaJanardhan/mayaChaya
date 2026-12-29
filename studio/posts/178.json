@@ -1,0 +1,46 @@
+{
+  "id": "178",
+  "script_id": "178",
+  "sheet": 4,
+  "series": "Mahabharata",
+  "title": "The Princess Who Never Forgot an Injustice",
+  "subtitle": "Untold Mahabharata",
+  "hook": "When every royal court refused to help her, Amba stood alone in quiet patience until fate itself answered.",
+  "catch": "Unresolved hurt waits patiently until truth balances the scale.",
+  "local_render": "studio/out/sheet4/epic-short-178.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s4",
+    "object_path": "epic-short-178.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Princess Who Never Forgot an Injustice | Mahabharata",
+    "description": "When every royal court refused to help her, Amba stood alone in quiet patience until fate itself answered. Unresolved hurt.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "When every royal court refused to help her, Amba stood alone in quiet patience until fate itself answered. Unresolved hurt.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

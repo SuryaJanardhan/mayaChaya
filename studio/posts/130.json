@@ -1,0 +1,46 @@
+{
+  "id": "130",
+  "script_id": "130",
+  "sheet": 3,
+  "series": "Ramayana",
+  "title": "A Quiet Lesson From a Fallen Foe",
+  "subtitle": "Untold Ramayana",
+  "hook": "Before the war ended, Rama sent his brother to learn humility from the dying scholar who had lost everything to pride.",
+  "catch": "Never waste a chance to learn wisdom, even from someone who opposed you.",
+  "local_render": "studio/out/sheet3/epic-short-130.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s3",
+    "object_path": "epic-short-130.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "A Quiet Lesson From a Fallen Foe | Ramayana",
+    "description": "Before the war ended, Rama sent his brother to learn humility from the dying scholar who had lost everything to.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Before the war ended, Rama sent his brother to learn humility from the dying scholar who had lost everything to.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

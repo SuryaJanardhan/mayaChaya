@@ -1,0 +1,46 @@
+{
+  "id": "290",
+  "script_id": "290",
+  "sheet": 6,
+  "series": "Traditions",
+  "title": "Why Quiet Fasting Resets the Mind",
+  "subtitle": "Traditions",
+  "hook": "Giving the body a simple pause teaches gentle discipline and sharpens gratitude for everyday food.",
+  "catch": "Intentional restraint refreshes both focus and appreciation.",
+  "local_render": "studio/out/sheet6/epic-short-290.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s6",
+    "object_path": "epic-short-290.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "Why Quiet Fasting Resets the Mind | Traditions",
+    "description": "Giving the body a simple pause teaches gentle discipline and sharpens gratitude for everyday food. Intentional restraint refreshes both focus and appreciation.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Giving the body a simple pause teaches gentle discipline and sharpens gratitude for everyday food. Intentional restraint refreshes both focus and appreciation.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "176",
+  "script_id": "176",
+  "sheet": 4,
+  "series": "Mahabharata",
+  "title": "The Oath That Changed a Kingdom's Line",
+  "subtitle": "Untold Mahabharata",
+  "hook": "Seeing his aging father lonely beside the river, young Devavrata gave away his own throne and future without hesitation.",
+  "catch": "Love sometimes chooses sacrifice silently without expecting applause.",
+  "local_render": "studio/out/sheet4/epic-short-176.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s4",
+    "object_path": "epic-short-176.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Oath That Changed a Kingdom's Line | Mahabharata",
+    "description": "Seeing his aging father lonely beside the river, young Devavrata gave away his own throne and future without hesitation. Love.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Seeing his aging father lonely beside the river, young Devavrata gave away his own throne and future without hesitation. Love.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

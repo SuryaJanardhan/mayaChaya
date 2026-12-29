@@ -1,0 +1,46 @@
+{
+  "id": "183",
+  "script_id": "183",
+  "sheet": 4,
+  "series": "Mahabharata",
+  "title": "The Wise Boy With Eight Curves",
+  "subtitle": "Untold Mahabharata",
+  "hook": "A royal court laughed at a young scholar's bent body until he reminded them a crooked pot never bends sweet honey inside.",
+  "catch": "Judge wisdom by clarity of mind, never outer appearance.",
+  "local_render": "studio/out/sheet4/epic-short-183.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s4",
+    "object_path": "epic-short-183.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Wise Boy With Eight Curves | Mahabharata",
+    "description": "A royal court laughed at a young scholar's bent body until he reminded them a crooked pot never bends sweet.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "A royal court laughed at a young scholar's bent body until he reminded them a crooked pot never bends sweet.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

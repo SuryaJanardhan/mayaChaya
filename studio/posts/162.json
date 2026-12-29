@@ -1,0 +1,46 @@
+{
+  "id": "162",
+  "script_id": "162",
+  "sheet": 4,
+  "series": "Mahabharata",
+  "title": "The Weapon Saved for One Target",
+  "subtitle": "Untold Mahabharata",
+  "hook": "Karna held a divine spear saved exclusively for Arjuna, yet the night storm forced an impossible choice.",
+  "catch": "Protecting the present sometimes costs a carefully guarded plan.",
+  "local_render": "studio/out/sheet4/epic-short-162.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s4",
+    "object_path": "epic-short-162.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Weapon Saved for One Target | Mahabharata",
+    "description": "Karna held a divine spear saved exclusively for Arjuna, yet the night storm forced an impossible choice. Protecting the present.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Karna held a divine spear saved exclusively for Arjuna, yet the night storm forced an impossible choice. Protecting the present.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

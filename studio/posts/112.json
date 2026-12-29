@@ -1,0 +1,46 @@
+{
+  "id": "112",
+  "script_id": "112",
+  "sheet": 3,
+  "series": "Ramayana",
+  "title": "Walking Away From a Golden Palace",
+  "subtitle": "Untold Ramayana",
+  "hook": "When counsel was met with insult, Vibhishana set down his royal privilege and walked out into the dark night sky.",
+  "catch": "Leaving comfort for conscience takes more courage than winning a throne.",
+  "local_render": "studio/out/sheet3/epic-short-112.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s3",
+    "object_path": "epic-short-112.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "Walking Away From a Golden Palace | Ramayana",
+    "description": "When counsel was met with insult, Vibhishana set down his royal privilege and walked out into the dark night sky.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "When counsel was met with insult, Vibhishana set down his royal privilege and walked out into the dark night sky.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

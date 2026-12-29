@@ -1,0 +1,46 @@
+{
+  "id": "216",
+  "script_id": "216",
+  "sheet": 5,
+  "series": "Puranas",
+  "title": "The Hunter Who Offered Simple Trust",
+  "subtitle": "Untold Puranas",
+  "hook": "Knowing zero fancy chants, a forest hunter washed Shiva's shrine with river water and stayed awake guarding it all night.",
+  "catch": "A pure heart speaks louder than polished grammar.",
+  "local_render": "studio/out/sheet5/epic-short-216.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s5",
+    "object_path": "epic-short-216.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Hunter Who Offered Simple Trust | Puranas",
+    "description": "Knowing zero fancy chants, a forest hunter washed Shiva's shrine with river water and stayed awake guarding it all night.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Knowing zero fancy chants, a forest hunter washed Shiva's shrine with river water and stayed awake guarding it all night.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

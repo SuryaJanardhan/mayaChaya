@@ -1,0 +1,46 @@
+{
+  "id": "136",
+  "script_id": "136",
+  "sheet": 3,
+  "series": "Ramayana",
+  "title": "The Stone Bridge That Outlived an Empire",
+  "subtitle": "Untold Ramayana",
+  "hook": "Every heavy stone sank until quiet teamwork and humble faith laid them across the tide side by side.",
+  "catch": "Impossible crossings become walkable one patient step at a time.",
+  "local_render": "studio/out/sheet3/epic-short-136.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s3",
+    "object_path": "epic-short-136.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Stone Bridge That Outlived an Empire | Ramayana",
+    "description": "Every heavy stone sank until quiet teamwork and humble faith laid them across the tide side by side. Impossible crossings.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Every heavy stone sank until quiet teamwork and humble faith laid them across the tide side by side. Impossible crossings.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "afternoon",
+  "notes": ""
+}

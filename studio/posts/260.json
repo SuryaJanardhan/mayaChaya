@@ -1,0 +1,46 @@
+{
+  "id": "260",
+  "script_id": "260",
+  "sheet": 6,
+  "series": "Family Trees",
+  "title": "Gita Chapters Mapped Simply",
+  "subtitle": "Family Trees",
+  "hook": "Eighteen chapters of the Bhagavad Gita grouped into three calm steps: honest action, steady wisdom, and warm devotion.",
+  "catch": "You do not need to memorize Sanskrit to live peacefully.",
+  "local_render": "studio/out/sheet6/epic-short-260.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s6",
+    "object_path": "epic-short-260.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "Gita Chapters Mapped Simply | Family Trees",
+    "description": "Eighteen chapters of the Bhagavad Gita grouped into three calm steps: honest action, steady wisdom, and warm devotion. You do.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Eighteen chapters of the Bhagavad Gita grouped into three calm steps: honest action, steady wisdom, and warm devotion. You do.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

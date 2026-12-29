@@ -1,0 +1,46 @@
+{
+  "id": "186",
+  "script_id": "186",
+  "sheet": 4,
+  "series": "Mahabharata",
+  "title": "The Student Who Chose Loyalty Over Fame",
+  "subtitle": "Untold Mahabharata",
+  "hook": "When heavy rain breached the ashram dike, young Aruni lay down across the muddy gap himself to save the crop.",
+  "catch": "Quiet dependability builds character stronger than loud talent.",
+  "local_render": "studio/out/sheet4/epic-short-186.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s4",
+    "object_path": "epic-short-186.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Student Who Chose Loyalty Over Fame | Mahabharata",
+    "description": "When heavy rain breached the ashram dike, young Aruni lay down across the muddy gap himself to save the crop.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "When heavy rain breached the ashram dike, young Aruni lay down across the muddy gap himself to save the crop.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

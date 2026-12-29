@@ -1,0 +1,46 @@
+{
+  "id": "278",
+  "script_id": "278",
+  "sheet": 6,
+  "series": "Daily Wisdom",
+  "title": "Staying Humble When Everyone Praises You",
+  "subtitle": "Daily Wisdom",
+  "hook": "When applause gets loud, take one quiet bow and remember the countless teachers who lighted your path.",
+  "catch": "Credit shared warmly comes back doubled.",
+  "local_render": "studio/out/sheet6/epic-short-278.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s6",
+    "object_path": "epic-short-278.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "Staying Humble When Everyone Praises You | Daily Wisdom",
+    "description": "When applause gets loud, take one quiet bow and remember the countless teachers who lighted your path. Credit shared warmly.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "When applause gets loud, take one quiet bow and remember the countless teachers who lighted your path. Credit shared warmly.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

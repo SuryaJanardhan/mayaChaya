@@ -1,0 +1,46 @@
+{
+  "id": "113",
+  "script_id": "113",
+  "sheet": 3,
+  "series": "Ramayana",
+  "title": "The Spy Who Asked for Shelter",
+  "subtitle": "Untold Ramayana",
+  "hook": "Every captain warned Rama not to shelter the brother of their enemy at the shore before crossing to Lanka.",
+  "catch": "Compassion sees the person asking for help, not just the camp they left.",
+  "local_render": "studio/out/sheet3/epic-short-113.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s3",
+    "object_path": "epic-short-113.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Spy Who Asked for Shelter | Ramayana",
+    "description": "Every captain warned Rama not to shelter the brother of their enemy at the shore before crossing to Lanka. Compassion.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Every captain warned Rama not to shelter the brother of their enemy at the shore before crossing to Lanka. Compassion.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

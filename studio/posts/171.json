@@ -1,0 +1,46 @@
+{
+  "id": "171",
+  "script_id": "171",
+  "sheet": 4,
+  "series": "Mahabharata",
+  "title": "The First Step Toward the Snow Peaks",
+  "subtitle": "Untold Mahabharata",
+  "hook": "After ruling well for decades, five brothers set down their crowns quietly and walked north toward the snowy horizon.",
+  "catch": "Knowing when to let go completes every great journey.",
+  "local_render": "studio/out/sheet4/epic-short-171.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s4",
+    "object_path": "epic-short-171.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The First Step Toward the Snow Peaks | Mahabharata",
+    "description": "After ruling well for decades, five brothers set down their crowns quietly and walked north toward the snowy horizon. Knowing.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "After ruling well for decades, five brothers set down their crowns quietly and walked north toward the snowy horizon. Knowing.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "288",
+  "script_id": "288",
+  "sheet": 6,
+  "series": "Traditions",
+  "title": "Why a Tulsi Plant Stands at Home",
+  "subtitle": "Traditions",
+  "hook": "Loving care for a single fragrant green plant brings fresh air, daily stillness, and grounding rhythm to the courtyard.",
+  "catch": "Nature kept close keeps the home calmer.",
+  "local_render": "studio/out/sheet6/epic-short-288.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s6",
+    "object_path": "epic-short-288.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "Why a Tulsi Plant Stands at Home | Traditions",
+    "description": "Loving care for a single fragrant green plant brings fresh air, daily stillness, and grounding rhythm to the courtyard. Nature.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Loving care for a single fragrant green plant brings fresh air, daily stillness, and grounding rhythm to the courtyard. Nature.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}

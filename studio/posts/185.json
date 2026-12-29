@@ -1,0 +1,46 @@
+{
+  "id": "185",
+  "script_id": "185",
+  "sheet": 4,
+  "series": "Mahabharata",
+  "title": "The Last Cup of Water in the Desert",
+  "subtitle": "Untold Mahabharata",
+  "hook": "After forty-eight thirsty days, King Rantideva shared his very last drop of water with a stranger without a pause.",
+  "catch": "Kindness given from scarcity weighs more than wealth given from excess.",
+  "local_render": "studio/out/sheet4/epic-short-185.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s4",
+    "object_path": "epic-short-185.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Last Cup of Water in the Desert | Mahabharata",
+    "description": "After forty-eight thirsty days, King Rantideva shared his very last drop of water with a stranger without a pause. Kindness.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "After forty-eight thirsty days, King Rantideva shared his very last drop of water with a stranger without a pause. Kindness.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "161",
+  "script_id": "161",
+  "sheet": 4,
+  "series": "Mahabharata",
+  "title": "The Midnight Battle Nobody Wanted",
+  "subtitle": "Untold Mahabharata",
+  "hook": "When tired warriors prayed for sleep under dark clouds, one loyal son stepped gladly into the dangerous night watch.",
+  "catch": "Love shields those you care about before thinking of tomorrow.",
+  "local_render": "studio/out/sheet4/epic-short-161.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s4",
+    "object_path": "epic-short-161.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Midnight Battle Nobody Wanted | Mahabharata",
+    "description": "When tired warriors prayed for sleep under dark clouds, one loyal son stepped gladly into the dangerous night watch. Love.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "When tired warriors prayed for sleep under dark clouds, one loyal son stepped gladly into the dangerous night watch. Love.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "evening",
+  "notes": ""
+}

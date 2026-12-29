@@ -1,0 +1,46 @@
+{
+  "id": "219",
+  "script_id": "219",
+  "sheet": 5,
+  "series": "Puranas",
+  "title": "The Boy Who Held On to Time",
+  "subtitle": "Untold Puranas",
+  "hook": "Facing the final clock of his youth without fear, young Markandeya wrapped both arms calmly around the shrine.",
+  "catch": "Pure devotion rises above anxious countdowns.",
+  "local_render": "studio/out/sheet5/epic-short-219.mp4",
+  "storage": {
+    "provider": "supabase",
+    "bucket": "mayachaya-shorts-s5",
+    "object_path": "epic-short-219.mp4",
+    "video_url": null
+  },
+  "youtube": {
+    "title": "The Boy Who Held On to Time | Puranas",
+    "description": "Facing the final clock of his youth without fear, young Markandeya wrapped both arms calmly around the shrine. Pure devotion.\n\nOriginal in-house 2D animation crafted for mayaChaya. Narration is locally synthesized with public-domain ambient flute music (no copyrighted assets).",
+    "tags": [],
+    "category_id": "24",
+    "privacy": "public",
+    "license": "youtube",
+    "default_language": "en",
+    "default_audio_language": "en",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "contains_synthetic_media": false,
+    "notify_subscribers": true,
+    "status": "pending",
+    "video_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "instagram": {
+    "caption": "Facing the final clock of his youth without fear, young Markandeya wrapped both arms calmly around the shrine. Pure devotion.",
+    "share_to_feed": true,
+    "status": "pending",
+    "media_id": null,
+    "url": null,
+    "posted_at": null
+  },
+  "ready_to_post": false,
+  "scheduled_slot": "morning",
+  "notes": ""
+}
