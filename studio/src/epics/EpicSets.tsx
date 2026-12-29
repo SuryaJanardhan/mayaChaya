@@ -327,3 +327,159 @@ export const OceanShoreSet: React.FC<{ children?: React.ReactNode }> = ({ childr
     <div style={{ position: "absolute", inset: 0, pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 44%, rgba(6,10,20,0.5) 100%)" }} />
   </div>
 );
+
+/**
+ * Approved Set #7: Golden Citadel (brass spires, glowing grand arches, hanging lanterns).
+ */
+export const GoldenCitadelSet: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
+  <div style={{ position: "relative", width: EPICS_W, height: EPICS_H, overflow: "hidden", backgroundColor: "#1b1008" }}>
+    <svg width={EPICS_W} height={EPICS_H} viewBox={`0 0 ${EPICS_W} ${EPICS_H}`}>
+      <defs>
+        <linearGradient id="gc-sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#1e1109" />
+          <stop offset="55%" stopColor="#452512" />
+          <stop offset="100%" stopColor="#7a451c" />
+        </linearGradient>
+        <radialGradient id="gc-glow" cx="50%" cy="62%" r="48%">
+          <stop offset="0%" stopColor="#f5bc58" stopOpacity="0.48" />
+          <stop offset="100%" stopColor="#3a1c0c" stopOpacity="0" />
+        </radialGradient>
+      </defs>
+      <rect width={EPICS_W} height={EPICS_H} fill="url(#gc-sky)" />
+      <rect width={EPICS_W} height={EPICS_H} fill="url(#gc-glow)" />
+      {/* Towering golden spires */}
+      <g fill="#c99338" stroke={INK} strokeWidth="2.2">
+        <path d="M55,886 L105,400 L155,886 Z" fill="#b37e2c" />
+        <path d="M210,886 L270,310 L330,886 Z" fill="#d9a13e" />
+        <path d="M390,886 L450,320 L510,886 Z" fill="#d9a13e" />
+        <path d="M565,886 L615,410 L665,886 Z" fill="#b37e2c" />
+        <circle cx="270" cy="296" r="10" fill="#ffe599" />
+        <circle cx="450" cy="306" r="10" fill="#ffe599" />
+      </g>
+      {/* Grand brass archway */}
+      <path d="M120,886 L120,540 Q360,360 600,540 L600,886 Z" fill="#2c160c" stroke="#f0c15a" strokeWidth="5" />
+      <path d="M150,886 L150,558 Q360,400 570,558 L570,886 Z" fill="#4f2712" stroke="#d9a13e" strokeWidth="2.5" opacity="0.85" />
+      {/* Hanging lanterns */}
+      {[185, 535].map((lx) => (
+        <g key={lx}>
+          <line x1={lx} y1="350" x2={lx} y2="545" stroke="#d9a13e" strokeWidth="2" />
+          <circle cx={lx} cy="560" r="26" fill="#ffd978" opacity="0.22" />
+          <rect x={lx - 11} y="546" width="22" height="28" rx="6" fill="#f7cb66" stroke={INK} strokeWidth="2" />
+        </g>
+      ))}
+      {/* Brass floor dais */}
+      <path d="M0,886 L720,886 L720,960 L0,960 Z" fill="#5a3216" stroke={INK} strokeWidth="2.2" />
+      <path d="M0,960 L720,960 L720,1280 L0,1280 Z" fill="#180d07" />
+      <line x1="0" y1="886" x2={EPICS_W} y2="886" stroke="#f8d888" strokeWidth="3" opacity="0.72" />
+      {children}
+    </svg>
+    <div style={{ position: "absolute", inset: 0, pointerEvents: "none", background: "radial-gradient(ellipse at 50% 44%, rgba(0,0,0,0) 44%, rgba(12,6,3,0.52) 100%)" }} />
+  </div>
+);
+
+/**
+ * Approved Set #8: Celestial Cosmos (indigo nebula, rotating golden mandala rings, floating stars).
+ */
+export const CelestialCosmosSet: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
+  <div style={{ position: "relative", width: EPICS_W, height: EPICS_H, overflow: "hidden", backgroundColor: "#080b1c" }}>
+    <svg width={EPICS_W} height={EPICS_H} viewBox={`0 0 ${EPICS_W} ${EPICS_H}`}>
+      <defs>
+        <radialGradient id="cc-bg" cx="50%" cy="46%" r="65%">
+          <stop offset="0%" stopColor="#1e2458" />
+          <stop offset="55%" stopColor="#101538" />
+          <stop offset="100%" stopColor="#050814" />
+        </radialGradient>
+      </defs>
+      <rect width={EPICS_W} height={EPICS_H} fill="url(#cc-bg)" />
+      {/* Concentric golden cosmic mandala */}
+      <g transform="translate(360, 560)" fill="none" stroke="#f4cb6a">
+        <circle r="115" strokeWidth="1.5" opacity="0.32" />
+        <circle r="190" strokeWidth="1.8" strokeDasharray="8 10" opacity="0.28" />
+        <circle r="275" strokeWidth="1.2" opacity="0.2" />
+        <circle r="360" strokeWidth="1" strokeDasharray="4 14" opacity="0.16" />
+      </g>
+      {Array.from({ length: 24 }).map((_, i) => (
+        <circle
+          key={i}
+          cx={(i * 97 + 45) % 690 + 15}
+          cy={(i * 131 + 60) % 820 + 40}
+          r={i % 4 === 0 ? 2.8 : 1.5}
+          fill={i % 3 === 0 ? "#ffe7a8" : "#c7d9ff"}
+          opacity={0.75}
+        />
+      ))}
+      {/* Floating golden platform */}
+      <ellipse cx="360" cy="892" rx="310" ry="30" fill="#2c3366" stroke="#f4cb6a" strokeWidth="2.4" opacity="0.92" />
+      <rect x="0" y="925" width={EPICS_W} height="355" fill="#060916" opacity="0.6" />
+      {children}
+    </svg>
+    <div style={{ position: "absolute", inset: 0, pointerEvents: "none", background: "radial-gradient(ellipse at 50% 44%, rgba(0,0,0,0) 46%, rgba(4,6,14,0.58) 100%)" }} />
+  </div>
+);
+
+/**
+ * Approved Set #9: Banyan Village (sacred canopy, hanging aerial roots, courtyard lamp niche).
+ */
+export const BanyanVillageSet: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
+  <div style={{ position: "relative", width: EPICS_W, height: EPICS_H, overflow: "hidden", backgroundColor: "#18140d" }}>
+    <svg width={EPICS_W} height={EPICS_H} viewBox={`0 0 ${EPICS_W} ${EPICS_H}`}>
+      <defs>
+        <linearGradient id="bv-sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#1b2638" />
+          <stop offset="65%" stopColor="#4f3d28" />
+          <stop offset="100%" stopColor="#7a5732" />
+        </linearGradient>
+      </defs>
+      <rect width={EPICS_W} height={EPICS_H} fill="url(#bv-sky)" />
+      {/* Sacred banyan trunk & wide canopy */}
+      <path d="M315,886 Q340,680 305,450 L415,450 Q380,680 405,886 Z" fill="#4f3320" stroke={INK} strokeWidth="2.5" />
+      <g fill="#2d4c30" stroke={INK} strokeWidth="2">
+        <ellipse cx="360" cy="360" rx="340" ry="150" />
+        <ellipse cx="160" cy="410" rx="180" ry="95" fill="#233d27" />
+        <ellipse cx="560" cy="410" rx="180" ry="95" fill="#233d27" />
+      </g>
+      {/* Hanging aerial roots */}
+      {[135, 205, 515, 585].map((rx, i) => (
+        <path key={rx} d={`M${rx},455 Q${rx + (i % 2 === 0 ? 10 : -10)},670 ${rx},886`} fill="none" stroke="#614229" strokeWidth="5.5" opacity="0.88" />
+      ))}
+      {/* Courtyard mud platform & warm glow */}
+      <ellipse cx="360" cy="870" rx="280" ry="80" fill="#f5c66c" opacity="0.16" />
+      <path d="M0,886 L720,886 L720,960 L0,960 Z" fill="#705136" stroke={INK} strokeWidth="2.2" />
+      <path d="M0,960 L720,960 L720,1280 L0,1280 Z" fill="#17110c" />
+      <line x1="0" y1="886" x2={EPICS_W} y2="886" stroke="#f0d494" strokeWidth="2.4" opacity="0.58" />
+      {children}
+    </svg>
+    <div style={{ position: "absolute", inset: 0, pointerEvents: "none", background: "radial-gradient(ellipse at 50% 44%, rgba(0,0,0,0) 44%, rgba(12,9,6,0.5) 100%)" }} />
+  </div>
+);
+
+/**
+ * Approved Set #10: Tree & Timeline Grid Stage (for viral Family Trees, Timelines & Comparisons).
+ */
+export const TreeGridStageSet: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
+  <div style={{ position: "relative", width: EPICS_W, height: EPICS_H, overflow: "hidden", backgroundColor: "#14100b" }}>
+    <svg width={EPICS_W} height={EPICS_H} viewBox={`0 0 ${EPICS_W} ${EPICS_H}`}>
+      <defs>
+        <radialGradient id="tg-glow" cx="50%" cy="48%" r="58%">
+          <stop offset="0%" stopColor="#4f3518" />
+          <stop offset="65%" stopColor="#1e150c" />
+          <stop offset="100%" stopColor="#0c0906" />
+        </radialGradient>
+      </defs>
+      <rect width={EPICS_W} height={EPICS_H} fill="url(#tg-glow)" />
+      {/* Subtle golden hierarchy guide grid */}
+      <g stroke="#e8bd62" strokeWidth="1.1" opacity="0.14">
+        {[280, 440, 600, 760].map((gy) => (
+          <line key={gy} x1="60" y1={gy} x2="660" y2={gy} strokeDasharray="6 8" />
+        ))}
+        {[180, 360, 540].map((gx) => (
+          <line key={gx} x1={gx} y1="220" x2={gx} y2="860" strokeDasharray="4 10" />
+        ))}
+      </g>
+      <path d="M0,886 L720,886 L720,960 L0,960 Z" fill="#2c1e10" stroke="#d9a13e" strokeWidth="2" opacity="0.88" />
+      <path d="M0,960 L720,960 L720,1280 L0,1280 Z" fill="#0d0a07" />
+      {children}
+    </svg>
+    <div style={{ position: "absolute", inset: 0, pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 48%, rgba(6,4,3,0.55) 100%)" }} />
+  </div>
+);

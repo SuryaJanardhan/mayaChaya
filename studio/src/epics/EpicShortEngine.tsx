@@ -2,12 +2,17 @@ import React from "react";
 import { Audio, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { PalaceArchSet } from "./PalaceSet";
 import {
+  BanyanVillageSet,
   BattlefieldDuskSet,
+  CelestialCosmosSet,
   ForestAshramSet,
+  GoldenCitadelSet,
   MountainSunburstSet,
   OceanShoreSet,
   RiverNightSet,
+  TreeGridStageSet,
 } from "./EpicSets";
+import { EpicProp, EpicPropPlacement } from "./EpicProps";
 import { ArmPose, EPIC_PUPPETS, PuppetAction, PuppetFigure, PuppetPreset } from "./PuppetFigure";
 import { DivineFrameBorder, DivineProgressBar, EpicTitleCard, ShortsCaptions } from "./ShortsCaptions";
 import { computeVfxShake, EpicVfxConfig, EpicVfxLayer } from "./EpicVfx";
@@ -18,7 +23,11 @@ export type EpicSetId =
   | "river_night"
   | "forest_ashram"
   | "battlefield_dusk"
-  | "ocean_shore";
+  | "ocean_shore"
+  | "golden_citadel"
+  | "celestial_cosmos"
+  | "banyan_village"
+  | "tree_grid_stage";
 
 export interface EpicCameraSpec {
   /** Zoom multiplier for this beat (default 1.0, e.g. 1.25 for medium, 1.45 for close-up). */
@@ -45,6 +54,8 @@ export interface EpicPuppetPlacement {
   avatara?: boolean;
   heartGlow?: boolean;
   action?: PuppetAction;
+  /** Optional short label fading softly above the character for ~1.5s on beat entry. */
+  nameTag?: string;
 }
 
 export interface EpicBeat {
@@ -53,10 +64,13 @@ export interface EpicBeat {
   text: string;
   title?: string;
   subtitle?: string;
+  /** Optional binge-series badge, e.g. "PART 1/5". */
+  partBadge?: string;
   highlightColor?: string;
   auraAtX?: number;
   camera?: EpicCameraSpec;
   vfx?: EpicVfxConfig[];
+  props?: EpicPropPlacement[];
   startS: number;
   endS: number;
   startFrame: number;
@@ -87,6 +101,14 @@ const SetRenderer: React.FC<{ set: EpicSetId; children: React.ReactNode }> = ({ 
       return <BattlefieldDuskSet>{children}</BattlefieldDuskSet>;
     case "ocean_shore":
       return <OceanShoreSet>{children}</OceanShoreSet>;
+    case "golden_citadel":
+      return <GoldenCitadelSet>{children}</GoldenCitadelSet>;
+    case "celestial_cosmos":
+      return <CelestialCosmosSet>{children}</CelestialCosmosSet>;
+    case "banyan_village":
+      return <BanyanVillageSet>{children}</BanyanVillageSet>;
+    case "tree_grid_stage":
+      return <TreeGridStageSet>{children}</TreeGridStageSet>;
     case "palace_arch_night":
     default:
       return <PalaceArchSet>{children}</PalaceArchSet>;
@@ -133,10 +155,17 @@ const BeatLayer: React.FC<{
         </>
       ) : null}
 
+      {beat.props?.map((pr, pi) => (
+        <EpicProp key={`prop-${beat.id}-${pi}`} id={pr.id} x={pr.x} y={pr.y} scale={pr.scale} rotation={pr.rotation} t={t} />
+      ))}
+
       {beat.puppets.map((p, i) => {
         const base = EPIC_PUPPETS[p.preset];
         const py = p.y ?? 886;
         const pScale = (p.scale ?? 1.08) * 1.12;
+        const tagOpacity = p.nameTag
+          ? interpolate(localFrame, [0, 12, 38, 56], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
+          : 0;
         return (
           <React.Fragment key={`${beat.id}-${p.preset}-${i}`}>
             <ellipse
@@ -163,6 +192,23 @@ const BeatLayer: React.FC<{
               action={p.action}
               actionProgress={Math.min(1, localFrame / Math.max(1, spokenDur * 0.78))}
             />
+            {p.nameTag && tagOpacity > 0.02 ? (
+              <g transform={`translate(${p.x}, ${py - 236 * pScale})`} opacity={tagOpacity}>
+                <rect x={-52} y={-15} width={104} height={24} rx={12} fill="rgba(14,10,12,0.78)" stroke="#f5d178" strokeWidth="1.2" />
+                <text
+                  x={0}
+                  y={2}
+                  textAnchor="middle"
+                  fill="#ffe8a8"
+                  fontFamily="'Liberation Serif', Georgia, serif"
+                  fontSize={12.5}
+                  fontWeight={700}
+                  letterSpacing={1.4}
+                >
+                  {p.nameTag.toUpperCase()}
+                </text>
+              </g>
+            ) : null}
           </React.Fragment>
         );
       })}
@@ -325,6 +371,36 @@ export const EpicShortEngine: React.FC<{ story: EpicStoryTiming }> = ({ story })
       {beat.title ? (
         <div style={{ opacity: titleOpacity }}>
           <EpicTitleCard title={beat.title} subtitle={beat.subtitle} top="4.8%" />
+        </div>
+      ) : null}
+
+      {beat.partBadge ? (
+        <div
+          style={{
+            position: "absolute",
+            top: beat.title ? "15.2%" : "5.2%",
+            left: 0,
+            right: 0,
+            display: "flex",
+            justifyContent: "center",
+            pointerEvents: "none",
+          }}
+        >
+          <div
+            style={{
+              padding: "5px 16px",
+              borderRadius: 999,
+              background: "rgba(18, 12, 10, 0.76)",
+              border: "1px solid rgba(248, 214, 128, 0.7)",
+              color: "#ffe48f",
+              fontFamily: "'Liberation Serif', Georgia, serif",
+              fontSize: 16,
+              fontWeight: 700,
+              letterSpacing: "0.14em",
+            }}
+          >
+            {beat.partBadge.toUpperCase()}
+          </div>
         </div>
       ) : null}
 

@@ -9,7 +9,10 @@ export type EpicVfxType =
   | "lightning"
   | "rays"
   | "glow_burst"
-  | "bow_snap";
+  | "bow_snap"
+  | "water_ripples"
+  | "divine_aura_rings"
+  | "sand_drift";
 
 export interface EpicVfxConfig {
   type: EpicVfxType;
@@ -226,6 +229,53 @@ export const EpicVfxLayer: React.FC<{
                   const d = 18 + p * 110;
                   return (
                     <circle key={i} cx={Math.cos(a) * d} cy={Math.sin(a) * d} r={3.2 * (1 - p) + 1} fill="#fff4cf" />
+                  );
+                })}
+              </g>
+            );
+          }
+
+          case "water_ripples": {
+            const color = item.color ?? "#b8e0f7";
+            return (
+              <g key={`vfx-${idx}`} transform={`translate(${ax}, ${ay})`} fill="none" stroke={color}>
+                {[0, 1, 2].map((k) => {
+                  const p = ((t * 0.48 + k / 3) % 1);
+                  return (
+                    <ellipse
+                      key={k}
+                      rx={36 + p * 170}
+                      ry={9 + p * 36}
+                      strokeWidth={2.4 * (1 - p) + 0.6}
+                      opacity={(1 - p) * 0.55 * intensity}
+                    />
+                  );
+                })}
+              </g>
+            );
+          }
+
+          case "divine_aura_rings": {
+            const color = item.color ?? "#ffe08c";
+            return (
+              <g key={`vfx-${idx}`} transform={`translate(${ax}, ${ay}) rotate(${t * 14})`} fill="none" stroke={color} opacity={0.55 * intensity}>
+                <circle r={92} strokeWidth="2.2" strokeDasharray="10 8" />
+                <circle r={134} strokeWidth="1.5" strokeDasharray="4 10" opacity="0.7" />
+                <circle r={176} strokeWidth="1.1" opacity="0.4" />
+              </g>
+            );
+          }
+
+          case "sand_drift": {
+            const color = item.color ?? "#e6c38d";
+            const count = Math.round(16 * intensity);
+            return (
+              <g key={`vfx-${idx}`} stroke={color} strokeLinecap="round">
+                {Array.from({ length: count }).map((_, i) => {
+                  const sx = ((i * 89 + t * (95 + (i % 4) * 25)) % (EPICS_W + 120)) - 60;
+                  const sy = 540 + (i * 23) % 340 + Math.sin(t * 1.6 + i) * 8;
+                  return (
+                    <line key={i} x1={sx} y1={sy} x2={sx + 28 + (i % 3) * 14} y2={sy - 2} strokeWidth={1.6} opacity={0.28 * intensity} />
                   );
                 })}
               </g>

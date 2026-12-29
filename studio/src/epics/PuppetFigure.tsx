@@ -8,7 +8,13 @@ export type PuppetPreset =
   | "sage_elder"
   | "woman_grace"
   | "lakshmana_guard"
-  | "sita_grace"; // alias kept for backwards compatibility -> feminine rig
+  | "sita_grace" // alias kept for backwards compatibility -> feminine rig
+  | "ascetic_ash"
+  | "warrior_dark_bronze"
+  | "fierce_goddess"
+  | "child_devotee"
+  | "winged_messenger"
+  | "elder_queen";
 export type ArmPose = "rest" | "speak" | "hold_staff" | "hold_bow" | "namaste";
 export type PuppetAction =
   | "idle"
@@ -167,6 +173,97 @@ export const EPIC_PUPPETS: Record<PuppetPreset, PuppetConfig> = {
     rightArm: "hold_bow",
     hasBow: true,
     hasQuiver: true,
+  },
+  ascetic_ash: {
+    id: "ascetic_ash",
+    label: "ASCETIC HERMIT",
+    skin: "#b8c3cc",
+    skinDark: "#8f9ca8",
+    dhoti: "#8f5f2e",
+    dhotiFold: "#3d2614",
+    sash: "#6f4421",
+    crown: "#d8d8d0",
+    jewel: "#dce8f4",
+    hair: "#2d2a30",
+    leftArm: "hold_staff",
+    rightArm: "speak",
+    hasStaff: true,
+  },
+  warrior_dark_bronze: {
+    id: "warrior_dark_bronze",
+    label: "BRONZE WARRIOR",
+    skin: "#a8724c",
+    skinDark: "#7d4f32",
+    dhoti: "#6e1c24",
+    dhotiFold: "#d99f36",
+    sash: "#b5282c",
+    crown: "#e8b946",
+    jewel: "#d93636",
+    hair: "#1c1518",
+    leftArm: "rest",
+    rightArm: "hold_staff",
+    hasStaff: true,
+  },
+  fierce_goddess: {
+    id: "fierce_goddess",
+    label: "RADIANT GODDESS",
+    skin: "#e6b889",
+    skinDark: "#bd8d60",
+    dhoti: "#9e1c28",
+    dhotiFold: "#f2c85c",
+    sash: "#ffd96a",
+    blouse: "#7d1420",
+    crown: "#f2c85c",
+    jewel: "#c92a2a",
+    hair: "#161214",
+    leftArm: "speak",
+    rightArm: "namaste",
+    isFemale: true,
+  },
+  child_devotee: {
+    id: "child_devotee",
+    label: "YOUNG DEVOTEE",
+    skin: "#dca474",
+    skinDark: "#b57d50",
+    dhoti: "#f0a032",
+    dhotiFold: "#c45c1c",
+    sash: "#ffe08c",
+    crown: "#ecc054",
+    jewel: "#b52f28",
+    hair: "#22191c",
+    leftArm: "rest",
+    rightArm: "namaste",
+  },
+  winged_messenger: {
+    id: "winged_messenger",
+    label: "WINGED GUARDIAN",
+    skin: "#d89c54",
+    skinDark: "#a87234",
+    dhoti: "#a63a24",
+    dhotiFold: "#e8b946",
+    sash: "#f5c85b",
+    crown: "#f2c85c",
+    jewel: "#b52f28",
+    hair: "#5c341a",
+    leftArm: "speak",
+    rightArm: "rest",
+    hasTail: true,
+  },
+  elder_queen: {
+    id: "elder_queen",
+    label: "ELDER MATRIARCH",
+    skin: "#d8ae88",
+    skinDark: "#b0825e",
+    dhoti: "#7d4f62",
+    dhotiFold: "#d9b066",
+    sash: "#e8d8b8",
+    blouse: "#61384a",
+    crown: "#d9b066",
+    jewel: "#9e2f2c",
+    hair: "#c8c6c2",
+    leftArm: "namaste",
+    rightArm: "namaste",
+    isFemale: true,
   },
 };
 

@@ -28,6 +28,14 @@ Start here with [workspace instructions](../AGENTS.md). This file records where 
   - **Default URL:** `https://mayachaya-665319984158.us-east1.run.app`
 - No Google Sign-In / Firebase Auth used in the static dashboard.
 
+## 2026-12-29 · Reusable Generic Asset Pack Built (`#101–#300` Ready)
+
+- Added **6 new generic character presets** in [PuppetFigure.tsx](../studio/src/epics/PuppetFigure.tsx): `ascetic_ash`, `warrior_dark_bronze`, `fierce_goddess`, `child_devotee`, `winged_messenger`, `elder_queen`.
+- Added **4 new sets** in [EpicSets.tsx](../studio/src/epics/EpicSets.tsx) (`golden_citadel`, `celestial_cosmos`, `banyan_village`, `tree_grid_stage` — 10 sets total).
+- Added [EpicProps.tsx](../studio/src/epics/EpicProps.tsx): **8 attachable weapons/attributes** (`bow_gold`, `gada_gold`, `trishul`, `chakra_disc`, `shankha_shell`, `vel_spear`, `sword_curved`, `bansuri_flute`) + **10 stage items/surroundings** (`diya_stand`, `homa_fire`, `lotus_pedestal`, `kalash_pot`, `scroll_granth`, `royal_crown`, `paduka_sandals`, `banyan_tree`, `floating_stone`, `chariot_wheel`).
+- Added **3 new VFX** in [EpicVfx.tsx](../studio/src/epics/EpicVfx.tsx) (`water_ripples`, `divine_aura_rings`, `sand_drift`) and wired `props`, `partBadge`, and 1.5s `nameTag` callouts into [EpicShortEngine.tsx](../studio/src/epics/EpicShortEngine.tsx).
+- Verified `tsc --noEmit` **PASS**.
+
 ## 2026-12-29 · 200-Video Pre-Production Plan & Asset Bible (`#101–#300`)
 
 - Added [epics-200-production-plan.md](epics-200-production-plan.md): complete asset bible covering existing presets/sets/VFX, 6 new generic character presets, 4 new environments (`golden_citadel`, `celestial_cosmos`, `banyan_village`, `tree_grid_stage`), 8 attachable weapons/attributes, 10 stage items/surroundings, 3 new VFX, locked Sheet 1 audio/caption/upload parity, anti-repetition rules, 4-batch blueprint (`#101–#300`), and full 50-video Sheet 3 (`#101–#150`) mapping table (deduplicated against `#01–#100`).
