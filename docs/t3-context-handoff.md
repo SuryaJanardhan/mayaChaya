@@ -107,6 +107,12 @@ Tracks explicit commands, installs, renders, artifacts, and status executed in t
 - Verified bucket listing: `BUCKET_COUNT=50 MATCHED=50/50 MISSING=[]`.
 - Marked `studio/posts/051.json..100.json` → `"ready_to_post": true` (zero credentials stored in Git).
 
+### 14. Next-Agent Handoff Pack & `#51–#100` Visual-Only Re-Render (`e9dc640`)
+- Added [next-agent-handoff-sheet2.md](next-agent-handoff-sheet2.md) (secret-free full context & supporting docs index).
+- Pulled `origin/main` (`8caa891`, includes `e9dc640` caption fix); verified `51` cached MP3s + `edit_short.py` compile OK.
+- Started background job: `for i in $(seq 51 100); do python3 studio/scripts/edit_short.py "$i" --visual-only; ... x-upsert ...; done` → `studio/out/rerender_51_100.log`.
+
 ## Pending / Next Steps
+- Confirm `RERENDER_AND_UPLOAD_DONE 50/50` in `studio/out/rerender_51_100.log`.
 - Add YT/IG secrets (`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`, `YT_API_KEY`, `YT_CHANNEL_ID`, `IG_USER_ID`, `IG_ACCESS_TOKEN`) in GitHub Repo Settings per [social-automation-setup.md](social-automation-setup.md).
 - Rotate the Supabase service role key whenever convenient (it was pasted in chat during upload).

@@ -2,6 +2,11 @@
 
 Start here with [workspace instructions](../AGENTS.md). This file records where to resume. The [original brief](project-brief.md) provides the full product requirements. The [Phase 0 assessment](phase-0-assessment.md) has the evaluation, source links, architecture, estimates and milestones. Follow the current workspace instructions for laptop access and Cloud commits wherever the historical brief differs.
 
+## 2026-12-29 · Next-Agent Handoff Pack & Sheet 2 Visual-Only Re-Render Running
+
+- Added complete, secret-free agent handoff doc: [next-agent-handoff-sheet2.md](next-agent-handoff-sheet2.md) (paths, Supabase layout, Cloud Run & Pages URLs, Actions crons, editing CLI, visual upgrades, blockers).
+- Started background visual-only re-render (`--visual-only`, 0 TTS) of `#51–#100` picking up caption fix `e9dc640` and overwriting `mayachaya-shorts-s2` (`x-upsert: true`), logging to `studio/out/rerender_51_100.log`.
+
 ## 2026-12-29 · Sheet 2 Uploaded to Supabase (`mayachaya-shorts-s2`, `50/50`)
 
 - Uploaded all **`50/50`** Sheet 2 MP4s (`epic-short-51.mp4`..`epic-short-100.mp4`, `459.01 MiB`, `failed=0`) from Cloud VM into private bucket **`mayachaya-shorts-s2`**.
