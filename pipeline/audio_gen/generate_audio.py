@@ -53,6 +53,25 @@ def write_silence_wav(path: Path, seconds: float, sample_rate: int = 24000) -> N
         wf.writeframes(b"\x00\x00" * n_frames)
 
 
+def _normalize_for_speech(text: str) -> str:
+    """Spell out years/symbols and add subtle ellipsis pauses for clearer TTS pacing."""
+    import re
+    year_map = {
+        "2019": "twenty nineteen",
+        "2020": "twenty twenty",
+        "2021": "twenty twenty one",
+        "2022": "twenty twenty two",
+        "2023": "twenty twenty three",
+        "2024": "twenty twenty four",
+        "2025": "twenty twenty five",
+        "2026": "twenty twenty six",
+    }
+    for y, spoken in year_map.items():
+        text = re.sub(rf"\b{y}\b", spoken, text)
+    text = text.replace("—", " ... ").replace("–", " to ").replace("-", " ")
+    return " ".join(text.split())
+
+
 def synth_chatterbox(text: str, language: str, ref_voice: Path | None, out_wav: Path) -> None:
     try:
         import torchaudio  # type: ignore
@@ -65,16 +84,39 @@ def synth_chatterbox(text: str, language: str, ref_voice: Path | None, out_wav: 
 
     model = getattr(synth_chatterbox, "_model", None)
     if model is None:
-        device = os.getenv("TTS_DEVICE", "cuda")
+        device = os.getenv("TTS_DEVICE", "cpu")
         model = ChatterboxMultilingualTTS.from_pretrained(device=device)
         setattr(synth_chatterbox, "_model", model)
 
-    kwargs = {"language_id": language}
-    if ref_voice and ref_voice.exists():
-        kwargs["audio_prompt_path"] = str(ref_voice)
-    wav = model.generate(text, **kwargs)
+    clean_text = _normalize_for_speech(text)
+    # Split into <=15-word sub-chunks so Chatterbox never hits EOS/jitteration
+    import re
+    import torch  # type: ignore
+
+    raw_parts = [p.strip() for p in re.split(r"(?<=[.!?])\s+", clean_text) if p.strip()]
+    chunks: list[str] = []
+    for part in raw_parts:
+        words = part.split()
+        if len(words) <= 16:
+            chunks.append(part)
+        else:
+            for i in range(0, len(words), 14):
+                chunks.append(" ".join(words[i : i + 14]))
+
+    wav_pieces = []
+    for ch in chunks:
+        kwargs = {"language_id": language, "exaggeration": 0.42, "cfg_weight": 0.35}
+        if ref_voice and ref_voice.exists():
+            kwargs["audio_prompt_path"] = str(ref_voice)
+        w = model.generate(ch, **kwargs)
+        # Trim tiny trailing silence & add 0.18s micro-pause between sub-clauses
+        wav_pieces.append(w)
+        wav_pieces.append(torch.zeros((w.shape[0], int(model.sr * 0.18)), dtype=w.dtype))
+
+    pad = torch.zeros((wav_pieces[0].shape[0], int(model.sr * 0.25)), dtype=wav_pieces[0].dtype)
+    wav_padded = torch.cat(wav_pieces + [pad], dim=1)
     out_wav.parent.mkdir(parents=True, exist_ok=True)
-    torchaudio.save(str(out_wav), wav, model.sr)
+    torchaudio.save(str(out_wav), wav_padded, model.sr)
 
 
 def synth_qwen_local(text: str, language: str, ref_voice: Path | None, out_wav: Path) -> None:
@@ -192,7 +234,11 @@ def main() -> None:
 
     voice_wav = out_dir / "voice_only.wav"
     subprocess.run(
-        ["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(concat_txt), "-c", "copy", str(voice_wav)],
+        [
+            "ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(concat_txt),
+            "-af", "highpass=f=80,acompressor=threshold=-18dB:ratio=2.5:attack=10:release=120,loudnorm=I=-16:TP=-1.5",
+            "-ar", "24000", "-ac", "1", "-c:a", "pcm_s16le", str(voice_wav),
+        ],
         check=True,
     )
 
