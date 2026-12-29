@@ -101,7 +101,12 @@ Tracks explicit commands, installs, renders, artifacts, and status executed in t
   - Custom URL: `https://mayachaya.cloud.run` (`✔` mapped)
 - Firebase Auth: not configured (static read-only dashboard; no Google Sign-In in app).
 
+### 13. Sheet 2 Uploaded to Supabase (`mayachaya-shorts-s2`, `50/50`)
+- Verified private bucket `mayachaya-shorts-s2` (`public=False`).
+- Uploaded all `50/50` MP4s (`epic-short-51.mp4`..`epic-short-100.mp4`, **`459.01 MiB`**, `failed=0`) from `studio/out/` on Cloud VM.
+- Verified bucket listing: `BUCKET_COUNT=50 MATCHED=50/50 MISSING=[]`.
+- Marked `studio/posts/051.json..100.json` → `"ready_to_post": true` (zero credentials stored in Git).
+
 ## Pending / Next Steps
-- Add YT/IG/Supabase secrets in GitHub Repo Settings per [social-automation-setup.md](social-automation-setup.md).
-- Upload MP4s to Supabase Storage, fill `storage.video_url` (or `SUPABASE_URL`), and flip `"ready_to_post": true` on manifests.
-- Optional: enable GitHub Pages (`Settings → Pages → Source: GitHub Actions`) as a secondary host for `docs/`.
+- Add YT/IG secrets (`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`, `YT_API_KEY`, `YT_CHANNEL_ID`, `IG_USER_ID`, `IG_ACCESS_TOKEN`) in GitHub Repo Settings per [social-automation-setup.md](social-automation-setup.md).
+- Rotate the Supabase service role key whenever convenient (it was pasted in chat during upload).

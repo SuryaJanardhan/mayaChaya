@@ -2,6 +2,12 @@
 
 Start here with [workspace instructions](../AGENTS.md). This file records where to resume. The [original brief](project-brief.md) provides the full product requirements. The [Phase 0 assessment](phase-0-assessment.md) has the evaluation, source links, architecture, estimates and milestones. Follow the current workspace instructions for laptop access and Cloud commits wherever the historical brief differs.
 
+## 2026-12-29 · Sheet 2 Uploaded to Supabase (`mayachaya-shorts-s2`, `50/50`)
+
+- Uploaded all **`50/50`** Sheet 2 MP4s (`epic-short-51.mp4`..`epic-short-100.mp4`, `459.01 MiB`, `failed=0`) from Cloud VM into private bucket **`mayachaya-shorts-s2`**.
+- Verified `BUCKET_COUNT=50 MATCHED=50/50 MISSING=[]` and set `"ready_to_post": true` on `studio/posts/051.json..100.json` (zero secrets saved/committed).
+- Next: add separate `mayaChaya` YT + IG secrets in GitHub Settings to begin 3× daily posting.
+
 ## 2026-12-27 · Deployed to Cloud Run Starter Tier (`https://mayachaya.cloud.run`)
 
 - Provisioned free Starter Tier project **`pure-stream-86t0w`** (`chintalajanardhan2004@gmail.com`, canonical region `us-east1`, no billing).
