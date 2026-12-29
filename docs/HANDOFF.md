@@ -28,6 +28,11 @@ Start here with [workspace instructions](../AGENTS.md). This file records where 
   - **Default URL:** `https://mayachaya-665319984158.us-east1.run.app`
 - No Google Sign-In / Firebase Auth used in the static dashboard.
 
+## 2026-12-29 · 200-Video Pre-Production Plan & Asset Bible (`#101–#300`)
+
+- Added [epics-200-production-plan.md](epics-200-production-plan.md): complete asset bible covering existing presets/sets/VFX, 6 new generic character presets, 4 new environments (`golden_citadel`, `celestial_cosmos`, `banyan_village`, `tree_grid_stage`), 8 attachable weapons/attributes, 10 stage items/surroundings, 3 new VFX, locked Sheet 1 audio/caption/upload parity, anti-repetition rules, 4-batch blueprint (`#101–#300`), and full 50-video Sheet 3 (`#101–#150`) mapping table (deduplicated against `#01–#100`).
+- **Next:** Owner approves Sheet 3 plan → build the new reusable generic presets/sets/props once → generate Sheet 3 scripts & audio → render & audit batches of 10.
+
 ## 2026-12-26 · GitHub Pages Live, Supabase Secrets Wired, Sheet 1 Ready & Sheet 2 Bucket Created
 
 - **GitHub Pages enabled** (`build_type: workflow`) at `https://suryajanardhan.github.io/mayaChaya/` (`deploy-pages.yml` dispatched).
