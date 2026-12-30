@@ -12,7 +12,8 @@
     "provider": "supabase",
     "bucket": "mayachaya-shorts-s2",
     "object_path": "epic-short-68.mp4",
-    "video_url": null
+    "video_url": null,
+    "object": "epic-short-68.mp4"
   },
   "youtube": {
     "title": "The Arrow That Never Missed Its Mark | Mahabharata",

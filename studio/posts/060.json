@@ -12,7 +12,8 @@
     "provider": "supabase",
     "bucket": "mayachaya-shorts-s2",
     "object_path": "epic-short-60.mp4",
-    "video_url": null
+    "video_url": null,
+    "object": "epic-short-60.mp4"
   },
   "youtube": {
     "title": "The Last Gift of a Dying King | Ramayana",

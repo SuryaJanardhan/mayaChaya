@@ -12,7 +12,8 @@
     "provider": "supabase",
     "bucket": "mayachaya-shorts-s2",
     "object_path": "epic-short-62.mp4",
-    "video_url": null
+    "video_url": null,
+    "object": "epic-short-62.mp4"
   },
   "youtube": {
     "title": "The Ocean That Bowed to Silence | Ramayana",

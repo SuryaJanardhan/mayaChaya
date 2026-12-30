@@ -12,7 +12,8 @@
     "provider": "supabase",
     "bucket": "mayachaya-shorts-s2",
     "object_path": "epic-short-67.mp4",
-    "video_url": null
+    "video_url": null,
+    "object": "epic-short-67.mp4"
   },
   "youtube": {
     "title": "The Quiet River at the End | Ramayana",

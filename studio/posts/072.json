@@ -12,7 +12,8 @@
     "provider": "supabase",
     "bucket": "mayachaya-shorts-s2",
     "object_path": "epic-short-72.mp4",
-    "video_url": null
+    "video_url": null,
+    "object": "epic-short-72.mp4"
   },
   "youtube": {
     "title": "The Blindfolded Queen's Only Regret | Mahabharata",

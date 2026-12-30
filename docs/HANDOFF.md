@@ -9,6 +9,15 @@ Start here with [workspace instructions](../AGENTS.md). This file records where 
 - **Sample `#51`:** `dur=30.38s` (`12,651,158` B, `supa=200`). Sample `#100`: `dur=30.67s` (`9,373,659` B, `supa=200`).
 - **Next:** add separate `mayaChaya` YT + IG secrets in GitHub Settings to begin 3× daily posting.
 
+## 2026-12-30 · Sheet 2 (`#51–#100`) Verified in `mayachaya-shorts-s2` (`PASS`)
+
+- **Supabase check:** `50/50` MP4s live in private bucket `mayachaya-shorts-s2` (`#51–#80` updated `2026-12-29`, `#81–#100` updated `2026-12-30`).
+- **Gatekeeper spot-check (`#51`, `#75`, `#100`):**
+  - `#51` opening title fixed (`"THE GOLDEN BOW — UNTOLD RAMAYANA"`, zero clipping).
+  - Tail frames `#51`, `#75`, `#100` all show **zero post-speech subtitle replay**.
+  - Direct audio listen (`#51`): exact Sheet 1 parity (warm voice + solo bass bansuri flute BGM, crisp pronunciation, zero gibberish/clipping).
+- **Manifests flipped:** `studio/posts/051.json..100.json` set to `ready_to_post: true` pointing at `mayachaya-shorts-s2/epic-short-{51..100}.mp4`.
+
 ## 2026-12-30 · Pre-Flight Director Audit for #101–#300 (Zero Render-Time Guesswork)
 
 - **Added [preanalyze_200.py](../studio/scripts/preanalyze_200.py):** audits all 200 scripts (`#101–#300`) upfront and writes locked per-beat director specs into `studio/src/epics/catalog/director_specs_{101_150,151_200,201_250,251_300}.json` plus the summary report [epics-200-preflight-audit.md](epics-200-preflight-audit.md).

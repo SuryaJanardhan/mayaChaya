@@ -12,7 +12,8 @@
     "provider": "supabase",
     "bucket": "mayachaya-shorts-s2",
     "object_path": "epic-short-74.mp4",
-    "video_url": null
+    "video_url": null,
+    "object": "epic-short-74.mp4"
   },
   "youtube": {
     "title": "The Shadow on the Flag | Mahabharata",
