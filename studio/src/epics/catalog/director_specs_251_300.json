@@ -42,7 +42,7 @@
           },
           "puppets": [
             {
-              "preset": "sage_elder",
+              "preset": "white_elder_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -87,7 +87,7 @@
           "id": "b2",
           "set": "tree_grid_stage",
           "text": "From Shantanu and Satyavati branch Bhishma, Pandu, and Dhritarashtra — turning love into difficult choices.",
-          "tts_text": "From Shantanu and Satyavati branch Bhishma, Pandu, and Dhri-tuh-rahsh-trah — turning love into difficult choices.",
+          "tts_text": "From Shantanu and Satyavati branch Bhishma, Pandu, and Dhritaraashtra — turning love into difficult choices.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -98,7 +98,7 @@
           },
           "puppets": [
             {
-              "preset": "sage_elder",
+              "preset": "white_elder_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -151,7 +151,7 @@
           },
           "puppets": [
             {
-              "preset": "sage_elder",
+              "preset": "white_elder_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -204,7 +204,7 @@
           },
           "puppets": [
             {
-              "preset": "sage_elder",
+              "preset": "white_elder_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -273,7 +273,7 @@
           "id": "b1",
           "set": "tree_grid_stage",
           "text": "How are Rama, Bharata, Lakshmana, and Shatrughna connected across Ayodhya? Here is the whole royal family at one glance.",
-          "tts_text": "How are Rama, Bha-ruh-tah, Lakshmana, and Shuh-troo-ghnah connected across Ayodhya? Here is the whole royal family at one glance.",
+          "tts_text": "How are Rama, Bhaarata, Lakshmana, and Shatrooghna connected across Ayodhya? Here is the whole royal family at one glance.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -621,7 +621,7 @@
           "id": "b2",
           "set": "celestial_cosmos",
           "text": "Hanuman, Vyasa, Ashwatthama, Bali, Vibhishana, Kripa, and Parashurama each carry one distinct lesson.",
-          "tts_text": "Ha-noo-mahn, Vyasa, Ash-wut-thah-mah, Bali, Vi-bhee-shuh-nah, Kripa, and Puh-ruh-shoo-rah-mah each carry one distinct lesson.",
+          "tts_text": "Hanoomaan, Vyasa, Ashwatthaama, Bali, Vibheeshana, Kripa, and Parashooraama each carry one distinct lesson.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -908,7 +908,7 @@
           "id": "b2",
           "set": "tree_grid_stage",
           "text": "Ahalya, Draupadi, Kunti, Tara, and Mandodari taught patience, truth, and steady clarity.",
-          "tts_text": "Uh-hul-yah, Drow-puh-dee, Koon-tee, Tara, and Mandodari taught patience, truth, and steady clarity.",
+          "tts_text": "Ahalya, Drowpadi, Koonti, Tara, and Mandodari taught patience, truth, and steady clarity.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -1726,7 +1726,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "creator_four_face",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -1787,7 +1787,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "creator_four_face",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -1846,7 +1846,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "creator_four_face",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -1905,7 +1905,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "creator_four_face",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -2266,7 +2266,7 @@
       "beats": [
         {
           "id": "b1",
-          "set": "battlefield_dusk",
+          "set": "battle_chariot_field",
           "text": "Why did Krishna choose to hold the reins instead of lifting a weapon during the greatest battle ever told?",
           "auraAtX": 220,
           "camera": {
@@ -2331,7 +2331,7 @@
         },
         {
           "id": "b2",
-          "set": "battlefield_dusk",
+          "set": "battle_chariot_field",
           "text": "Without steady reins, even the sharpest archer loses focus in swirling dust.",
           "auraAtX": 500,
           "camera": {
@@ -2394,7 +2394,7 @@
         },
         {
           "id": "b3",
-          "set": "battlefield_dusk",
+          "set": "battle_chariot_field",
           "text": "Keep clarity in the front seat of your daily choices.",
           "auraAtX": 220,
           "camera": {
@@ -2457,7 +2457,7 @@
         },
         {
           "id": "b4",
-          "set": "battlefield_dusk",
+          "set": "battle_chariot_field",
           "text": "Wisdom guides the direction; effort executes the step.",
           "auraAtX": 500,
           "camera": {
@@ -4078,7 +4078,7 @@
               "nameTag": "ARJUNA"
             },
             {
-              "preset": "sage_elder",
+              "preset": "divine_blue",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -4138,7 +4138,7 @@
               "action": "idle"
             },
             {
-              "preset": "sage_elder",
+              "preset": "divine_blue",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -4146,7 +4146,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "idle"
+              "action": "avatara_rise"
             }
           ],
           "props": [
@@ -4197,7 +4197,7 @@
               "action": "tremble_grief"
             },
             {
-              "preset": "sage_elder",
+              "preset": "divine_blue",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -4256,7 +4256,7 @@
               "action": "idle"
             },
             {
-              "preset": "sage_elder",
+              "preset": "divine_blue",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -5090,7 +5090,7 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "royal_blue_archer",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -5143,7 +5143,7 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "royal_blue_archer",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -5194,7 +5194,7 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "royal_blue_archer",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -5245,7 +5245,7 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "royal_blue_archer",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -5842,7 +5842,7 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "white_elder_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -5897,13 +5897,13 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "white_elder_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             },
@@ -5950,7 +5950,7 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "white_elder_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -6003,13 +6003,13 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "white_elder_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
               "facing": "right",
               "leftArm": "namaste",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             },
@@ -7366,7 +7366,7 @@
               "nameTag": "ARJUNA"
             },
             {
-              "preset": "sage_elder",
+              "preset": "white_elder_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -7426,7 +7426,7 @@
               "action": "idle"
             },
             {
-              "preset": "sage_elder",
+              "preset": "white_elder_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -7485,7 +7485,7 @@
               "action": "idle"
             },
             {
-              "preset": "sage_elder",
+              "preset": "white_elder_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -7544,7 +7544,7 @@
               "action": "idle"
             },
             {
-              "preset": "sage_elder",
+              "preset": "white_elder_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,

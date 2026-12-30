@@ -16,7 +16,7 @@
       "set": "ocean_shore",
       "characters": [
         "guardian_gold",
-        "sage_elder"
+        "bear_king"
       ],
       "nameTags": [
         "HANUMAN",
@@ -61,10 +61,10 @@
       "partBadge": "PART 2/5",
       "title": "The Golden Mountain in the Waves",
       "subtitle": "Untold Ramayana",
-      "set": "ocean_shore",
+      "set": "deep_ocean_surge",
       "characters": [
         "guardian_gold",
-        "prince_tan"
+        "mountain_spirit"
       ],
       "nameTags": [
         "HANUMAN",
@@ -111,7 +111,7 @@
       "set": "ocean_shore",
       "characters": [
         "guardian_gold",
-        "warrior_dark_bronze"
+        "serpent_deity"
       ],
       "nameTags": [
         "HANUMAN",
@@ -202,7 +202,7 @@
       "partBadge": "PART 5/5",
       "title": "Hope Found Under the Ashoka Tree",
       "subtitle": "Untold Ramayana",
-      "set": "forest_ashram",
+      "set": "ashoka_garden_night",
       "characters": [
         "guardian_gold",
         "woman_grace"
@@ -301,7 +301,7 @@
       "set": "mountain_sunburst",
       "characters": [
         "guardian_gold",
-        "prince_tan"
+        "royal_vanara_warrior"
       ],
       "nameTags": [
         "HANUMAN",
@@ -440,7 +440,7 @@
       "subtitle": "Untold Ramayana",
       "set": "ocean_shore",
       "characters": [
-        "winged_messenger",
+        "bird_sage_winged",
         "guardian_gold"
       ],
       "nameTags": [
@@ -487,7 +487,7 @@
       "subtitle": "Untold Ramayana",
       "set": "golden_citadel",
       "characters": [
-        "warrior_dark_bronze",
+        "multi_head_king",
         "sage_elder"
       ],
       "nameTags": [
@@ -535,7 +535,7 @@
       "set": "golden_citadel",
       "characters": [
         "sage_elder",
-        "warrior_dark_bronze"
+        "multi_head_king"
       ],
       "nameTags": [
         "VIBHISHANA",
@@ -721,7 +721,7 @@
       "set": "golden_citadel",
       "characters": [
         "elder_queen",
-        "warrior_dark_bronze"
+        "multi_head_king"
       ],
       "nameTags": [
         "MANDODARI",
@@ -766,7 +766,7 @@
       "subtitle": "Untold Ramayana",
       "set": "golden_citadel",
       "characters": [
-        "warrior_dark_bronze",
+        "multi_head_king",
         "guardian_gold"
       ],
       "nameTags": [
@@ -813,7 +813,7 @@
       "set": "golden_citadel",
       "characters": [
         "guardian_gold",
-        "warrior_dark_bronze"
+        "multi_head_king"
       ],
       "nameTags": [
         "HANUMAN",
@@ -859,7 +859,7 @@
       "subtitle": "Untold Ramayana",
       "set": "golden_citadel",
       "characters": [
-        "warrior_dark_bronze",
+        "golden_mace_warrior",
         "elder_queen"
       ],
       "nameTags": [
@@ -1237,8 +1237,8 @@
       "subtitle": "Untold Ramayana",
       "set": "mountain_sunburst",
       "characters": [
-        "winged_messenger",
-        "warrior_dark_bronze"
+        "bird_sage_winged",
+        "multi_head_king"
       ],
       "nameTags": [
         "JATAYU",
@@ -1377,7 +1377,7 @@
       "set": "battlefield_dusk",
       "characters": [
         "royal_blue_archer",
-        "warrior_dark_bronze"
+        "multi_head_king"
       ],
       "nameTags": [
         "RAMA",
@@ -1471,7 +1471,7 @@
       "subtitle": "Untold Ramayana",
       "set": "mountain_sunburst",
       "characters": [
-        "prince_tan",
+        "royal_vanara_warrior",
         "guardian_gold"
       ],
       "nameTags": [
@@ -1517,8 +1517,8 @@
       "subtitle": "Untold Ramayana",
       "set": "ocean_shore",
       "characters": [
-        "winged_messenger",
-        "prince_tan"
+        "bird_sage_winged",
+        "royal_vanara_warrior"
       ],
       "nameTags": [
         "SAMPATI",
@@ -1564,7 +1564,7 @@
       "subtitle": "Untold Ramayana",
       "set": "celestial_cosmos",
       "characters": [
-        "child_devotee",
+        "guardian_gold",
         "divine_blue"
       ],
       "nameTags": [
@@ -1846,7 +1846,7 @@
       "set": "banyan_village",
       "characters": [
         "elder_queen",
-        "child_devotee"
+        "guardian_gold"
       ],
       "nameTags": [
         "ANJANA",
@@ -1938,7 +1938,7 @@
       "set": "river_night",
       "characters": [
         "sage_elder",
-        "divine_blue"
+        "royal_blue_archer"
       ],
       "nameTags": [
         "VASHISHTHA",
@@ -2081,7 +2081,7 @@
       "set": "river_night",
       "characters": [
         "royal_blue_archer",
-        "prince_tan"
+        "royal_vanara_warrior"
       ],
       "nameTags": [
         "RAMA",

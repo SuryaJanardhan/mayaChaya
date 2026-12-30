@@ -42,7 +42,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "fish_avatar",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -104,7 +104,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "fish_avatar",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -164,7 +164,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "fish_avatar",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -224,7 +224,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "fish_avatar",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -310,7 +310,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "fish_avatar",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -318,7 +318,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "avatara_rise",
+              "action": "idle",
               "nameTag": "MATSYA"
             },
             {
@@ -375,7 +375,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "fish_avatar",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -438,7 +438,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "fish_avatar",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -501,7 +501,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "fish_avatar",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -578,7 +578,7 @@
       "beats": [
         {
           "id": "b1",
-          "set": "ocean_shore",
+          "set": "deep_ocean_surge",
           "text": "When a massive mountain began sinking into the churning ocean, Kurma slipped quietly underneath to carry the whole weight.",
           "auraAtX": 220,
           "camera": {
@@ -590,7 +590,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "tortoise_avatar",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -627,19 +627,19 @@
               "type": "water_ripples",
               "intensity": 0.72,
               "x": 360,
-              "y": 665
+              "y": 710
             },
             {
               "type": "rays",
               "intensity": 0.72,
               "x": 360,
-              "y": 430
+              "y": 380
             }
           ]
         },
         {
           "id": "b2",
-          "set": "ocean_shore",
+          "set": "deep_ocean_surge",
           "text": "No cheers echoed under the dark foam, only steady unshakable patience.",
           "auraAtX": 500,
           "camera": {
@@ -651,7 +651,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "tortoise_avatar",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -686,19 +686,19 @@
               "type": "water_ripples",
               "intensity": 0.72,
               "x": 360,
-              "y": 665
+              "y": 710
             },
             {
               "type": "rays",
               "intensity": 0.72,
               "x": 360,
-              "y": 430
+              "y": 380
             }
           ]
         },
         {
           "id": "b3",
-          "set": "ocean_shore",
+          "set": "deep_ocean_surge",
           "text": "Without a quiet base, even great efforts sink before finishing.",
           "auraAtX": 220,
           "camera": {
@@ -710,7 +710,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "tortoise_avatar",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -745,19 +745,19 @@
               "type": "water_ripples",
               "intensity": 0.72,
               "x": 360,
-              "y": 665
+              "y": 710
             },
             {
               "type": "rays",
               "intensity": 0.72,
               "x": 360,
-              "y": 430
+              "y": 380
             }
           ]
         },
         {
           "id": "b4",
-          "set": "ocean_shore",
+          "set": "deep_ocean_surge",
           "text": "Strong foundations never demand the spotlight.",
           "auraAtX": 500,
           "camera": {
@@ -769,7 +769,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "tortoise_avatar",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -804,13 +804,13 @@
               "type": "water_ripples",
               "intensity": 0.72,
               "x": 360,
-              "y": 665
+              "y": 710
             },
             {
               "type": "rays",
               "intensity": 0.72,
               "x": 360,
-              "y": 430
+              "y": 380
             }
           ]
         }
@@ -854,7 +854,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "boar_avatar",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -922,7 +922,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "boar_avatar",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -988,7 +988,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "boar_avatar",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -1054,7 +1054,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "boar_avatar",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -1136,7 +1136,7 @@
           "id": "b1",
           "set": "golden_citadel",
           "text": "Mocked for seeing goodness everywhere, little Prahlada touched a stone pillar calmly and proved light hides in every corner.",
-          "tts_text": "Mocked for seeing goodness everywhere, little Pruh-hlah-dah touched a stone pillar calmly and proved light hides in every corner.",
+          "tts_text": "Mocked for seeing goodness everywhere, little Prahlaada touched a stone pillar calmly and proved light hides in every corner.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -1147,7 +1147,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "lion_deity",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -1155,7 +1155,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "avatara_rise",
+              "action": "idle",
               "nameTag": "NARASIMHA"
             },
             {
@@ -1207,7 +1207,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "lion_deity",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -1265,7 +1265,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "lion_deity",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -1323,7 +1323,7 @@
           },
           "puppets": [
             {
-              "preset": "divine_blue",
+              "preset": "lion_deity",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -1685,7 +1685,7 @@
           "id": "b1",
           "set": "mountain_sunburst",
           "text": "When rulers forgot they existed to serve the weak, Parashurama stepped quietly from his hermitage to restore balance.",
-          "tts_text": "When rulers forgot they existed to serve the weak, Puh-ruh-shoo-rah-mah stepped quietly from his hermitage to restore balance.",
+          "tts_text": "When rulers forgot they existed to serve the weak, Parashooraama stepped quietly from his hermitage to restore balance.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -3100,7 +3100,7 @@
               "nameTag": "VISHNU"
             },
             {
-              "preset": "fierce_goddess",
+              "preset": "goddess_prosperity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -3161,7 +3161,7 @@
               "action": "idle"
             },
             {
-              "preset": "fierce_goddess",
+              "preset": "goddess_prosperity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -3221,7 +3221,7 @@
               "action": "avatara_rise"
             },
             {
-              "preset": "fierce_goddess",
+              "preset": "goddess_prosperity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -3281,7 +3281,7 @@
               "action": "bow_deep"
             },
             {
-              "preset": "fierce_goddess",
+              "preset": "goddess_prosperity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -3626,7 +3626,6 @@
           "id": "b1",
           "set": "ocean_shore",
           "text": "After long patience, Dhanvantari emerged holding the glowing nectar vessel — reminding us health is humanity's quietest wealth.",
-          "tts_text": "After long patience, Dhun-vun-tuh-ree emerged holding the glowing nectar vessel — reminding us health is humanity's quietest wealth.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -4461,13 +4460,13 @@
               "nameTag": "SHIVA"
             },
             {
-              "preset": "guardian_gold",
+              "preset": "sacred_bull",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "namaste",
-              "rightArm": "hold_staff",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle",
               "nameTag": "NANDI"
@@ -4521,7 +4520,7 @@
               "action": "idle"
             },
             {
-              "preset": "guardian_gold",
+              "preset": "sacred_bull",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -4580,13 +4579,13 @@
               "action": "idle"
             },
             {
-              "preset": "guardian_gold",
+              "preset": "sacred_bull",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "namaste",
-              "rightArm": "hold_staff",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             }
@@ -4639,7 +4638,7 @@
               "action": "bow_deep"
             },
             {
-              "preset": "guardian_gold",
+              "preset": "sacred_bull",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -4995,7 +4994,6 @@
           "id": "b1",
           "set": "forest_ashram",
           "text": "Facing the final clock of his youth without fear, young Markandeya wrapped both arms calmly around the shrine.",
-          "tts_text": "Facing the final clock of his youth without fear, young Mar-kun-day-yah wrapped both arms calmly around the shrine.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -5310,7 +5308,7 @@
               "nameTag": "SHIVA"
             },
             {
-              "preset": "fierce_goddess",
+              "preset": "goddess_prosperity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -5370,7 +5368,7 @@
               "action": "idle"
             },
             {
-              "preset": "fierce_goddess",
+              "preset": "goddess_prosperity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -5378,7 +5376,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "avatara_rise"
+              "action": "idle"
             }
           ],
           "props": [
@@ -5429,7 +5427,7 @@
               "action": "idle"
             },
             {
-              "preset": "fierce_goddess",
+              "preset": "goddess_prosperity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -5488,7 +5486,7 @@
               "action": "bow_deep"
             },
             {
-              "preset": "fierce_goddess",
+              "preset": "goddess_prosperity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -5562,7 +5560,7 @@
           },
           "puppets": [
             {
-              "preset": "fierce_goddess",
+              "preset": "goddess_white_saree",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -5629,7 +5627,7 @@
           },
           "puppets": [
             {
-              "preset": "fierce_goddess",
+              "preset": "goddess_white_saree",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -5694,7 +5692,7 @@
           },
           "puppets": [
             {
-              "preset": "fierce_goddess",
+              "preset": "goddess_white_saree",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -5759,7 +5757,7 @@
           },
           "puppets": [
             {
-              "preset": "fierce_goddess",
+              "preset": "goddess_white_saree",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -6130,7 +6128,7 @@
           },
           "puppets": [
             {
-              "preset": "fierce_goddess",
+              "preset": "goddess_prosperity",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -6138,7 +6136,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "avatara_rise",
+              "action": "idle",
               "nameTag": "LAKSHMI"
             },
             {
@@ -6196,7 +6194,7 @@
           },
           "puppets": [
             {
-              "preset": "fierce_goddess",
+              "preset": "goddess_prosperity",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -6260,7 +6258,7 @@
           },
           "puppets": [
             {
-              "preset": "fierce_goddess",
+              "preset": "goddess_prosperity",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -6324,7 +6322,7 @@
           },
           "puppets": [
             {
-              "preset": "fierce_goddess",
+              "preset": "goddess_prosperity",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -6402,7 +6400,7 @@
       "beats": [
         {
           "id": "b1",
-          "set": "ocean_shore",
+          "set": "deep_ocean_surge",
           "text": "Even a vast roaring ocean remembered humility the moment quiet wisdom stood unafraid along its shoreline.",
           "auraAtX": 220,
           "camera": {
@@ -6451,19 +6449,19 @@
               "type": "water_ripples",
               "intensity": 0.72,
               "x": 360,
-              "y": 665
+              "y": 710
             },
             {
               "type": "rays",
               "intensity": 0.72,
               "x": 360,
-              "y": 430
+              "y": 380
             }
           ]
         },
         {
           "id": "b2",
-          "set": "ocean_shore",
+          "set": "deep_ocean_surge",
           "text": "Rolling silver crests calmed gently under clear starlight.",
           "auraAtX": 500,
           "camera": {
@@ -6510,19 +6508,19 @@
               "type": "water_ripples",
               "intensity": 0.72,
               "x": 360,
-              "y": 665
+              "y": 710
             },
             {
               "type": "rays",
               "intensity": 0.72,
               "x": 360,
-              "y": 430
+              "y": 380
             }
           ]
         },
         {
           "id": "b3",
-          "set": "ocean_shore",
+          "set": "deep_ocean_surge",
           "text": "Wisdom brings peace to the wildest waves.",
           "auraAtX": 220,
           "camera": {
@@ -6569,19 +6567,19 @@
               "type": "water_ripples",
               "intensity": 0.72,
               "x": 360,
-              "y": 665
+              "y": 710
             },
             {
               "type": "rays",
               "intensity": 0.72,
               "x": 360,
-              "y": 430
+              "y": 380
             }
           ]
         },
         {
           "id": "b4",
-          "set": "ocean_shore",
+          "set": "deep_ocean_surge",
           "text": "Size never outranks discipline and steady focus.",
           "auraAtX": 500,
           "camera": {
@@ -6628,13 +6626,13 @@
               "type": "water_ripples",
               "intensity": 0.72,
               "x": 360,
-              "y": 665
+              "y": 710
             },
             {
               "type": "rays",
               "intensity": 0.72,
               "x": 360,
-              "y": 430
+              "y": 380
             }
           ]
         }
@@ -7226,7 +7224,7 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "elephant_noble",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -7294,13 +7292,13 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "elephant_noble",
               "x": 220,
               "y": 890,
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             },
@@ -7360,7 +7358,7 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "elephant_noble",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -7426,13 +7424,13 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "elephant_noble",
               "x": 220,
               "y": 890,
               "scale": 1.08,
               "facing": "right",
               "leftArm": "namaste",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             },
@@ -7814,7 +7812,7 @@
               "nameTag": "SHIVA"
             },
             {
-              "preset": "woman_grace",
+              "preset": "goddess_white_saree",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -7880,7 +7878,7 @@
               "action": "idle"
             },
             {
-              "preset": "woman_grace",
+              "preset": "goddess_white_saree",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -7945,7 +7943,7 @@
               "action": "idle"
             },
             {
-              "preset": "woman_grace",
+              "preset": "goddess_white_saree",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -8010,7 +8008,7 @@
               "action": "idle"
             },
             {
-              "preset": "woman_grace",
+              "preset": "goddess_white_saree",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -9138,10 +9136,10 @@
           },
           "puppets": [
             {
-              "preset": "child_devotee",
+              "preset": "divine_blue",
               "x": 220,
               "y": 890,
-              "scale": 0.907,
+              "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
               "rightArm": "speak",
@@ -9206,10 +9204,10 @@
           },
           "puppets": [
             {
-              "preset": "child_devotee",
+              "preset": "divine_blue",
               "x": 220,
               "y": 890,
-              "scale": 0.907,
+              "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
               "rightArm": "rest",
@@ -9272,10 +9270,10 @@
           },
           "puppets": [
             {
-              "preset": "child_devotee",
+              "preset": "divine_blue",
               "x": 220,
               "y": 890,
-              "scale": 0.907,
+              "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
               "rightArm": "speak",
@@ -9338,10 +9336,10 @@
           },
           "puppets": [
             {
-              "preset": "child_devotee",
+              "preset": "divine_blue",
               "x": 220,
               "y": 890,
-              "scale": 0.907,
+              "scale": 1.08,
               "facing": "right",
               "leftArm": "namaste",
               "rightArm": "rest",
@@ -9442,7 +9440,7 @@
               "nameTag": "SHIVA"
             },
             {
-              "preset": "woman_grace",
+              "preset": "goddess_prosperity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -9500,7 +9498,7 @@
               "action": "idle"
             },
             {
-              "preset": "woman_grace",
+              "preset": "goddess_prosperity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -9557,7 +9555,7 @@
               "action": "idle"
             },
             {
-              "preset": "woman_grace",
+              "preset": "goddess_prosperity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -9614,7 +9612,7 @@
               "action": "bow_deep"
             },
             {
-              "preset": "woman_grace",
+              "preset": "goddess_prosperity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -10210,13 +10208,13 @@
               "nameTag": "AGASTYA"
             },
             {
-              "preset": "prince_tan",
+              "preset": "mountain_spirit",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "namaste",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle",
               "nameTag": "VINDHYA"
@@ -10268,7 +10266,7 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "mountain_spirit",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -10325,13 +10323,13 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "mountain_spirit",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "namaste",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             }
@@ -10382,7 +10380,7 @@
               "action": "bow_deep"
             },
             {
-              "preset": "prince_tan",
+              "preset": "mountain_spirit",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -10466,7 +10464,7 @@
               "nameTag": "KRISHNA"
             },
             {
-              "preset": "woman_grace",
+              "preset": "goddess_prosperity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -10531,7 +10529,7 @@
               "action": "idle"
             },
             {
-              "preset": "woman_grace",
+              "preset": "goddess_prosperity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -10595,7 +10593,7 @@
               "action": "idle"
             },
             {
-              "preset": "woman_grace",
+              "preset": "goddess_prosperity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -10659,7 +10657,7 @@
               "action": "idle"
             },
             {
-              "preset": "woman_grace",
+              "preset": "goddess_prosperity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -10738,7 +10736,7 @@
           },
           "puppets": [
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -10799,7 +10797,7 @@
           },
           "puppets": [
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -10858,7 +10856,7 @@
           },
           "puppets": [
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -10917,7 +10915,7 @@
           },
           "puppets": [
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -11770,7 +11768,7 @@
           },
           "puppets": [
             {
-              "preset": "fierce_goddess",
+              "preset": "goddess_prosperity",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -11778,7 +11776,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "avatara_rise",
+              "action": "idle",
               "nameTag": "LAKSHMI"
             },
             {
@@ -11829,7 +11827,7 @@
           },
           "puppets": [
             {
-              "preset": "fierce_goddess",
+              "preset": "goddess_prosperity",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -11886,7 +11884,7 @@
           },
           "puppets": [
             {
-              "preset": "fierce_goddess",
+              "preset": "goddess_prosperity",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -11943,7 +11941,7 @@
           },
           "puppets": [
             {
-              "preset": "fierce_goddess",
+              "preset": "goddess_prosperity",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -13078,7 +13076,7 @@
               "nameTag": "SURYA"
             },
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -13139,7 +13137,7 @@
               "action": "idle"
             },
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -13199,7 +13197,7 @@
               "action": "avatara_rise"
             },
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -13259,7 +13257,7 @@
               "action": "idle"
             },
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 500,
               "y": 890,
               "scale": 1.08,

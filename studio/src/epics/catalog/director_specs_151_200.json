@@ -846,7 +846,7 @@
       "beats": [
         {
           "id": "b1",
-          "set": "battlefield_dusk",
+          "set": "battle_chariot_field",
           "text": "When his golden chariot wheel sank deep into Kurukshetra mud, Karna climbed down unarmed and asked for a fair pause.",
           "auraAtX": 220,
           "camera": {
@@ -909,7 +909,7 @@
         },
         {
           "id": "b2",
-          "set": "battlefield_dusk",
+          "set": "battle_chariot_field",
           "text": "Dust drifted slowly across the silent field between two rival archers staring across memory.",
           "auraAtX": 500,
           "camera": {
@@ -970,7 +970,7 @@
         },
         {
           "id": "b3",
-          "set": "battlefield_dusk",
+          "set": "battle_chariot_field",
           "text": "In that breathless stillness, pride and dharma collided louder than any war drum.",
           "auraAtX": 220,
           "camera": {
@@ -1031,7 +1031,7 @@
         },
         {
           "id": "b4",
-          "set": "battlefield_dusk",
+          "set": "battle_chariot_field",
           "text": "Destiny often echoes the quiet kindnesses and mistakes we forgot long ago.",
           "auraAtX": 500,
           "camera": {
@@ -2710,13 +2710,13 @@
               "nameTag": "GHATOTKACHA"
             },
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "namaste",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle",
               "nameTag": "BHIMA"
@@ -2766,7 +2766,7 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -2821,13 +2821,13 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             }
@@ -2876,7 +2876,7 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -3194,7 +3194,7 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -3247,13 +3247,13 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
               "facing": "right",
               "leftArm": "namaste",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             },
@@ -3298,7 +3298,7 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -3349,13 +3349,13 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
               "facing": "right",
               "leftArm": "namaste",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             },
@@ -3414,7 +3414,7 @@
       "beats": [
         {
           "id": "b1",
-          "set": "battlefield_dusk",
+          "set": "battle_chariot_field",
           "text": "Arjuna trembled with confusion seeing Krishna quietly grateful even after a painful sacrifice.",
           "auraAtX": 220,
           "camera": {
@@ -3473,7 +3473,7 @@
         },
         {
           "id": "b2",
-          "set": "battlefield_dusk",
+          "set": "battle_chariot_field",
           "text": "Krishna spoke gently about the deadly spear now spent forever.",
           "auraAtX": 500,
           "camera": {
@@ -3530,7 +3530,7 @@
         },
         {
           "id": "b3",
-          "set": "battlefield_dusk",
+          "set": "battle_chariot_field",
           "text": "Heavy choices often carry hidden mercies unseen in the dark.",
           "auraAtX": 220,
           "camera": {
@@ -3587,7 +3587,7 @@
         },
         {
           "id": "b4",
-          "set": "battlefield_dusk",
+          "set": "battle_chariot_field",
           "text": "Wisdom looks ahead to the lives saved tomorrow, even while mourning today.",
           "auraAtX": 500,
           "camera": {
@@ -3694,13 +3694,13 @@
               "nameTag": "HIDIMBA"
             },
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "namaste",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle",
               "nameTag": "BHIMA"
@@ -3755,7 +3755,7 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -3815,13 +3815,13 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             }
@@ -3875,7 +3875,7 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -3962,7 +3962,7 @@
               "nameTag": "VIDURA"
             },
             {
-              "preset": "elder_queen",
+              "preset": "blind_king_robe",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -4022,7 +4022,7 @@
               "action": "idle"
             },
             {
-              "preset": "elder_queen",
+              "preset": "blind_king_robe",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -4081,7 +4081,7 @@
               "action": "idle"
             },
             {
-              "preset": "elder_queen",
+              "preset": "blind_king_robe",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -4140,7 +4140,7 @@
               "action": "idle"
             },
             {
-              "preset": "elder_queen",
+              "preset": "blind_king_robe",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -4490,7 +4490,7 @@
               "nameTag": "VIDURA"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "golden_mace_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -4542,7 +4542,7 @@
               "action": "idle"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "golden_mace_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -4593,7 +4593,7 @@
               "action": "idle"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "golden_mace_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -4644,7 +4644,7 @@
               "action": "idle"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "golden_mace_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -5222,7 +5222,7 @@
       "beats": [
         {
           "id": "b1",
-          "set": "mountain_sunburst",
+          "set": "snow_himalaya_peak",
           "text": "After ruling well for decades, five brothers set down their crowns quietly and walked north toward the snowy horizon.",
           "auraAtX": 220,
           "camera": {
@@ -5277,7 +5277,7 @@
         },
         {
           "id": "b2",
-          "set": "mountain_sunburst",
+          "set": "snow_himalaya_peak",
           "text": "No golden trumpets followed them up the cool mountain trail.",
           "auraAtX": 500,
           "camera": {
@@ -5330,7 +5330,7 @@
         },
         {
           "id": "b3",
-          "set": "mountain_sunburst",
+          "set": "snow_himalaya_peak",
           "text": "Peace awaited only those willing to travel light.",
           "auraAtX": 220,
           "camera": {
@@ -5383,7 +5383,7 @@
         },
         {
           "id": "b4",
-          "set": "mountain_sunburst",
+          "set": "snow_himalaya_peak",
           "text": "Knowing when to let go completes every great journey.",
           "auraAtX": 500,
           "camera": {
@@ -5706,7 +5706,7 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -5759,13 +5759,13 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
               "facing": "right",
               "leftArm": "namaste",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             },
@@ -5810,7 +5810,7 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -5861,13 +5861,13 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
               "facing": "right",
               "leftArm": "namaste",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             },
@@ -5990,7 +5990,7 @@
           "id": "b2",
           "set": "mountain_sunburst",
           "text": "Asked to abandon his faithful friend to enter heaven alone, Yudhishthira refused at once.",
-          "tts_text": "Asked to abandon his faithful friend to enter heaven alone, Yoo-dhish-thee-rah refused at once.",
+          "tts_text": "Asked to abandon his faithful friend to enter heaven alone, Yoodhishtheera refused at once.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -6195,7 +6195,7 @@
       "beats": [
         {
           "id": "b1",
-          "set": "celestial_cosmos",
+          "set": "snow_himalaya_peak",
           "text": "Above clouds and snow, the final gate recognized not victory or crowns, only a heart that refused to leave love behind.",
           "auraAtX": 220,
           "camera": {
@@ -6237,7 +6237,7 @@
               "type": "rays",
               "intensity": 0.72,
               "x": 360,
-              "y": 430
+              "y": 380
             },
             {
               "type": "glow_burst",
@@ -6256,7 +6256,7 @@
         },
         {
           "id": "b2",
-          "set": "celestial_cosmos",
+          "set": "snow_himalaya_peak",
           "text": "Golden rings opened softly across the deep indigo sky.",
           "auraAtX": 500,
           "camera": {
@@ -6296,7 +6296,7 @@
               "type": "rays",
               "intensity": 0.72,
               "x": 360,
-              "y": 430
+              "y": 380
             },
             {
               "type": "glow_burst",
@@ -6315,7 +6315,7 @@
         },
         {
           "id": "b3",
-          "set": "celestial_cosmos",
+          "set": "snow_himalaya_peak",
           "text": "Duty finished gently where mercy stayed unbroken.",
           "auraAtX": 220,
           "camera": {
@@ -6355,7 +6355,7 @@
               "type": "rays",
               "intensity": 0.72,
               "x": 360,
-              "y": 430
+              "y": 380
             },
             {
               "type": "glow_burst",
@@ -6374,7 +6374,7 @@
         },
         {
           "id": "b4",
-          "set": "celestial_cosmos",
+          "set": "snow_himalaya_peak",
           "text": "Heaven is never higher than the compassion you refuse to drop.",
           "auraAtX": 500,
           "camera": {
@@ -6414,7 +6414,7 @@
               "type": "rays",
               "intensity": 0.72,
               "x": 360,
-              "y": 430
+              "y": 380
             },
             {
               "type": "glow_burst",
@@ -6471,7 +6471,7 @@
           },
           "puppets": [
             {
-              "preset": "sage_elder",
+              "preset": "white_elder_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -6483,13 +6483,13 @@
               "nameTag": "BHISHMA"
             },
             {
-              "preset": "prince_tan",
+              "preset": "white_elder_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "namaste",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle",
               "nameTag": "SHANTANU"
@@ -6526,7 +6526,7 @@
           },
           "puppets": [
             {
-              "preset": "sage_elder",
+              "preset": "white_elder_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -6537,7 +6537,7 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "white_elder_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -6579,7 +6579,7 @@
           },
           "puppets": [
             {
-              "preset": "sage_elder",
+              "preset": "white_elder_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -6590,13 +6590,13 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "white_elder_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             }
@@ -6632,7 +6632,7 @@
           },
           "puppets": [
             {
-              "preset": "sage_elder",
+              "preset": "white_elder_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -6643,7 +6643,7 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "white_elder_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -6987,7 +6987,7 @@
               "nameTag": "AMBA"
             },
             {
-              "preset": "sage_elder",
+              "preset": "white_elder_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -7039,7 +7039,7 @@
               "action": "idle"
             },
             {
-              "preset": "sage_elder",
+              "preset": "white_elder_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -7090,7 +7090,7 @@
               "action": "idle"
             },
             {
-              "preset": "sage_elder",
+              "preset": "white_elder_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -7141,7 +7141,7 @@
               "action": "idle"
             },
             {
-              "preset": "sage_elder",
+              "preset": "white_elder_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -7207,7 +7207,7 @@
           },
           "puppets": [
             {
-              "preset": "sage_elder",
+              "preset": "blind_king_robe",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -7262,7 +7262,7 @@
           },
           "puppets": [
             {
-              "preset": "sage_elder",
+              "preset": "blind_king_robe",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -7315,7 +7315,7 @@
           },
           "puppets": [
             {
-              "preset": "sage_elder",
+              "preset": "blind_king_robe",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -7368,7 +7368,7 @@
           },
           "puppets": [
             {
-              "preset": "sage_elder",
+              "preset": "blind_king_robe",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -7729,7 +7729,6 @@
           "id": "b1",
           "set": "celestial_cosmos",
           "text": "Offered gold, kingdoms, and endless comforts, young Nachiketa politely refused them all for one honest answer about life.",
-          "tts_text": "Offered gold, kingdoms, and endless comforts, young Nuh-chi-kay-tah politely refused them all for one honest answer about life.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -8016,7 +8015,7 @@
               "nameTag": "YUDHISHTHIRA"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "serpent_deity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -8068,7 +8067,7 @@
               "action": "idle"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "serpent_deity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -8098,7 +8097,7 @@
           "id": "b3",
           "set": "mountain_sunburst",
           "text": "Yudhishthira's gentle honesty freed them both.",
-          "tts_text": "Yoo-dhish-thee-rah's gentle honesty freed them both.",
+          "tts_text": "Yoodhishtheera's gentle honesty freed them both.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -8120,7 +8119,7 @@
               "action": "idle"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "serpent_deity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -8171,7 +8170,7 @@
               "action": "idle"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "serpent_deity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -8249,7 +8248,7 @@
               "nameTag": "ASHTAVAKRA"
             },
             {
-              "preset": "sage_elder",
+              "preset": "blind_king_robe",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -8309,7 +8308,7 @@
               "action": "idle"
             },
             {
-              "preset": "sage_elder",
+              "preset": "blind_king_robe",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -8368,7 +8367,7 @@
               "action": "idle"
             },
             {
-              "preset": "sage_elder",
+              "preset": "blind_king_robe",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -8427,7 +8426,7 @@
               "action": "idle"
             },
             {
-              "preset": "sage_elder",
+              "preset": "blind_king_robe",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -9321,13 +9320,13 @@
               "nameTag": "SANJAYA"
             },
             {
-              "preset": "prince_tan",
+              "preset": "blind_king_robe",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "namaste",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle",
               "nameTag": "DHRITARASHTRA"
@@ -9375,7 +9374,7 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "blind_king_robe",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -9428,13 +9427,13 @@
               "action": "tremble_grief"
             },
             {
-              "preset": "prince_tan",
+              "preset": "blind_king_robe",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             }
@@ -9481,7 +9480,7 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "blind_king_robe",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -9549,7 +9548,7 @@
           },
           "puppets": [
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -9608,7 +9607,7 @@
           },
           "puppets": [
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -9665,7 +9664,7 @@
           },
           "puppets": [
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -9722,7 +9721,7 @@
           },
           "puppets": [
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -10051,7 +10050,7 @@
           "id": "b1",
           "set": "forest_ashram",
           "text": "Even soaked by freezing exile rain, Draupadi stood firm beside her vows while anger begged for shortcuts.",
-          "tts_text": "Even soaked by freezing exile rain, Drow-puh-dee stood firm beside her vows while anger begged for shortcuts.",
+          "tts_text": "Even soaked by freezing exile rain, Drowpadi stood firm beside her vows while anger begged for shortcuts.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -10602,7 +10601,7 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -10657,13 +10656,13 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             },
@@ -10710,7 +10709,7 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -10763,13 +10762,13 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
               "facing": "right",
               "leftArm": "namaste",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             },
@@ -10832,7 +10831,7 @@
           "id": "b1",
           "set": "palace_arch_night",
           "text": "Bearing lifelong secrets calmly, Kunti finally reminded her sons that peace outranks every bitter memory.",
-          "tts_text": "Bearing lifelong secrets calmly, Koon-tee finally reminded her sons that peace outranks every bitter memory.",
+          "tts_text": "Bearing lifelong secrets calmly, Koonti finally reminded her sons that peace outranks every bitter memory.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -11071,7 +11070,7 @@
       "beats": [
         {
           "id": "b1",
-          "set": "battlefield_dusk",
+          "set": "battle_chariot_field",
           "text": "Even before the loudest clash in history, Krishna reminded Arjuna to listen for the quiet stillness inside his own breath.",
           "auraAtX": 220,
           "camera": {
@@ -11136,7 +11135,7 @@
         },
         {
           "id": "b2",
-          "set": "battlefield_dusk",
+          "set": "battle_chariot_field",
           "text": "A soft golden glow brushed the weathered chariot wheel in dusk.",
           "auraAtX": 500,
           "camera": {
@@ -11199,7 +11198,7 @@
         },
         {
           "id": "b3",
-          "set": "battlefield_dusk",
+          "set": "battle_chariot_field",
           "text": "Clarity speaks softer than thunder yet guides much further.",
           "auraAtX": 220,
           "camera": {
@@ -11262,7 +11261,7 @@
         },
         {
           "id": "b4",
-          "set": "battlefield_dusk",
+          "set": "battle_chariot_field",
           "text": "Calm inside makes every action clearer outside.",
           "auraAtX": 500,
           "camera": {
@@ -11363,7 +11362,7 @@
           },
           "puppets": [
             {
-              "preset": "woman_grace",
+              "preset": "goddess_white_saree",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -11375,7 +11374,7 @@
               "nameTag": "GANGA"
             },
             {
-              "preset": "sage_elder",
+              "preset": "white_elder_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -11430,7 +11429,7 @@
           },
           "puppets": [
             {
-              "preset": "woman_grace",
+              "preset": "goddess_white_saree",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -11441,7 +11440,7 @@
               "action": "idle"
             },
             {
-              "preset": "sage_elder",
+              "preset": "white_elder_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -11495,7 +11494,7 @@
           },
           "puppets": [
             {
-              "preset": "woman_grace",
+              "preset": "goddess_white_saree",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -11506,7 +11505,7 @@
               "action": "idle"
             },
             {
-              "preset": "sage_elder",
+              "preset": "white_elder_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -11560,7 +11559,7 @@
           },
           "puppets": [
             {
-              "preset": "woman_grace",
+              "preset": "goddess_white_saree",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -11571,7 +11570,7 @@
               "action": "idle"
             },
             {
-              "preset": "sage_elder",
+              "preset": "white_elder_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -12211,13 +12210,13 @@
               "nameTag": "SHAKUNI"
             },
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "namaste",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle",
               "nameTag": "DURYODHANA"
@@ -12263,7 +12262,7 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -12314,13 +12313,13 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             }
@@ -12365,7 +12364,7 @@
               "action": "bow_deep"
             },
             {
-              "preset": "prince_tan",
+              "preset": "golden_mace_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -12421,7 +12420,7 @@
           "id": "b1",
           "set": "banyan_village",
           "text": "Before learning how to release an arrow, young Abhimanyu first learned to listen completely to the stillness around him.",
-          "tts_text": "Before learning how to release an arrow, young Uh-bhi-mun-yoo first learned to listen completely to the stillness around him.",
+          "tts_text": "Before learning how to release an arrow, young Abhimanyoo first learned to listen completely to the stillness around him.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -12444,7 +12443,7 @@
               "nameTag": "ABHIMANYU"
             },
             {
-              "preset": "sage_elder",
+              "preset": "divine_blue",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -12504,7 +12503,7 @@
               "action": "idle"
             },
             {
-              "preset": "sage_elder",
+              "preset": "divine_blue",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -12512,7 +12511,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "walk_right"
+              "action": "avatara_rise"
             }
           ],
           "props": [
@@ -12563,7 +12562,7 @@
               "action": "idle"
             },
             {
-              "preset": "sage_elder",
+              "preset": "divine_blue",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -12622,7 +12621,7 @@
               "action": "bow_deep"
             },
             {
-              "preset": "sage_elder",
+              "preset": "divine_blue",
               "x": 500,
               "y": 890,
               "scale": 1.08,

@@ -14,7 +14,39 @@ export type PuppetPreset =
   | "fierce_goddess"
   | "child_devotee"
   | "winged_messenger"
-  | "elder_queen";
+  | "elder_queen"
+  | "bear_king"
+  | "mountain_spirit"
+  | "elephant_noble"
+  | "sacred_bull"
+  | "serpent_deity"
+  | "multi_head_king"
+  | "golden_mace_warrior"
+  | "white_elder_warrior"
+  | "royal_vanara_warrior"
+  | "blind_king_robe"
+  | "lion_deity"
+  | "fish_avatar"
+  | "tortoise_avatar"
+  | "boar_avatar"
+  | "goddess_white_saree"
+  | "goddess_prosperity"
+  | "creator_four_face"
+  | "bird_sage_winged";
+export type HeadVariant =
+  | "standard"
+  | "bear"
+  | "mountain"
+  | "elephant"
+  | "bull"
+  | "serpent"
+  | "multi_head"
+  | "lion"
+  | "fish"
+  | "tortoise"
+  | "boar"
+  | "four_face"
+  | "bird";
 export type ArmPose = "rest" | "speak" | "hold_staff" | "hold_bow" | "namaste";
 export type PuppetAction =
   | "idle"
@@ -46,6 +78,10 @@ export interface PuppetConfig {
   hasTail?: boolean;
   hasPlume?: boolean;
   isFemale?: boolean;
+  headVariant?: HeadVariant;
+  hasBeard?: boolean;
+  hasWings?: boolean;
+  closedEyes?: boolean;
 }
 
 export const EPIC_PUPPETS: Record<PuppetPreset, PuppetConfig> = {
@@ -264,6 +300,283 @@ export const EPIC_PUPPETS: Record<PuppetPreset, PuppetConfig> = {
     leftArm: "namaste",
     rightArm: "namaste",
     isFemale: true,
+  },
+  bear_king: {
+    id: "bear_king",
+    label: "ELDER BEAR KING",
+    skin: "#5a3c28",
+    skinDark: "#3b2517",
+    dhoti: "#a64c24",
+    dhotiFold: "#e0ad38",
+    sash: "#f0c869",
+    crown: "#d9a938",
+    jewel: "#b52f28",
+    hair: "#3b2517",
+    leftArm: "rest",
+    rightArm: "speak",
+    headVariant: "bear",
+    hasBeard: true,
+  },
+  mountain_spirit: {
+    id: "mountain_spirit",
+    label: "GOLDEN MOUNTAIN SPIRIT",
+    skin: "#e8b954",
+    skinDark: "#b88228",
+    dhoti: "#c99634",
+    dhotiFold: "#8c5c18",
+    sash: "#fff0b8",
+    crown: "#ffd96a",
+    jewel: "#2c6b8e",
+    hair: "#a6701e",
+    leftArm: "namaste",
+    rightArm: "namaste",
+    headVariant: "mountain",
+  },
+  elephant_noble: {
+    id: "elephant_noble",
+    label: "NOBLE ELEPHANT",
+    skin: "#8b929e",
+    skinDark: "#636a75",
+    dhoti: "#b8352a",
+    dhotiFold: "#e8b946",
+    sash: "#f5c85b",
+    crown: "#e8b946",
+    jewel: "#b52f28",
+    hair: "#636a75",
+    leftArm: "namaste",
+    rightArm: "namaste",
+    headVariant: "elephant",
+  },
+  sacred_bull: {
+    id: "sacred_bull",
+    label: "SACRED WHITE BULL",
+    skin: "#ebe6dc",
+    skinDark: "#c7bfb2",
+    dhoti: "#a83828",
+    dhotiFold: "#e8b946",
+    sash: "#e8b946",
+    crown: "#e8b946",
+    jewel: "#c93b2e",
+    hair: "#c7bfb2",
+    leftArm: "namaste",
+    rightArm: "namaste",
+    headVariant: "bull",
+  },
+  serpent_deity: {
+    id: "serpent_deity",
+    label: "SERPENT GUARDIAN",
+    skin: "#4f8c73",
+    skinDark: "#2e5c4a",
+    dhoti: "#2a4f54",
+    dhotiFold: "#d9b054",
+    sash: "#e8c366",
+    crown: "#e8b946",
+    jewel: "#c9322c",
+    hair: "#1d3d35",
+    leftArm: "rest",
+    rightArm: "speak",
+    headVariant: "serpent",
+  },
+  multi_head_king: {
+    id: "multi_head_king",
+    label: "TEN-CROWNED KING",
+    skin: "#7a4e3b",
+    skinDark: "#543225",
+    dhoti: "#4a1c1c",
+    dhotiFold: "#d9a438",
+    sash: "#b82d24",
+    crown: "#e8b946",
+    jewel: "#d92b24",
+    hair: "#1c1212",
+    leftArm: "rest",
+    rightArm: "speak",
+    headVariant: "multi_head",
+  },
+  golden_mace_warrior: {
+    id: "golden_mace_warrior",
+    label: "MACE WARRIOR",
+    skin: "#c98b5b",
+    skinDark: "#965d38",
+    dhoti: "#9e2d24",
+    dhotiFold: "#e8b946",
+    sash: "#f0c154",
+    crown: "#e8b946",
+    jewel: "#b52f28",
+    hair: "#1d1818",
+    leftArm: "hold_staff",
+    rightArm: "rest",
+    hasStaff: true,
+  },
+  white_elder_warrior: {
+    id: "white_elder_warrior",
+    label: "SILVER ELDER WARRIOR",
+    skin: "#d8b08a",
+    skinDark: "#ad845e",
+    dhoti: "#ece8df",
+    dhotiFold: "#c8b99e",
+    sash: "#d9b054",
+    crown: "#dfe3e8",
+    jewel: "#b52f28",
+    hair: "#dcdad5",
+    leftArm: "rest",
+    rightArm: "speak",
+    hasBeard: true,
+  },
+  royal_vanara_warrior: {
+    id: "royal_vanara_warrior",
+    label: "VANARA WARRIOR",
+    skin: "#d19352",
+    skinDark: "#a66c32",
+    dhoti: "#c95a24",
+    dhotiFold: "#e8b946",
+    sash: "#f0c85b",
+    crown: "#e8b946",
+    jewel: "#a62b24",
+    hair: "#6e4022",
+    leftArm: "hold_staff",
+    rightArm: "rest",
+    hasStaff: true,
+    hasTail: true,
+  },
+  blind_king_robe: {
+    id: "blind_king_robe",
+    label: "BLIND MONARCH",
+    skin: "#cfa07a",
+    skinDark: "#a37450",
+    dhoti: "#5c2633",
+    dhotiFold: "#d9a946",
+    sash: "#e8c87a",
+    crown: "#d9a946",
+    jewel: "#9e2b28",
+    hair: "#b8b4ad",
+    leftArm: "rest",
+    rightArm: "speak",
+    hasBeard: true,
+    closedEyes: true,
+  },
+  lion_deity: {
+    id: "lion_deity",
+    label: "LION GUARDIAN DEITY",
+    skin: "#e39c44",
+    skinDark: "#b56e20",
+    dhoti: "#b8352a",
+    dhotiFold: "#ffd466",
+    sash: "#ffe08c",
+    crown: "#f5c85b",
+    jewel: "#c92e28",
+    hair: "#a64c1a",
+    leftArm: "rest",
+    rightArm: "speak",
+    headVariant: "lion",
+  },
+  fish_avatar: {
+    id: "fish_avatar",
+    label: "AQUATIC AVATAR",
+    skin: "#4f8ec4",
+    skinDark: "#2d608c",
+    dhoti: "#2c6b91",
+    dhotiFold: "#7cc2d9",
+    sash: "#f5c85b",
+    crown: "#e8b946",
+    jewel: "#b52f28",
+    hair: "#1a3a54",
+    leftArm: "namaste",
+    rightArm: "speak",
+    headVariant: "fish",
+  },
+  tortoise_avatar: {
+    id: "tortoise_avatar",
+    label: "TORTOISE AVATAR",
+    skin: "#4e8a64",
+    skinDark: "#2f5e42",
+    dhoti: "#6b5532",
+    dhotiFold: "#d9b054",
+    sash: "#e8c866",
+    crown: "#e8b946",
+    jewel: "#b52f28",
+    hair: "#244732",
+    leftArm: "namaste",
+    rightArm: "rest",
+    headVariant: "tortoise",
+  },
+  boar_avatar: {
+    id: "boar_avatar",
+    label: "BOAR AVATAR",
+    skin: "#3d5e8a",
+    skinDark: "#243b5c",
+    dhoti: "#d9a438",
+    dhotiFold: "#9e3026",
+    sash: "#f0c869",
+    crown: "#e8b946",
+    jewel: "#b52f28",
+    hair: "#1a283d",
+    leftArm: "rest",
+    rightArm: "speak",
+    headVariant: "boar",
+  },
+  goddess_white_saree: {
+    id: "goddess_white_saree",
+    label: "SERENE WHITE GODDESS",
+    skin: "#e3bd9a",
+    skinDark: "#ba906a",
+    dhoti: "#f5f2ea",
+    dhotiFold: "#d9b054",
+    sash: "#e8c866",
+    blouse: "#ebe6da",
+    crown: "#e8b946",
+    jewel: "#b52f28",
+    hair: "#1d181a",
+    leftArm: "rest",
+    rightArm: "speak",
+    isFemale: true,
+  },
+  goddess_prosperity: {
+    id: "goddess_prosperity",
+    label: "LOTUS GODDESS",
+    skin: "#e0b48c",
+    skinDark: "#b5865e",
+    dhoti: "#c93b6b",
+    dhotiFold: "#f2c85c",
+    sash: "#f7d982",
+    blouse: "#a62b54",
+    crown: "#f0c154",
+    jewel: "#d92b28",
+    hair: "#1b1618",
+    leftArm: "namaste",
+    rightArm: "speak",
+    isFemale: true,
+  },
+  creator_four_face: {
+    id: "creator_four_face",
+    label: "FOUR-FACED CREATOR",
+    skin: "#e3b982",
+    skinDark: "#b88a52",
+    dhoti: "#f0eadc",
+    dhotiFold: "#d9a438",
+    sash: "#f5c85b",
+    crown: "#e8b946",
+    jewel: "#b52f28",
+    hair: "#dcd8cf",
+    leftArm: "rest",
+    rightArm: "speak",
+    headVariant: "four_face",
+    hasBeard: true,
+  },
+  bird_sage_winged: {
+    id: "bird_sage_winged",
+    label: "WINGED BIRD SAGE",
+    skin: "#c98b4a",
+    skinDark: "#8f5c28",
+    dhoti: "#7d4a28",
+    dhotiFold: "#e8b946",
+    sash: "#f0c85b",
+    crown: "#e8b946",
+    jewel: "#b52f28",
+    hair: "#5c341a",
+    leftArm: "rest",
+    rightArm: "speak",
+    headVariant: "bird",
+    hasWings: true,
   },
 };
 
@@ -763,22 +1076,119 @@ export const PuppetFigure: React.FC<{
           <path d="M-26,-168 Q-28,-194 0,-196 Q28,-194 26,-168 L28,-154 L-28,-154 Z" fill={config.hair} stroke={INK} strokeWidth={SW} />
         )}
 
+        {/* Distinct non-human/divine backing silhouettes behind head */}
+        {config.headVariant === "mountain" ? (
+          <g>
+            <polygon points="-58,-18 -26,-168 4,-18" fill="#d9a438" stroke={INK} strokeWidth={SW} />
+            <polygon points="0,-18 28,-178 58,-18" fill="#c98c2b" stroke={INK} strokeWidth={SW} />
+            <polygon points="-40,-18 0,-212 40,-18" fill="#f0c154" stroke={INK} strokeWidth={SW} />
+            <polygon points="-18,-156 0,-212 18,-156" fill="#fff2c2" stroke={INK} strokeWidth={1.3} />
+          </g>
+        ) : null}
+        {config.headVariant === "tortoise" ? (
+          <g>
+            <ellipse cx="0" cy="-94" rx="46" ry="52" fill="#3b6e4c" stroke={INK} strokeWidth={2.4} />
+            <path d="M-36,-106 Q0,-122 36,-106 M-42,-82 Q0,-96 42,-82 M-16,-142 L-14,-44 M16,-142 L14,-44" fill="none" stroke="#d9b054" strokeWidth="2.2" />
+          </g>
+        ) : null}
+        {config.headVariant === "fish" ? (
+          <g>
+            <path d="M-24,-62 Q-38,-22 -18,4 L0,-14 L18,4 Q38,-22 24,-62 Z" fill="#4f9cc4" stroke={INK} strokeWidth={SW} />
+            <path d="M-16,-48 L0,-24 L16,-48" fill="none" stroke="#bfe8f7" strokeWidth="2" />
+          </g>
+        ) : null}
+        {config.hasWings || config.headVariant === "bird" ? (
+          <g>
+            <path d="M-26,-116 Q-76,-152 -84,-92 Q-64,-76 -26,-84 Z" fill="#8f5c28" stroke={INK} strokeWidth={SW} />
+            <path d="M26,-116 Q76,-152 84,-92 Q64,-76 26,-84 Z" fill="#8f5c28" stroke={INK} strokeWidth={SW} />
+            <path d="M-32,-104 Q-64,-118 -68,-92 M32,-104 Q64,-118 68,-92" fill="none" stroke="#e8b946" strokeWidth="2.2" />
+          </g>
+        ) : null}
+        {config.headVariant === "serpent" ? (
+          <g>
+            <path d="M0,-142 Q-52,-158 -44,-208 Q0,-234 44,-208 Q52,-158 0,-142 Z" fill="#2f6e5b" stroke={INK} strokeWidth={2.2} />
+            <path d="M-30,-196 Q0,-212 30,-196" fill="none" stroke="#e8b946" strokeWidth="2.4" />
+            <circle cx="-18" cy="-196" r="4" fill="#d92b24" />
+            <circle cx="18" cy="-196" r="4" fill="#d92b24" />
+          </g>
+        ) : null}
+        {config.headVariant === "lion" ? (
+          <g>
+            <circle cx="0" cy="-168" r="42" fill="#a64c1a" stroke={INK} strokeWidth={2.2} />
+            {Array.from({ length: 12 }).map((_, mi) => {
+              const a = (mi * 30 * Math.PI) / 180;
+              return <line key={mi} x1={Math.cos(a) * 26} y1={-168 + Math.sin(a) * 26} x2={Math.cos(a) * 44} y2={-168 + Math.sin(a) * 44} stroke="#ffd466" strokeWidth="2.6" strokeLinecap="round" />;
+            })}
+          </g>
+        ) : null}
+        {config.headVariant === "multi_head" ? (
+          <g>
+            {[-48, -32, -16, 16, 32, 48].map((ox, hi) => (
+              <g key={hi} transform={`translate(${ox}, ${Math.abs(ox) * 0.25}) scale(0.56)`}>
+                <ellipse cx="0" cy="-166" rx="22" ry="24" fill={config.skinDark} stroke={INK} strokeWidth={SW} />
+                <polygon points="-16,-182 0,-222 16,-182" fill={config.crown} stroke={INK} strokeWidth={SW} />
+              </g>
+            ))}
+          </g>
+        ) : null}
+        {config.headVariant === "four_face" ? (
+          <g>
+            {[-26, 26].map((ox, fi) => (
+              <g key={fi} transform={`translate(${ox}, 2) scale(0.72)`}>
+                <ellipse cx="0" cy="-166" rx="21" ry="23" fill={config.skinDark} stroke={INK} strokeWidth={SW} />
+                <polygon points="-16,-182 0,-220 16,-182" fill={config.crown} stroke={INK} strokeWidth={SW} />
+              </g>
+            ))}
+          </g>
+        ) : null}
+        {config.headVariant === "bear" ? (
+          <g>
+            <circle cx="-24" cy="-188" r="10.5" fill={config.skin} stroke={INK} strokeWidth={SW} />
+            <circle cx="24" cy="-188" r="10.5" fill={config.skin} stroke={INK} strokeWidth={SW} />
+            <circle cx="-24" cy="-188" r="5" fill="#8f6544" />
+            <circle cx="24" cy="-188" r="5" fill="#8f6544" />
+          </g>
+        ) : null}
+        {config.headVariant === "elephant" ? (
+          <g>
+            <ellipse cx="-32" cy="-166" rx="18" ry="24" fill={config.skinDark} stroke={INK} strokeWidth={SW} />
+            <ellipse cx="32" cy="-166" rx="18" ry="24" fill={config.skinDark} stroke={INK} strokeWidth={SW} />
+          </g>
+        ) : null}
+        {config.headVariant === "bull" ? (
+          <g>
+            <path d="M-22,-182 Q-38,-204 -26,-220" fill="none" stroke="#e8c87a" strokeWidth="6" strokeLinecap="round" />
+            <path d="M22,-182 Q38,-204 26,-220" fill="none" stroke="#e8c87a" strokeWidth="6" strokeLinecap="round" />
+            <ellipse cx="-29" cy="-170" rx="10" ry="6" fill={config.skinDark} stroke={INK} strokeWidth={1.6} />
+            <ellipse cx="29" cy="-170" rx="10" ry="6" fill={config.skinDark} stroke={INK} strokeWidth={1.6} />
+          </g>
+        ) : null}
+
         {/* Head */}
         <g transform={`translate(0, ${headDrop})`}>
         <ellipse cx="0" cy="-166" rx={config.isFemale ? 21 : 24} ry={config.isFemale ? 24 : 26} fill={config.skin} stroke={INK} strokeWidth={SW} />
 
         {/* Eyes & eyebrows */}
         <g transform={`translate(${gazeX * 0.5}, 0)`}>
-          <ellipse cx="-9" cy="-168" rx="4.8" ry={config.isFemale ? 3.5 : 3.2} fill="#fbf5e8" stroke={INK} strokeWidth={1.2} />
-          <ellipse cx="9" cy="-168" rx="4.8" ry={config.isFemale ? 3.5 : 3.2} fill="#fbf5e8" stroke={INK} strokeWidth={1.2} />
-          {config.isFemale ? (
+          {config.closedEyes ? (
             <>
-              <path d="M-14,-169 Q-11,-172.5 -4,-169.5" fill="none" stroke={INK} strokeWidth={1.8} strokeLinecap="round" />
-              <path d="M4,-169.5 Q11,-172.5 14,-169" fill="none" stroke={INK} strokeWidth={1.8} strokeLinecap="round" />
+              <path d="M-13,-168 Q-9,-164 -4,-168" fill="none" stroke={INK} strokeWidth={2.0} strokeLinecap="round" />
+              <path d="M4,-168 Q9,-164 13,-168" fill="none" stroke={INK} strokeWidth={2.0} strokeLinecap="round" />
             </>
-          ) : null}
-          <circle cx={-9 + gazeX * 0.4} cy="-168" r="1.9" fill={INK} />
-          <circle cx={9 + gazeX * 0.4} cy="-168" r="1.9" fill={INK} />
+          ) : (
+            <>
+              <ellipse cx="-9" cy="-168" rx="4.8" ry={config.isFemale ? 3.5 : 3.2} fill="#fbf5e8" stroke={INK} strokeWidth={1.2} />
+              <ellipse cx="9" cy="-168" rx="4.8" ry={config.isFemale ? 3.5 : 3.2} fill="#fbf5e8" stroke={INK} strokeWidth={1.2} />
+              {config.isFemale ? (
+                <>
+                  <path d="M-14,-169 Q-11,-172.5 -4,-169.5" fill="none" stroke={INK} strokeWidth={1.8} strokeLinecap="round" />
+                  <path d="M4,-169.5 Q11,-172.5 14,-169" fill="none" stroke={INK} strokeWidth={1.8} strokeLinecap="round" />
+                </>
+              ) : null}
+              <circle cx={-9 + gazeX * 0.4} cy="-168" r="1.9" fill={INK} />
+              <circle cx={9 + gazeX * 0.4} cy="-168" r="1.9" fill={INK} />
+            </>
+          )}
           <path d={config.isFemale ? "M-14,-175 Q-9,-180 -4,-175.5" : "M-15,-176 Q-9,-179 -4,-176"} fill="none" stroke={INK} strokeWidth={config.isFemale ? 1.4 : 1.8} strokeLinecap="round" />
           <path d={config.isFemale ? "M4,-175.5 Q9,-180 14,-175" : "M4,-176 Q9,-179 15,-176"} fill="none" stroke={INK} strokeWidth={config.isFemale ? 1.4 : 1.8} strokeLinecap="round" />
           {/* Tilak (male) or delicate bindi (female) */}
@@ -790,15 +1200,48 @@ export const PuppetFigure: React.FC<{
               <circle cx="0" cy="-180" r="1.6" fill={config.jewel} />
             </>
           )}
-          {/* Gentle nose & calm smile */}
-          <path d="M0,-167 L2,-159 L-2,-158" fill="none" stroke={config.skinDark} strokeWidth="1.4" strokeLinecap="round" />
-          <path
-            d="M-6,-152 Q0,-148 6,-152"
-            fill="none"
-            stroke={config.isFemale ? "#a8383d" : INK}
-            strokeWidth={config.isFemale ? 1.9 : 1.6}
-            strokeLinecap="round"
-          />
+          {/* Species-specific snout / tusks / trunk / beak / beard */}
+          {config.headVariant === "bear" ? (
+            <g>
+              <ellipse cx="0" cy="-156" rx="11" ry="8" fill="#8f6544" stroke={INK} strokeWidth={1.5} />
+              <ellipse cx="0" cy="-158" rx="4" ry="2.8" fill={INK} />
+            </g>
+          ) : config.headVariant === "elephant" ? (
+            <g>
+              <path d="M-12,-154 Q-20,-142 -14,-134" fill="none" stroke="#fff6e3" strokeWidth="4.2" strokeLinecap="round" />
+              <path d="M12,-154 Q20,-142 14,-134" fill="none" stroke="#fff6e3" strokeWidth="4.2" strokeLinecap="round" />
+              <path d="M-5,-158 Q-6,-132 10,-124" fill="none" stroke={config.skin} strokeWidth="11" strokeLinecap="round" />
+              <path d="M-5,-158 Q-6,-132 10,-124" fill="none" stroke={INK} strokeWidth="1.6" strokeLinecap="round" />
+            </g>
+          ) : config.headVariant === "boar" ? (
+            <g>
+              <ellipse cx="0" cy="-155" rx="10" ry="6.5" fill={config.skinDark} stroke={INK} strokeWidth={1.6} />
+              <path d="M-9,-154 Q-18,-160 -15,-172" fill="none" stroke="#fff6e3" strokeWidth="3.6" strokeLinecap="round" />
+              <path d="M9,-154 Q18,-160 15,-172" fill="none" stroke="#fff6e3" strokeWidth="3.6" strokeLinecap="round" />
+            </g>
+          ) : config.headVariant === "bird" ? (
+            <polygon points="-6,-161 6,-161 0,-145" fill="#f0b842" stroke={INK} strokeWidth={1.6} />
+          ) : config.headVariant === "lion" ? (
+            <g>
+              <ellipse cx="0" cy="-155" rx="10" ry="6" fill="#ffd99a" stroke={INK} strokeWidth={1.4} />
+              <polygon points="-4,-159 4,-159 0,-154" fill={INK} />
+              <path d="M-6,-149 Q0,-145 6,-149" fill="none" stroke={INK} strokeWidth={1.6} />
+            </g>
+          ) : (
+            <>
+              <path d="M0,-167 L2,-159 L-2,-158" fill="none" stroke={config.skinDark} strokeWidth="1.4" strokeLinecap="round" />
+              <path
+                d="M-6,-152 Q0,-148 6,-152"
+                fill="none"
+                stroke={config.isFemale ? "#a8383d" : INK}
+                strokeWidth={config.isFemale ? 1.9 : 1.6}
+                strokeLinecap="round"
+              />
+            </>
+          )}
+          {config.hasBeard ? (
+            <path d="M-16,-148 Q-12,-128 0,-122 Q12,-128 16,-148 Q0,-142 -16,-148 Z" fill="#dcdad5" stroke={INK} strokeWidth={1.5} />
+          ) : null}
         </g>
 
         {/* Peacock plume on divine guide */}

@@ -156,7 +156,7 @@
       "partBadge": "PART 4/5",
       "title": "The Wheel That Refused to Move",
       "subtitle": "Untold Mahabharata",
-      "set": "battlefield_dusk",
+      "set": "battle_chariot_field",
       "characters": [
         "warrior_dark_bronze",
         "prince_tan"
@@ -488,7 +488,7 @@
       "set": "battlefield_dusk",
       "characters": [
         "warrior_dark_bronze",
-        "prince_tan"
+        "golden_mace_warrior"
       ],
       "nameTags": [
         "GHATOTKACHA",
@@ -581,7 +581,7 @@
       "subtitle": "Untold Mahabharata",
       "set": "battlefield_dusk",
       "characters": [
-        "prince_tan",
+        "golden_mace_warrior",
         "divine_blue"
       ],
       "nameTags": [
@@ -625,7 +625,7 @@
       "partBadge": "PART 4/5",
       "title": "Why Krishna Smiled Through Tears",
       "subtitle": "Untold Mahabharata",
-      "set": "battlefield_dusk",
+      "set": "battle_chariot_field",
       "characters": [
         "divine_blue",
         "prince_tan"
@@ -675,7 +675,7 @@
       "set": "river_night",
       "characters": [
         "elder_queen",
-        "prince_tan"
+        "golden_mace_warrior"
       ],
       "nameTags": [
         "HIDIMBA",
@@ -722,7 +722,7 @@
       "set": "palace_arch_night",
       "characters": [
         "sage_elder",
-        "elder_queen"
+        "blind_king_robe"
       ],
       "nameTags": [
         "VIDURA",
@@ -816,7 +816,7 @@
       "set": "golden_citadel",
       "characters": [
         "sage_elder",
-        "warrior_dark_bronze"
+        "golden_mace_warrior"
       ],
       "nameTags": [
         "VIDURA",
@@ -953,7 +953,7 @@
       "partBadge": "PART 1/5",
       "title": "The First Step Toward the Snow Peaks",
       "subtitle": "Untold Mahabharata",
-      "set": "mountain_sunburst",
+      "set": "snow_himalaya_peak",
       "characters": [
         "prince_tan",
         "woman_grace"
@@ -1047,7 +1047,7 @@
       "subtitle": "Untold Mahabharata",
       "set": "mountain_sunburst",
       "characters": [
-        "prince_tan",
+        "golden_mace_warrior",
         "sage_elder"
       ],
       "nameTags": [
@@ -1138,7 +1138,7 @@
       "partBadge": "PART 5/5",
       "title": "The Gate That Opens Only to Kindness",
       "subtitle": "Untold Mahabharata",
-      "set": "celestial_cosmos",
+      "set": "snow_himalaya_peak",
       "characters": [
         "prince_tan",
         "divine_blue"
@@ -1186,8 +1186,8 @@
       "subtitle": "Untold Mahabharata",
       "set": "river_night",
       "characters": [
-        "sage_elder",
-        "prince_tan"
+        "white_elder_warrior",
+        "white_elder_warrior"
       ],
       "nameTags": [
         "BHISHMA",
@@ -1280,7 +1280,7 @@
       "set": "forest_ashram",
       "characters": [
         "woman_grace",
-        "sage_elder"
+        "white_elder_warrior"
       ],
       "nameTags": [
         "AMBA",
@@ -1325,7 +1325,7 @@
       "subtitle": "Untold Mahabharata",
       "set": "palace_arch_night",
       "characters": [
-        "sage_elder",
+        "blind_king_robe",
         "prince_tan"
       ],
       "nameTags": [
@@ -1467,7 +1467,7 @@
       "set": "mountain_sunburst",
       "characters": [
         "sage_elder",
-        "warrior_dark_bronze"
+        "serpent_deity"
       ],
       "nameTags": [
         "YUDHISHTHIRA",
@@ -1513,7 +1513,7 @@
       "set": "palace_arch_night",
       "characters": [
         "child_devotee",
-        "sage_elder"
+        "blind_king_robe"
       ],
       "nameTags": [
         "ASHTAVAKRA",
@@ -1702,7 +1702,7 @@
       "set": "palace_arch_night",
       "characters": [
         "sage_elder",
-        "prince_tan"
+        "blind_king_robe"
       ],
       "nameTags": [
         "SANJAYA",
@@ -1747,7 +1747,7 @@
       "subtitle": "Untold Mahabharata",
       "set": "river_night",
       "characters": [
-        "winged_messenger",
+        "bird_sage_winged",
         "woman_grace"
       ],
       "nameTags": [
@@ -1936,7 +1936,7 @@
       "subtitle": "Untold Mahabharata",
       "set": "palace_arch_night",
       "characters": [
-        "prince_tan",
+        "golden_mace_warrior",
         "warrior_dark_bronze"
       ],
       "nameTags": [
@@ -2026,7 +2026,7 @@
       "partBadge": "",
       "title": "The Flute Beside the Silent Battlefield",
       "subtitle": "Untold Mahabharata",
-      "set": "battlefield_dusk",
+      "set": "battle_chariot_field",
       "characters": [
         "divine_blue",
         "prince_tan"
@@ -2076,8 +2076,8 @@
       "subtitle": "Untold Mahabharata",
       "set": "river_night",
       "characters": [
-        "woman_grace",
-        "sage_elder"
+        "goddess_white_saree",
+        "white_elder_warrior"
       ],
       "nameTags": [
         "GANGA",
@@ -2220,7 +2220,7 @@
       "set": "golden_citadel",
       "characters": [
         "warrior_dark_bronze",
-        "prince_tan"
+        "golden_mace_warrior"
       ],
       "nameTags": [
         "SHAKUNI",
@@ -2266,7 +2266,7 @@
       "set": "banyan_village",
       "characters": [
         "child_devotee",
-        "sage_elder"
+        "divine_blue"
       ],
       "nameTags": [
         "ABHIMANYU",

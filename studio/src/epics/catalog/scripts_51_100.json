@@ -1,0 +1,1255 @@
+{
+  "collection": 2,
+  "scripts": [
+    {
+      "id": "51",
+      "title": "The Empty Throne",
+      "series": "Ramayana",
+      "required_chars": [
+        "Bharata",
+        "Kaikeyi"
+      ],
+      "set": "archway",
+      "motif": "crown",
+      "hook": "Who left a crown on the floor?",
+      "dialogues": [
+        "Who left a crown on the floor?",
+        "Mother, you won me a kingdom.",
+        "Then why are you handing it back?",
+        "Because the price was my brother."
+      ],
+      "catch": "Because the price was my brother.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "52",
+      "title": "Sita Packs First",
+      "series": "Ramayana",
+      "required_chars": [
+        "Sita",
+        "Rama"
+      ],
+      "set": "archway",
+      "motif": "bundle",
+      "hook": "Rama had packed for one.",
+      "dialogues": [
+        "Rama had packed for one.",
+        "The forest has no palace, Sita.",
+        "Good. One less room to sweep.",
+        "She tied her bundle beside his."
+      ],
+      "catch": "She tied her bundle beside his.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "53",
+      "title": "The Last Lamp in Ayodhya",
+      "series": "Ramayana",
+      "required_chars": [
+        "Urmila",
+        "Lakshmana"
+      ],
+      "set": "archway",
+      "motif": "lamp",
+      "hook": "One lamp burned past sunrise.",
+      "dialogues": [
+        "One lamp burned past sunrise.",
+        "Are you waiting for me to return?",
+        "No. I am helping you find the road.",
+        "She carried the light to the gate."
+      ],
+      "catch": "She carried the light to the gate.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "54",
+      "title": "Two Brothers and a Hut",
+      "series": "Ramayana",
+      "required_chars": [
+        "Rama",
+        "Lakshmana"
+      ],
+      "set": "foliage",
+      "motif": "roof",
+      "hook": "Why did the builders leave a gap?",
+      "dialogues": [
+        "Why did the builders leave a gap?",
+        "The wall needs one more branch.",
+        "Wait. Stand where Sita will sit.",
+        "Through the gap, she could see the river."
+      ],
+      "catch": "Through the gap, she could see the river.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "55",
+      "title": "A Golden Deer",
+      "series": "Ramayana",
+      "required_chars": [
+        "Sita",
+        "Rama"
+      ],
+      "set": "foliage",
+      "motif": "deer",
+      "hook": "Gold moved between the trees.",
+      "dialogues": [
+        "Gold moved between the trees.",
+        "Have you ever seen a deer like that?",
+        "No. Listen. Even the birds have stopped.",
+        "The forest went quiet as Rama followed."
+      ],
+      "catch": "The forest went quiet as Rama followed.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "56",
+      "title": "The Jewels in the Grass",
+      "series": "Ramayana",
+      "required_chars": [
+        "Sugriva",
+        "Lakshmana"
+      ],
+      "set": "peaks",
+      "motif": "anklet",
+      "hook": "He knew just one jewel.",
+      "dialogues": [
+        "He knew just one jewel.",
+        "Do you recognize these earrings?",
+        "Only the anklets. I saw them every morning.",
+        "Each morning, he had bowed at Sita’s feet."
+      ],
+      "catch": "Each morning, he had bowed at Sita’s feet.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "57",
+      "title": "The Stranger Who Spoke So Well",
+      "series": "Ramayana",
+      "required_chars": [
+        "Hanuman",
+        "Rama"
+      ],
+      "set": "peaks",
+      "motif": "scroll",
+      "hook": "An envoy came dressed as a stranger.",
+      "dialogues": [
+        "An envoy came dressed as a stranger.",
+        "I speak for a king without a throne.",
+        "And I am a prince without a home.",
+        "A careful greeting began a lifelong friendship."
+      ],
+      "catch": "A careful greeting began a lifelong friendship.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "58",
+      "title": "Rain on the Mountain",
+      "series": "Ramayana",
+      "required_chars": [
+        "Rama",
+        "Lakshmana"
+      ],
+      "set": "peaks",
+      "motif": "rain",
+      "hook": "The army had to wait.",
+      "dialogues": [
+        "The army had to wait.",
+        "Every cloud costs Sita another day.",
+        "Look down. That path is now a river.",
+        "Rama watched the rain and sharpened his arrows."
+      ],
+      "catch": "Rama watched the rain and sharpened his arrows.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "59",
+      "title": "The Messenger’s Size",
+      "series": "Ramayana",
+      "required_chars": [
+        "Hanuman",
+        "Sita"
+      ],
+      "set": "foliage",
+      "motif": "star",
+      "hook": "Why would a giant become small?",
+      "dialogues": [
+        "Why would a giant become small?",
+        "A stranger in the branches frightened Sita.",
+        "Mother, shall I come closer?",
+        "He waited for her answer before he moved."
+      ],
+      "catch": "He waited for her answer before he moved.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "60",
+      "title": "The Jewel for Rama",
+      "series": "Ramayana",
+      "required_chars": [
+        "Sita",
+        "Hanuman"
+      ],
+      "set": "foliage",
+      "motif": "jewel",
+      "hook": "What proof could a prisoner send?",
+      "dialogues": [
+        "What proof could a prisoner send?",
+        "Take this jewel from my hair.",
+        "What shall I tell him?",
+        "Tell him I remember the hill where we were happy."
+      ],
+      "catch": "Tell him I remember the hill where we were happy.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "61",
+      "title": "A Seat for the Envoy",
+      "series": "Ramayana",
+      "required_chars": [
+        "Hanuman",
+        "Ravana"
+      ],
+      "set": "archway",
+      "motif": "seat",
+      "hook": "The king refused his guest a seat.",
+      "dialogues": [
+        "The king refused his guest a seat.",
+        "You may stand before me, messenger.",
+        "Thank you. I brought my own.",
+        "Hanuman coiled his tail and sat above the court."
+      ],
+      "catch": "Hanuman coiled his tail and sat above the court.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "62",
+      "title": "The Brother Who Crossed the Sea",
+      "series": "Ramayana",
+      "required_chars": [
+        "Vibhishana",
+        "Rama"
+      ],
+      "set": "stream",
+      "motif": "bridge",
+      "hook": "An enemy asked for shelter.",
+      "dialogues": [
+        "An enemy asked for shelter.",
+        "My own brother has cast me out.",
+        "Then come ashore. You have my word.",
+        "Rama made room beside him for Ravana’s brother."
+      ],
+      "catch": "Rama made room beside him for Ravana’s brother.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "63",
+      "title": "The Ocean Answers",
+      "series": "Ramayana",
+      "required_chars": [
+        "Rama",
+        "Ocean"
+      ],
+      "set": "stream",
+      "motif": "wave",
+      "hook": "For three days the sea stayed silent.",
+      "dialogues": [
+        "For three days the sea stayed silent.",
+        "Will you give us a road to Lanka?",
+        "Let your builders lay it. I will bear it.",
+        "The first stone broke the reflection of the moon."
+      ],
+      "catch": "The first stone broke the reflection of the moon.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "64",
+      "title": "One Night of Rest",
+      "series": "Ramayana",
+      "required_chars": [
+        "Rama",
+        "Ravana"
+      ],
+      "set": "wall",
+      "motif": "bow",
+      "hook": "Why did Rama let his rival go?",
+      "dialogues": [
+        "Why did Rama let his rival go?",
+        "Your bow is broken. Your horses are gone.",
+        "You would let me leave this field?",
+        "Rest tonight. Come back tomorrow with a bow."
+      ],
+      "catch": "Rest tonight. Come back tomorrow with a bow.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "65",
+      "title": "A Crown in Lanka",
+      "series": "Ramayana",
+      "required_chars": [
+        "Lakshmana",
+        "Vibhishana"
+      ],
+      "set": "archway",
+      "motif": "crown",
+      "hook": "Who would rule the city after the war?",
+      "dialogues": [
+        "Who would rule the city after the war?",
+        "My brother is dead. How can I celebrate?",
+        "Your people are waiting outside.",
+        "He accepted the crown and opened the gates."
+      ],
+      "catch": "He accepted the crown and opened the gates.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "66",
+      "title": "Halfway Down the Road",
+      "series": "Ramayana",
+      "required_chars": [
+        "Rama",
+        "Bharata"
+      ],
+      "set": "horizon",
+      "motif": "banner",
+      "hook": "A flag appeared above the dust.",
+      "dialogues": [
+        "A flag appeared above the dust.",
+        "Fourteen years. Would he still know me?",
+        "Brother, I knew the way you stood.",
+        "Two princes met halfway down the road."
+      ],
+      "catch": "Two princes met halfway down the road.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "67",
+      "title": "The Twins at Court",
+      "series": "Ramayana",
+      "required_chars": [
+        "Lava",
+        "Rama"
+      ],
+      "set": "archway",
+      "motif": "book",
+      "hook": "A king heard his own childhood sung.",
+      "dialogues": [
+        "A king heard his own childhood sung.",
+        "Who taught you the story of my father?",
+        "Our teacher, in a clearing by the river.",
+        "The king asked the young singers to begin again."
+      ],
+      "catch": "The king asked the young singers to begin again.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "68",
+      "title": "The River’s Condition",
+      "series": "Mahabharata",
+      "required_chars": [
+        "Ganga",
+        "Shantanu"
+      ],
+      "set": "stream",
+      "motif": "wave",
+      "hook": "A king promised never to ask why.",
+      "dialogues": [
+        "A king promised never to ask why.",
+        "Will you keep your word even in grief?",
+        "I will. But spare this child.",
+        "At his first question, the river took her leave."
+      ],
+      "catch": "At his first question, the river took her leave.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "69",
+      "title": "A Prince Gives Up Tomorrow",
+      "series": "Mahabharata",
+      "required_chars": [
+        "Devavrata",
+        "Fisherman"
+      ],
+      "set": "stream",
+      "motif": "crown",
+      "hook": "A fisherman feared a prince’s future sons.",
+      "dialogues": [
+        "A fisherman feared a prince’s future sons.",
+        "Your children may claim my grandson’s throne.",
+        "Then I shall have no children.",
+        "The sky rang with the name Bhishma."
+      ],
+      "catch": "The sky rang with the name Bhishma.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "70",
+      "title": "The Well and the Ball",
+      "series": "Mahabharata",
+      "required_chars": [
+        "Drona",
+        "Arjuna"
+      ],
+      "set": "foliage",
+      "motif": "chain",
+      "hook": "A ball lay deep inside a well.",
+      "dialogues": [
+        "A ball lay deep inside a well.",
+        "Can you fetch it without a rope?",
+        "Watch what one blade of grass can do.",
+        "The teacher drew it out on a chain of reeds."
+      ],
+      "catch": "The teacher drew it out on a chain of reeds.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "71",
+      "title": "The Lesson in the Dark",
+      "series": "Mahabharata",
+      "required_chars": [
+        "Bhima",
+        "Arjuna"
+      ],
+      "set": "archway",
+      "motif": "lamp",
+      "hook": "A gust blew out the dinner lamp.",
+      "dialogues": [
+        "A gust blew out the dinner lamp.",
+        "Brother, you are still eating.",
+        "My hand knows the way to my mouth.",
+        "That night Arjuna began practicing in the dark."
+      ],
+      "catch": "That night Arjuna began practicing in the dark.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "72",
+      "title": "The House That Smelled of Wax",
+      "series": "Mahabharata",
+      "required_chars": [
+        "Vidura",
+        "Yudhishthira"
+      ],
+      "set": "wall",
+      "motif": "flame",
+      "hook": "A palace smelled strangely sweet.",
+      "dialogues": [
+        "A palace smelled strangely sweet.",
+        "What survives a fire in the forest?",
+        "A creature that knows a tunnel.",
+        "The prince understood the warning hidden in the riddle."
+      ],
+      "catch": "The prince understood the warning hidden in the riddle.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "73",
+      "title": "The Potter’s Guests",
+      "series": "Mahabharata",
+      "required_chars": [
+        "Draupadi",
+        "Arjuna"
+      ],
+      "set": "wall",
+      "motif": "vessel",
+      "hook": "A princess followed a stranger home.",
+      "dialogues": [
+        "A princess followed a stranger home.",
+        "You won the contest. Where is your palace?",
+        "Tonight, we share a potter’s roof.",
+        "She stepped inside before he could explain."
+      ],
+      "catch": "She stepped inside before he could explain.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "74",
+      "title": "A Kingdom of Thorns",
+      "series": "Mahabharata",
+      "required_chars": [
+        "Yudhishthira",
+        "Krishna"
+      ],
+      "set": "foliage",
+      "motif": "seed",
+      "hook": "The brothers inherited a wilderness.",
+      "dialogues": [
+        "The brothers inherited a wilderness.",
+        "There is no city here.",
+        "Then where would you put the first street?",
+        "A line in the dust became a capital."
+      ],
+      "catch": "A line in the dust became a capital.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "75",
+      "title": "The Price of Five Villages",
+      "series": "Mahabharata",
+      "required_chars": [
+        "Duryodhana",
+        "Krishna"
+      ],
+      "set": "archway",
+      "motif": "seed",
+      "hook": "How much land could end a war?",
+      "dialogues": [
+        "How much land could end a war?",
+        "Give the brothers five villages.",
+        "I will yield no more than a needle can pierce.",
+        "A door to peace closed over a handful of soil."
+      ],
+      "catch": "A door to peace closed over a handful of soil.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "76",
+      "title": "The Choice Before Dawn",
+      "series": "Mahabharata",
+      "required_chars": [
+        "Arjuna",
+        "Krishna"
+      ],
+      "set": "archway",
+      "motif": "crown",
+      "hook": "An army, or one unarmed friend?",
+      "dialogues": [
+        "An army, or one unarmed friend?",
+        "I shall carry no weapon, Arjuna.",
+        "Then hold the reins for me.",
+        "The greatest archer had just chosen his charioteer."
+      ],
+      "catch": "The greatest archer had just chosen his charioteer.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "77",
+      "title": "The Warrior Who Would Sit Out",
+      "series": "Mahabharata",
+      "required_chars": [
+        "Balarama",
+        "Krishna"
+      ],
+      "set": "stream",
+      "motif": "staff",
+      "hook": "One teacher refused to pick a side.",
+      "dialogues": [
+        "One teacher refused to pick a side.",
+        "Both men learned the mace from me.",
+        "Where will you go when the fighting starts?",
+        "He took his staff and followed the river."
+      ],
+      "catch": "He took his staff and followed the river.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "78",
+      "title": "The Banner Above the Chariot",
+      "series": "Mahabharata",
+      "required_chars": [
+        "Hanuman",
+        "Bhima"
+      ],
+      "set": "peaks",
+      "motif": "banner",
+      "hook": "A brother offered help from the sky.",
+      "dialogues": [
+        "A brother offered help from the sky.",
+        "Will you march beside us?",
+        "Look above the chariot when the battle begins.",
+        "There, on the banner, the brothers would meet again."
+      ],
+      "catch": "There, on the banner, the brothers would meet again.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "79",
+      "title": "A Flower on the Wind",
+      "series": "Mahabharata",
+      "required_chars": [
+        "Draupadi",
+        "Bhima"
+      ],
+      "set": "peaks",
+      "motif": "lotus",
+      "hook": "A flower landed in her lap.",
+      "dialogues": [
+        "A flower landed in her lap.",
+        "I have never smelled anything like it.",
+        "Then I shall find where it grows.",
+        "Bhima followed its scent into the mountains."
+      ],
+      "catch": "Bhima followed its scent into the mountains.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "80",
+      "title": "A Tail Across the Road",
+      "series": "Mahabharata",
+      "required_chars": [
+        "Bhima",
+        "Hanuman"
+      ],
+      "set": "foliage",
+      "motif": "tail",
+      "hook": "The strongest man could barely move a tail.",
+      "dialogues": [
+        "The strongest man could barely move a tail.",
+        "Please clear the path, old one.",
+        "I am tired. Lift it yourself.",
+        "Bhima bent again. This time, he bowed."
+      ],
+      "catch": "Bhima bent again. This time, he bowed.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "81",
+      "title": "The Last Leaf in the Pot",
+      "series": "Mahabharata",
+      "required_chars": [
+        "Draupadi",
+        "Krishna"
+      ],
+      "set": "archway",
+      "motif": "leaf",
+      "hook": "The guests were coming. The pot was empty.",
+      "dialogues": [
+        "The guests were coming. The pot was empty.",
+        "I have already washed it, Krishna.",
+        "Look again, just under the rim.",
+        "He found one leaf, and the hunger passed."
+      ],
+      "catch": "He found one leaf, and the hunger passed.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "82",
+      "title": "The Hidden Weapons",
+      "series": "Mahabharata",
+      "required_chars": [
+        "Uttara",
+        "Arjuna"
+      ],
+      "set": "foliage",
+      "motif": "bundle",
+      "hook": "A prince was told to climb a tree.",
+      "dialogues": [
+        "A prince was told to climb a tree.",
+        "What is hidden in those branches?",
+        "The weapons of five brothers.",
+        "His quiet charioteer reached up for a famous bow."
+      ],
+      "catch": "His quiet charioteer reached up for a famous bow.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "83",
+      "title": "A Promise at Sunset",
+      "series": "Mahabharata",
+      "required_chars": [
+        "Arjuna",
+        "Krishna"
+      ],
+      "set": "horizon",
+      "motif": "sun",
+      "hook": "One shadow made an army cheer.",
+      "dialogues": [
+        "One shadow made an army cheer.",
+        "They think the sun has set.",
+        "Keep your eyes on the light, Arjuna.",
+        "The shadow lifted, and daylight returned."
+      ],
+      "catch": "The shadow lifted, and daylight returned.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "84",
+      "title": "A Weapon for One Night",
+      "series": "Mahabharata",
+      "required_chars": [
+        "Karna",
+        "Indra"
+      ],
+      "set": "horizon",
+      "motif": "spear",
+      "hook": "A warrior held a weapon he could use once.",
+      "dialogues": [
+        "A warrior held a weapon he could use once.",
+        "Choose the moment carefully.",
+        "One chance. One name.",
+        "But the battle would force him to choose another."
+      ],
+      "catch": "But the battle would force him to choose another.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "85",
+      "title": "The Chariot That Waited",
+      "series": "Mahabharata",
+      "required_chars": [
+        "Krishna",
+        "Arjuna"
+      ],
+      "set": "wall",
+      "motif": "wheel",
+      "hook": "Why did Krishna climb down last?",
+      "dialogues": [
+        "Why did Krishna climb down last?",
+        "First take your bow and step away.",
+        "Why have you stayed on the chariot?",
+        "When Krishna stepped down, the old wood burst into flame."
+      ],
+      "catch": "When Krishna stepped down, the old wood burst into flame.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "86",
+      "title": "Mercy for a Mother",
+      "series": "Mahabharata",
+      "required_chars": [
+        "Ashwatthama",
+        "Draupadi"
+      ],
+      "set": "archway",
+      "motif": "jewel",
+      "hook": "A jewel lay at a grieving mother’s feet.",
+      "dialogues": [
+        "A jewel lay at a grieving mother’s feet.",
+        "You have lost your sons. What do you ask?",
+        "Let his mother be spared my grief.",
+        "She let the man who had wronged her live."
+      ],
+      "catch": "She let the man who had wronged her live.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "87",
+      "title": "The Golden Mongoose",
+      "series": "Mahabharata",
+      "required_chars": [
+        "Yudhishthira",
+        "Sage"
+      ],
+      "set": "archway",
+      "motif": "grain",
+      "hook": "A tiny visitor challenged a royal feast.",
+      "dialogues": [
+        "A tiny visitor challenged a royal feast.",
+        "What gift could be greater than this?",
+        "A hungry family gave away their last meal.",
+        "Half a golden coat told the story."
+      ],
+      "catch": "Half a golden coat told the story.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "88",
+      "title": "The Question on the Road",
+      "series": "Mahabharata",
+      "required_chars": [
+        "Savitri",
+        "Yama"
+      ],
+      "set": "horizon",
+      "motif": "lamp",
+      "hook": "A woman followed Death down the road.",
+      "dialogues": [
+        "A woman followed Death down the road.",
+        "Ask for anything except your husband.",
+        "Then grant me children with him.",
+        "Death stopped walking. Her husband would have to live."
+      ],
+      "catch": "Death stopped walking. Her husband would have to live.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "89",
+      "title": "The Cart and the Child",
+      "series": "Puranas",
+      "required_chars": [
+        "Yashoda",
+        "Krishna"
+      ],
+      "set": "foliage",
+      "motif": "wheel",
+      "hook": "A cart toppled at a baby’s touch.",
+      "dialogues": [
+        "A cart toppled at a baby’s touch.",
+        "Who could have moved that heavy wheel?",
+        "Mother, he only kicked his feet.",
+        "The grownups stared at the smallest feet in the yard."
+      ],
+      "catch": "The grownups stared at the smallest feet in the yard.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "90",
+      "title": "Two Fingers Short",
+      "series": "Puranas",
+      "required_chars": [
+        "Yashoda",
+        "Krishna"
+      ],
+      "set": "foliage",
+      "motif": "chain",
+      "hook": "Every rope was two fingers short.",
+      "dialogues": [
+        "Every rope was two fingers short.",
+        "How can you be so hard to tie?",
+        "His mother stopped to wipe her brow.",
+        "The next knot held. The little boy had relented."
+      ],
+      "catch": "The next knot held. The little boy had relented.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "91",
+      "title": "The Fruit Seller’s Basket",
+      "series": "Puranas",
+      "required_chars": [
+        "Seller",
+        "Krishna"
+      ],
+      "set": "foliage",
+      "motif": "jewel",
+      "hook": "A child tried to pay for fruit.",
+      "dialogues": [
+        "A child tried to pay for fruit.",
+        "Your fingers have spilled all the grain.",
+        "She filled his hands anyway.",
+        "When she looked down, her basket glittered with jewels."
+      ],
+      "catch": "When she looked down, her basket glittered with jewels.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "92",
+      "title": "The River Beneath the Basket",
+      "series": "Puranas",
+      "required_chars": [
+        "Vasudeva",
+        "Krishna"
+      ],
+      "set": "stream",
+      "motif": "wave",
+      "hook": "The water rose to a father’s chin.",
+      "dialogues": [
+        "The water rose to a father’s chin.",
+        "How can I carry you any farther?",
+        "One tiny foot brushed the river.",
+        "The water fell away, leaving a path across."
+      ],
+      "catch": "The water fell away, leaving a path across.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "93",
+      "title": "A Mountain as a Churning Rod",
+      "series": "Puranas",
+      "required_chars": [
+        "Vishnu",
+        "Sage"
+      ],
+      "set": "stream",
+      "motif": "wave",
+      "hook": "The mountain began to sink.",
+      "dialogues": [
+        "The mountain began to sink.",
+        "How do we churn an ocean without it?",
+        "Look beneath the water.",
+        "A great tortoise had lent the mountain its back."
+      ],
+      "catch": "A great tortoise had lent the mountain its back.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "94",
+      "title": "The River That Changed Course",
+      "series": "Puranas",
+      "required_chars": [
+        "Balarama",
+        "Yamuna"
+      ],
+      "set": "stream",
+      "motif": "wave",
+      "hook": "A river refused to come closer.",
+      "dialogues": [
+        "A river refused to come closer.",
+        "Must I walk all the way to you?",
+        "He drew a furrow with his plough.",
+        "Water followed the new line across the earth."
+      ],
+      "catch": "Water followed the new line across the earth.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "95",
+      "title": "The Letter Before the Wedding",
+      "series": "Puranas",
+      "required_chars": [
+        "Rukmini",
+        "Messenger"
+      ],
+      "set": "archway",
+      "motif": "scroll",
+      "hook": "A bride sent a letter before her wedding.",
+      "dialogues": [
+        "A bride sent a letter before her wedding.",
+        "Can you reach Krishna before tomorrow?",
+        "I will ride through the night.",
+        "At sunrise she heard the wheels of his chariot."
+      ],
+      "catch": "At sunrise she heard the wheels of his chariot.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "96",
+      "title": "The Price of a Leaf",
+      "series": "Puranas",
+      "required_chars": [
+        "Satyabhama",
+        "Rukmini"
+      ],
+      "set": "archway",
+      "motif": "leaf",
+      "hook": "Her gold could not balance the scale.",
+      "dialogues": [
+        "Her gold could not balance the scale.",
+        "What more can I offer?",
+        "Try this single leaf.",
+        "With a prayer, she laid it down. The balance turned."
+      ],
+      "catch": "With a prayer, she laid it down. The balance turned.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "97",
+      "title": "The Broken Tusk",
+      "series": "Puranas",
+      "required_chars": [
+        "Ganesha",
+        "Vyasa"
+      ],
+      "set": "archway",
+      "motif": "book",
+      "hook": "The scribe’s pen broke in the middle of a verse.",
+      "dialogues": [
+        "The scribe’s pen broke in the middle of a verse.",
+        "I cannot stop dictating.",
+        "Then I shall find another pen.",
+        "He broke his own tusk and kept writing."
+      ],
+      "catch": "He broke his own tusk and kept writing.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "98",
+      "title": "The Boy in the Flood",
+      "series": "Puranas",
+      "required_chars": [
+        "Markandeya",
+        "Vishnu"
+      ],
+      "set": "stream",
+      "motif": "leaf",
+      "hook": "A sage saw one leaf floating on a flood.",
+      "dialogues": [
+        "A sage saw one leaf floating on a flood.",
+        "How did a child get here?",
+        "The child drew a breath.",
+        "For a moment the sage saw the whole world within."
+      ],
+      "catch": "For a moment the sage saw the whole world within.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "99",
+      "title": "The Pillar of Fire",
+      "series": "Puranas",
+      "required_chars": [
+        "Brahma",
+        "Vishnu"
+      ],
+      "set": "peaks",
+      "motif": "flame",
+      "hook": "Two gods searched for the ends of a flame.",
+      "dialogues": [
+        "Two gods searched for the ends of a flame.",
+        "I will fly to its peak.",
+        "I will search below the earth.",
+        "The fire went on beyond them both."
+      ],
+      "catch": "The fire went on beyond them both.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    },
+    {
+      "id": "100",
+      "title": "The Bell at the Gate",
+      "series": "Puranas",
+      "required_chars": [
+        "Narada",
+        "Vishnu"
+      ],
+      "set": "archway",
+      "motif": "lamp",
+      "hook": "A temple bell rang before the doors opened.",
+      "dialogues": [
+        "A temple bell rang before the doors opened.",
+        "Who has come so early to pray?",
+        "A woman bringing oil for the lamps.",
+        "Her hands were full. She rang it with her elbow."
+      ],
+      "catch": "Her hands were full. She rang it with her elbow.",
+      "adaptation": "Original dramatization",
+      "status": "not_posted",
+      "review_status": "pending_review",
+      "youtube_id": null,
+      "posted_at": null,
+      "local_render": null
+    }
+  ]
+}

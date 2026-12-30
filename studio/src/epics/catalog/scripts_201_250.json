@@ -15,7 +15,7 @@
       "subtitle": "Untold Puranas",
       "set": "river_night",
       "characters": [
-        "divine_blue",
+        "fish_avatar",
         "sage_elder"
       ],
       "nameTags": [
@@ -62,7 +62,7 @@
       "subtitle": "Untold Puranas",
       "set": "ocean_shore",
       "characters": [
-        "divine_blue",
+        "fish_avatar",
         "sage_elder"
       ],
       "nameTags": [
@@ -108,9 +108,9 @@
       "partBadge": "PART 3/10",
       "title": "The Tortoise Beneath the Churning Mountain",
       "subtitle": "Untold Puranas",
-      "set": "ocean_shore",
+      "set": "deep_ocean_surge",
       "characters": [
-        "divine_blue",
+        "tortoise_avatar",
         "warrior_dark_bronze"
       ],
       "nameTags": [
@@ -157,7 +157,7 @@
       "subtitle": "Untold Puranas",
       "set": "celestial_cosmos",
       "characters": [
-        "divine_blue",
+        "boar_avatar",
         "warrior_dark_bronze"
       ],
       "nameTags": [
@@ -205,7 +205,7 @@
       "subtitle": "Untold Puranas",
       "set": "golden_citadel",
       "characters": [
-        "divine_blue",
+        "lion_deity",
         "child_devotee"
       ],
       "nameTags": [
@@ -540,7 +540,7 @@
       "set": "ocean_shore",
       "characters": [
         "divine_blue",
-        "fierce_goddess"
+        "goddess_prosperity"
       ],
       "nameTags": [
         "VISHNU",
@@ -777,7 +777,7 @@
       "set": "palace_arch_night",
       "characters": [
         "ascetic_ash",
-        "guardian_gold"
+        "sacred_bull"
       ],
       "nameTags": [
         "SHIVA",
@@ -920,7 +920,7 @@
       "set": "celestial_cosmos",
       "characters": [
         "ascetic_ash",
-        "fierce_goddess"
+        "goddess_prosperity"
       ],
       "nameTags": [
         "SHIVA",
@@ -966,7 +966,7 @@
       "subtitle": "Untold Puranas",
       "set": "river_night",
       "characters": [
-        "fierce_goddess",
+        "goddess_white_saree",
         "sage_elder"
       ],
       "nameTags": [
@@ -1062,7 +1062,7 @@
       "subtitle": "Untold Puranas",
       "set": "banyan_village",
       "characters": [
-        "fierce_goddess",
+        "goddess_prosperity",
         "elder_queen"
       ],
       "nameTags": [
@@ -1108,7 +1108,7 @@
       "partBadge": "",
       "title": "The Ocean That Learned Humility",
       "subtitle": "Untold Puranas",
-      "set": "ocean_shore",
+      "set": "deep_ocean_surge",
       "characters": [
         "sage_elder",
         "divine_blue"
@@ -1251,7 +1251,7 @@
       "subtitle": "Untold Puranas",
       "set": "river_night",
       "characters": [
-        "prince_tan",
+        "elephant_noble",
         "divine_blue"
       ],
       "nameTags": [
@@ -1348,7 +1348,7 @@
       "set": "mountain_sunburst",
       "characters": [
         "ascetic_ash",
-        "woman_grace"
+        "goddess_white_saree"
       ],
       "nameTags": [
         "SHIVA",
@@ -1583,7 +1583,7 @@
       "subtitle": "Untold Puranas",
       "set": "ocean_shore",
       "characters": [
-        "child_devotee",
+        "divine_blue",
         "sage_elder"
       ],
       "nameTags": [
@@ -1632,7 +1632,7 @@
       "set": "mountain_sunburst",
       "characters": [
         "ascetic_ash",
-        "woman_grace"
+        "goddess_prosperity"
       ],
       "nameTags": [
         "SHIVA",
@@ -1773,7 +1773,7 @@
       "set": "mountain_sunburst",
       "characters": [
         "sage_elder",
-        "prince_tan"
+        "mountain_spirit"
       ],
       "nameTags": [
         "AGASTYA",
@@ -1820,7 +1820,7 @@
       "set": "palace_arch_night",
       "characters": [
         "divine_blue",
-        "woman_grace"
+        "goddess_prosperity"
       ],
       "nameTags": [
         "KRISHNA",
@@ -1867,7 +1867,7 @@
       "subtitle": "Untold Puranas",
       "set": "river_night",
       "characters": [
-        "winged_messenger",
+        "bird_sage_winged",
         "sage_elder"
       ],
       "nameTags": [
@@ -2054,7 +2054,7 @@
       "subtitle": "Untold Puranas",
       "set": "river_night",
       "characters": [
-        "fierce_goddess",
+        "goddess_prosperity",
         "woman_grace"
       ],
       "nameTags": [
@@ -2290,7 +2290,7 @@
       "set": "mountain_sunburst",
       "characters": [
         "divine_blue",
-        "winged_messenger"
+        "bird_sage_winged"
       ],
       "nameTags": [
         "SURYA",

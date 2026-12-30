@@ -2,14 +2,18 @@ import React from "react";
 import { Audio, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { PalaceArchSet } from "./PalaceSet";
 import {
+  AshokaGardenNightSet,
   BanyanVillageSet,
+  BattleChariotFieldSet,
   BattlefieldDuskSet,
   CelestialCosmosSet,
+  DeepOceanSurgeSet,
   ForestAshramSet,
   GoldenCitadelSet,
   MountainSunburstSet,
   OceanShoreSet,
   RiverNightSet,
+  SnowHimalayaPeakSet,
   TreeGridStageSet,
 } from "./EpicSets";
 import { EpicProp, EpicPropPlacement } from "./EpicProps";
@@ -27,7 +31,11 @@ export type EpicSetId =
   | "golden_citadel"
   | "celestial_cosmos"
   | "banyan_village"
-  | "tree_grid_stage";
+  | "tree_grid_stage"
+  | "deep_ocean_surge"
+  | "ashoka_garden_night"
+  | "snow_himalaya_peak"
+  | "battle_chariot_field";
 
 export interface EpicCameraSpec {
   /** Zoom multiplier for this beat (default 1.0, e.g. 1.25 for medium, 1.45 for close-up). */
@@ -109,6 +117,14 @@ const SetRenderer: React.FC<{ set: EpicSetId; children: React.ReactNode }> = ({ 
       return <BanyanVillageSet>{children}</BanyanVillageSet>;
     case "tree_grid_stage":
       return <TreeGridStageSet>{children}</TreeGridStageSet>;
+    case "deep_ocean_surge":
+      return <DeepOceanSurgeSet>{children}</DeepOceanSurgeSet>;
+    case "ashoka_garden_night":
+      return <AshokaGardenNightSet>{children}</AshokaGardenNightSet>;
+    case "snow_himalaya_peak":
+      return <SnowHimalayaPeakSet>{children}</SnowHimalayaPeakSet>;
+    case "battle_chariot_field":
+      return <BattleChariotFieldSet>{children}</BattleChariotFieldSet>;
     case "palace_arch_night":
     default:
       return <PalaceArchSet>{children}</PalaceArchSet>;
@@ -199,23 +215,26 @@ const BeatLayer: React.FC<{
               action={p.action}
               actionProgress={Math.min(1, localFrame / Math.max(1, spokenDur * 0.78))}
             />
-            {p.nameTag && tagOpacity > 0.02 ? (
-              <g transform={`translate(${p.x}, ${py - 258 * pScale})`} opacity={tagOpacity}>
-                <rect x={-52} y={-15} width={104} height={24} rx={12} fill="rgba(14,10,12,0.78)" stroke="#f5d178" strokeWidth="1.2" />
-                <text
-                  x={0}
-                  y={2}
-                  textAnchor="middle"
-                  fill="#ffe8a8"
-                  fontFamily="'Liberation Serif', Georgia, serif"
-                  fontSize={12.5}
-                  fontWeight={700}
-                  letterSpacing={1.4}
-                >
-                  {p.nameTag.toUpperCase()}
-                </text>
-              </g>
-            ) : null}
+            {p.nameTag && tagOpacity > 0.02 ? (() => {
+              const pillW = Math.max(104, p.nameTag.length * 10 + 26);
+              return (
+                <g transform={`translate(${p.x}, ${py - 262 * pScale})`} opacity={tagOpacity}>
+                  <rect x={-pillW / 2} y={-15} width={pillW} height={24} rx={12} fill="rgba(14,10,12,0.82)" stroke="#f5d178" strokeWidth="1.2" />
+                  <text
+                    x={0}
+                    y={2}
+                    textAnchor="middle"
+                    fill="#ffe8a8"
+                    fontFamily="'Liberation Serif', Georgia, serif"
+                    fontSize={12.5}
+                    fontWeight={700}
+                    letterSpacing={1.4}
+                  >
+                    {p.nameTag.toUpperCase()}
+                  </text>
+                </g>
+              );
+            })() : null}
           </React.Fragment>
         );
       })}

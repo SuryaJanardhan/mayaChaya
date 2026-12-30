@@ -15,7 +15,7 @@
       "subtitle": "Family Trees",
       "set": "tree_grid_stage",
       "characters": [
-        "sage_elder",
+        "white_elder_warrior",
         "prince_tan"
       ],
       "nameTags": [
@@ -302,7 +302,7 @@
       "subtitle": "Family Trees",
       "set": "celestial_cosmos",
       "characters": [
-        "divine_blue",
+        "creator_four_face",
         "sage_elder"
       ],
       "nameTags": [
@@ -395,7 +395,7 @@
       "partBadge": "TREE 9/10",
       "title": "Charioteer vs Warrior Explained",
       "subtitle": "Family Trees",
-      "set": "battlefield_dusk",
+      "set": "battle_chariot_field",
       "characters": [
         "divine_blue",
         "prince_tan"
@@ -725,7 +725,7 @@
       "set": "river_night",
       "characters": [
         "prince_tan",
-        "sage_elder"
+        "divine_blue"
       ],
       "nameTags": [
         "ARJUNA",
@@ -911,7 +911,7 @@
       "subtitle": "Daily Wisdom",
       "set": "banyan_village",
       "characters": [
-        "prince_tan",
+        "royal_blue_archer",
         "guardian_gold"
       ],
       "nameTags": [
@@ -1051,7 +1051,7 @@
       "subtitle": "Daily Wisdom",
       "set": "battlefield_dusk",
       "characters": [
-        "prince_tan",
+        "white_elder_warrior",
         "elder_queen"
       ],
       "nameTags": [
@@ -1331,7 +1331,7 @@
       "set": "forest_ashram",
       "characters": [
         "prince_tan",
-        "sage_elder"
+        "white_elder_warrior"
       ],
       "nameTags": [
         "ARJUNA",

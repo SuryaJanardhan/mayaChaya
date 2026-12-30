@@ -32,7 +32,7 @@
           "id": "b1",
           "set": "ocean_shore",
           "text": "Standing at the edge of the endless ocean, Hanuman forgot how wide his own wings of faith truly were.",
-          "tts_text": "Standing at the edge of the endless ocean, Ha-noo-mahn forgot how wide his own wings of faith truly were.",
+          "tts_text": "Standing at the edge of the endless ocean, Hanoomaan forgot how wide his own wings of faith truly were.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -55,7 +55,7 @@
               "nameTag": "HANUMAN"
             },
             {
-              "preset": "sage_elder",
+              "preset": "bear_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -100,7 +100,7 @@
           "id": "b2",
           "set": "ocean_shore",
           "text": "Jambavan spoke softly about the day young Hanuman reached for the rising sun without fear.",
-          "tts_text": "Jahm-buh-vahn spoke softly about the day young Ha-noo-mahn reached for the rising sun without fear.",
+          "tts_text": "Jaambavaan spoke softly about the day young Hanoomaan reached for the rising sun without fear.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -122,7 +122,7 @@
               "action": "idle"
             },
             {
-              "preset": "sage_elder",
+              "preset": "bear_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -187,7 +187,7 @@
               "action": "idle"
             },
             {
-              "preset": "sage_elder",
+              "preset": "bear_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -252,7 +252,7 @@
               "action": "bow_deep"
             },
             {
-              "preset": "sage_elder",
+              "preset": "bear_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -320,9 +320,9 @@
       "beats": [
         {
           "id": "b1",
-          "set": "ocean_shore",
+          "set": "deep_ocean_surge",
           "text": "Midway over the dark ocean, a golden mountain rose from the waves and offered Hanuman a quiet place to rest.",
-          "tts_text": "Midway over the dark ocean, a golden mountain rose from the waves and offered Ha-noo-mahn a quiet place to rest.",
+          "tts_text": "Midway over the dark ocean, a golden mountain rose from the waves and offered Hanoomaan a quiet place to rest.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -345,13 +345,13 @@
               "nameTag": "HANUMAN"
             },
             {
-              "preset": "prince_tan",
+              "preset": "mountain_spirit",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "namaste",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle",
               "nameTag": "MAINAKA"
@@ -370,7 +370,7 @@
               "type": "water_ripples",
               "intensity": 0.72,
               "x": 360,
-              "y": 665
+              "y": 710
             },
             {
               "type": "sparks",
@@ -380,9 +380,9 @@
         },
         {
           "id": "b2",
-          "set": "ocean_shore",
+          "set": "deep_ocean_surge",
           "text": "Mainaka remembered old kindness shown to his father and begged Hanuman to stay just a moment.",
-          "tts_text": "Mainaka remembered old kindness shown to his father and begged Ha-noo-mahn to stay just a moment.",
+          "tts_text": "Mainaaka remembered old kindness shown to his father and begged Hanoomaan to stay just a moment.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -404,7 +404,7 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "mountain_spirit",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -428,7 +428,7 @@
               "type": "water_ripples",
               "intensity": 0.72,
               "x": 360,
-              "y": 665
+              "y": 710
             },
             {
               "type": "sparks",
@@ -438,9 +438,9 @@
         },
         {
           "id": "b3",
-          "set": "ocean_shore",
+          "set": "deep_ocean_surge",
           "text": "Hanuman touched the peak respectfully with one hand and flew on, saying rest waits until duty is done.",
-          "tts_text": "Ha-noo-mahn touched the peak respectfully with one hand and flew on, saying rest waits until duty is done.",
+          "tts_text": "Hanoomaan touched the peak respectfully with one hand and flew on, saying rest waits until duty is done.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -462,13 +462,13 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "mountain_spirit",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "namaste",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             }
@@ -486,7 +486,7 @@
               "type": "water_ripples",
               "intensity": 0.72,
               "x": 360,
-              "y": 665
+              "y": 710
             },
             {
               "type": "sparks",
@@ -496,7 +496,7 @@
         },
         {
           "id": "b4",
-          "set": "ocean_shore",
+          "set": "deep_ocean_surge",
           "text": "Gratitude is honoring kindness without losing sight of your promise.",
           "auraAtX": 500,
           "camera": {
@@ -519,7 +519,7 @@
               "action": "bow_deep"
             },
             {
-              "preset": "prince_tan",
+              "preset": "mountain_spirit",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -543,7 +543,7 @@
               "type": "water_ripples",
               "intensity": 0.72,
               "x": 360,
-              "y": 665
+              "y": 710
             },
             {
               "type": "sparks",
@@ -581,7 +581,7 @@
           "id": "b1",
           "set": "ocean_shore",
           "text": "A giant shadow blocked Hanuman's flight above the sea, demanding he pass through her mouth before continuing.",
-          "tts_text": "A giant shadow blocked Ha-noo-mahn's flight above the sea, demanding he pass through her mouth before continuing.",
+          "tts_text": "A giant shadow blocked Hanoomaan's flight above the sea, demanding he pass through her mouth before continuing.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -604,7 +604,7 @@
               "nameTag": "HANUMAN"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "serpent_deity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -644,7 +644,7 @@
           "id": "b2",
           "set": "ocean_shore",
           "text": "Every time Hanuman grew taller, Surasa opened her jaws twice as wide to swallow him whole.",
-          "tts_text": "Every time Ha-noo-mahn grew taller, Surasa opened her jaws twice as wide to swallow him whole.",
+          "tts_text": "Every time Hanoomaan grew taller, Surasa opened her jaws twice as wide to swallow him whole.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -666,7 +666,7 @@
               "action": "idle"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "serpent_deity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -726,7 +726,7 @@
               "action": "idle"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "serpent_deity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -786,7 +786,7 @@
               "action": "bow_deep"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "serpent_deity",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -851,7 +851,7 @@
           "id": "b1",
           "set": "golden_citadel",
           "text": "At midnight before the golden walls of Lanka, a fierce guardian stopped Hanuman from taking a single step inside.",
-          "tts_text": "At midnight before the golden walls of Lanka, a fierce guardian stopped Ha-noo-mahn from taking a single step inside.",
+          "tts_text": "At midnight before the golden walls of Lanka, a fierce guardian stopped Hanoomaan from taking a single step inside.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -911,7 +911,7 @@
           "id": "b2",
           "set": "golden_citadel",
           "text": "Lankini swung her heavy arm to defend the citadel, yet felt her strength fade at Hanuman's steady blow.",
-          "tts_text": "Lankini swung her heavy arm to defend the citadel, yet felt her strength fade at Ha-noo-mahn's steady blow.",
+          "tts_text": "Lankini swung her heavy arm to defend the citadel, yet felt her strength fade at Hanoomaan's steady blow.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -1107,9 +1107,9 @@
       "beats": [
         {
           "id": "b1",
-          "set": "forest_ashram",
+          "set": "ashoka_garden_night",
           "text": "Hidden among flowering branches at dawn, Hanuman whispered Rama's quiet name to a captive queen who refused to lose hope.",
-          "tts_text": "Hidden among flowering branches at dawn, Ha-noo-mahn whispered Rama's quiet name to a captive queen who refused to lose hope.",
+          "tts_text": "Hidden among flowering branches at dawn, Hanoomaan whispered Rama's quiet name to a captive queen who refused to lose hope.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -1174,7 +1174,7 @@
         },
         {
           "id": "b2",
-          "set": "forest_ashram",
+          "set": "ashoka_garden_night",
           "text": "Sita looked up through gentle tears, afraid the song might be only another cruel dream of Lanka.",
           "auraAtX": 500,
           "camera": {
@@ -1238,7 +1238,7 @@
         },
         {
           "id": "b3",
-          "set": "forest_ashram",
+          "set": "ashoka_garden_night",
           "text": "When the humble messenger bowed softly below, sorrow slowly turned into the first spark of courage.",
           "auraAtX": 220,
           "camera": {
@@ -1302,7 +1302,7 @@
         },
         {
           "id": "b4",
-          "set": "forest_ashram",
+          "set": "ashoka_garden_night",
           "text": "One small voice of truth can keep a heavy heart alive through darkness.",
           "auraAtX": 500,
           "camera": {
@@ -1522,7 +1522,6 @@
           "id": "b3",
           "set": "forest_ashram",
           "text": "Shabari folded her trembling hands in gratitude and realized a lifetime of quiet waiting had been enough.",
-          "tts_text": "Shuh-buh-ree folded her trembling hands in gratitude and realized a lifetime of quiet waiting had been enough.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -1697,13 +1696,13 @@
               "nameTag": "HANUMAN"
             },
             {
-              "preset": "prince_tan",
+              "preset": "royal_vanara_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "namaste",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle",
               "nameTag": "SUGRIVA"
@@ -1749,7 +1748,7 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "royal_vanara_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -1800,13 +1799,13 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "royal_vanara_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             }
@@ -1851,7 +1850,7 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "royal_vanara_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -1907,7 +1906,7 @@
           "id": "b1",
           "set": "forest_ashram",
           "text": "Sugriva doubted whether a gentle exiled prince could ever stand against a warrior who shook mountains with his roar.",
-          "tts_text": "Soo-gree-vah doubted whether a gentle exiled prince could ever stand against a warrior who shook mountains with his roar.",
+          "tts_text": "Soogreeva doubted whether a gentle exiled prince could ever stand against a warrior who shook mountains with his roar.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -2434,7 +2433,7 @@
           },
           "puppets": [
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -2495,7 +2494,7 @@
           },
           "puppets": [
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -2554,7 +2553,7 @@
           },
           "puppets": [
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -2613,7 +2612,7 @@
           },
           "puppets": [
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -2698,7 +2697,7 @@
           },
           "puppets": [
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -2747,7 +2746,7 @@
           "id": "b2",
           "set": "golden_citadel",
           "text": "Every advisor promised victory against two forest princes; only Vibhishana spoke of dharma and mercy.",
-          "tts_text": "Every advisor promised victory against two forest princes; only Vi-bhee-shuh-nah spoke of dharma and mercy.",
+          "tts_text": "Every advisor promised victory against two forest princes; only Vibheeshana spoke of dharma and mercy.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -2758,7 +2757,7 @@
           },
           "puppets": [
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -2815,7 +2814,7 @@
           },
           "puppets": [
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -2872,7 +2871,7 @@
           },
           "puppets": [
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -2945,7 +2944,7 @@
           "id": "b1",
           "set": "golden_citadel",
           "text": "When counsel was met with insult, Vibhishana set down his royal privilege and walked out into the dark night sky.",
-          "tts_text": "When counsel was met with insult, Vi-bhee-shuh-nah set down his royal privilege and walked out into the dark night sky.",
+          "tts_text": "When counsel was met with insult, Vibheeshana set down his royal privilege and walked out into the dark night sky.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -2968,7 +2967,7 @@
               "nameTag": "VIBHISHANA"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -3020,7 +3019,7 @@
               "action": "idle"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -3071,7 +3070,7 @@
               "action": "idle"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -3122,7 +3121,7 @@
               "action": "idle"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -3442,7 +3441,7 @@
           "id": "b1",
           "set": "ocean_shore",
           "text": "Before a single bridge stone touched the ocean, Rama poured sacred seawater over Vibhishana and named him king of Lanka.",
-          "tts_text": "Before a single bridge stone touched the ocean, Rama poured sacred seawater over Vi-bhee-shuh-nah and named him king of Lanka.",
+          "tts_text": "Before a single bridge stone touched the ocean, Rama poured sacred seawater over Vibheeshana and named him king of Lanka.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -3707,7 +3706,7 @@
           "id": "b1",
           "set": "battlefield_dusk",
           "text": "After the battle ended, Vibhishana hesitated beside the silent king, unsure whether an enemy deserved sacred final rites.",
-          "tts_text": "After the battle ended, Vi-bhee-shuh-nah hesitated beside the silent king, unsure whether an enemy deserved sacred final rites.",
+          "tts_text": "After the battle ended, Vibheeshana hesitated beside the silent king, unsure whether an enemy deserved sacred final rites.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -3962,7 +3961,7 @@
               "nameTag": "MANDODARI"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -4014,7 +4013,7 @@
               "action": "idle"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -4065,7 +4064,7 @@
               "action": "tremble_grief"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -4116,7 +4115,7 @@
               "action": "idle"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -4182,7 +4181,7 @@
           },
           "puppets": [
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -4235,7 +4234,7 @@
           },
           "puppets": [
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -4276,7 +4275,7 @@
           "id": "b3",
           "set": "golden_citadel",
           "text": "Hanuman stood unbound in spirit, proving freedom lives inside the heart long before chains break.",
-          "tts_text": "Ha-noo-mahn stood unbound in spirit, proving freedom lives inside the heart long before chains break.",
+          "tts_text": "Hanoomaan stood unbound in spirit, proving freedom lives inside the heart long before chains break.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -4287,7 +4286,7 @@
           },
           "puppets": [
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -4338,7 +4337,7 @@
           },
           "puppets": [
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -4405,7 +4404,7 @@
           "id": "b1",
           "set": "golden_citadel",
           "text": "Even when flames leaped across the arrogant towers of Lanka, Hanuman checked anxiously to make sure one quiet grove stayed safe.",
-          "tts_text": "Even when flames leaped across the arrogant towers of Lanka, Ha-noo-mahn checked anxiously to make sure one quiet grove stayed safe.",
+          "tts_text": "Even when flames leaped across the arrogant towers of Lanka, Hanoomaan checked anxiously to make sure one quiet grove stayed safe.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -4428,7 +4427,7 @@
               "nameTag": "HANUMAN"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -4484,7 +4483,7 @@
               "action": "idle"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -4539,7 +4538,7 @@
               "action": "idle"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -4594,7 +4593,7 @@
               "action": "bow_deep"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -4654,7 +4653,7 @@
           "id": "b1",
           "set": "golden_citadel",
           "text": "Giant Kumbhakarna knew his elder brother's path was wrong, yet still rose quietly from slumber when called to protect his family.",
-          "tts_text": "Giant Koom-bhuh-kar-nah knew his elder brother's path was wrong, yet still rose quietly from slumber when called to protect his family.",
+          "tts_text": "Giant Koombhakarna knew his elder brother's path was wrong, yet still rose quietly from slumber when called to protect his family.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -4665,7 +4664,7 @@
           },
           "puppets": [
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "golden_mace_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -4720,7 +4719,7 @@
           },
           "puppets": [
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "golden_mace_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -4773,7 +4772,7 @@
           },
           "puppets": [
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "golden_mace_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -4826,7 +4825,7 @@
           },
           "puppets": [
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "golden_mace_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -5236,7 +5235,7 @@
           "id": "b2",
           "set": "banyan_village",
           "text": "Every dusk Bharata bowed before his brother's wooden sandals and asked whether the people were safe.",
-          "tts_text": "Every dusk Bha-ruh-tah bowed before his brother's wooden sandals and asked whether the people were safe.",
+          "tts_text": "Every dusk Bhaarata bowed before his brother's wooden sandals and asked whether the people were safe.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -5852,7 +5851,7 @@
           "id": "b3",
           "set": "palace_arch_night",
           "text": "Bharata placed the sandals back before Rama's feet, smiling like a traveler who had finally reached shore.",
-          "tts_text": "Bha-ruh-tah placed the sandals back before Rama's feet, smiling like a traveler who had finally reached shore.",
+          "tts_text": "Bhaarata placed the sandals back before Rama's feet, smiling like a traveler who had finally reached shore.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -6269,7 +6268,7 @@
           "id": "b1",
           "set": "palace_arch_night",
           "text": "In the joy of celebration, Sita gave Hanuman a priceless pearl necklace — and watched him gently inspect every single bead.",
-          "tts_text": "In the joy of celebration, Sita gave Ha-noo-mahn a priceless pearl necklace — and watched him gently inspect every single bead.",
+          "tts_text": "In the joy of celebration, Sita gave Hanoomaan a priceless pearl necklace — and watched him gently inspect every single bead.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -6804,7 +6803,7 @@
           },
           "puppets": [
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -6816,7 +6815,7 @@
               "nameTag": "JATAYU"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -6851,7 +6850,7 @@
           "id": "b2",
           "set": "mountain_sunburst",
           "text": "Jatayu had no army behind him, only devotion and a fierce refusal to look away.",
-          "tts_text": "Juh-tah-yoo had no army behind him, only devotion and a fierce refusal to look away.",
+          "tts_text": "Jataayu had no army behind him, only devotion and a fierce refusal to look away.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -6862,7 +6861,7 @@
           },
           "puppets": [
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -6873,7 +6872,7 @@
               "action": "idle"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -6917,7 +6916,7 @@
           },
           "puppets": [
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -6928,7 +6927,7 @@
               "action": "tremble_grief"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -6972,7 +6971,7 @@
           },
           "puppets": [
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -6983,7 +6982,7 @@
               "action": "idle"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -7545,7 +7544,7 @@
               "nameTag": "RAMA"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -7609,7 +7608,7 @@
               "action": "idle"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -7672,7 +7671,7 @@
               "action": "idle"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -7735,7 +7734,7 @@
               "action": "idle"
             },
             {
-              "preset": "warrior_dark_bronze",
+              "preset": "multi_head_king",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -8081,7 +8080,7 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "royal_vanara_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -8124,7 +8123,7 @@
           "id": "b2",
           "set": "mountain_sunburst",
           "text": "Hanuman stayed patient beside him, offering steady humor and quiet companionship.",
-          "tts_text": "Ha-noo-mahn stayed patient beside him, offering steady humor and quiet companionship.",
+          "tts_text": "Hanoomaan stayed patient beside him, offering steady humor and quiet companionship.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -8135,13 +8134,13 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "royal_vanara_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
               "facing": "right",
               "leftArm": "namaste",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             },
@@ -8186,7 +8185,7 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "royal_vanara_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -8237,13 +8236,13 @@
           },
           "puppets": [
             {
-              "preset": "prince_tan",
+              "preset": "royal_vanara_warrior",
               "x": 220,
               "y": 890,
               "scale": 1.08,
               "facing": "right",
               "leftArm": "namaste",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             },
@@ -8314,7 +8313,7 @@
           },
           "puppets": [
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -8326,13 +8325,13 @@
               "nameTag": "SAMPATI"
             },
             {
-              "preset": "prince_tan",
+              "preset": "royal_vanara_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "namaste",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle",
               "nameTag": "ANGADA"
@@ -8375,7 +8374,7 @@
           },
           "puppets": [
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -8386,15 +8385,15 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "royal_vanara_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "hold_bow",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "raise_bow"
+              "action": "walk_right"
             }
           ],
           "props": [
@@ -8434,7 +8433,7 @@
           },
           "puppets": [
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -8445,13 +8444,13 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "royal_vanara_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             }
@@ -8493,7 +8492,7 @@
           },
           "puppets": [
             {
-              "preset": "winged_messenger",
+              "preset": "bird_sage_winged",
               "x": 220,
               "y": 890,
               "scale": 1.08,
@@ -8504,7 +8503,7 @@
               "action": "bow_deep"
             },
             {
-              "preset": "prince_tan",
+              "preset": "royal_vanara_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -8578,10 +8577,10 @@
           },
           "puppets": [
             {
-              "preset": "child_devotee",
+              "preset": "guardian_gold",
               "x": 220,
               "y": 890,
-              "scale": 0.907,
+              "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
               "rightArm": "rest",
@@ -8639,13 +8638,13 @@
           },
           "puppets": [
             {
-              "preset": "child_devotee",
+              "preset": "guardian_gold",
               "x": 220,
               "y": 890,
-              "scale": 0.907,
+              "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "hold_staff",
               "speaking": false,
               "action": "idle"
             },
@@ -8698,10 +8697,10 @@
           },
           "puppets": [
             {
-              "preset": "child_devotee",
+              "preset": "guardian_gold",
               "x": 220,
               "y": 890,
-              "scale": 0.907,
+              "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
               "rightArm": "speak",
@@ -8757,13 +8756,13 @@
           },
           "puppets": [
             {
-              "preset": "child_devotee",
+              "preset": "guardian_gold",
               "x": 220,
               "y": 890,
-              "scale": 0.907,
+              "scale": 1.08,
               "facing": "right",
               "leftArm": "namaste",
-              "rightArm": "rest",
+              "rightArm": "hold_staff",
               "speaking": false,
               "action": "idle"
             },
@@ -10154,13 +10153,13 @@
               "nameTag": "ANJANA"
             },
             {
-              "preset": "child_devotee",
+              "preset": "guardian_gold",
               "x": 500,
               "y": 890,
-              "scale": 0.907,
+              "scale": 1.08,
               "facing": "left",
               "leftArm": "namaste",
-              "rightArm": "rest",
+              "rightArm": "hold_staff",
               "speaking": false,
               "action": "idle",
               "nameTag": "HANUMAN"
@@ -10185,7 +10184,7 @@
           "id": "b2",
           "set": "banyan_village",
           "text": "Young Hanuman folded his hands quietly and carried that simple rule across oceans.",
-          "tts_text": "Young Ha-noo-mahn folded his hands quietly and carried that simple rule across oceans.",
+          "tts_text": "Young Hanoomaan folded his hands quietly and carried that simple rule across oceans.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -10207,10 +10206,10 @@
               "action": "idle"
             },
             {
-              "preset": "child_devotee",
+              "preset": "guardian_gold",
               "x": 500,
               "y": 890,
-              "scale": 0.907,
+              "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
               "rightArm": "speak",
@@ -10258,13 +10257,13 @@
               "action": "idle"
             },
             {
-              "preset": "child_devotee",
+              "preset": "guardian_gold",
               "x": 500,
               "y": 890,
-              "scale": 0.907,
+              "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "hold_staff",
               "speaking": false,
               "action": "idle"
             }
@@ -10309,10 +10308,10 @@
               "action": "idle"
             },
             {
-              "preset": "child_devotee",
+              "preset": "guardian_gold",
               "x": 500,
               "y": 890,
-              "scale": 0.907,
+              "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
               "rightArm": "speak",
@@ -10627,13 +10626,13 @@
               "nameTag": "VASHISHTHA"
             },
             {
-              "preset": "divine_blue",
+              "preset": "royal_blue_archer",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "namaste",
-              "rightArm": "rest",
+              "rightArm": "hold_bow",
               "speaking": false,
               "action": "idle",
               "nameTag": "RAMA"
@@ -10693,7 +10692,7 @@
               "action": "idle"
             },
             {
-              "preset": "divine_blue",
+              "preset": "royal_blue_archer",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -10758,13 +10757,13 @@
               "action": "idle"
             },
             {
-              "preset": "divine_blue",
+              "preset": "royal_blue_archer",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "hold_bow",
               "speaking": false,
               "action": "idle"
             }
@@ -10823,7 +10822,7 @@
               "action": "bow_deep"
             },
             {
-              "preset": "divine_blue",
+              "preset": "royal_blue_archer",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -11279,7 +11278,7 @@
           "id": "b3",
           "set": "forest_ashram",
           "text": "Hanuman bowed softly and realized courage takes many gentle forms.",
-          "tts_text": "Ha-noo-mahn bowed softly and realized courage takes many gentle forms.",
+          "tts_text": "Hanoomaan bowed softly and realized courage takes many gentle forms.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -11456,13 +11455,13 @@
               "nameTag": "RAMA"
             },
             {
-              "preset": "prince_tan",
+              "preset": "royal_vanara_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "namaste",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle",
               "nameTag": "SUGRIVA"
@@ -11514,7 +11513,7 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "royal_vanara_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -11571,13 +11570,13 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "royal_vanara_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "hold_bow",
+              "rightArm": "rest",
               "speaking": false,
               "action": "idle"
             }
@@ -11628,7 +11627,7 @@
               "action": "idle"
             },
             {
-              "preset": "prince_tan",
+              "preset": "royal_vanara_warrior",
               "x": 500,
               "y": 890,
               "scale": 1.08,
@@ -11930,7 +11929,7 @@
           "id": "b1",
           "set": "palace_arch_night",
           "text": "Offered gold, palaces, and honored thrones, Hanuman simply folded his hands and chose a quiet seat beside the doorway.",
-          "tts_text": "Offered gold, palaces, and honored thrones, Ha-noo-mahn simply folded his hands and chose a quiet seat beside the doorway.",
+          "tts_text": "Offered gold, palaces, and honored thrones, Hanoomaan simply folded his hands and chose a quiet seat beside the doorway.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -12463,7 +12462,7 @@
           "id": "b1",
           "set": "banyan_village",
           "text": "Leaving royal silk and heavy gold behind the gate, Bharata walked softly beneath a village banyan to govern with calm hands.",
-          "tts_text": "Leaving royal silk and heavy gold behind the gate, Bha-ruh-tah walked softly beneath a village banyan to govern with calm hands.",
+          "tts_text": "Leaving royal silk and heavy gold behind the gate, Bhaarata walked softly beneath a village banyan to govern with calm hands.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,

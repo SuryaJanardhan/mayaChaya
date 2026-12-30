@@ -483,3 +483,151 @@ export const TreeGridStageSet: React.FC<{ children?: React.ReactNode }> = ({ chi
     <div style={{ position: "absolute", inset: 0, pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 48%, rgba(6,4,3,0.55) 100%)" }} />
   </div>
 );
+
+/**
+ * Approved Set #11: Deep Ocean Surge (dramatic indigo rolling waves & golden horizon glow).
+ */
+export const DeepOceanSurgeSet: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
+  <div style={{ position: "relative", width: EPICS_W, height: EPICS_H, overflow: "hidden", backgroundColor: "#061529" }}>
+    <svg width={EPICS_W} height={EPICS_H} viewBox={`0 0 ${EPICS_W} ${EPICS_H}`}>
+      <defs>
+        <linearGradient id="dos-sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#051124" />
+          <stop offset="52%" stopColor="#0d2f52" />
+          <stop offset="100%" stopColor="#265f82" />
+        </linearGradient>
+        <radialGradient id="dos-sun" cx="50%" cy="56%" r="36%">
+          <stop offset="0%" stopColor="#ffe599" stopOpacity="0.58" />
+          <stop offset="60%" stopColor="#d99438" stopOpacity="0.16" />
+          <stop offset="100%" stopColor="#0d2f52" stopOpacity="0" />
+        </radialGradient>
+      </defs>
+      <rect width={EPICS_W} height={EPICS_H} fill="url(#dos-sky)" />
+      <rect width={EPICS_W} height={EPICS_H} fill="url(#dos-sun)" />
+      {Array.from({ length: 14 }).map((_, i) => (
+        <circle key={i} cx={(i * 89 + 40) % 700} cy={80 + (i * 53) % 340} r={1.2 + (i % 3) * 0.7} fill="#fff3d1" opacity="0.55" />
+      ))}
+      <circle cx="360" cy="465" r="76" fill="#ffdf8a" opacity="0.22" />
+      <circle cx="360" cy="465" r="46" fill="#ffe8aa" opacity="0.55" />
+      {[605, 650, 700, 755, 815, 875].map((wy, i) => (
+        <path
+          key={wy}
+          d={`M-20,${wy} Q110,${wy - 22 - i * 2} 240,${wy} Q380,${wy + 20} 520,${wy - 14} Q640,${wy - 24} 740,${wy} L740,1280 L-20,1280 Z`}
+          fill={i % 2 === 0 ? "#0d3559" : "#144870"}
+          stroke={i < 3 ? "#8ec8e8" : "#ffe099"}
+          strokeWidth={i < 3 ? "1.8" : "2.1"}
+          opacity={0.9 - i * 0.04}
+        />
+      ))}
+      <path d="M0,886 L720,886 L720,1280 L0,1280 Z" fill="#091f38" opacity="0.86" />
+      <line x1="0" y1="886" x2={EPICS_W} y2="886" stroke="#a6ddf7" strokeWidth="2.4" opacity="0.5" />
+      {children}
+    </svg>
+    <div style={{ position: "absolute", inset: 0, pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 42%, rgba(3,9,18,0.52) 100%)" }} />
+  </div>
+);
+
+/**
+ * Approved Set #12: Ashoka Garden Night (crimson blossom canopy, stone bench, golden palace glow).
+ */
+export const AshokaGardenNightSet: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
+  <div style={{ position: "relative", width: EPICS_W, height: EPICS_H, overflow: "hidden", backgroundColor: "#140d18" }}>
+    <svg width={EPICS_W} height={EPICS_H} viewBox={`0 0 ${EPICS_W} ${EPICS_H}`}>
+      <defs>
+        <linearGradient id="ag-sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#120c1f" />
+          <stop offset="55%" stopColor="#261830" />
+          <stop offset="100%" stopColor="#3d2438" />
+        </linearGradient>
+      </defs>
+      <rect width={EPICS_W} height={EPICS_H} fill="url(#ag-sky)" />
+      <circle cx="540" cy="240" r="46" fill="#fff1cf" opacity="0.88" />
+      <circle cx="556" cy="228" r="40" fill="#181026" />
+      {/* Distant golden citadel silhouette */}
+      <path d="M40,680 L90,520 L140,680 L190,480 L250,680 Z" fill="#5c361a" opacity="0.45" />
+      {/* Sweeping Ashoka tree trunk & lush canopy */}
+      <path d="M330,886 Q345,620 320,410 L398,410 Q375,620 392,886 Z" fill="#3d251b" stroke={INK} strokeWidth="2.2" />
+      {[
+        [200, 340, 125], [360, 290, 145], [520, 340, 125], [270, 420, 95], [450, 420, 95],
+      ].map(([cx, cy, r], i) => (
+        <circle key={i} cx={cx} cy={cy} r={r} fill={i % 2 === 0 ? "#1f4232" : "#28543f"} stroke={INK} strokeWidth="1.8" />
+      ))}
+      {/* Glowing crimson-orange Ashoka blossoms */}
+      {[
+        [180, 330], [260, 280], [340, 340], [420, 270], [490, 340], [230, 410], [470, 420], [310, 440], [395, 390],
+      ].map(([bx, by], i) => (
+        <circle key={i} cx={bx} cy={by} r={10 + (i % 3) * 3} fill={i % 2 === 0 ? "#d95b43" : "#f08c4b"} opacity="0.88" />
+      ))}
+      <path d="M0,886 L720,886 L720,960 L0,960 Z" fill="#2c2420" stroke={INK} strokeWidth="2.2" />
+      <path d="M0,960 L720,960 L720,1280 L0,1280 Z" fill="#120c14" />
+      <line x1="0" y1="886" x2={EPICS_W} y2="886" stroke="#f0c878" strokeWidth="2" opacity="0.45" />
+      {children}
+    </svg>
+    <div style={{ position: "absolute", inset: 0, pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 44%, rgba(8,4,12,0.52) 100%)" }} />
+  </div>
+);
+
+/**
+ * Approved Set #13: Snow Himalaya Peak (starlit alpine peaks, glowing mist gate).
+ */
+export const SnowHimalayaPeakSet: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
+  <div style={{ position: "relative", width: EPICS_W, height: EPICS_H, overflow: "hidden", backgroundColor: "#0e1a2b" }}>
+    <svg width={EPICS_W} height={EPICS_H} viewBox={`0 0 ${EPICS_W} ${EPICS_H}`}>
+      <defs>
+        <linearGradient id="sh-sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#0a1628" />
+          <stop offset="55%" stopColor="#1e3c5c" />
+          <stop offset="100%" stopColor="#6a90ad" />
+        </linearGradient>
+      </defs>
+      <rect width={EPICS_W} height={EPICS_H} fill="url(#sh-sky)" />
+      {Array.from({ length: 18 }).map((_, i) => (
+        <circle key={i} cx={(i * 97 + 20) % 700} cy={60 + (i * 47) % 340} r={1.2 + (i % 3) * 0.6} fill="#ffffff" opacity="0.7" />
+      ))}
+      {/* Towering snowy peaks */}
+      <polygon points="-30,886 165,370 350,886" fill="#2d4c6b" stroke={INK} strokeWidth="2" />
+      <polygon points="105,522 165,370 222,522" fill="#eef5fc" />
+      <polygon points="370,886 555,355 750,886" fill="#2d4c6b" stroke={INK} strokeWidth="2" />
+      <polygon points="494,522 555,355 616,522" fill="#eef5fc" />
+      <polygon points="140,886 360,295 580,886" fill="#3a5d80" stroke={INK} strokeWidth="2.4" />
+      <polygon points="274,522 360,295 446,522" fill="#f7fbff" />
+      {/* Glowing snow ledge */}
+      <path d="M0,886 L720,886 L720,960 L0,960 Z" fill="#d9e6f2" stroke={INK} strokeWidth="2.2" />
+      <path d="M0,960 L720,960 L720,1280 L0,1280 Z" fill="#0d1826" />
+      {children}
+    </svg>
+    <div style={{ position: "absolute", inset: 0, pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 45%, rgba(6,12,22,0.48) 100%)" }} />
+  </div>
+);
+
+/**
+ * Approved Set #14: Battle Chariot Field (golden sunset dust, war banners, chariot silhouettes).
+ */
+export const BattleChariotFieldSet: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
+  <div style={{ position: "relative", width: EPICS_W, height: EPICS_H, overflow: "hidden", backgroundColor: "#24110b" }}>
+    <svg width={EPICS_W} height={EPICS_H} viewBox={`0 0 ${EPICS_W} ${EPICS_H}`}>
+      <defs>
+        <linearGradient id="bc-sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#26100a" />
+          <stop offset="50%" stopColor="#7a2c18" />
+          <stop offset="100%" stopColor="#d47832" />
+        </linearGradient>
+      </defs>
+      <rect width={EPICS_W} height={EPICS_H} fill="url(#bc-sky)" />
+      <circle cx="360" cy="540" r="110" fill="#ffd978" opacity="0.28" />
+      <circle cx="360" cy="540" r="64" fill="#ffe89c" opacity="0.62" />
+      {/* War banners */}
+      {[100, 210, 510, 620].map((bx, i) => (
+        <g key={bx}>
+          <line x1={bx} y1="886" x2={bx} y2={480 + (i % 2) * 35} stroke="#2c1610" strokeWidth="4" />
+          <polygon points={`${bx},${485 + (i % 2) * 35} ${bx + (i < 2 ? 42 : -42)},${502 + (i % 2) * 35} ${bx},${524 + (i % 2) * 35}`} fill={i < 2 ? "#c93824" : "#e0a938"} stroke={INK} strokeWidth="1.6" />
+        </g>
+      ))}
+      <path d="M0,886 L720,886 L720,960 L0,960 Z" fill="#5e331c" stroke={INK} strokeWidth="2.2" />
+      <path d="M0,960 L720,960 L720,1280 L0,1280 Z" fill="#180b07" />
+      <line x1="0" y1="886" x2={EPICS_W} y2="886" stroke="#f5c86b" strokeWidth="2.4" opacity="0.55" />
+      {children}
+    </svg>
+    <div style={{ position: "absolute", inset: 0, pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 44%, rgba(16,6,3,0.5) 100%)" }} />
+  </div>
+);
