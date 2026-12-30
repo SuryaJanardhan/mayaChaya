@@ -115,7 +115,14 @@ const SetRenderer: React.FC<{ set: EpicSetId; children: React.ReactNode }> = ({ 
   }
 };
 
-const CROSSFADE_FRAMES = 26;
+const CROSSFADE_FRAMES = 42;
+
+const smootherstep = (u: number): number => {
+  const c = Math.max(0, Math.min(1, u));
+  return c * c * c * (c * (c * 6 - 15) + 10);
+};
+
+const lerp = (a: number, b: number, t: number): number => a + (b - a) * t;
 
 const BeatLayer: React.FC<{
   beat: EpicBeat;
@@ -242,27 +249,38 @@ export const EpicShortEngine: React.FC<{ story: EpicStoryTiming }> = ({ story })
     ? Math.min(words.length - 1, Math.floor((localFrame / spokenDur) * words.length))
     : -1;
 
-  // Smoothstep cross-dissolve progress (no fade-to-black dip; prevBeat holds underneath)
-  const rawXfade =
+  // Smootherstep cross-dissolve progress (no fade-to-black dip; prevBeat holds underneath)
+  const xfade =
     prevBeat !== null
-      ? Math.max(0, Math.min(1, (frame - beat.startFrame) / CROSSFADE_FRAMES))
+      ? smootherstep((frame - beat.startFrame) / CROSSFADE_FRAMES)
       : 1;
-  const xfade = rawXfade * rawXfade * (3 - 2 * rawXfade);
 
-  // Continuous unbroken cinematic camera drift + optional per-beat camera framing
+  // Continuous liquid camera glide — smoothly blends from prevBeat's end framing into beat's framing
+  // so there is ZERO single-frame zoom/origin/pan snap on scene swaps.
   const beatDur = Math.max(1, beat.endFrame - beat.startFrame);
-  const beatProg = Math.max(0, Math.min(1, localFrame / beatDur));
-  const beatEase = beatProg * beatProg * (3 - 2 * beatProg);
+  const beatEase = smootherstep(localFrame / beatDur);
   const globalZoom = interpolate(frame, [0, story.durationInFrames], [1.0, 1.055], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
   const globalPanY = Math.sin(t * 0.42) * 3.0;
-  const camZoom = beat.camera?.zoom ?? 1.0;
-  const camOriginX = beat.camera?.originX ?? 50;
-  const camOriginY = beat.camera?.originY ?? 58;
-  const camPanX = (beat.camera?.panX ?? 0) * beatEase;
-  const camPanY = (beat.camera?.panY ?? 0) * beatEase;
+  const prevZoom = prevBeat?.camera?.zoom ?? 1.0;
+  const prevOriginX = prevBeat?.camera?.originX ?? 50;
+  const prevOriginY = prevBeat?.camera?.originY ?? 58;
+  const prevPanX = prevBeat?.camera?.panX ?? 0;
+  const prevPanY = prevBeat?.camera?.panY ?? 0;
+  const targetZoom = beat.camera?.zoom ?? 1.0;
+  const targetOriginX = beat.camera?.originX ?? 50;
+  const targetOriginY = beat.camera?.originY ?? 58;
+  const camZoom = prevBeat ? lerp(prevZoom, targetZoom, xfade) : targetZoom;
+  const camOriginX = prevBeat ? lerp(prevOriginX, targetOriginX, xfade) : targetOriginX;
+  const camOriginY = prevBeat ? lerp(prevOriginY, targetOriginY, xfade) : targetOriginY;
+  const camPanX = prevBeat
+    ? lerp(prevPanX, (beat.camera?.panX ?? 0) * beatEase, xfade)
+    : (beat.camera?.panX ?? 0) * beatEase;
+  const camPanY = prevBeat
+    ? lerp(prevPanY, (beat.camera?.panY ?? 0) * beatEase, xfade)
+    : (beat.camera?.panY ?? 0) * beatEase;
   const shake = computeVfxShake(beat.vfx, localFrame, t);
 
   const masterFade = interpolate(
