@@ -2,8 +2,8 @@
   "title": "The Two Drops of Rain",
   "subtitle": "Untold Puranas",
   "fps": 30,
-  "durationS": 31.732,
-  "durationInFrames": 952,
+  "durationS": 26.509,
+  "durationInFrames": 795,
   "audioFile": "assets/epic-short-96.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 4.939,
+      "endS": 5.352,
       "startFrame": 18,
-      "spokenEndFrame": 148,
-      "endFrame": 165,
+      "spokenEndFrame": 161,
+      "endFrame": 184,
       "puppets": [
         {
           "preset": "sage_elder",
@@ -55,11 +55,11 @@
       "text": "Every king sighed. Just one more battle. Just one more vault of gold.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 5.499,
-      "endS": 15.367,
-      "startFrame": 165,
-      "spokenEndFrame": 461,
-      "endFrame": 478,
+      "startS": 6.132,
+      "endS": 11.635,
+      "startFrame": 184,
+      "spokenEndFrame": 349,
+      "endFrame": 372,
       "puppets": [
         {
           "preset": "sage_elder",
@@ -97,11 +97,11 @@
       "text": "Then Narada passed a smiling farmer sharing half his simple meal with a hungry bird.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 15.927,
-      "endS": 20.354,
-      "startFrame": 478,
-      "spokenEndFrame": 611,
-      "endFrame": 627,
+      "startS": 12.415,
+      "endS": 17.278,
+      "startFrame": 372,
+      "spokenEndFrame": 518,
+      "endFrame": 542,
       "puppets": [
         {
           "preset": "sage_elder",
@@ -138,11 +138,11 @@
       "text": "What more do you wish for? Narada asked.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 20.914,
-      "endS": 25.711,
-      "startFrame": 627,
-      "spokenEndFrame": 771,
-      "endFrame": 788,
+      "startS": 18.058,
+      "endS": 20.267,
+      "startFrame": 542,
+      "spokenEndFrame": 608,
+      "endFrame": 631,
       "puppets": [
         {
           "preset": "sage_elder",
@@ -179,11 +179,11 @@
       "text": "Nothing at all, the farmer laughed. I already have enough to share.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 26.271,
-      "endS": 29.932,
-      "startFrame": 788,
-      "spokenEndFrame": 898,
-      "endFrame": 952,
+      "startS": 21.047,
+      "endS": 24.709,
+      "startFrame": 631,
+      "spokenEndFrame": 741,
+      "endFrame": 795,
       "puppets": [
         {
           "preset": "sage_elder",

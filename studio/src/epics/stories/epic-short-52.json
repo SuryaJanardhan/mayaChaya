@@ -2,8 +2,8 @@
   "title": "The Crow That Tested Rama",
   "subtitle": "Untold Ramayana",
   "fps": 30,
-  "durationS": 24.681,
-  "durationInFrames": 740,
+  "durationS": 25.298,
+  "durationInFrames": 759,
   "audioFile": "assets/epic-short-52.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 5.816,
+      "endS": 5.643,
       "startFrame": 18,
-      "spokenEndFrame": 174,
-      "endFrame": 191,
+      "spokenEndFrame": 169,
+      "endFrame": 193,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -55,11 +55,11 @@
       "text": "Seeing a drop of blood, Rama did not reach for his golden quiver.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 6.376,
-      "endS": 9.613,
-      "startFrame": 191,
-      "spokenEndFrame": 288,
-      "endFrame": 305,
+      "startS": 6.423,
+      "endS": 9.796,
+      "startFrame": 193,
+      "spokenEndFrame": 294,
+      "endFrame": 317,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -97,11 +97,11 @@
       "text": "He simply plucked one tiny blade of grass and whispered a mantra.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 10.173,
-      "endS": 14.244,
-      "startFrame": 305,
-      "spokenEndFrame": 427,
-      "endFrame": 444,
+      "startS": 10.576,
+      "endS": 13.85,
+      "startFrame": 317,
+      "spokenEndFrame": 416,
+      "endFrame": 439,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -138,11 +138,11 @@
       "text": "The blade chased the crow across three worlds until no god dared shelter him.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 14.804,
-      "endS": 19.484,
-      "startFrame": 444,
-      "spokenEndFrame": 585,
-      "endFrame": 601,
+      "startS": 14.63,
+      "endS": 19.212,
+      "startFrame": 439,
+      "spokenEndFrame": 576,
+      "endFrame": 600,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -179,11 +179,11 @@
       "text": "Only when he fell at Rama's feet did mercy spare his life.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 20.044,
-      "endS": 22.881,
-      "startFrame": 601,
-      "spokenEndFrame": 686,
-      "endFrame": 740,
+      "startS": 19.992,
+      "endS": 23.498,
+      "startFrame": 600,
+      "spokenEndFrame": 705,
+      "endFrame": 759,
       "puppets": [
         {
           "preset": "royal_blue_archer",

@@ -2,8 +2,8 @@
   "title": "The Mountain That Learned to Bow",
   "subtitle": "Untold Puranas",
   "fps": 30,
-  "durationS": 29.605,
-  "durationInFrames": 888,
+  "durationS": 29.19,
+  "durationInFrames": 876,
   "audioFile": "assets/epic-short-94.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 4.485,
+      "endS": 5.307,
       "startFrame": 18,
-      "spokenEndFrame": 135,
-      "endFrame": 151,
+      "spokenEndFrame": 159,
+      "endFrame": 183,
       "puppets": [
         {
           "preset": "sage_elder",
@@ -55,11 +55,11 @@
       "text": "The whole earth shivered in shadow, yet no army could shrink solid rock.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 5.045,
-      "endS": 8.909,
-      "startFrame": 151,
-      "spokenEndFrame": 267,
-      "endFrame": 284,
+      "startS": 6.087,
+      "endS": 10.362,
+      "startFrame": 183,
+      "spokenEndFrame": 311,
+      "endFrame": 334,
       "puppets": [
         {
           "preset": "sage_elder",
@@ -97,11 +97,11 @@
       "text": "Then calm sage Agastya walked up to the mountain's foot.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 9.469,
-      "endS": 13.621,
-      "startFrame": 284,
-      "spokenEndFrame": 409,
-      "endFrame": 425,
+      "startS": 11.142,
+      "endS": 13.846,
+      "startFrame": 334,
+      "spokenEndFrame": 415,
+      "endFrame": 439,
       "puppets": [
         {
           "preset": "sage_elder",
@@ -138,11 +138,11 @@
       "text": "The moment Vindhya bowed low in respect, the sage smiled. Stay bowed until I return.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 14.181,
-      "endS": 23.387,
-      "startFrame": 425,
-      "spokenEndFrame": 702,
-      "endFrame": 718,
+      "startS": 14.626,
+      "endS": 20.202,
+      "startFrame": 439,
+      "spokenEndFrame": 606,
+      "endFrame": 629,
       "puppets": [
         {
           "preset": "sage_elder",
@@ -179,11 +179,11 @@
       "text": "Agastya stayed peacefully in the south—so sunlight still shines over India today.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 23.947,
-      "endS": 27.805,
-      "startFrame": 718,
-      "spokenEndFrame": 834,
-      "endFrame": 888,
+      "startS": 20.982,
+      "endS": 27.39,
+      "startFrame": 629,
+      "spokenEndFrame": 822,
+      "endFrame": 876,
       "puppets": [
         {
           "preset": "sage_elder",

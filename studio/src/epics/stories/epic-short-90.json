@@ -2,8 +2,8 @@
   "title": "The Pearl Inside the Lotus",
   "subtitle": "Untold Puranas",
   "fps": 30,
-  "durationS": 24.558,
-  "durationInFrames": 737,
+  "durationS": 27.904,
+  "durationInFrames": 837,
   "audioFile": "assets/epic-short-90.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 5.132,
+      "endS": 6.807,
       "startFrame": 18,
-      "spokenEndFrame": 154,
-      "endFrame": 171,
+      "spokenEndFrame": 204,
+      "endFrame": 228,
       "puppets": [
         {
           "preset": "woman_grace",
@@ -55,11 +55,11 @@
       "text": "When sunrise touches the lake, it opens wide with spotless golden light.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 5.692,
-      "endS": 9.395,
-      "startFrame": 171,
-      "spokenEndFrame": 282,
-      "endFrame": 299,
+      "startS": 7.587,
+      "endS": 11.634,
+      "startFrame": 228,
+      "spokenEndFrame": 349,
+      "endFrame": 372,
       "puppets": [
         {
           "preset": "woman_grace",
@@ -97,11 +97,11 @@
       "text": "Goddess Lakshmi chose that flower as her throne for one quiet lesson.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 9.955,
-      "endS": 13.528,
-      "startFrame": 299,
-      "spokenEndFrame": 406,
-      "endFrame": 423,
+      "startS": 12.414,
+      "endS": 16.774,
+      "startFrame": 372,
+      "spokenEndFrame": 503,
+      "endFrame": 527,
       "puppets": [
         {
           "preset": "woman_grace",
@@ -138,11 +138,11 @@
       "text": "Stay kind, stay clear, and never let the mess around you stain your heart.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 14.088,
-      "endS": 18.752,
-      "startFrame": 423,
-      "spokenEndFrame": 563,
-      "endFrame": 579,
+      "startS": 17.554,
+      "endS": 21.872,
+      "startFrame": 527,
+      "spokenEndFrame": 656,
+      "endFrame": 680,
       "puppets": [
         {
           "preset": "woman_grace",
@@ -179,11 +179,11 @@
       "text": "Grace doesn't run from hard places; it blooms right inside them.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 19.312,
-      "endS": 22.758,
-      "startFrame": 579,
-      "spokenEndFrame": 683,
-      "endFrame": 737,
+      "startS": 22.652,
+      "endS": 26.104,
+      "startFrame": 680,
+      "spokenEndFrame": 783,
+      "endFrame": 837,
       "puppets": [
         {
           "preset": "woman_grace",

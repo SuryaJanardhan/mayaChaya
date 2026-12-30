@@ -2,8 +2,8 @@
   "title": "The Demon Who Asked Rama to Smile",
   "subtitle": "Untold Ramayana",
   "fps": 30,
-  "durationS": 26.623,
-  "durationInFrames": 799,
+  "durationS": 28.516,
+  "durationInFrames": 855,
   "audioFile": "assets/epic-short-54.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 6.824,
+      "endS": 6.12,
       "startFrame": 18,
-      "spokenEndFrame": 205,
-      "endFrame": 222,
+      "spokenEndFrame": 184,
+      "endFrame": 207,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -55,11 +55,11 @@
       "text": "Yet when Rama approached, the giant didn't roar. He cried out in relief.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 7.384,
-      "endS": 11.456,
-      "startFrame": 222,
-      "spokenEndFrame": 344,
-      "endFrame": 360,
+      "startS": 6.9,
+      "endS": 11.271,
+      "startFrame": 207,
+      "spokenEndFrame": 338,
+      "endFrame": 362,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -97,11 +97,11 @@
       "text": "Long ago, a curse trapped my gentle soul inside this broken body, he said.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 12.016,
-      "endS": 15.665,
-      "startFrame": 360,
-      "spokenEndFrame": 470,
-      "endFrame": 487,
+      "startS": 12.051,
+      "endS": 16.928,
+      "startFrame": 362,
+      "spokenEndFrame": 508,
+      "endFrame": 531,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -139,11 +139,11 @@
       "text": "Only the hands of Rama could ever set me free.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 16.225,
-      "endS": 19.041,
-      "startFrame": 487,
-      "spokenEndFrame": 571,
-      "endFrame": 588,
+      "startS": 17.708,
+      "endS": 20.147,
+      "startFrame": 531,
+      "spokenEndFrame": 604,
+      "endFrame": 628,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -180,11 +180,11 @@
       "text": "When Rama honored him with fire, a radiant celestial spirit bowed and pointed the way to Sita.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 19.601,
-      "endS": 24.823,
-      "startFrame": 588,
-      "spokenEndFrame": 745,
-      "endFrame": 799,
+      "startS": 20.927,
+      "endS": 26.716,
+      "startFrame": 628,
+      "spokenEndFrame": 801,
+      "endFrame": 855,
       "puppets": [
         {
           "preset": "royal_blue_archer",

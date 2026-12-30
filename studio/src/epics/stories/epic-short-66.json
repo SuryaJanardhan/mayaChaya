@@ -2,8 +2,8 @@
   "title": "The Song of Two Little Princes",
   "subtitle": "Untold Ramayana",
   "fps": 30,
-  "durationS": 27.75,
-  "durationInFrames": 832,
+  "durationS": 27.547,
+  "durationInFrames": 826,
   "audioFile": "assets/epic-short-66.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 8.84,
+      "endS": 5.449,
       "startFrame": 18,
-      "spokenEndFrame": 265,
-      "endFrame": 282,
+      "spokenEndFrame": 163,
+      "endFrame": 187,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -55,11 +55,11 @@
       "text": "Their voices rang pure as they sang the Ramayana from beginning to end.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 9.4,
-      "endS": 12.925,
-      "startFrame": 282,
-      "spokenEndFrame": 388,
-      "endFrame": 405,
+      "startS": 6.229,
+      "endS": 10.721,
+      "startFrame": 187,
+      "spokenEndFrame": 322,
+      "endFrame": 345,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -97,11 +97,11 @@
       "text": "The great king sat frozen on his throne as tears slid quietly down his cheeks.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 13.485,
-      "endS": 17.218,
-      "startFrame": 405,
-      "spokenEndFrame": 517,
-      "endFrame": 533,
+      "startS": 11.501,
+      "endS": 15.298,
+      "startFrame": 345,
+      "spokenEndFrame": 459,
+      "endFrame": 482,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -138,11 +138,11 @@
       "text": "Everyone felt the secret hanging in the air—Lava and Kusha carried Rama's own eyes.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 17.778,
-      "endS": 22.368,
-      "startFrame": 533,
-      "spokenEndFrame": 671,
-      "endFrame": 688,
+      "startS": 16.078,
+      "endS": 21.124,
+      "startFrame": 482,
+      "spokenEndFrame": 634,
+      "endFrame": 657,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -179,11 +179,11 @@
       "text": "A story meant to teach the world brought a family face to face.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 22.928,
-      "endS": 25.95,
-      "startFrame": 688,
-      "spokenEndFrame": 778,
-      "endFrame": 832,
+      "startS": 21.904,
+      "endS": 25.747,
+      "startFrame": 657,
+      "spokenEndFrame": 772,
+      "endFrame": 826,
       "puppets": [
         {
           "preset": "royal_blue_archer",

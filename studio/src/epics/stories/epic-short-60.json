@@ -2,8 +2,8 @@
   "title": "The Last Gift of a Dying King",
   "subtitle": "Untold Ramayana",
   "fps": 30,
-  "durationS": 24.191,
-  "durationInFrames": 726,
+  "durationS": 28.847,
+  "durationInFrames": 865,
   "audioFile": "assets/epic-short-60.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 5.09,
+      "endS": 6.502,
       "startFrame": 18,
-      "spokenEndFrame": 153,
-      "endFrame": 170,
+      "spokenEndFrame": 195,
+      "endFrame": 218,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -55,11 +55,11 @@
       "text": "He thought it was a deer—but it was Shravana, carrying water to his blind parents.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 5.65,
-      "endS": 10.223,
-      "startFrame": 170,
-      "spokenEndFrame": 307,
-      "endFrame": 323,
+      "startS": 7.282,
+      "endS": 11.869,
+      "startFrame": 218,
+      "spokenEndFrame": 356,
+      "endFrame": 379,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -97,11 +97,11 @@
       "text": "With broken hearts, the parents whispered, One day you will also die longing for your son.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 10.783,
-      "endS": 14.839,
-      "startFrame": 323,
-      "spokenEndFrame": 445,
-      "endFrame": 462,
+      "startS": 12.649,
+      "endS": 18.534,
+      "startFrame": 379,
+      "spokenEndFrame": 556,
+      "endFrame": 579,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -138,11 +138,11 @@
       "text": "Years later, as Rama left for the forest, the old king finally understood.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 15.399,
-      "endS": 19.196,
-      "startFrame": 462,
-      "spokenEndFrame": 576,
-      "endFrame": 593,
+      "startS": 19.314,
+      "endS": 24.191,
+      "startFrame": 579,
+      "spokenEndFrame": 726,
+      "endFrame": 749,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -179,11 +179,11 @@
       "text": "No crown is higher than the law of karma.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 19.756,
-      "endS": 22.391,
-      "startFrame": 593,
-      "spokenEndFrame": 672,
-      "endFrame": 726,
+      "startS": 24.971,
+      "endS": 27.047,
+      "startFrame": 749,
+      "spokenEndFrame": 811,
+      "endFrame": 865,
       "puppets": [
         {
           "preset": "royal_blue_archer",

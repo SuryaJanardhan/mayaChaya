@@ -2,8 +2,8 @@
   "title": "The Final Walk Through the Snow",
   "subtitle": "Untold Mahabharata",
   "fps": 30,
-  "durationS": 23.396,
-  "durationInFrames": 702,
+  "durationS": 27.101,
+  "durationInFrames": 813,
   "audioFile": "assets/epic-short-86.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 4.935,
+      "endS": 5.608,
       "startFrame": 18,
-      "spokenEndFrame": 148,
-      "endFrame": 165,
+      "spokenEndFrame": 168,
+      "endFrame": 192,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -55,11 +55,11 @@
       "text": "Along the high ridge, each slipped into the mist as their last small flaw surfaced.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 5.495,
-      "endS": 9.094,
-      "startFrame": 165,
-      "spokenEndFrame": 273,
-      "endFrame": 290,
+      "startS": 6.388,
+      "endS": 11.094,
+      "startFrame": 192,
+      "spokenEndFrame": 333,
+      "endFrame": 356,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -97,11 +97,11 @@
       "text": "Only Yudhishthira kept climbing, calm and humble beside a loyal stray dog.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 9.654,
-      "endS": 13.335,
-      "startFrame": 290,
-      "spokenEndFrame": 400,
-      "endFrame": 417,
+      "startS": 11.874,
+      "endS": 16.412,
+      "startFrame": 356,
+      "spokenEndFrame": 492,
+      "endFrame": 516,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -138,11 +138,11 @@
       "text": "He realized even kings carry nothing upward except their own truth.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 13.895,
-      "endS": 17.422,
-      "startFrame": 417,
-      "spokenEndFrame": 523,
-      "endFrame": 539,
+      "startS": 17.192,
+      "endS": 21.004,
+      "startFrame": 516,
+      "spokenEndFrame": 630,
+      "endFrame": 654,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -179,11 +179,11 @@
       "text": "Lightness of heart is the only passport at the gates of peace.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 17.982,
-      "endS": 21.596,
-      "startFrame": 539,
-      "spokenEndFrame": 648,
-      "endFrame": 702,
+      "startS": 21.784,
+      "endS": 25.301,
+      "startFrame": 654,
+      "spokenEndFrame": 759,
+      "endFrame": 813,
       "puppets": [
         {
           "preset": "prince_tan",

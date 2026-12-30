@@ -2,8 +2,8 @@
   "title": "The Mother Who Saved Her Step-Son's Name",
   "subtitle": "Untold Ramayana",
   "fps": 30,
-  "durationS": 33.11,
-  "durationInFrames": 993,
+  "durationS": 26.618,
+  "durationInFrames": 799,
   "audioFile": "assets/epic-short-63.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 5.349,
+      "endS": 5.419,
       "startFrame": 18,
-      "spokenEndFrame": 160,
-      "endFrame": 177,
+      "spokenEndFrame": 163,
+      "endFrame": 186,
       "puppets": [
         {
           "preset": "woman_grace",
@@ -55,11 +55,11 @@
       "text": "Everyone bowed to Kausalya first—but Rama walked straight to Kaikeyi's room.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 5.909,
-      "endS": 9.349,
-      "startFrame": 177,
-      "spokenEndFrame": 280,
-      "endFrame": 297,
+      "startS": 6.199,
+      "endS": 10.546,
+      "startFrame": 186,
+      "spokenEndFrame": 316,
+      "endFrame": 340,
       "puppets": [
         {
           "preset": "woman_grace",
@@ -97,11 +97,11 @@
       "text": "Why do you honor the woman who sent you away? asked a stunned courtier.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 9.909,
-      "endS": 15.624,
-      "startFrame": 297,
-      "spokenEndFrame": 469,
-      "endFrame": 486,
+      "startS": 11.326,
+      "endS": 15.062,
+      "startFrame": 340,
+      "spokenEndFrame": 452,
+      "endFrame": 475,
       "puppets": [
         {
           "preset": "woman_grace",
@@ -139,11 +139,11 @@
       "text": "Rama smiled gently. She never wanted to hurt me. She only carried the weight of a promise.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 16.184,
-      "endS": 27.526,
-      "startFrame": 486,
-      "spokenEndFrame": 826,
-      "endFrame": 843,
+      "startS": 15.842,
+      "endS": 21.235,
+      "startFrame": 475,
+      "spokenEndFrame": 637,
+      "endFrame": 660,
       "puppets": [
         {
           "preset": "woman_grace",
@@ -180,11 +180,11 @@
       "text": "Forgiveness healed a kingdom faster than any sword.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 28.086,
-      "endS": 31.31,
-      "startFrame": 843,
-      "spokenEndFrame": 939,
-      "endFrame": 993,
+      "startS": 22.015,
+      "endS": 24.818,
+      "startFrame": 660,
+      "spokenEndFrame": 745,
+      "endFrame": 799,
       "puppets": [
         {
           "preset": "woman_grace",

@@ -2,8 +2,8 @@
   "title": "The Blindfolded Queen's Only Regret",
   "subtitle": "Untold Mahabharata",
   "fps": 30,
-  "durationS": 24.943,
-  "durationInFrames": 748,
+  "durationS": 30.403,
+  "durationInFrames": 912,
   "audioFile": "assets/epic-short-72.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 3.919,
+      "endS": 5.11,
       "startFrame": 18,
-      "spokenEndFrame": 118,
-      "endFrame": 134,
+      "spokenEndFrame": 153,
+      "endFrame": 177,
       "puppets": [
         {
           "preset": "woman_grace",
@@ -55,11 +55,11 @@
       "text": "Before the final duel, she told Duryodhana, Come before me tonight without clothes, and my gaze will make you diamond-hard.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 4.479,
-      "endS": 9.563,
-      "startFrame": 134,
-      "spokenEndFrame": 287,
-      "endFrame": 304,
+      "startS": 5.89,
+      "endS": 13.567,
+      "startFrame": 177,
+      "spokenEndFrame": 407,
+      "endFrame": 430,
       "puppets": [
         {
           "preset": "woman_grace",
@@ -97,11 +97,11 @@
       "text": "On his way, Krishna teased him gently for walking bare before his own mother.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 10.123,
-      "endS": 15.299,
-      "startFrame": 304,
-      "spokenEndFrame": 459,
-      "endFrame": 476,
+      "startS": 14.347,
+      "endS": 18.89,
+      "startFrame": 430,
+      "spokenEndFrame": 567,
+      "endFrame": 590,
       "puppets": [
         {
           "preset": "woman_grace",
@@ -138,11 +138,11 @@
       "text": "Shy and hurried, Duryodhana wrapped a cloth around his waist.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 15.859,
-      "endS": 18.666,
-      "startFrame": 476,
-      "spokenEndFrame": 560,
-      "endFrame": 577,
+      "startS": 19.67,
+      "endS": 23.191,
+      "startFrame": 590,
+      "spokenEndFrame": 696,
+      "endFrame": 719,
       "puppets": [
         {
           "preset": "woman_grace",
@@ -179,11 +179,11 @@
       "text": "One glance hardened his whole body—except the single spot that sealed his fate.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 19.226,
-      "endS": 23.143,
-      "startFrame": 577,
-      "spokenEndFrame": 694,
-      "endFrame": 748,
+      "startS": 23.971,
+      "endS": 28.603,
+      "startFrame": 719,
+      "spokenEndFrame": 858,
+      "endFrame": 912,
       "puppets": [
         {
           "preset": "woman_grace",

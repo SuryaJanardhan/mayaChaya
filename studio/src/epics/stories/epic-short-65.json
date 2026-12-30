@@ -2,8 +2,8 @@
   "title": "The Chariot With No Wheels",
   "subtitle": "Untold Ramayana",
   "fps": 30,
-  "durationS": 27.628,
-  "durationInFrames": 829,
+  "durationS": 29.425,
+  "durationInFrames": 883,
   "audioFile": "assets/epic-short-65.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 5.288,
+      "endS": 5.133,
       "startFrame": 18,
-      "spokenEndFrame": 159,
-      "endFrame": 175,
+      "spokenEndFrame": 154,
+      "endFrame": 177,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -55,11 +55,11 @@
       "text": "Rama stood calmly on the bare ground with not even sandals on his feet.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 5.848,
-      "endS": 9.186,
-      "startFrame": 175,
-      "spokenEndFrame": 276,
-      "endFrame": 292,
+      "startS": 5.913,
+      "endS": 9.326,
+      "startFrame": 177,
+      "spokenEndFrame": 280,
+      "endFrame": 303,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -97,11 +97,11 @@
       "text": "Vibhishana worried aloud. How can you fight a king so high above you?",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 9.746,
-      "endS": 13.144,
-      "startFrame": 292,
-      "spokenEndFrame": 394,
-      "endFrame": 411,
+      "startS": 10.106,
+      "endS": 16.002,
+      "startFrame": 303,
+      "spokenEndFrame": 480,
+      "endFrame": 503,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -139,11 +139,11 @@
       "text": "Rama smiled. My chariot runs on truth and patience. Courage is its horse, and mercy its reins.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 13.704,
-      "endS": 21.848,
-      "startFrame": 411,
-      "spokenEndFrame": 655,
-      "endFrame": 672,
+      "startS": 16.782,
+      "endS": 23.361,
+      "startFrame": 503,
+      "spokenEndFrame": 701,
+      "endFrame": 724,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -180,11 +180,11 @@
       "text": "With one quiet arrow of dharma, the towering arrogance fell.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 22.408,
-      "endS": 25.828,
-      "startFrame": 672,
-      "spokenEndFrame": 775,
-      "endFrame": 829,
+      "startS": 24.141,
+      "endS": 27.625,
+      "startFrame": 724,
+      "spokenEndFrame": 829,
+      "endFrame": 883,
       "puppets": [
         {
           "preset": "royal_blue_archer",

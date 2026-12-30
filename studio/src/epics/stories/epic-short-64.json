@@ -2,8 +2,8 @@
   "title": "The Monkey Who Refused a Throne",
   "subtitle": "Untold Ramayana",
   "fps": 30,
-  "durationS": 23.011,
-  "durationInFrames": 690,
+  "durationS": 27.376,
+  "durationInFrames": 821,
   "audioFile": "assets/epic-short-64.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 5.006,
+      "endS": 7.3,
       "startFrame": 18,
-      "spokenEndFrame": 150,
-      "endFrame": 167,
+      "spokenEndFrame": 219,
+      "endFrame": 242,
       "puppets": [
         {
           "preset": "guardian_gold",
@@ -55,11 +55,11 @@
       "text": "Hanuman knelt humbly, folding his palms over his chest.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 5.566,
-      "endS": 8.243,
-      "startFrame": 167,
-      "spokenEndFrame": 247,
-      "endFrame": 264,
+      "startS": 8.08,
+      "endS": 11.372,
+      "startFrame": 242,
+      "spokenEndFrame": 341,
+      "endFrame": 365,
       "puppets": [
         {
           "preset": "guardian_gold",
@@ -97,11 +97,11 @@
       "text": "I do not want crowns or jewels, Lord.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 8.803,
-      "endS": 10.997,
-      "startFrame": 264,
-      "spokenEndFrame": 330,
-      "endFrame": 347,
+      "startS": 12.152,
+      "endS": 14.358,
+      "startFrame": 365,
+      "spokenEndFrame": 431,
+      "endFrame": 454,
       "puppets": [
         {
           "preset": "guardian_gold",
@@ -139,11 +139,11 @@
       "text": "Let me stay in this world as long as your story is told, just to hear your name.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 11.557,
-      "endS": 14.482,
-      "startFrame": 347,
-      "spokenEndFrame": 434,
-      "endFrame": 451,
+      "startS": 15.138,
+      "endS": 19.066,
+      "startFrame": 454,
+      "spokenEndFrame": 572,
+      "endFrame": 595,
       "puppets": [
         {
           "preset": "guardian_gold",
@@ -180,11 +180,11 @@
       "text": "Rama embraced him tightly. As long as the sun rises, your devotion will never fade.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 15.042,
-      "endS": 21.211,
-      "startFrame": 451,
-      "spokenEndFrame": 636,
-      "endFrame": 690,
+      "startS": 19.846,
+      "endS": 25.576,
+      "startFrame": 595,
+      "spokenEndFrame": 767,
+      "endFrame": 821,
       "puppets": [
         {
           "preset": "guardian_gold",

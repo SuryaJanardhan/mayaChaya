@@ -2,8 +2,8 @@
   "title": "The Little Boy Who Guarded Shiva's Door",
   "subtitle": "Untold Puranas",
   "fps": 30,
-  "durationS": 23.585,
-  "durationInFrames": 708,
+  "durationS": 27.668,
+  "durationInFrames": 830,
   "audioFile": "assets/epic-short-97.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 6.033,
+      "endS": 6.446,
       "startFrame": 18,
-      "spokenEndFrame": 181,
-      "endFrame": 198,
+      "spokenEndFrame": 193,
+      "endFrame": 217,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -55,11 +55,11 @@
       "text": "Minutes later, mighty Shiva returned home and tried to walk straight inside.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 6.593,
-      "endS": 9.55,
-      "startFrame": 198,
-      "spokenEndFrame": 286,
-      "endFrame": 303,
+      "startS": 7.226,
+      "endS": 11.693,
+      "startFrame": 217,
+      "spokenEndFrame": 351,
+      "endFrame": 374,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -97,11 +97,11 @@
       "text": "The tiny guard crossed his arms and refused to budge even an inch.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 10.11,
-      "endS": 13.54,
-      "startFrame": 303,
-      "spokenEndFrame": 406,
-      "endFrame": 423,
+      "startS": 12.473,
+      "endS": 15.832,
+      "startFrame": 374,
+      "spokenEndFrame": 475,
+      "endFrame": 498,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -138,11 +138,11 @@
       "text": "His fearless loyalty amazed every god watching from the clouds.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 14.1,
-      "endS": 17.247,
-      "startFrame": 423,
-      "spokenEndFrame": 517,
-      "endFrame": 534,
+      "startS": 16.612,
+      "endS": 20.235,
+      "startFrame": 498,
+      "spokenEndFrame": 607,
+      "endFrame": 630,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -179,11 +179,11 @@
       "text": "Honored with the elephant head of wisdom, Ganesha became the first name prayed before every journey.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 17.807,
-      "endS": 21.785,
-      "startFrame": 534,
-      "spokenEndFrame": 654,
-      "endFrame": 708,
+      "startS": 21.015,
+      "endS": 25.868,
+      "startFrame": 630,
+      "spokenEndFrame": 776,
+      "endFrame": 830,
       "puppets": [
         {
           "preset": "prince_tan",

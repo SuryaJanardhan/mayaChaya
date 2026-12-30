@@ -13,7 +13,7 @@ Complete, secret-free context pack for any agent resuming **mayaChaya** (`https:
   - Renders (Cloud VM): `/home/antigravity/SuryaJanardhan/mayaChaya/studio/out/epic-short-{51..100}.mp4` (`1080×1920`, `30 fps`, CRF-16 HD, Chatterbox Multilingual CPU + layout v2, `ffmpeg -xerror` verified, `459.01 MiB` total)
   - Storage: private Supabase bucket `mayachaya-shorts-s2` (`public=False`, **`50/50`** uploaded, `MISSING=[]`)
   - Manifests: `studio/posts/051.json`..`100.json` (`ready_to_post: true`, `storage.bucket="mayachaya-shorts-s2"`, `storage.object_path="epic-short-<id>.mp4"`)
-  - **Active background job on Cloud VM:** Visual-only re-render (`--visual-only`, 0 TTS) of `#51–#100` to pick up caption fix `e9dc640` (*hide subtitle bar when `activeIndex < 0`*) and overwrite each file in `mayachaya-shorts-s2` (`x-upsert: true`). Log: `studio/out/rerender_51_100.log`.
+  - **Sheet 1-parity rebuild COMPLETE (2026-12-30):** `ALL_DONE rendered=50/50 uploaded=50/50` via [rebuild_sheet2_s1_audio.py](../studio/scripts/rebuild_sheet2_s1_audio.py) — exact Sheet 1 voice (`dreams-base-ref-24k.wav`), real PD bansuri (`bansuri-e-bass-pd.ogg`), caption fix `e9dc640`, `#51` title fixed to `THE GOLDEN BOW`, all overwritten in `mayachaya-shorts-s2` (`supa=200`). Sample `#51`: `30.38s` (`12.06 MiB`).
 
 ## 2. Live URLs & Hosting
 - **GitHub Pages dashboard:** `https://suryajanardhan.github.io/mayaChaya/` (`docs/index.html` + `docs/analytics/data.json`)

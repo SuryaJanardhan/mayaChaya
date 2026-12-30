@@ -2,8 +2,8 @@
   "title": "Why the Peacock Has Bright Feathers",
   "subtitle": "Untold Ramayana",
   "fps": 30,
-  "durationS": 22.417,
-  "durationInFrames": 673,
+  "durationS": 28.917,
+  "durationInFrames": 868,
   "audioFile": "assets/epic-short-53.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 4.118,
+      "endS": 4.881,
       "startFrame": 18,
-      "spokenEndFrame": 124,
-      "endFrame": 140,
+      "spokenEndFrame": 146,
+      "endFrame": 170,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -55,11 +55,11 @@
       "text": "High above, a gentle peacock had seen Ravana's golden chariot race south.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 4.678,
-      "endS": 8.394,
-      "startFrame": 140,
-      "spokenEndFrame": 252,
-      "endFrame": 269,
+      "startS": 5.661,
+      "endS": 10.93,
+      "startFrame": 170,
+      "spokenEndFrame": 328,
+      "endFrame": 351,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -97,11 +97,11 @@
       "text": "To mark the path for Rama, the bird dropped its brightest feathers along the forest floor.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 8.954,
-      "endS": 12.915,
-      "startFrame": 269,
-      "spokenEndFrame": 387,
-      "endFrame": 404,
+      "startS": 11.71,
+      "endS": 16.865,
+      "startFrame": 351,
+      "spokenEndFrame": 506,
+      "endFrame": 529,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -138,11 +138,11 @@
       "text": "Follow my colors, the peacock whispered before falling tired on the grass.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 13.475,
-      "endS": 16.538,
-      "startFrame": 404,
-      "spokenEndFrame": 496,
-      "endFrame": 513,
+      "startS": 17.645,
+      "endS": 21.844,
+      "startFrame": 529,
+      "spokenEndFrame": 655,
+      "endFrame": 679,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -179,11 +179,11 @@
       "text": "Rama blessed its wings with shimmering eyes of gold and blue that still shine today.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 17.098,
-      "endS": 20.617,
-      "startFrame": 513,
-      "spokenEndFrame": 619,
-      "endFrame": 673,
+      "startS": 22.624,
+      "endS": 27.117,
+      "startFrame": 679,
+      "spokenEndFrame": 814,
+      "endFrame": 868,
       "puppets": [
         {
           "preset": "royal_blue_archer",

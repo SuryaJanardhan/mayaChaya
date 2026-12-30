@@ -2,8 +2,8 @@
   "title": "The Goddess Born From Silent Light",
   "subtitle": "Untold Puranas",
   "fps": 30,
-  "durationS": 30.292,
-  "durationInFrames": 909,
+  "durationS": 26.972,
+  "durationInFrames": 809,
   "audioFile": "assets/epic-short-88.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 9.699,
+      "endS": 5.693,
       "startFrame": 18,
-      "spokenEndFrame": 291,
-      "endFrame": 308,
+      "spokenEndFrame": 171,
+      "endFrame": 194,
       "puppets": [
         {
           "preset": "woman_grace",
@@ -55,11 +55,11 @@
       "text": "Exhausted and humbled, the gods realized pride had kept them divided.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 10.259,
-      "endS": 15.241,
-      "startFrame": 308,
-      "spokenEndFrame": 457,
-      "endFrame": 474,
+      "startS": 6.473,
+      "endS": 10.918,
+      "startFrame": 194,
+      "spokenEndFrame": 328,
+      "endFrame": 351,
       "puppets": [
         {
           "preset": "woman_grace",
@@ -97,11 +97,11 @@
       "text": "So each poured a beam of pure golden light into one radiant center.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 15.801,
-      "endS": 18.808,
-      "startFrame": 474,
-      "spokenEndFrame": 564,
-      "endFrame": 581,
+      "startS": 11.698,
+      "endS": 15.615,
+      "startFrame": 351,
+      "spokenEndFrame": 468,
+      "endFrame": 492,
       "puppets": [
         {
           "preset": "woman_grace",
@@ -138,11 +138,11 @@
       "text": "From that quiet glow stepped Durga—calm, fearless, and shining bright.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 19.368,
-      "endS": 24.71,
-      "startFrame": 581,
-      "spokenEndFrame": 741,
-      "endFrame": 758,
+      "startS": 16.395,
+      "endS": 20.872,
+      "startFrame": 492,
+      "spokenEndFrame": 626,
+      "endFrame": 650,
       "puppets": [
         {
           "preset": "woman_grace",
@@ -179,11 +179,11 @@
       "text": "When courage unites, even the darkest storm loses its power.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 25.27,
-      "endS": 28.492,
-      "startFrame": 758,
-      "spokenEndFrame": 855,
-      "endFrame": 909,
+      "startS": 21.652,
+      "endS": 25.172,
+      "startFrame": 650,
+      "spokenEndFrame": 755,
+      "endFrame": 809,
       "puppets": [
         {
           "preset": "woman_grace",

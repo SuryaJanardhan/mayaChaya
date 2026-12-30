@@ -2,8 +2,8 @@
   "title": "The Ocean That Gave Birth to the Moon",
   "subtitle": "Untold Puranas",
   "fps": 30,
-  "durationS": 25.304,
-  "durationInFrames": 759,
+  "durationS": 29.304,
+  "durationInFrames": 879,
   "audioFile": "assets/epic-short-87.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 4.818,
+      "endS": 5.603,
       "startFrame": 18,
-      "spokenEndFrame": 145,
-      "endFrame": 161,
+      "spokenEndFrame": 168,
+      "endFrame": 191,
       "puppets": [
         {
           "preset": "divine_blue",
@@ -55,11 +55,11 @@
       "text": "They lifted Mount Mandara into the milky ocean and churned with a giant serpent rope.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 5.378,
-      "endS": 9.925,
-      "startFrame": 161,
-      "spokenEndFrame": 298,
-      "endFrame": 315,
+      "startS": 6.383,
+      "endS": 11.259,
+      "startFrame": 191,
+      "spokenEndFrame": 338,
+      "endFrame": 361,
       "puppets": [
         {
           "preset": "divine_blue",
@@ -97,11 +97,11 @@
       "text": "Out rose the shining moon, a glowing gem, and the gentle goddess of wealth.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 10.485,
-      "endS": 14.4,
-      "startFrame": 315,
-      "spokenEndFrame": 432,
-      "endFrame": 449,
+      "startS": 12.039,
+      "endS": 16.726,
+      "startFrame": 361,
+      "spokenEndFrame": 502,
+      "endFrame": 525,
       "puppets": [
         {
           "preset": "divine_blue",
@@ -138,11 +138,11 @@
       "text": "Before the sweet nectar came bitter poison—yet patience turned turmoil into grace.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 14.96,
-      "endS": 19.701,
-      "startFrame": 449,
-      "spokenEndFrame": 591,
-      "endFrame": 608,
+      "startS": 17.506,
+      "endS": 22.515,
+      "startFrame": 525,
+      "spokenEndFrame": 675,
+      "endFrame": 699,
       "puppets": [
         {
           "preset": "divine_blue",
@@ -179,11 +179,11 @@
       "text": "Life churns our storms the same way, pulling hidden strength to the surface.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 20.261,
-      "endS": 23.504,
-      "startFrame": 608,
-      "spokenEndFrame": 705,
-      "endFrame": 759,
+      "startS": 23.295,
+      "endS": 27.504,
+      "startFrame": 699,
+      "spokenEndFrame": 825,
+      "endFrame": 879,
       "puppets": [
         {
           "preset": "divine_blue",

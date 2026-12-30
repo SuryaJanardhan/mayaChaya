@@ -2,8 +2,8 @@
   "title": "The Sage Who Drank the Ocean",
   "subtitle": "Untold Puranas",
   "fps": 30,
-  "durationS": 25.595,
-  "durationInFrames": 768,
+  "durationS": 27.505,
+  "durationInFrames": 825,
   "audioFile": "assets/epic-short-89.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 4.474,
+      "endS": 5.133,
       "startFrame": 18,
-      "spokenEndFrame": 134,
-      "endFrame": 151,
+      "spokenEndFrame": 154,
+      "endFrame": 177,
       "puppets": [
         {
           "preset": "sage_elder",
@@ -55,11 +55,11 @@
       "text": "Gods stood helpless on the beach until short, gentle sage Agastya arrived.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 5.034,
-      "endS": 11.28,
-      "startFrame": 151,
-      "spokenEndFrame": 338,
-      "endFrame": 355,
+      "startS": 5.913,
+      "endS": 10.487,
+      "startFrame": 177,
+      "spokenEndFrame": 315,
+      "endFrame": 338,
       "puppets": [
         {
           "preset": "sage_elder",
@@ -97,11 +97,11 @@
       "text": "He cupped his simple palms together and smiled calmly at the roaring ocean.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 11.84,
-      "endS": 15.502,
-      "startFrame": 355,
+      "startS": 11.267,
+      "endS": 15.514,
+      "startFrame": 338,
       "spokenEndFrame": 465,
-      "endFrame": 482,
+      "endFrame": 489,
       "puppets": [
         {
           "preset": "sage_elder",
@@ -138,11 +138,11 @@
       "text": "In one quiet sip, he gathered the entire sea so truth could finally shine below.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 16.062,
-      "endS": 20.321,
-      "startFrame": 482,
-      "spokenEndFrame": 610,
-      "endFrame": 626,
+      "startS": 16.294,
+      "endS": 21.116,
+      "startFrame": 489,
+      "spokenEndFrame": 633,
+      "endFrame": 657,
       "puppets": [
         {
           "preset": "sage_elder",
@@ -179,11 +179,11 @@
       "text": "A steady spirit holds more strength than a thousand towering waves.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 20.881,
-      "endS": 23.795,
-      "startFrame": 626,
-      "spokenEndFrame": 714,
-      "endFrame": 768,
+      "startS": 21.896,
+      "endS": 25.705,
+      "startFrame": 657,
+      "spokenEndFrame": 771,
+      "endFrame": 825,
       "puppets": [
         {
           "preset": "sage_elder",

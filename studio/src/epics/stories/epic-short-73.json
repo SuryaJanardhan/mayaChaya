@@ -2,8 +2,8 @@
   "title": "The Prince Who Refused to Fight His Uncle",
   "subtitle": "Untold Mahabharata",
   "fps": 30,
-  "durationS": 29.145,
-  "durationInFrames": 874,
+  "durationS": 26.86,
+  "durationInFrames": 806,
   "audioFile": "assets/epic-short-73.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 4.009,
+      "endS": 4.187,
       "startFrame": 18,
-      "spokenEndFrame": 120,
-      "endFrame": 137,
+      "spokenEndFrame": 126,
+      "endFrame": 149,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -55,11 +55,11 @@
       "text": "Along the road, grand tents with cool water and warm meals welcomed his tired soldiers.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 4.569,
-      "endS": 9.539,
-      "startFrame": 137,
-      "spokenEndFrame": 286,
-      "endFrame": 303,
+      "startS": 4.967,
+      "endS": 10.051,
+      "startFrame": 149,
+      "spokenEndFrame": 302,
+      "endFrame": 325,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -97,11 +97,11 @@
       "text": "Shalya blessed his hosts—only to discover Duryodhana had secretly built every tent.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 10.099,
-      "endS": 16.7,
-      "startFrame": 303,
-      "spokenEndFrame": 501,
-      "endFrame": 518,
+      "startS": 10.831,
+      "endS": 16.192,
+      "startFrame": 325,
+      "spokenEndFrame": 486,
+      "endFrame": 509,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -138,11 +138,11 @@
       "text": "Bound by his word, Shalya sighed and agreed to fight on the opposite side.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 17.26,
-      "endS": 20.559,
-      "startFrame": 518,
-      "spokenEndFrame": 617,
-      "endFrame": 634,
+      "startS": 16.972,
+      "endS": 21.126,
+      "startFrame": 509,
+      "spokenEndFrame": 634,
+      "endFrame": 657,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -179,11 +179,11 @@
       "text": "Even pride knows how to disguise itself as hospitality.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 21.119,
-      "endS": 27.345,
-      "startFrame": 634,
-      "spokenEndFrame": 820,
-      "endFrame": 874,
+      "startS": 21.906,
+      "endS": 25.06,
+      "startFrame": 657,
+      "spokenEndFrame": 752,
+      "endFrame": 806,
       "puppets": [
         {
           "preset": "prince_tan",

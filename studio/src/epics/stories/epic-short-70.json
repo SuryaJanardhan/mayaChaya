@@ -2,8 +2,8 @@
   "title": "The Old Man Who Guarded a Lake",
   "subtitle": "Untold Mahabharata",
   "fps": 30,
-  "durationS": 25.825,
-  "durationInFrames": 775,
+  "durationS": 28.095,
+  "durationInFrames": 843,
   "audioFile": "assets/epic-short-70.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 5.563,
+      "endS": 5.413,
       "startFrame": 18,
-      "spokenEndFrame": 167,
-      "endFrame": 184,
+      "spokenEndFrame": 162,
+      "endFrame": 186,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -55,11 +55,11 @@
       "text": "Arjuna built a glittering roof of arrows above the burning trees, never missing a drop.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 6.123,
-      "endS": 9.936,
-      "startFrame": 184,
-      "spokenEndFrame": 298,
-      "endFrame": 315,
+      "startS": 6.193,
+      "endS": 10.604,
+      "startFrame": 186,
+      "spokenEndFrame": 318,
+      "endFrame": 342,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -97,11 +97,11 @@
       "text": "Not for anger—but to honor the sacred fire god's promise.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 10.496,
-      "endS": 13.458,
-      "startFrame": 315,
-      "spokenEndFrame": 404,
-      "endFrame": 421,
+      "startS": 11.384,
+      "endS": 14.788,
+      "startFrame": 342,
+      "spokenEndFrame": 444,
+      "endFrame": 467,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -138,11 +138,11 @@
       "text": "From that trial, Arjuna earned the mighty Gandiva bow that would echo across Kurukshetra.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 14.018,
-      "endS": 19.993,
-      "startFrame": 421,
-      "spokenEndFrame": 600,
-      "endFrame": 617,
+      "startS": 15.568,
+      "endS": 20.869,
+      "startFrame": 467,
+      "spokenEndFrame": 626,
+      "endFrame": 649,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -179,11 +179,11 @@
       "text": "Big moments never appear overnight; they are forged quietly in small tests.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 20.553,
-      "endS": 24.025,
-      "startFrame": 617,
-      "spokenEndFrame": 721,
-      "endFrame": 775,
+      "startS": 21.649,
+      "endS": 26.295,
+      "startFrame": 649,
+      "spokenEndFrame": 789,
+      "endFrame": 843,
       "puppets": [
         {
           "preset": "prince_tan",

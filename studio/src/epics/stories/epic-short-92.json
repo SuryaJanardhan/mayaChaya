@@ -2,8 +2,8 @@
   "title": "The Peacock That Rode the Wind",
   "subtitle": "Untold Puranas",
   "fps": 30,
-  "durationS": 23.73,
-  "durationInFrames": 712,
+  "durationS": 27.345,
+  "durationInFrames": 820,
   "audioFile": "assets/epic-short-92.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 4.794,
+      "endS": 5.466,
       "startFrame": 18,
-      "spokenEndFrame": 144,
-      "endFrame": 161,
+      "spokenEndFrame": 164,
+      "endFrame": 187,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -55,11 +55,11 @@
       "text": "Instead of ending his rival's life in fury, the young warrior paused with gentle eyes.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 5.354,
-      "endS": 9.672,
-      "startFrame": 161,
-      "spokenEndFrame": 290,
-      "endFrame": 307,
+      "startS": 6.246,
+      "endS": 11.178,
+      "startFrame": 187,
+      "spokenEndFrame": 335,
+      "endFrame": 359,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -97,11 +97,11 @@
       "text": "He lifted the trembling spirit and blessed him to serve beside light forever.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 10.232,
-      "endS": 13.601,
-      "startFrame": 307,
-      "spokenEndFrame": 408,
-      "endFrame": 425,
+      "startS": 11.958,
+      "endS": 16.128,
+      "startFrame": 359,
+      "spokenEndFrame": 484,
+      "endFrame": 507,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -138,11 +138,11 @@
       "text": "The demon turned into a bright peacock, carrying Kartikeya gracefully across the skies.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 14.161,
-      "endS": 18.574,
-      "startFrame": 425,
-      "spokenEndFrame": 557,
-      "endFrame": 574,
+      "startS": 16.908,
+      "endS": 21.406,
+      "startFrame": 507,
+      "spokenEndFrame": 642,
+      "endFrame": 666,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -179,11 +179,11 @@
       "text": "True victory heals the heart instead of just silencing the sword.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 19.134,
-      "endS": 21.93,
-      "startFrame": 574,
-      "spokenEndFrame": 658,
-      "endFrame": 712,
+      "startS": 22.186,
+      "endS": 25.545,
+      "startFrame": 666,
+      "spokenEndFrame": 766,
+      "endFrame": 820,
       "puppets": [
         {
           "preset": "prince_tan",

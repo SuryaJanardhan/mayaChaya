@@ -2,8 +2,8 @@
   "title": "The Golden Chariot of the Dawn",
   "subtitle": "Untold Mahabharata",
   "fps": 30,
-  "durationS": 24.256,
-  "durationInFrames": 728,
+  "durationS": 28.549,
+  "durationInFrames": 856,
   "audioFile": "assets/epic-short-81.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 4.483,
+      "endS": 5.905,
       "startFrame": 18,
-      "spokenEndFrame": 134,
-      "endFrame": 151,
+      "spokenEndFrame": 177,
+      "endFrame": 201,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -55,11 +55,11 @@
       "text": "No drums played. No soldiers cheered as Yudhishthira stepped down from his chariot.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 5.043,
-      "endS": 9.115,
-      "startFrame": 151,
-      "spokenEndFrame": 273,
-      "endFrame": 290,
+      "startS": 6.685,
+      "endS": 12.056,
+      "startFrame": 201,
+      "spokenEndFrame": 362,
+      "endFrame": 385,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -97,11 +97,11 @@
       "text": "He knelt on the cool sand, weeping for brothers, teachers, and sons now gone.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 9.675,
-      "endS": 13.053,
-      "startFrame": 290,
-      "spokenEndFrame": 392,
-      "endFrame": 408,
+      "startS": 12.836,
+      "endS": 17.082,
+      "startFrame": 385,
+      "spokenEndFrame": 512,
+      "endFrame": 536,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -138,11 +138,11 @@
       "text": "Victory without joy feels like the heaviest defeat, he whispered to Krishna.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 13.613,
-      "endS": 16.8,
-      "startFrame": 408,
-      "spokenEndFrame": 504,
-      "endFrame": 521,
+      "startS": 17.862,
+      "endS": 21.902,
+      "startFrame": 536,
+      "spokenEndFrame": 657,
+      "endFrame": 680,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -179,11 +179,11 @@
       "text": "Only then did Bhishma teach him how a broken kingdom learns to heal again.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 17.36,
-      "endS": 22.456,
-      "startFrame": 521,
-      "spokenEndFrame": 674,
-      "endFrame": 728,
+      "startS": 22.682,
+      "endS": 26.749,
+      "startFrame": 680,
+      "spokenEndFrame": 802,
+      "endFrame": 856,
       "puppets": [
         {
           "preset": "prince_tan",

@@ -2,8 +2,8 @@
   "title": "The Brother Who Refused to Kill His Elder",
   "subtitle": "Untold Mahabharata",
   "fps": 30,
-  "durationS": 23.262,
-  "durationInFrames": 698,
+  "durationS": 27.215,
+  "durationInFrames": 816,
   "audioFile": "assets/epic-short-80.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 6.232,
+      "endS": 6.322,
       "startFrame": 18,
-      "spokenEndFrame": 187,
-      "endFrame": 204,
+      "spokenEndFrame": 190,
+      "endFrame": 213,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -55,11 +55,11 @@
       "text": "Every single time, his bow lowered just before the fatal shot.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 6.792,
-      "endS": 9.644,
-      "startFrame": 204,
-      "spokenEndFrame": 289,
-      "endFrame": 306,
+      "startS": 7.102,
+      "endS": 11.807,
+      "startFrame": 213,
+      "spokenEndFrame": 354,
+      "endFrame": 378,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -97,11 +97,11 @@
       "text": "He remembered Kunti's quiet tears on the riverbank: Spare my sons.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 10.204,
-      "endS": 13.686,
-      "startFrame": 306,
-      "spokenEndFrame": 411,
-      "endFrame": 427,
+      "startS": 12.587,
+      "endS": 16.272,
+      "startFrame": 378,
+      "spokenEndFrame": 488,
+      "endFrame": 512,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -138,11 +138,11 @@
       "text": "Only when Arjuna rolled forward did Karna finally draw his full strength.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 14.246,
-      "endS": 17.521,
-      "startFrame": 427,
-      "spokenEndFrame": 526,
-      "endFrame": 542,
+      "startS": 17.052,
+      "endS": 20.936,
+      "startFrame": 512,
+      "spokenEndFrame": 628,
+      "endFrame": 651,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -179,11 +179,11 @@
       "text": "He kept his mother's promise with every heartbeat until the very end.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 18.081,
-      "endS": 21.462,
-      "startFrame": 542,
-      "spokenEndFrame": 644,
-      "endFrame": 698,
+      "startS": 21.716,
+      "endS": 25.415,
+      "startFrame": 651,
+      "spokenEndFrame": 762,
+      "endFrame": 816,
       "puppets": [
         {
           "preset": "prince_tan",

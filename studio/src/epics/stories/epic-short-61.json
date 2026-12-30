@@ -2,8 +2,8 @@
   "title": "The Three Promises Rama Never Broke",
   "subtitle": "Untold Ramayana",
   "fps": 30,
-  "durationS": 22.88,
-  "durationInFrames": 686,
+  "durationS": 26.796,
+  "durationInFrames": 804,
   "audioFile": "assets/epic-short-61.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 3.47,
+      "endS": 4.246,
       "startFrame": 18,
-      "spokenEndFrame": 104,
-      "endFrame": 121,
+      "spokenEndFrame": 127,
+      "endFrame": 151,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -55,11 +55,11 @@
       "text": "Suddenly Kaikeyi brought out two old promises Dasharatha once swore to keep.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 4.03,
-      "endS": 8.278,
-      "startFrame": 121,
-      "spokenEndFrame": 248,
-      "endFrame": 265,
+      "startS": 5.026,
+      "endS": 9.203,
+      "startFrame": 151,
+      "spokenEndFrame": 276,
+      "endFrame": 299,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -97,11 +97,11 @@
       "text": "Bharata wept and begged Rama to take the crown anyway.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 8.838,
-      "endS": 11.714,
-      "startFrame": 265,
-      "spokenEndFrame": 351,
-      "endFrame": 368,
+      "startS": 9.983,
+      "endS": 13.839,
+      "startFrame": 299,
+      "spokenEndFrame": 415,
+      "endFrame": 439,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -138,11 +138,11 @@
       "text": "Rama gently held his brother's hands. If I break my father's truth today, what king would I be?",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 12.274,
-      "endS": 16.947,
-      "startFrame": 368,
-      "spokenEndFrame": 508,
-      "endFrame": 525,
+      "startS": 14.619,
+      "endS": 20.127,
+      "startFrame": 439,
+      "spokenEndFrame": 604,
+      "endFrame": 627,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -179,11 +179,11 @@
       "text": "He walked into the forest smiling—richer in honor than any emperor.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 17.507,
-      "endS": 21.08,
-      "startFrame": 525,
-      "spokenEndFrame": 632,
-      "endFrame": 686,
+      "startS": 20.907,
+      "endS": 24.996,
+      "startFrame": 627,
+      "spokenEndFrame": 750,
+      "endFrame": 804,
       "puppets": [
         {
           "preset": "royal_blue_archer",

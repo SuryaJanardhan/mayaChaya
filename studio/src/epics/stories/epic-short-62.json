@@ -2,8 +2,8 @@
   "title": "The Ocean That Bowed to Silence",
   "subtitle": "Untold Ramayana",
   "fps": 30,
-  "durationS": 24.298,
-  "durationInFrames": 729,
+  "durationS": 27.378,
+  "durationInFrames": 821,
   "audioFile": "assets/epic-short-62.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 5.463,
+      "endS": 5.989,
       "startFrame": 18,
-      "spokenEndFrame": 164,
-      "endFrame": 181,
+      "spokenEndFrame": 180,
+      "endFrame": 203,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -55,11 +55,11 @@
       "text": "The waves crashed loudly without a single answer.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 6.023,
-      "endS": 10.098,
-      "startFrame": 181,
-      "spokenEndFrame": 303,
-      "endFrame": 320,
+      "startS": 6.769,
+      "endS": 9.985,
+      "startFrame": 203,
+      "spokenEndFrame": 300,
+      "endFrame": 323,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -97,11 +97,11 @@
       "text": "On the fourth morning, Rama's calm eyes lit up with quiet fire as he strung his bow.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 10.658,
-      "endS": 14.563,
-      "startFrame": 320,
-      "spokenEndFrame": 437,
-      "endFrame": 454,
+      "startS": 10.765,
+      "endS": 16.663,
+      "startFrame": 323,
+      "spokenEndFrame": 500,
+      "endFrame": 523,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -139,11 +139,11 @@
       "text": "Before an arrow left the string, the ocean rose with folded hands.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 15.123,
-      "endS": 18.446,
-      "startFrame": 454,
-      "spokenEndFrame": 553,
-      "endFrame": 570,
+      "startS": 17.443,
+      "endS": 21.266,
+      "startFrame": 523,
+      "spokenEndFrame": 638,
+      "endFrame": 661,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -180,11 +180,11 @@
       "text": "Forgive my pride, Lord. Even gentle water must learn respect.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 19.006,
-      "endS": 22.498,
-      "startFrame": 570,
-      "spokenEndFrame": 675,
-      "endFrame": 729,
+      "startS": 22.046,
+      "endS": 25.578,
+      "startFrame": 661,
+      "spokenEndFrame": 767,
+      "endFrame": 821,
       "puppets": [
         {
           "preset": "royal_blue_archer",

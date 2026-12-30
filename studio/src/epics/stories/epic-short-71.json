@@ -2,8 +2,8 @@
   "title": "The Teacher Who Chose a Losing Side",
   "subtitle": "Untold Mahabharata",
   "fps": 30,
-  "durationS": 24.648,
-  "durationInFrames": 739,
+  "durationS": 29.737,
+  "durationInFrames": 892,
   "audioFile": "assets/epic-short-71.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 5.031,
+      "endS": 6.224,
       "startFrame": 18,
-      "spokenEndFrame": 151,
-      "endFrame": 168,
+      "spokenEndFrame": 187,
+      "endFrame": 210,
       "puppets": [
         {
           "preset": "sage_elder",
@@ -55,11 +55,11 @@
       "text": "Master, how can we ever defeat the man who taught us every arrow?",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 5.591,
-      "endS": 9.358,
-      "startFrame": 168,
-      "spokenEndFrame": 281,
-      "endFrame": 298,
+      "startS": 7.004,
+      "endS": 11.262,
+      "startFrame": 210,
+      "spokenEndFrame": 338,
+      "endFrame": 361,
       "puppets": [
         {
           "preset": "sage_elder",
@@ -97,11 +97,11 @@
       "text": "Drona's eyes watered. My body belongs to Hastinapura's throne, son—even when my heart is with you.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 9.918,
-      "endS": 15.385,
-      "startFrame": 298,
-      "spokenEndFrame": 462,
-      "endFrame": 478,
+      "startS": 12.042,
+      "endS": 18.14,
+      "startFrame": 361,
+      "spokenEndFrame": 544,
+      "endFrame": 568,
       "puppets": [
         {
           "preset": "sage_elder",
@@ -138,11 +138,11 @@
       "text": "A man is bound by his food, he whispered sadly, and my blessing stays with dharma.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 15.945,
-      "endS": 19.77,
-      "startFrame": 478,
-      "spokenEndFrame": 593,
-      "endFrame": 610,
+      "startS": 18.92,
+      "endS": 23.517,
+      "startFrame": 568,
+      "spokenEndFrame": 706,
+      "endFrame": 729,
       "puppets": [
         {
           "preset": "sage_elder",
@@ -179,11 +179,11 @@
       "text": "War doesn't just break armies—it breaks the teachers who raised them.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 20.33,
-      "endS": 22.848,
-      "startFrame": 610,
-      "spokenEndFrame": 685,
-      "endFrame": 739,
+      "startS": 24.297,
+      "endS": 27.937,
+      "startFrame": 729,
+      "spokenEndFrame": 838,
+      "endFrame": 892,
       "puppets": [
         {
           "preset": "sage_elder",

@@ -2,8 +2,8 @@
   "title": "The River That Forgot Where It Came From",
   "subtitle": "Untold Puranas",
   "fps": 30,
-  "durationS": 25.489,
-  "durationInFrames": 765,
+  "durationS": 30.671,
+  "durationInFrames": 920,
   "audioFile": "assets/epic-short-100.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 4.425,
+      "endS": 5.455,
       "startFrame": 18,
-      "spokenEndFrame": 133,
-      "endFrame": 150,
+      "spokenEndFrame": 164,
+      "endFrame": 187,
       "puppets": [
         {
           "preset": "divine_blue",
@@ -55,11 +55,11 @@
       "text": "As it neared the endless sea, fear whispered, Once you enter, you will be gone forever.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 4.985,
-      "endS": 9.514,
-      "startFrame": 150,
-      "spokenEndFrame": 285,
-      "endFrame": 302,
+      "startS": 6.235,
+      "endS": 11.614,
+      "startFrame": 187,
+      "spokenEndFrame": 348,
+      "endFrame": 372,
       "puppets": [
         {
           "preset": "divine_blue",
@@ -97,11 +97,11 @@
       "text": "Trembling, it flowed over the golden sand—and opened into a dazzling blue horizon.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 10.074,
-      "endS": 14.077,
-      "startFrame": 302,
-      "spokenEndFrame": 422,
-      "endFrame": 439,
+      "startS": 12.394,
+      "endS": 17.817,
+      "startFrame": 372,
+      "spokenEndFrame": 535,
+      "endFrame": 558,
       "puppets": [
         {
           "preset": "divine_blue",
@@ -138,11 +138,11 @@
       "text": "It didn't vanish at all. It had finally come home to the ocean it always belonged to.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 14.637,
-      "endS": 20.188,
-      "startFrame": 439,
-      "spokenEndFrame": 606,
-      "endFrame": 622,
+      "startS": 18.597,
+      "endS": 23.3,
+      "startFrame": 558,
+      "spokenEndFrame": 699,
+      "endFrame": 722,
       "puppets": [
         {
           "preset": "divine_blue",
@@ -179,11 +179,11 @@
       "text": "Every story ends quietly in light, ready to begin again.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 20.748,
-      "endS": 23.689,
-      "startFrame": 622,
-      "spokenEndFrame": 711,
-      "endFrame": 765,
+      "startS": 24.08,
+      "endS": 28.871,
+      "startFrame": 722,
+      "spokenEndFrame": 866,
+      "endFrame": 920,
       "puppets": [
         {
           "preset": "divine_blue",

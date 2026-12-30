@@ -2,8 +2,8 @@
   "title": "The Messenger Who Refused Royal Gold",
   "subtitle": "Untold Mahabharata",
   "fps": 30,
-  "durationS": 26.844,
-  "durationInFrames": 805,
+  "durationS": 28.445,
+  "durationInFrames": 853,
   "audioFile": "assets/epic-short-78.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 6.197,
+      "endS": 5.627,
       "startFrame": 18,
-      "spokenEndFrame": 186,
-      "endFrame": 203,
+      "spokenEndFrame": 169,
+      "endFrame": 192,
       "puppets": [
         {
           "preset": "divine_blue",
@@ -55,11 +55,11 @@
       "text": "Duryodhana smiled smugly, waiting for Krishna to take the royal seat.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 6.757,
-      "endS": 11.392,
-      "startFrame": 203,
-      "spokenEndFrame": 342,
-      "endFrame": 359,
+      "startS": 6.407,
+      "endS": 10.627,
+      "startFrame": 192,
+      "spokenEndFrame": 319,
+      "endFrame": 342,
       "puppets": [
         {
           "preset": "divine_blue",
@@ -97,11 +97,11 @@
       "text": "Krishna calmly turned away and walked to humble Vidura's tiny cottage.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 11.952,
-      "endS": 15.209,
-      "startFrame": 359,
-      "spokenEndFrame": 456,
-      "endFrame": 473,
+      "startS": 11.407,
+      "endS": 15.427,
+      "startFrame": 342,
+      "spokenEndFrame": 463,
+      "endFrame": 486,
       "puppets": [
         {
           "preset": "divine_blue",
@@ -138,11 +138,11 @@
       "text": "There he ate simple leafy greens served with trembling hands and pure joy.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 15.769,
-      "endS": 20.175,
-      "startFrame": 473,
-      "spokenEndFrame": 605,
-      "endFrame": 622,
+      "startS": 16.207,
+      "endS": 20.631,
+      "startFrame": 486,
+      "spokenEndFrame": 619,
+      "endFrame": 642,
       "puppets": [
         {
           "preset": "divine_blue",
@@ -179,11 +179,11 @@
       "text": "A feast without love tastes empty; a single leaf offered in truth feeds the soul.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 20.735,
-      "endS": 25.044,
-      "startFrame": 622,
-      "spokenEndFrame": 751,
-      "endFrame": 805,
+      "startS": 21.411,
+      "endS": 26.645,
+      "startFrame": 642,
+      "spokenEndFrame": 799,
+      "endFrame": 853,
       "puppets": [
         {
           "preset": "divine_blue",

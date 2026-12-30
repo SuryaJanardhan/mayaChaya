@@ -2,8 +2,8 @@
   "title": "The Stone That Remembered",
   "subtitle": "Untold Ramayana",
   "fps": 30,
-  "durationS": 28.654,
-  "durationInFrames": 860,
+  "durationS": 27.831,
+  "durationInFrames": 835,
   "audioFile": "assets/epic-short-56.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 4.104,
+      "endS": 5.141,
       "startFrame": 18,
-      "spokenEndFrame": 123,
-      "endFrame": 140,
+      "spokenEndFrame": 154,
+      "endFrame": 178,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -55,11 +55,11 @@
       "text": "People walked past for ages, whispering she deserved her lonely silence.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 4.664,
-      "endS": 8.623,
-      "startFrame": 140,
-      "spokenEndFrame": 259,
-      "endFrame": 275,
+      "startS": 5.921,
+      "endS": 9.962,
+      "startFrame": 178,
+      "spokenEndFrame": 299,
+      "endFrame": 322,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -97,11 +97,11 @@
       "text": "Rama stepped softly, without anger or judgment, and gently touched the stone.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 9.183,
-      "endS": 12.688,
-      "startFrame": 275,
-      "spokenEndFrame": 381,
-      "endFrame": 397,
+      "startS": 10.742,
+      "endS": 15.597,
+      "startFrame": 322,
+      "spokenEndFrame": 468,
+      "endFrame": 491,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -138,11 +138,11 @@
       "text": "A soft warm light broke the silence. Ahalya rose with tears of gratitude.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 13.248,
-      "endS": 21.535,
-      "startFrame": 397,
-      "spokenEndFrame": 646,
-      "endFrame": 663,
+      "startS": 16.377,
+      "endS": 21.242,
+      "startFrame": 491,
+      "spokenEndFrame": 637,
+      "endFrame": 661,
       "puppets": [
         {
           "preset": "royal_blue_archer",
@@ -179,11 +179,11 @@
       "text": "Rama didn't judge her past. He simply welcomed her back into the light.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 22.095,
-      "endS": 26.854,
-      "startFrame": 663,
-      "spokenEndFrame": 806,
-      "endFrame": 860,
+      "startS": 22.022,
+      "endS": 26.031,
+      "startFrame": 661,
+      "spokenEndFrame": 781,
+      "endFrame": 835,
       "puppets": [
         {
           "preset": "royal_blue_archer",

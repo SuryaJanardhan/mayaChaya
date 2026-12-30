@@ -2,8 +2,8 @@
   "title": "The Arrow That Never Missed Its Mark",
   "subtitle": "Untold Mahabharata",
   "fps": 30,
-  "durationS": 21.901,
-  "durationInFrames": 657,
+  "durationS": 25.838,
+  "durationInFrames": 775,
   "audioFile": "assets/epic-short-68.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 4.947,
+      "endS": 5.06,
       "startFrame": 18,
-      "spokenEndFrame": 148,
-      "endFrame": 165,
+      "spokenEndFrame": 152,
+      "endFrame": 175,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -55,11 +55,11 @@
       "text": "Great kings looked straight up, dizzy from the glare, and missed every shot.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 5.507,
-      "endS": 8.62,
-      "startFrame": 165,
-      "spokenEndFrame": 259,
-      "endFrame": 275,
+      "startS": 5.84,
+      "endS": 9.826,
+      "startFrame": 175,
+      "spokenEndFrame": 295,
+      "endFrame": 318,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -97,11 +97,11 @@
       "text": "Arjuna knelt calmly and looked straight down into the shimmering oil below.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 9.18,
-      "endS": 12.511,
-      "startFrame": 275,
-      "spokenEndFrame": 375,
-      "endFrame": 392,
+      "startS": 10.606,
+      "endS": 14.859,
+      "startFrame": 318,
+      "spokenEndFrame": 446,
+      "endFrame": 469,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -138,11 +138,11 @@
       "text": "Holding one steady breath, he aimed by the reflection alone.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 13.071,
-      "endS": 15.92,
-      "startFrame": 392,
-      "spokenEndFrame": 478,
-      "endFrame": 494,
+      "startS": 15.639,
+      "endS": 19.06,
+      "startFrame": 469,
+      "spokenEndFrame": 572,
+      "endFrame": 595,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -179,11 +179,11 @@
       "text": "One golden arrow pierced the eye cleanly—and silence turned into thunder.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 16.48,
-      "endS": 20.101,
-      "startFrame": 494,
-      "spokenEndFrame": 603,
-      "endFrame": 657,
+      "startS": 19.84,
+      "endS": 24.038,
+      "startFrame": 595,
+      "spokenEndFrame": 721,
+      "endFrame": 775,
       "puppets": [
         {
           "preset": "prince_tan",

@@ -2,8 +2,8 @@
   "title": "The Curse of the Stolen Water",
   "subtitle": "Untold Mahabharata",
   "fps": 30,
-  "durationS": 26.618,
-  "durationInFrames": 799,
+  "durationS": 28.998,
+  "durationInFrames": 870,
   "audioFile": "assets/epic-short-77.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 4.927,
+      "endS": 5.813,
       "startFrame": 18,
-      "spokenEndFrame": 148,
-      "endFrame": 165,
+      "spokenEndFrame": 174,
+      "endFrame": 198,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -55,11 +55,11 @@
       "text": "Subhadra listened softly—while unborn Abhimanyu heard every word from inside her womb.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 5.487,
-      "endS": 10.904,
-      "startFrame": 165,
-      "spokenEndFrame": 327,
-      "endFrame": 344,
+      "startS": 6.593,
+      "endS": 12.141,
+      "startFrame": 198,
+      "spokenEndFrame": 364,
+      "endFrame": 388,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -97,11 +97,11 @@
       "text": "Just before Arjuna explained how to exit the spiral, Subhadra drifted peacefully to sleep.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 11.464,
-      "endS": 15.82,
-      "startFrame": 344,
-      "spokenEndFrame": 475,
-      "endFrame": 491,
+      "startS": 12.921,
+      "endS": 18.099,
+      "startFrame": 388,
+      "spokenEndFrame": 543,
+      "endFrame": 566,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -138,11 +138,11 @@
       "text": "Years later, young Abhimanyu smashed straight inside without fear.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 16.38,
-      "endS": 19.632,
-      "startFrame": 491,
-      "spokenEndFrame": 589,
-      "endFrame": 606,
+      "startS": 18.879,
+      "endS": 22.649,
+      "startFrame": 566,
+      "spokenEndFrame": 679,
+      "endFrame": 703,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -179,11 +179,11 @@
       "text": "Half the wisdom made him a hero; the missing half made him immortal.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 20.192,
-      "endS": 24.818,
-      "startFrame": 606,
-      "spokenEndFrame": 745,
-      "endFrame": 799,
+      "startS": 23.429,
+      "endS": 27.198,
+      "startFrame": 703,
+      "spokenEndFrame": 816,
+      "endFrame": 870,
       "puppets": [
         {
           "preset": "prince_tan",

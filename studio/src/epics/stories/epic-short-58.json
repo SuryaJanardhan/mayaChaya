@@ -2,8 +2,8 @@
   "title": "The Mirror in Sita's Garden",
   "subtitle": "Untold Ramayana",
   "fps": 30,
-  "durationS": 26.834,
-  "durationInFrames": 805,
+  "durationS": 28.116,
+  "durationInFrames": 843,
   "audioFile": "assets/epic-short-58.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 7.085,
+      "endS": 7.067,
       "startFrame": 18,
-      "spokenEndFrame": 213,
-      "endFrame": 229,
+      "spokenEndFrame": 212,
+      "endFrame": 235,
       "puppets": [
         {
           "preset": "woman_grace",
@@ -55,11 +55,11 @@
       "text": "Sita smiled through her tears, yet gently shook her head.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 7.645,
-      "endS": 11.226,
-      "startFrame": 229,
-      "spokenEndFrame": 337,
-      "endFrame": 354,
+      "startS": 7.847,
+      "endS": 10.792,
+      "startFrame": 235,
+      "spokenEndFrame": 324,
+      "endFrame": 347,
       "puppets": [
         {
           "preset": "woman_grace",
@@ -97,11 +97,11 @@
       "text": "If I leave in secret, the world will say Rama could not rescue his own wife.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 11.786,
-      "endS": 15.708,
-      "startFrame": 354,
-      "spokenEndFrame": 471,
-      "endFrame": 488,
+      "startS": 11.572,
+      "endS": 16.186,
+      "startFrame": 347,
+      "spokenEndFrame": 486,
+      "endFrame": 509,
       "puppets": [
         {
           "preset": "woman_grace",
@@ -138,11 +138,11 @@
       "text": "Let Rama come with honor, so truth shines before every kingdom.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 16.268,
-      "endS": 21.031,
-      "startFrame": 488,
-      "spokenEndFrame": 631,
-      "endFrame": 648,
+      "startS": 16.966,
+      "endS": 21.252,
+      "startFrame": 509,
+      "spokenEndFrame": 638,
+      "endFrame": 661,
       "puppets": [
         {
           "preset": "woman_grace",
@@ -179,11 +179,11 @@
       "text": "Hanuman bowed deeper than ever—her courage was even greater than his flight.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 21.591,
-      "endS": 25.034,
-      "startFrame": 648,
-      "spokenEndFrame": 751,
-      "endFrame": 805,
+      "startS": 22.032,
+      "endS": 26.316,
+      "startFrame": 661,
+      "spokenEndFrame": 789,
+      "endFrame": 843,
       "puppets": [
         {
           "preset": "woman_grace",

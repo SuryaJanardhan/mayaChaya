@@ -2,6 +2,13 @@
 
 Start here with [workspace instructions](../AGENTS.md). This file records where to resume. The [original brief](project-brief.md) provides the full product requirements. The [Phase 0 assessment](phase-0-assessment.md) has the evaluation, source links, architecture, estimates and milestones. Follow the current workspace instructions for laptop access and Cloud commits wherever the historical brief differs.
 
+## 2026-12-30 · Sheet 2 Sheet 1-Parity Rebuild COMPLETE: `50/50` Rendered & Uploaded
+
+- **`ALL_DONE rendered=50/50 uploaded=50/50`** via [rebuild_sheet2_s1_audio.py](../studio/scripts/rebuild_sheet2_s1_audio.py) (exact Sheet 1 voice `dreams-base-ref-24k.wav`, real looping PD `bansuri-e-bass-pd.ogg`, `atempo=0.94`, `0.46s`/`0.78s`/`1.8s` pacing, `loudnorm=I=-15.5`, caption fix `e9dc640`, `#51` title fixed to `THE GOLDEN BOW`, `1080×1920` CRF-16, `ffmpeg -xerror` verified).
+- **Supabase overwrite (`mayachaya-shorts-s2`, `x-upsert: true`):** `50/50` `supa=200`.
+- **Sample `#51`:** `dur=30.38s` (`12,651,158` B, `supa=200`). Sample `#100`: `dur=30.67s` (`9,373,659` B, `supa=200`).
+- **Next:** add separate `mayaChaya` YT + IG secrets in GitHub Settings to begin 3× daily posting.
+
 ## 2026-12-30 · Pre-Flight Director Audit for #101–#300 (Zero Render-Time Guesswork)
 
 - **Added [preanalyze_200.py](../studio/scripts/preanalyze_200.py):** audits all 200 scripts (`#101–#300`) upfront and writes locked per-beat director specs into `studio/src/epics/catalog/director_specs_{101_150,151_200,201_250,251_300}.json` plus the summary report [epics-200-preflight-audit.md](epics-200-preflight-audit.md).

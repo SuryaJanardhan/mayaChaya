@@ -2,8 +2,8 @@
   "title": "The Ring Around the Fallen Star",
   "subtitle": "Untold Mahabharata",
   "fps": 30,
-  "durationS": 27.667,
-  "durationInFrames": 830,
+  "durationS": 31.012,
+  "durationInFrames": 930,
   "audioFile": "assets/epic-short-82.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 5.238,
+      "endS": 5.884,
       "startFrame": 18,
-      "spokenEndFrame": 157,
-      "endFrame": 174,
+      "spokenEndFrame": 177,
+      "endFrame": 200,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -55,11 +55,11 @@
       "text": "Terrified soldiers begged Karna to fire his single invincible divine spear—saved only for Arjuna.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 5.798,
-      "endS": 11.574,
-      "startFrame": 174,
-      "spokenEndFrame": 347,
-      "endFrame": 364,
+      "startS": 6.664,
+      "endS": 12.649,
+      "startFrame": 200,
+      "spokenEndFrame": 379,
+      "endFrame": 403,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -97,11 +97,11 @@
       "text": "Karna hesitated, then loosed the blazing lightning straight into the night sky.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 12.134,
-      "endS": 16.351,
-      "startFrame": 364,
-      "spokenEndFrame": 491,
-      "endFrame": 507,
+      "startS": 13.429,
+      "endS": 17.906,
+      "startFrame": 403,
+      "spokenEndFrame": 537,
+      "endFrame": 561,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -138,11 +138,11 @@
       "text": "As Ghatotkacha fell, he smiled happily. His final sacrifice saved Arjuna's life.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 16.911,
-      "endS": 21.458,
-      "startFrame": 507,
-      "spokenEndFrame": 644,
-      "endFrame": 661,
+      "startS": 18.686,
+      "endS": 24.226,
+      "startFrame": 561,
+      "spokenEndFrame": 727,
+      "endFrame": 750,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -179,11 +179,11 @@
       "text": "True heroes measure life by who they protect, never by how long they stay.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 22.018,
-      "endS": 25.867,
-      "startFrame": 661,
-      "spokenEndFrame": 776,
-      "endFrame": 830,
+      "startS": 25.006,
+      "endS": 29.212,
+      "startFrame": 750,
+      "spokenEndFrame": 876,
+      "endFrame": 930,
       "puppets": [
         {
           "preset": "prince_tan",

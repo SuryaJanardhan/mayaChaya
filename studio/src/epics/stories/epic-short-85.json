@@ -2,8 +2,8 @@
   "title": "The Quiet Archer Who Stood Outside",
   "subtitle": "Untold Mahabharata",
   "fps": 30,
-  "durationS": 28.2,
-  "durationInFrames": 846,
+  "durationS": 25.719,
+  "durationInFrames": 772,
   "audioFile": "assets/epic-short-85.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 5.1,
+      "endS": 5.927,
       "startFrame": 18,
-      "spokenEndFrame": 153,
-      "endFrame": 170,
+      "spokenEndFrame": 178,
+      "endFrame": 201,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -55,11 +55,11 @@
       "text": "Yet Satyaki never carried hatred in his eyes when he raised his bow.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 5.66,
-      "endS": 8.859,
-      "startFrame": 170,
-      "spokenEndFrame": 266,
-      "endFrame": 283,
+      "startS": 6.707,
+      "endS": 10.197,
+      "startFrame": 201,
+      "spokenEndFrame": 306,
+      "endFrame": 329,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -97,11 +97,11 @@
       "text": "Every arrow he fired honored the calm skill Arjuna had once taught him.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 9.419,
-      "endS": 12.814,
-      "startFrame": 283,
-      "spokenEndFrame": 384,
-      "endFrame": 401,
+      "startS": 10.977,
+      "endS": 15.084,
+      "startFrame": 329,
+      "spokenEndFrame": 453,
+      "endFrame": 476,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -138,11 +138,11 @@
       "text": "Dharma is not about who you like, he whispered. It is about what must stand.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 13.374,
-      "endS": 20.232,
-      "startFrame": 401,
-      "spokenEndFrame": 607,
-      "endFrame": 624,
+      "startS": 15.864,
+      "endS": 19.988,
+      "startFrame": 476,
+      "spokenEndFrame": 600,
+      "endFrame": 623,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -179,11 +179,11 @@
       "text": "Even in fierce conflict, grace keeps a warrior human.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 20.792,
-      "endS": 26.4,
-      "startFrame": 624,
-      "spokenEndFrame": 792,
-      "endFrame": 846,
+      "startS": 20.768,
+      "endS": 23.919,
+      "startFrame": 623,
+      "spokenEndFrame": 718,
+      "endFrame": 772,
       "puppets": [
         {
           "preset": "prince_tan",

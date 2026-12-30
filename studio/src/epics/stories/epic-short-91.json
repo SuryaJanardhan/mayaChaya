@@ -2,8 +2,8 @@
   "title": "The Giant Who Forgot How to Wake",
   "subtitle": "Untold Puranas",
   "fps": 30,
-  "durationS": 27.462,
-  "durationInFrames": 824,
+  "durationS": 28.256,
+  "durationInFrames": 848,
   "audioFile": "assets/epic-short-91.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 5.134,
+      "endS": 5.145,
       "startFrame": 18,
       "spokenEndFrame": 154,
-      "endFrame": 171,
+      "endFrame": 178,
       "puppets": [
         {
           "preset": "divine_blue",
@@ -55,11 +55,11 @@
       "text": "Wise sage Markandeya drifted alone, terrified that nothing was left alive.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 5.694,
-      "endS": 10.283,
-      "startFrame": 171,
-      "spokenEndFrame": 308,
-      "endFrame": 325,
+      "startS": 5.925,
+      "endS": 10.912,
+      "startFrame": 178,
+      "spokenEndFrame": 327,
+      "endFrame": 351,
       "puppets": [
         {
           "preset": "divine_blue",
@@ -97,11 +97,11 @@
       "text": "Suddenly, through the mist glowed a single green leaf floating peacefully on the waves.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 10.843,
-      "endS": 14.977,
-      "startFrame": 325,
-      "spokenEndFrame": 449,
-      "endFrame": 466,
+      "startS": 11.692,
+      "endS": 16.615,
+      "startFrame": 351,
+      "spokenEndFrame": 498,
+      "endFrame": 522,
       "puppets": [
         {
           "preset": "divine_blue",
@@ -138,11 +138,11 @@
       "text": "On that tiny leaf smiled a serene child holding the entire cosmos inside his breath.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 15.537,
-      "endS": 21.2,
-      "startFrame": 466,
-      "spokenEndFrame": 636,
-      "endFrame": 653,
+      "startS": 17.395,
+      "endS": 21.984,
+      "startFrame": 522,
+      "spokenEndFrame": 660,
+      "endFrame": 683,
       "puppets": [
         {
           "preset": "divine_blue",
@@ -179,11 +179,11 @@
       "text": "Fear melts away the instant you realize peace is deeper than any storm.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 21.76,
-      "endS": 25.662,
-      "startFrame": 653,
-      "spokenEndFrame": 770,
-      "endFrame": 824,
+      "startS": 22.764,
+      "endS": 26.456,
+      "startFrame": 683,
+      "spokenEndFrame": 794,
+      "endFrame": 848,
       "puppets": [
         {
           "preset": "divine_blue",

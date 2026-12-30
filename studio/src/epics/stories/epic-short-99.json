@@ -2,8 +2,8 @@
   "title": "The Garland of Ten Thousand Stars",
   "subtitle": "Untold Puranas",
   "fps": 30,
-  "durationS": 28.697,
-  "durationInFrames": 861,
+  "durationS": 28.08,
+  "durationInFrames": 842,
   "audioFile": "assets/epic-short-99.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 4.078,
+      "endS": 5.193,
       "startFrame": 18,
-      "spokenEndFrame": 122,
-      "endFrame": 139,
+      "spokenEndFrame": 156,
+      "endFrame": 179,
       "puppets": [
         {
           "preset": "divine_blue",
@@ -55,11 +55,11 @@
       "text": "I am keeping the night alive! it told the quiet river below.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 4.638,
-      "endS": 9.143,
-      "startFrame": 139,
-      "spokenEndFrame": 274,
-      "endFrame": 291,
+      "startS": 5.973,
+      "endS": 9.446,
+      "startFrame": 179,
+      "spokenEndFrame": 283,
+      "endFrame": 307,
       "puppets": [
         {
           "preset": "divine_blue",
@@ -97,11 +97,11 @@
       "text": "When golden dawn rose behind the peaks, the firefly felt tiny and embarrassed.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 9.703,
-      "endS": 14.9,
-      "startFrame": 291,
-      "spokenEndFrame": 447,
-      "endFrame": 464,
+      "startS": 10.226,
+      "endS": 14.512,
+      "startFrame": 307,
+      "spokenEndFrame": 435,
+      "endFrame": 459,
       "puppets": [
         {
           "preset": "divine_blue",
@@ -138,11 +138,11 @@
       "text": "The sun smiled warmly down at it. Without your spark at midnight, travelers would have lost the trail.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 15.46,
-      "endS": 21.345,
-      "startFrame": 464,
+      "startS": 15.292,
+      "endS": 21.328,
+      "startFrame": 459,
       "spokenEndFrame": 640,
-      "endFrame": 657,
+      "endFrame": 663,
       "puppets": [
         {
           "preset": "divine_blue",
@@ -179,11 +179,11 @@
       "text": "Never compare your season to someone else's sky. Just shine where you stand.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 21.905,
-      "endS": 26.897,
-      "startFrame": 657,
-      "spokenEndFrame": 807,
-      "endFrame": 861,
+      "startS": 22.108,
+      "endS": 26.28,
+      "startFrame": 663,
+      "spokenEndFrame": 788,
+      "endFrame": 842,
       "puppets": [
         {
           "preset": "divine_blue",

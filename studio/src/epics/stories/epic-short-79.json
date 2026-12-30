@@ -2,8 +2,8 @@
   "title": "The Drum That Warned the World",
   "subtitle": "Untold Mahabharata",
   "fps": 30,
-  "durationS": 26.386,
-  "durationInFrames": 792,
+  "durationS": 24.97,
+  "durationInFrames": 749,
   "audioFile": "assets/epic-short-79.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 3.817,
+      "endS": 4.474,
       "startFrame": 18,
-      "spokenEndFrame": 115,
-      "endFrame": 131,
+      "spokenEndFrame": 134,
+      "endFrame": 158,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -55,11 +55,11 @@
       "text": "Just five small villages—one for each brother—so no mother has to weep.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 4.377,
-      "endS": 9.518,
-      "startFrame": 131,
-      "spokenEndFrame": 286,
-      "endFrame": 302,
+      "startS": 5.254,
+      "endS": 9.363,
+      "startFrame": 158,
+      "spokenEndFrame": 281,
+      "endFrame": 304,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -97,11 +97,11 @@
       "text": "Krishna carried that humble offer straight to Duryodhana's throne.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 10.078,
-      "endS": 12.812,
-      "startFrame": 302,
-      "spokenEndFrame": 384,
-      "endFrame": 401,
+      "startS": 10.143,
+      "endS": 13.551,
+      "startFrame": 304,
+      "spokenEndFrame": 407,
+      "endFrame": 430,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -138,11 +138,11 @@
       "text": "Duryodhana laughed coldly. I will not give them even the earth on the tip of a sharp needle.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 13.372,
-      "endS": 21.273,
-      "startFrame": 401,
-      "spokenEndFrame": 638,
-      "endFrame": 655,
+      "startS": 14.331,
+      "endS": 19.267,
+      "startFrame": 430,
+      "spokenEndFrame": 578,
+      "endFrame": 601,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -179,11 +179,11 @@
       "text": "With one arrogant line, the fate of millions was sealed.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 21.833,
-      "endS": 24.586,
-      "startFrame": 655,
-      "spokenEndFrame": 738,
-      "endFrame": 792,
+      "startS": 20.047,
+      "endS": 23.17,
+      "startFrame": 601,
+      "spokenEndFrame": 695,
+      "endFrame": 749,
       "puppets": [
         {
           "preset": "prince_tan",

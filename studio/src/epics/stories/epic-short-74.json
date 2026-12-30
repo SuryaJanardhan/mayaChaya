@@ -2,8 +2,8 @@
   "title": "The Shadow on the Flag",
   "subtitle": "Untold Mahabharata",
   "fps": 30,
-  "durationS": 25.006,
-  "durationInFrames": 750,
+  "durationS": 29.017,
+  "durationInFrames": 871,
   "audioFile": "assets/epic-short-74.mp3",
   "beats": [
     {
@@ -15,10 +15,10 @@
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
       "startS": 0.6,
-      "endS": 5.249,
+      "endS": 5.953,
       "startFrame": 18,
-      "spokenEndFrame": 157,
-      "endFrame": 174,
+      "spokenEndFrame": 179,
+      "endFrame": 202,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -55,11 +55,11 @@
       "text": "Yet the wooden wheels never cracked—not until the very last evening.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 5.809,
-      "endS": 9.264,
-      "startFrame": 174,
-      "spokenEndFrame": 278,
-      "endFrame": 295,
+      "startS": 6.733,
+      "endS": 10.623,
+      "startFrame": 202,
+      "spokenEndFrame": 319,
+      "endFrame": 342,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -97,11 +97,11 @@
       "text": "When the war ended, Krishna told Arjuna to step down first before he dropped the reins.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 9.824,
-      "endS": 14.153,
-      "startFrame": 295,
-      "spokenEndFrame": 425,
-      "endFrame": 441,
+      "startS": 11.403,
+      "endS": 16.669,
+      "startFrame": 342,
+      "spokenEndFrame": 500,
+      "endFrame": 523,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -138,11 +138,11 @@
       "text": "The instant Krishna stepped off, the entire chariot burst into towering flames.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 14.713,
-      "endS": 19.089,
-      "startFrame": 441,
-      "spokenEndFrame": 573,
-      "endFrame": 589,
+      "startS": 17.449,
+      "endS": 22.097,
+      "startFrame": 523,
+      "spokenEndFrame": 663,
+      "endFrame": 686,
       "puppets": [
         {
           "preset": "prince_tan",
@@ -179,11 +179,11 @@
       "text": "It had already been destroyed days ago—only Krishna's grace held it together.",
       "highlightColor": "#ffe48f",
       "auraAtX": 360,
-      "startS": 19.649,
-      "endS": 23.206,
-      "startFrame": 589,
-      "spokenEndFrame": 696,
-      "endFrame": 750,
+      "startS": 22.877,
+      "endS": 27.217,
+      "startFrame": 686,
+      "spokenEndFrame": 817,
+      "endFrame": 871,
       "puppets": [
         {
           "preset": "prince_tan",
