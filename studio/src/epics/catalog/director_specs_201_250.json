@@ -31,7 +31,7 @@
         {
           "id": "b1",
           "set": "river_night",
-          "text": "Washing his hands at dawn, a gentle king cupped one tiny gleaming fish that asked softly not to be forgotten.",
+          "text": "While washing his hands in the river, King Manu found a tiny fish asking for safety.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -93,7 +93,7 @@
         {
           "id": "b2",
           "set": "river_night",
-          "text": "Every morning the fish outgrew jar, pond, and river until it shimmered across the entire sea.",
+          "text": "He put it in a jar, but the fish kept growing bigger every single day.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -123,7 +123,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "walk_right"
+              "action": "idle"
             }
           ],
           "props": [
@@ -153,7 +153,7 @@
         {
           "id": "b3",
           "set": "river_night",
-          "text": "Never ignore a small plea simply because it looks tiny today.",
+          "text": "Manu moved Matsya from the jar to a pond, a river, and finally the ocean.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -213,7 +213,7 @@
         {
           "id": "b4",
           "set": "river_night",
-          "text": "Small kindnesses grow into the very shelter that saves you.",
+          "text": "When you help someone small today, they may grow strong enough to save you later.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -299,7 +299,7 @@
         {
           "id": "b1",
           "set": "ocean_shore",
-          "text": "When rising seas swallowed every shore, the same tiny fish returned towering like moonlight to guide wisdom safely through the storm.",
+          "text": "A massive flood hit the earth and covered every piece of land under deep water.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -364,7 +364,7 @@
         {
           "id": "b2",
           "set": "ocean_shore",
-          "text": "Dark waves broke against quiet trust while sacred seeds rested safe aboard.",
+          "text": "King Manu built a strong boat and carried seeds, animals, and ancient books inside it.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -380,7 +380,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -427,7 +427,7 @@
         {
           "id": "b3",
           "set": "ocean_shore",
-          "text": "Dawn arrived calm, ready to begin anew.",
+          "text": "The giant fish Matsya returned through the storm and pulled Manu's boat to safe ground.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -454,7 +454,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -490,7 +490,7 @@
         {
           "id": "b4",
           "set": "ocean_shore",
-          "text": "What you protect with compassion protects you in the storm.",
+          "text": "The kindness you show in peaceful times comes back to protect you during hard times.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -509,7 +509,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "sage_elder",
@@ -517,10 +517,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -579,7 +579,7 @@
         {
           "id": "b1",
           "set": "deep_ocean_surge",
-          "text": "When a massive mountain began sinking into the churning ocean, Kurma slipped quietly underneath to carry the whole weight.",
+          "text": "The Devas tried to churn the ocean using a huge mountain as their churning stick.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -640,7 +640,7 @@
         {
           "id": "b2",
           "set": "deep_ocean_surge",
-          "text": "No cheers echoed under the dark foam, only steady unshakable patience.",
+          "text": "The mountain was too heavy, so it started sinking deep into the ocean floor.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -668,9 +668,9 @@
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "idle"
+              "action": "tremble_grief"
             }
           ],
           "props": [
@@ -699,7 +699,7 @@
         {
           "id": "b3",
           "set": "deep_ocean_surge",
-          "text": "Without a quiet base, even great efforts sink before finishing.",
+          "text": "Vishnu took the form of a giant tortoise named Kurma and held the mountain up.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -726,7 +726,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -758,7 +758,7 @@
         {
           "id": "b4",
           "set": "deep_ocean_surge",
-          "text": "Strong foundations never demand the spotlight.",
+          "text": "Big goals succeed because someone quietly does the hard support work nobody else sees.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -777,7 +777,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "warrior_dark_bronze",
@@ -785,10 +785,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -843,7 +843,7 @@
         {
           "id": "b1",
           "set": "celestial_cosmos",
-          "text": "When darkness hid the earth beneath endless waters, Varaha plunged fearlessly into the abyss and lifted her gently into sunlight.",
+          "text": "A demon dragged the earth, Bhumi, down to the bottom of the dark ocean.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -860,9 +860,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief",
+              "action": "idle",
               "nameTag": "VARAHA"
             },
             {
@@ -911,10 +911,10 @@
         {
           "id": "b2",
           "set": "celestial_cosmos",
-          "text": "Drops of cosmic ocean sparkled softly like morning dew.",
+          "text": "The whole world lost its balance and sank out of sight under the water.",
           "auraAtX": 500,
           "camera": {
-            "zoom": 1.12,
+            "zoom": 1.16,
             "originX": 64,
             "originY": 58,
             "panX": 8,
@@ -977,7 +977,7 @@
         {
           "id": "b3",
           "set": "celestial_cosmos",
-          "text": "Calm balance returned gently to every shore.",
+          "text": "Vishnu appeared as a strong boar named Varaha, dove deep, and lifted Bhumi back up.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -1004,7 +1004,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -1043,7 +1043,7 @@
         {
           "id": "b4",
           "set": "celestial_cosmos",
-          "text": "Grace never gives up on what has fallen deep.",
+          "text": "Never give up on people or things you love, even when they fall very low.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -1135,8 +1135,8 @@
         {
           "id": "b1",
           "set": "golden_citadel",
-          "text": "Mocked for seeing goodness everywhere, little Prahlada touched a stone pillar calmly and proved light hides in every corner.",
-          "tts_text": "Mocked for seeing goodness everywhere, little Prahlaada touched a stone pillar calmly and proved light hides in every corner.",
+          "text": "Young Prahlada believed God lived everywhere, even though his cruel king father hated that idea.",
+          "tts_text": "Young Prahlaada believed God lived everywhere, even though his cruel king father hated that idea.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -1196,7 +1196,7 @@
         {
           "id": "b2",
           "set": "golden_citadel",
-          "text": "A fierce roar silenced pride that believed no power could break its rules.",
+          "text": "The angry king pointed at a stone pillar and asked if God was inside it.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -1254,7 +1254,8 @@
         {
           "id": "b3",
           "set": "golden_citadel",
-          "text": "Yet the moment anger faded, gentle calm held the child softly.",
+          "text": "Narasimha burst out of the pillar as half-man, half-lion, stopped the king, and saved Prahlada.",
+          "tts_text": "Narasimha burst out of the pillar as half-man, half-lion, stopped the king, and saved Prahlaada.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -1281,7 +1282,7 @@
               "y": 890,
               "scale": 0.907,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -1312,7 +1313,7 @@
         {
           "id": "b4",
           "set": "golden_citadel",
-          "text": "Fearless faith stays peaceful even inside the loudest room.",
+          "text": "Stand up for what is right with a calm heart, even when everyone mocks you.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -1396,7 +1397,7 @@
         {
           "id": "b1",
           "set": "palace_arch_night",
-          "text": "Proud King Bali smiled kindly at a humble little visitor asking for nothing more than three tiny paces of earth.",
+          "text": "A generous king named Bali ruled all three worlds and promised to grant any wish.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -1463,7 +1464,7 @@
         {
           "id": "b2",
           "set": "palace_arch_night",
-          "text": "Step by step the quiet guest expanded past mountain, cloud, and star.",
+          "text": "A small boy named Vamana walked in and asked for only three steps of land.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -1479,7 +1480,7 @@
               "y": 890,
               "scale": 0.907,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -1493,7 +1494,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "idle"
+              "action": "walk_right"
             }
           ],
           "props": [
@@ -1528,7 +1529,7 @@
         {
           "id": "b3",
           "set": "palace_arch_night",
-          "text": "Bali bowed gracefully, offering even his own pride as the final step.",
+          "text": "Vamana grew huge, covered earth and heaven in two steps, and Bali offered his head.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -1555,7 +1556,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -1593,7 +1594,7 @@
         {
           "id": "b4",
           "set": "palace_arch_night",
-          "text": "True humility sees infinity inside the smallest frame.",
+          "text": "Never judge someone by their small size, and always stay humble even when you succeed.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -1612,7 +1613,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "warrior_dark_bronze",
@@ -1620,10 +1621,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -1684,8 +1685,7 @@
         {
           "id": "b1",
           "set": "mountain_sunburst",
-          "text": "When rulers forgot they existed to serve the weak, Parashurama stepped quietly from his hermitage to restore balance.",
-          "tts_text": "When rulers forgot they existed to serve the weak, Parashooraama stepped quietly from his hermitage to restore balance.",
+          "text": "Greedy kings started using their power to hurt poor and helpless villagers across the land.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -1744,7 +1744,8 @@
         {
           "id": "b2",
           "set": "mountain_sunburst",
-          "text": "After clearing arrogance, he laid down his weapon peacefully by the sea.",
+          "text": "The peaceful sage Parashurama saw the suffering and knew nobody was stopping the unfair rulers.",
+          "tts_text": "The peaceful sage Parashooraama saw the suffering and knew nobody was stopping the unfair rulers.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -1801,7 +1802,7 @@
         {
           "id": "b3",
           "set": "mountain_sunburst",
-          "text": "Balance restored, silence returned to the peaks.",
+          "text": "He left his quiet home, defeated the cruel kings, and then gave up his weapons.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -1828,7 +1829,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -1858,7 +1859,7 @@
         {
           "id": "b4",
           "set": "mountain_sunburst",
-          "text": "Authority stays sacred only while it protects the helpless.",
+          "text": "Real strength is meant to protect weak people, not to show off or bully others.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -1941,7 +1942,7 @@
         {
           "id": "b1",
           "set": "palace_arch_night",
-          "text": "Instead of hiding behind cosmic miracles, Rama walked every dusty mile just like an ordinary loyal human being.",
+          "text": "Prince Rama could have used divine powers, yet he chose to live as an ordinary human.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -2006,7 +2007,7 @@
         {
           "id": "b2",
           "set": "palace_arch_night",
-          "text": "Every promise kept quietly built a bridge stronger than stone.",
+          "text": "He accepted fourteen years in the forest with Sita just to honor his father's word.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -2069,7 +2070,7 @@
         {
           "id": "b3",
           "set": "palace_arch_night",
-          "text": "That gentle steadiness still guides millions centuries later.",
+          "text": "He faced every hardship on foot, kept every promise, and never took an easy shortcut.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -2132,7 +2133,7 @@
         {
           "id": "b4",
           "set": "palace_arch_night",
-          "text": "True greatness teaches through example, never shortcuts.",
+          "text": "People trust you because of what you actually do every day, not what you claim.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -2221,7 +2222,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "With a simple bamboo flute and calm smile, Krishna taught a stressed world how to love fiercely and let go lightly.",
+          "text": "People around Krishna were often worried and stressed about problems they could not control.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -2240,7 +2241,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "avatara_rise",
+              "action": "idle",
               "nameTag": "KRISHNA"
             },
             {
@@ -2287,7 +2288,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Soft golden notes drifted beneath rustling banyan leaves at dusk.",
+          "text": "Instead of panicking, Krishna played his simple bamboo flute and smiled through hard days.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -2351,7 +2352,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Inside a playful heart sat the deepest truth ever spoken.",
+          "text": "He taught Radha and his friends to do their best work and let go of worry.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -2415,7 +2416,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Joy and wisdom belong on the very same path.",
+          "text": "You can care deeply about life and still keep a joyful, calm heart every day.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -2434,7 +2435,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "woman_grace",
@@ -2442,10 +2443,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -2505,7 +2506,7 @@
         {
           "id": "b1",
           "set": "celestial_cosmos",
-          "text": "Ancient stories remind us that no dark age lasts forever; a bright honest morning always waits patiently beyond the horizon.",
+          "text": "Old stories warn that the world goes through dark times when honesty becomes very rare.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -2573,7 +2574,7 @@
         {
           "id": "b2",
           "set": "celestial_cosmos",
-          "text": "Deep indigo skies soften slowly toward warm amber dawn.",
+          "text": "People start thinking greed and lies have won forever and that goodness will not return.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -2639,7 +2640,7 @@
         {
           "id": "b3",
           "set": "celestial_cosmos",
-          "text": "Every cycle of forgetting closes with a return to truth.",
+          "text": "The stories promise that Kalki will arrive at the end to bring truth back again.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -2705,7 +2706,7 @@
         {
           "id": "b4",
           "set": "celestial_cosmos",
-          "text": "Keep lighting small lamps even while night looks long.",
+          "text": "Even when things look bad, keep doing good because dark times never last forever.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -2797,7 +2798,7 @@
         {
           "id": "b1",
           "set": "ocean_shore",
-          "text": "Before a single treasure rose from the churning ocean, deadly darkness surfaced first to test everyone's courage.",
+          "text": "When the gods churned the ocean for treasure, deadly poison floated to the surface first.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -2862,7 +2863,7 @@
         {
           "id": "b2",
           "set": "ocean_shore",
-          "text": "While crowds fled backward, Shiva stepped calmly forward to drink what no one else dared touch.",
+          "text": "Everyone backed away in fear because the poison was strong enough to destroy the world.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -2878,7 +2879,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -2890,9 +2891,9 @@
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "walk_right"
+              "action": "tremble_grief"
             }
           ],
           "props": [
@@ -2925,7 +2926,7 @@
         {
           "id": "b3",
           "set": "ocean_shore",
-          "text": "Real leadership absorbs hardship so others can stay safe.",
+          "text": "Shiva stepped forward, drank the poison, and held it in his throat to save everyone.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -2988,7 +2989,7 @@
         {
           "id": "b4",
           "set": "ocean_shore",
-          "text": "Every meaningful effort releases discomfort before reward arrives.",
+          "text": "A real leader handles the hardest problems first so the rest of the team stays safe.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -3077,7 +3078,7 @@
         {
           "id": "b1",
           "set": "ocean_shore",
-          "text": "Rising serene over shimmering ripples came Kaustubha — a soft gem reminding us inner purity outshines outer shine.",
+          "text": "During the great ocean churning, many rare and shiny treasures rose out of the water.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -3139,7 +3140,7 @@
         {
           "id": "b2",
           "set": "ocean_shore",
-          "text": "Golden reflections danced effortlessly across peaceful waves.",
+          "text": "One bright jewel called Kaustubha appeared, and Lakshmi arrived bringing calm grace beside Vishnu.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -3199,7 +3200,7 @@
         {
           "id": "b3",
           "set": "ocean_shore",
-          "text": "Where grace abides, greed quietly leaves.",
+          "text": "Instead of fighting over wealth, Vishnu showed that a clean heart matters more than gold.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -3218,7 +3219,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "avatara_rise"
+              "action": "idle"
             },
             {
               "preset": "goddess_prosperity",
@@ -3226,7 +3227,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -3259,7 +3260,7 @@
         {
           "id": "b4",
           "set": "ocean_shore",
-          "text": "Calm clarity stays priceless in every storm.",
+          "text": "Outer success feels empty unless you also build honesty and peace inside yourself.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -3345,7 +3346,7 @@
         {
           "id": "b1",
           "set": "celestial_cosmos",
-          "text": "From the deep churning sea blossomed Parijata, whose fragrant flowers dropped silently without asking for applause.",
+          "text": "Another gift from the ocean was Parijata, a special tree covered in sweet white flowers.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -3362,9 +3363,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief",
+              "action": "idle",
               "nameTag": "PARIJATA"
             },
             {
@@ -3410,7 +3411,7 @@
         {
           "id": "b2",
           "set": "celestial_cosmos",
-          "text": "Soft blossoms glowed warm against deep starry indigo.",
+          "text": "Its flowers opened quietly at night and fell to the ground without anyone asking.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -3426,7 +3427,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -3473,7 +3474,7 @@
         {
           "id": "b3",
           "set": "celestial_cosmos",
-          "text": "True abundance grows when hands stay open.",
+          "text": "It gave its shade and scent freely to every passerby and never demanded any praise.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -3536,7 +3537,7 @@
         {
           "id": "b4",
           "set": "celestial_cosmos",
-          "text": "Give generously without expecting credit in return.",
+          "text": "Help people quietly when you can, without waiting for applause or a favor back.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -3555,7 +3556,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "sage_elder",
@@ -3563,10 +3564,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -3625,7 +3626,7 @@
         {
           "id": "b1",
           "set": "ocean_shore",
-          "text": "After long patience, Dhanvantari emerged holding the glowing nectar vessel — reminding us health is humanity's quietest wealth.",
+          "text": "After long effort churning the ocean, a wise healer named Dhanvantari finally walked out.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -3687,7 +3688,7 @@
         {
           "id": "b2",
           "set": "ocean_shore",
-          "text": "Cool ocean mist shimmered gently beneath soft moonlight.",
+          "text": "He carried a pot of healing medicine and brought the knowledge of healthy living.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -3717,7 +3718,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "avatara_rise"
+              "action": "idle"
             }
           ],
           "props": [
@@ -3747,7 +3748,7 @@
         {
           "id": "b3",
           "set": "ocean_shore",
-          "text": "Care for the vessel that carries your journey.",
+          "text": "He reminded everyone that health comes before money, power, or any other treasure.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -3774,7 +3775,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -3807,7 +3808,7 @@
         {
           "id": "b4",
           "set": "ocean_shore",
-          "text": "Balance of body and calm mind unlocks every other gift.",
+          "text": "Take good care of your body and mind today, because your health carries everything else.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -3826,7 +3827,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "bow_deep"
+              "action": "idle"
             },
             {
               "preset": "divine_blue",
@@ -3834,10 +3835,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
-              "rightArm": "namaste",
+              "leftArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "bow_deep"
+              "action": "idle"
             }
           ],
           "props": [
@@ -3893,7 +3894,7 @@
         {
           "id": "b1",
           "set": "celestial_cosmos",
-          "text": "When greed grabbed the golden pot claiming exclusive rights, grace stepped in gently to remind the world of fairness.",
+          "text": "When the pot of special nectar finally appeared, selfish fighters grabbed it all for themselves.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -3912,7 +3913,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "avatara_rise",
+              "action": "idle",
               "nameTag": "MOHINI"
             },
             {
@@ -3954,7 +3955,7 @@
         {
           "id": "b2",
           "set": "celestial_cosmos",
-          "text": "Concentric golden rings shimmered smoothly across twilight.",
+          "text": "Fights broke out right away because nobody wanted to share the gift fairly with others.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -3984,7 +3985,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "walk_right"
+              "action": "idle"
             }
           ],
           "props": [
@@ -4013,7 +4014,7 @@
         {
           "id": "b3",
           "set": "celestial_cosmos",
-          "text": "Balance favors the calm hand every time.",
+          "text": "Vishnu took the form of Mohini, stepped in calmly, and made sure everyone got fair shares.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -4072,7 +4073,7 @@
         {
           "id": "b4",
           "set": "celestial_cosmos",
-          "text": "Blessings shared wisely last; blessings hoarded spark conflict.",
+          "text": "Good things last much longer when you share them fairly instead of hoarding everything.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -4157,7 +4158,7 @@
         {
           "id": "b1",
           "set": "forest_ashram",
-          "text": "Knowing zero fancy chants, a forest hunter washed Shiva's shrine with river water and stayed awake guarding it all night.",
+          "text": "Kannappa was a simple forest hunter who did not know any fancy prayers or rules.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -4222,7 +4223,7 @@
         {
           "id": "b2",
           "set": "forest_ashram",
-          "text": "Touched beyond rituals, Shiva smiled tenderly at his fearless devotion.",
+          "text": "He brought fresh river water and simple food to Shiva's shrine and guarded it nightly.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -4238,7 +4239,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -4250,9 +4251,9 @@
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief"
+              "action": "idle"
             }
           ],
           "props": [
@@ -4285,7 +4286,7 @@
         {
           "id": "b3",
           "set": "forest_ashram",
-          "text": "Sincerity needs no stage to be heard.",
+          "text": "Shiva ignored the proud priests and warmly accepted the hunter's honest, loving care instead.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -4348,7 +4349,7 @@
         {
           "id": "b4",
           "set": "forest_ashram",
-          "text": "A pure heart speaks louder than polished grammar.",
+          "text": "Being real and caring from the heart matters far more than acting fancy or polished.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -4437,7 +4438,7 @@
         {
           "id": "b1",
           "set": "palace_arch_night",
-          "text": "For centuries Nandi has sat quietly facing Shiva's doorway, teaching us patience listens better than noise.",
+          "text": "Outside Shiva's home, the loyal bull Nandi always sits facing the doorway without moving.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -4498,7 +4499,7 @@
         {
           "id": "b2",
           "set": "palace_arch_night",
-          "text": "Soft temple lamplight glows warm along brass bells.",
+          "text": "Even when crowds rush past talking loudly, Nandi stays completely calm and pays close attention.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -4514,7 +4515,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -4557,7 +4558,7 @@
         {
           "id": "b3",
           "set": "palace_arch_night",
-          "text": "Even silence becomes a prayer when filled with love.",
+          "text": "He shows that quiet waiting and steady focus bring you closer to what matters most.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -4616,7 +4617,7 @@
         {
           "id": "b4",
           "set": "palace_arch_night",
-          "text": "Steady focus keeps the heart peaceful amid busy crowds.",
+          "text": "Slow down and really listen today instead of rushing around and talking all the time.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -4635,7 +4636,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "bow_deep"
+              "action": "idle"
             },
             {
               "preset": "sacred_bull",
@@ -4643,10 +4644,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
-              "rightArm": "namaste",
+              "leftArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "bow_deep"
+              "action": "idle"
             }
           ],
           "props": [
@@ -4701,7 +4702,7 @@
         {
           "id": "b1",
           "set": "celestial_cosmos",
-          "text": "Weak and fading from a bitter curse, the trembling moon sought refuge and found steady protection resting peacefully above Shiva's brow.",
+          "text": "Chandra the moon was fading away because of a harsh curse and lost his light.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -4718,9 +4719,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief",
+              "action": "avatara_rise",
               "nameTag": "SHIVA"
             },
             {
@@ -4769,7 +4770,7 @@
         {
           "id": "b2",
           "set": "celestial_cosmos",
-          "text": "Cool silver crescent light softened the indigo night.",
+          "text": "Everyone thought he would disappear completely until he ran to Shiva and asked for safety.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -4835,7 +4836,7 @@
         {
           "id": "b3",
           "set": "celestial_cosmos",
-          "text": "Grace restores what regret tries to dim.",
+          "text": "Shiva gently placed the thin crescent moon on his head and saved his remaining glow.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -4901,7 +4902,7 @@
         {
           "id": "b4",
           "set": "celestial_cosmos",
-          "text": "Even waxing and waning souls deserve gentle shelter.",
+          "text": "Everyone goes through weak days, so offer kindness when someone is struggling to stay bright.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -4993,7 +4994,7 @@
         {
           "id": "b1",
           "set": "forest_ashram",
-          "text": "Facing the final clock of his youth without fear, young Markandeya wrapped both arms calmly around the shrine.",
+          "text": "Young Markandeya knew his short life was about to end on his sixteenth birthday.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -5010,9 +5011,9 @@
               "scale": 0.907,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief",
+              "action": "idle",
               "nameTag": "MARKANDEYA"
             },
             {
@@ -5061,7 +5062,7 @@
         {
           "id": "b2",
           "set": "forest_ashram",
-          "text": "Soft golden warmth pushed back cold shadows from the hermitage.",
+          "text": "Instead of panicking or running away, he sat peacefully and hugged Shiva's shrine with trust.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -5077,7 +5078,7 @@
               "y": 890,
               "scale": 0.907,
               "facing": "right",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -5127,7 +5128,7 @@
         {
           "id": "b3",
           "set": "forest_ashram",
-          "text": "Peace lives strongest in the present moment.",
+          "text": "When death arrived to take him, Shiva stepped in and blessed Markandeya with long life.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -5154,7 +5155,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -5193,7 +5194,7 @@
         {
           "id": "b4",
           "set": "forest_ashram",
-          "text": "Pure devotion rises above anxious countdowns.",
+          "text": "Stay calm and focus on what you can do right now instead of fearing tomorrow.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -5285,7 +5286,7 @@
         {
           "id": "b1",
           "set": "celestial_cosmos",
-          "text": "Uniting strength with tenderness, Ardhanarishvara shows that wisdom is incomplete when either gentleness or courage goes missing.",
+          "text": "Shiva and Parvati once appeared together in one single body, half man and half woman.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -5346,7 +5347,7 @@
         {
           "id": "b2",
           "set": "celestial_cosmos",
-          "text": "Golden rays wrapped calmly around deep twilight sky.",
+          "text": "People saw that neither strength nor gentleness works well when it tries to stand alone.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -5362,7 +5363,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -5405,7 +5406,7 @@
         {
           "id": "b3",
           "set": "celestial_cosmos",
-          "text": "Balance is the quietest form of power.",
+          "text": "Joined as Ardhanarishvara, both sides worked together in complete respect and equal partnership.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -5464,7 +5465,7 @@
         {
           "id": "b4",
           "set": "celestial_cosmos",
-          "text": "True harmony honors both halves of life equally.",
+          "text": "A good life needs both strong action and gentle kindness working side by side.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -5483,7 +5484,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "bow_deep"
+              "action": "idle"
             },
             {
               "preset": "goddess_prosperity",
@@ -5491,10 +5492,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
-              "rightArm": "namaste",
+              "leftArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "bow_deep"
+              "action": "idle"
             }
           ],
           "props": [
@@ -5549,7 +5550,7 @@
         {
           "id": "b1",
           "set": "river_night",
-          "text": "When creation felt strangely quiet and restless, one gentle note from Saraswati's strings tuned chaos into calm rhythm.",
+          "text": "When the world was newly made, everything felt quiet, messy, and without clear order.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -5616,7 +5617,7 @@
         {
           "id": "b2",
           "set": "river_night",
-          "text": "Lotus petals opened softly beneath silver moonlight.",
+          "text": "Saraswati picked up her veena instrument and gently played the very first musical note.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -5681,7 +5682,7 @@
         {
           "id": "b3",
           "set": "river_night",
-          "text": "Knowledge shines brightest when humility plays it.",
+          "text": "Her clear music brought order, speech, and learning to everyone who listened closely.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -5746,7 +5747,7 @@
         {
           "id": "b4",
           "set": "river_night",
-          "text": "Learning blooms fastest inside a peaceful mind.",
+          "text": "You learn much faster and think more clearly when you keep your mind calm.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -5837,7 +5838,7 @@
         {
           "id": "b1",
           "set": "golden_citadel",
-          "text": "Every storm of ego thinks it is unbeatable until calm, united inner strength rises steadily on the ninth dawn.",
+          "text": "A proud demon named Mahishasura bullied everyone and thought nobody could ever defeat him.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -5902,7 +5903,7 @@
         {
           "id": "b2",
           "set": "golden_citadel",
-          "text": "Glowing golden halos brightened the dark citadel walls.",
+          "text": "For nine days and nights, Goddess Durga fought him steadily without losing her focus.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -5965,7 +5966,7 @@
         {
           "id": "b3",
           "set": "golden_citadel",
-          "text": "Peace returns when inner balance stands firm.",
+          "text": "On the final day, Durga stayed calm under pressure and finally ended his cruel rule.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -6028,7 +6029,7 @@
         {
           "id": "b4",
           "set": "golden_citadel",
-          "text": "Courage grows stronger when you refuse to panic.",
+          "text": "Big problems do not disappear overnight, so keep steady courage and do not panic.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -6117,7 +6118,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Bypassing noisy palaces filled with arrogance, Lakshmi lingered softly beside a clean courtyard glowing with one modest lamp.",
+          "text": "Goddess Lakshmi looked across town for a welcoming home where she could happily stay.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -6183,7 +6184,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Marigold petals drifted across warm earthen steps.",
+          "text": "She walked right past rich palaces because the owners were rude, messy, and arrogant.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -6247,7 +6248,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "True prosperity begins with gratitude.",
+          "text": "She stopped at a small, clean house where an elder kept one simple oil lamp.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -6311,7 +6312,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Grace loves clean hearts and calm homes.",
+          "text": "Good luck and happiness stay where people are grateful, respectful, and keep things tidy.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -6401,7 +6402,7 @@
         {
           "id": "b1",
           "set": "deep_ocean_surge",
-          "text": "Even a vast roaring ocean remembered humility the moment quiet wisdom stood unafraid along its shoreline.",
+          "text": "The giant ocean boasted about its huge waves and refused to respect anyone smaller.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -6418,9 +6419,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief",
+              "action": "idle",
               "nameTag": "AGASTYA"
             },
             {
@@ -6462,7 +6463,7 @@
         {
           "id": "b2",
           "set": "deep_ocean_surge",
-          "text": "Rolling silver crests calmed gently under clear starlight.",
+          "text": "A quiet sage named Agastya walked up to the shore to teach it a lesson.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -6492,7 +6493,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "avatara_rise"
+              "action": "walk_right"
             }
           ],
           "props": [
@@ -6521,7 +6522,7 @@
         {
           "id": "b3",
           "set": "deep_ocean_surge",
-          "text": "Wisdom brings peace to the wildest waves.",
+          "text": "With calm focus, Agastya drank the ocean dry until Varuna promised to stay humble.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -6580,7 +6581,7 @@
         {
           "id": "b4",
           "set": "deep_ocean_surge",
-          "text": "Size never outranks discipline and steady focus.",
+          "text": "Being huge or loud never beats self-control, patience, and a steady mind.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -6665,7 +6666,7 @@
         {
           "id": "b1",
           "set": "forest_ashram",
-          "text": "After long hard chores, tired friends sat beneath swaying leaves listening to simple bamboo music without checking the clock.",
+          "text": "After a long day herding cows, Krishna's friends were tired and worn out from work.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -6731,7 +6732,7 @@
         {
           "id": "b2",
           "set": "forest_ashram",
-          "text": "Soft golden notes mingled with glowing twilight fireflies.",
+          "text": "Instead of rushing home, they all sat down together under the quiet forest trees.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -6747,7 +6748,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -6795,7 +6796,7 @@
         {
           "id": "b3",
           "set": "forest_ashram",
-          "text": "Sometimes ten peaceful minutes heal an entire week.",
+          "text": "Krishna played a soft tune on his flute, and everyone's tired minds felt light again.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -6814,7 +6815,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "idle"
+              "action": "avatara_rise"
             },
             {
               "preset": "child_devotee",
@@ -6822,7 +6823,7 @@
               "y": 890,
               "scale": 0.907,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -6859,7 +6860,7 @@
         {
           "id": "b4",
           "set": "forest_ashram",
-          "text": "Rest is not laziness; it refills the soul.",
+          "text": "Taking ten quiet minutes to rest each day is not lazy; it recharges your energy.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -6878,7 +6879,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "child_devotee",
@@ -6886,10 +6887,10 @@
               "y": 890,
               "scale": 0.907,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -6949,7 +6950,7 @@
         {
           "id": "b1",
           "set": "celestial_cosmos",
-          "text": "Pushed off his father's lap as a small child, little Dhruva built a calm home so steady that even stars began circling him.",
+          "text": "Little prince Dhruva felt hurt when his stepmother pushed him off his father's lap.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -7010,7 +7011,7 @@
         {
           "id": "b2",
           "set": "celestial_cosmos",
-          "text": "High above drifting clouds, one clear star kept shining north.",
+          "text": "He left the palace, sat in the forest, and prayed to Vishnu with full focus.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -7026,7 +7027,7 @@
               "y": 890,
               "scale": 0.907,
               "facing": "right",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -7040,7 +7041,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "idle"
+              "action": "walk_right"
             }
           ],
           "props": [],
@@ -7069,7 +7070,7 @@
         {
           "id": "b3",
           "set": "celestial_cosmos",
-          "text": "Keep your compass steady even when others turn away.",
+          "text": "Vishnu blessed the boy and placed him in the sky as the steady North Star.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -7128,7 +7129,7 @@
         {
           "id": "b4",
           "set": "celestial_cosmos",
-          "text": "Consistency turns quiet effort into lasting light.",
+          "text": "Keep showing up every day with steady effort, even when people doubt or ignore you.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -7147,7 +7148,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "bow_deep"
+              "action": "idle"
             },
             {
               "preset": "divine_blue",
@@ -7155,10 +7156,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
-              "rightArm": "namaste",
+              "leftArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "bow_deep"
+              "action": "idle"
             }
           ],
           "props": [],
@@ -7213,7 +7214,7 @@
         {
           "id": "b1",
           "set": "river_night",
-          "text": "When prideful strength failed inside deep tangled water, Gajendra lifted one humble lotus upward and asked quietly for help.",
+          "text": "Strong elephant Gajendra got his leg trapped by a crocodile inside a deep lake.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -7281,7 +7282,7 @@
         {
           "id": "b2",
           "set": "river_night",
-          "text": "Golden light streaked cleanly down over silver ripples.",
+          "text": "He pulled with all his strength for years, until he finally grew too tired.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -7311,7 +7312,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "avatara_rise"
+              "action": "idle"
             }
           ],
           "props": [
@@ -7347,7 +7348,7 @@
         {
           "id": "b3",
           "set": "river_night",
-          "text": "Asking for help takes courage too.",
+          "text": "Gajendra picked one lotus flower, called out to Vishnu for help, and was rescued fast.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -7413,7 +7414,7 @@
         {
           "id": "b4",
           "set": "river_night",
-          "text": "Surrender begins where stubborn ego finally rests.",
+          "text": "Do not let stubborn pride stop you from asking for help when you are stuck.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -7505,7 +7506,7 @@
         {
           "id": "b1",
           "set": "palace_arch_night",
-          "text": "Ashamed of bringing only flattened rice in a worn cloth, Sudama wept when Krishna welcomed it like the finest royal feast.",
+          "text": "Poor sage Sudama visited his childhood friend King Krishna carrying only plain flattened rice.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -7522,9 +7523,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief",
+              "action": "idle",
               "nameTag": "KRISHNA"
             },
             {
@@ -7571,7 +7572,7 @@
         {
           "id": "b2",
           "set": "palace_arch_night",
-          "text": "Old laughter softened years of quiet hardship instantly.",
+          "text": "Sudama felt embarrassed because his worn cloth gift looked so cheap inside a grand palace.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -7587,7 +7588,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -7635,7 +7636,7 @@
         {
           "id": "b3",
           "set": "palace_arch_night",
-          "text": "Never underestimate sincere affection.",
+          "text": "Krishna hugged him warmly, ate the rice with joy, and secretly blessed Sudama's home.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -7654,7 +7655,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "idle"
+              "action": "avatara_rise"
             },
             {
               "preset": "sage_elder",
@@ -7699,7 +7700,7 @@
         {
           "id": "b4",
           "set": "palace_arch_night",
-          "text": "True friendship remembers the heart, never the gift wrap.",
+          "text": "True friends care about your honest love and effort, never how expensive your gift is.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -7718,7 +7719,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "bow_deep"
+              "action": "idle"
             },
             {
               "preset": "sage_elder",
@@ -7726,10 +7727,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
-              "rightArm": "namaste",
+              "leftArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "bow_deep"
+              "action": "idle"
             }
           ],
           "props": [
@@ -7789,7 +7790,7 @@
         {
           "id": "b1",
           "set": "mountain_sunburst",
-          "text": "When heaven's roaring river threatened to shatter earth, Shiva caught her calmly in his matted hair so she could flow gently.",
+          "text": "The mighty river Ganga wanted to rush down from heaven straight onto the earth.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -7856,7 +7857,7 @@
         {
           "id": "b2",
           "set": "mountain_sunburst",
-          "text": "Cool silver streams cascaded smoothly over snowy peaks.",
+          "text": "Her water fell so fast and hard that it could have flooded the whole planet.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -7884,9 +7885,9 @@
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "idle"
+              "action": "tremble_grief"
             }
           ],
           "props": [
@@ -7921,7 +7922,7 @@
         {
           "id": "b3",
           "set": "mountain_sunburst",
-          "text": "Gentle steadiness turns floods into life.",
+          "text": "Shiva stood beneath her, caught the river in his hair, and released it gently.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -7986,7 +7987,7 @@
         {
           "id": "b4",
           "set": "mountain_sunburst",
-          "text": "Power guided by patience nourishes instead of breaking.",
+          "text": "Strong energy helps people grow only when you control it with patience and care.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -8077,7 +8078,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Why does a humble feather rest above a golden crown? Because beauty given without pride belongs at the very top.",
+          "text": "People often wonder why Krishna wears a simple peacock feather instead of heavy jewels.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -8094,9 +8095,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "idle",
+              "action": "tremble_grief",
               "nameTag": "KRISHNA"
             },
             {
@@ -8136,7 +8137,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Vibrant blue-gold hues caught gentle dusk sunlight.",
+          "text": "A peacock named Mayura had danced gladly and offered his fallen feather as a gift.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -8193,7 +8194,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Carry grace lightly wherever you walk.",
+          "text": "Krishna smiled and placed that humble feather right on top of his royal crown.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -8212,7 +8213,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "avatara_rise"
+              "action": "idle"
             },
             {
               "preset": "winged_messenger",
@@ -8220,7 +8221,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -8250,7 +8251,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Simplicity keeps greatness grounded and warm.",
+          "text": "Stay humble and appreciate simple gifts, no matter how successful or famous you become.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -8269,7 +8270,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "winged_messenger",
@@ -8277,10 +8278,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -8333,7 +8334,7 @@
         {
           "id": "b1",
           "set": "forest_ashram",
-          "text": "Traveling across worlds with a calm song, Narada reminded every hurried seeker to pause before speaking harsh words.",
+          "text": "Wise traveler Narada walked between towns carrying music and advice for people in trouble.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -8394,7 +8395,7 @@
         {
           "id": "b2",
           "set": "forest_ashram",
-          "text": "Soft sunlit dust drifted quietly through tall trees.",
+          "text": "He saw how angry people said sharp things in a rush and hurt others.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -8410,7 +8411,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -8453,7 +8454,7 @@
         {
           "id": "b3",
           "set": "forest_ashram",
-          "text": "A gentle tone opens doors force cannot.",
+          "text": "Narada taught young seekers like Dhruva to pause, breathe, and speak with kind truth.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -8512,7 +8513,7 @@
         {
           "id": "b4",
           "set": "forest_ashram",
-          "text": "Kind truth builds bridges; rushed truth breaks them.",
+          "text": "Honest words shared kindly help people change, while angry words only start new fights.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -8597,7 +8598,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Cupping both small hands around a flickering wick during monsoon wind, a child kept hope burning down the whole lane.",
+          "text": "Heavy monsoon rain and strong wind blew down a village lane on a dark night.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -8614,9 +8615,9 @@
               "scale": 0.907,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "idle",
+              "action": "tremble_grief",
               "nameTag": "DEVOTEE"
             },
             {
@@ -8657,7 +8658,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Raindrops pattered softly over warm red earth.",
+          "text": "Most people rushed inside and locked their doors while the whole street went pitch black.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -8715,7 +8716,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Small steady care changes whole evenings.",
+          "text": "One child cupped both hands around a small oil lamp and kept it burning outside.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -8773,7 +8774,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "You do not need to light the entire sky — just guard one flame.",
+          "text": "You do not have to fix the whole world; just protect one small good thing.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -8857,7 +8858,7 @@
         {
           "id": "b1",
           "set": "mountain_sunburst",
-          "text": "Moving swiftly with morning mist, the celestial healers restored tired eyes and weary limbs without asking for statues.",
+          "text": "The Ashvin twins rode out early every morning before sunrise looking for sick people.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -8919,7 +8920,7 @@
         {
           "id": "b2",
           "set": "mountain_sunburst",
-          "text": "Soft sunrise gold brightened cool alpine ridges.",
+          "text": "They treated sore eyes, weak limbs, and tired travelers without asking for any reward.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -8979,7 +8980,7 @@
         {
           "id": "b3",
           "set": "mountain_sunburst",
-          "text": "Mercy works best without fanfare.",
+          "text": "Once people felt strong and healthy again, the twins quietly rode away before sunrise.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -9006,7 +9007,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -9039,7 +9040,7 @@
         {
           "id": "b4",
           "set": "mountain_sunburst",
-          "text": "Healing quiet pain matters more than chasing headlines.",
+          "text": "Helping someone feel better in quiet ways matters much more than chasing loud fame.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -9125,7 +9126,7 @@
         {
           "id": "b1",
           "set": "ocean_shore",
-          "text": "Adrift in an endless quiet ocean, one tiny smiling child rested peacefully upon a single green banyan leaf.",
+          "text": "During a vast flood, sage Markandeya floated alone in dark water and felt completely lost.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -9193,7 +9194,7 @@
         {
           "id": "b2",
           "set": "ocean_shore",
-          "text": "Gentle silver waves rocked the leaf softly under stars.",
+          "text": "Suddenly he saw one green banyan leaf floating calmly on top of the big waves.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -9209,7 +9210,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -9259,7 +9260,7 @@
         {
           "id": "b3",
           "set": "ocean_shore",
-          "text": "Peace is smaller than a worry yet wider than a sea.",
+          "text": "Resting peacefully on that single leaf was baby Krishna smiling without a trace of fear.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -9276,9 +9277,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "idle"
+              "action": "tremble_grief"
             },
             {
               "preset": "sage_elder",
@@ -9325,7 +9326,7 @@
         {
           "id": "b4",
           "set": "ocean_shore",
-          "text": "Even when everything shifts, inner stillness stays unshaken.",
+          "text": "Even when everything around you feels uncertain, you can stay calm and steady inside.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -9344,7 +9345,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "sage_elder",
@@ -9352,10 +9353,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -9417,7 +9418,7 @@
         {
           "id": "b1",
           "set": "mountain_sunburst",
-          "text": "One clear bronze chime echoing off snowy slopes reminded hurried travelers to stop chasing shadows for a moment.",
+          "text": "Travelers on a steep mountain path kept rushing forward without noticing the view around them.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -9476,7 +9477,7 @@
         {
           "id": "b2",
           "set": "mountain_sunburst",
-          "text": "Resonance lingered smoothly across golden dawn peaks.",
+          "text": "Their minds were full of worries about money, work, and tomorrow's endless errands.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -9506,7 +9507,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "walk_right"
+              "action": "idle"
             }
           ],
           "props": [
@@ -9533,7 +9534,7 @@
         {
           "id": "b3",
           "set": "mountain_sunburst",
-          "text": "Presence is the simplest wisdom of all.",
+          "text": "One clear bell rang out across the valley, making everyone stop and breathe calmly.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -9560,7 +9561,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -9590,7 +9591,7 @@
         {
           "id": "b4",
           "set": "mountain_sunburst",
-          "text": "A single quiet pause resets a noisy mind.",
+          "text": "One quiet pause in the middle of a busy day clears a noisy mind.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -9673,7 +9674,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Cracking open a tiny fig seed, a calm father asked his curious son what lived inside — nothing visible, yet the whole tree slept there.",
+          "text": "Young Svetaketu returned from school proud of all the big books he had memorized.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -9734,7 +9735,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Sunlight filtered softly down hanging aerial roots.",
+          "text": "His father Uddalaka handed him a tiny banyan fruit and asked him to break it.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -9793,7 +9794,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Great forests begin inside tiny faithful habits.",
+          "text": "Svetaketu saw only tiny seeds inside, yet a giant tree grows from that hidden part.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -9852,7 +9853,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "The deepest truths are often quiet and invisible.",
+          "text": "Small daily habits you barely notice today quietly grow into your biggest future results.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -9937,7 +9938,7 @@
         {
           "id": "b1",
           "set": "mountain_sunburst",
-          "text": "Watching monsoon clouds drift peacefully north, a lonely heart trusted the sky to carry gentle greetings home.",
+          "text": "Far away from home, a lonely person missed someone dear and had no phone or mail.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -9994,7 +9995,7 @@
         {
           "id": "b2",
           "set": "mountain_sunburst",
-          "text": "Soft cool mist brushed warm sunlit cliff walls.",
+          "text": "Looking up at a passing rain cloud, he asked the cloud to carry his message.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -10049,7 +10050,7 @@
         {
           "id": "b3",
           "set": "mountain_sunburst",
-          "text": "Even distance softens when affection stays honest.",
+          "text": "He described every hill and river along the road so his warm greeting arrived safely.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -10104,7 +10105,7 @@
         {
           "id": "b4",
           "set": "mountain_sunburst",
-          "text": "Kind thoughts still travel farther than angry ones.",
+          "text": "Honest care finds a way to reach the people you love, even across long distance.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -10185,7 +10186,7 @@
         {
           "id": "b1",
           "set": "mountain_sunburst",
-          "text": "Growing taller every hour to compete with the sun, Vindhya bowed humbly to greet his teacher — and promised to wait until he returned.",
+          "text": "Mount Vindhya got jealous of the sun and grew taller every day to block it.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -10244,7 +10245,7 @@
         {
           "id": "b2",
           "set": "mountain_sunburst",
-          "text": "Steady silence settled along the proud stone ridges.",
+          "text": "Soon the giant mountain grew so high that sunlight could not reach the villages below.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -10301,7 +10302,7 @@
         {
           "id": "b3",
           "set": "mountain_sunburst",
-          "text": "Peace begins the second comparison stops.",
+          "text": "Vindhya bowed down to greet his teacher Agastya, who asked him to wait bowed forever.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -10358,7 +10359,7 @@
         {
           "id": "b4",
           "set": "mountain_sunburst",
-          "text": "Ego stretches endlessly until respect invites it to sit calm.",
+          "text": "Life feels much more peaceful the moment you stop comparing yourself to everyone else.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -10441,7 +10442,7 @@
         {
           "id": "b1",
           "set": "palace_arch_night",
-          "text": "Piles of heavy gold failed to tip the sacred scales until one tiny tulsi leaf offered with love balanced everything instantly.",
+          "text": "Someone once put Krishna on a huge scale to weigh him against heavy gold coins.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -10507,7 +10508,7 @@
         {
           "id": "b2",
           "set": "palace_arch_night",
-          "text": "Warm palace glow brightened the simple green leaf.",
+          "text": "Even piles of shiny gold jewelry could not lift Krishna's side of the scale up.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -10571,7 +10572,7 @@
         {
           "id": "b3",
           "set": "palace_arch_night",
-          "text": "Love is the only treasure that truly carries weight.",
+          "text": "Queen Rukmini placed just one simple tulsi leaf with love, and the scale balanced right away.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -10635,7 +10636,7 @@
         {
           "id": "b4",
           "set": "palace_arch_night",
-          "text": "Pure intention outweighs grand display every time.",
+          "text": "Genuine love and care matter much more than expensive gifts or showing off wealth.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -10725,7 +10726,7 @@
         {
           "id": "b1",
           "set": "river_night",
-          "text": "Ancient teachers praised the quiet swan for drinking pure milk and leaving muddy water patiently behind.",
+          "text": "Old teachers loved telling a story about a clever swan named Hamsa by the river.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -10786,7 +10787,7 @@
         {
           "id": "b2",
           "set": "river_night",
-          "text": "Moonlight shimmered smoothly over serene blue water.",
+          "text": "If someone mixed milk and muddy water in one bowl, most birds could not drink.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -10802,7 +10803,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -10845,7 +10846,7 @@
         {
           "id": "b3",
           "set": "river_night",
-          "text": "Discernment keeps your spirit light.",
+          "text": "The swan carefully drank only the clean milk and left all the muddy water behind.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -10904,7 +10905,7 @@
         {
           "id": "b4",
           "set": "river_night",
-          "text": "Choose what nourishes your peace and leave noise untouched.",
+          "text": "Pay attention to good advice that helps you grow, and ignore useless gossip and noise.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -10923,7 +10924,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "bow_deep"
+              "action": "idle"
             },
             {
               "preset": "sage_elder",
@@ -10931,10 +10932,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
-              "rightArm": "namaste",
+              "leftArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "bow_deep"
+              "action": "idle"
             }
           ],
           "props": [
@@ -10989,7 +10990,7 @@
         {
           "id": "b1",
           "set": "ocean_shore",
-          "text": "Before any action begins, one deep clear conch breath gathers scattered thoughts into steady courage.",
+          "text": "Before starting a difficult task, Arjuna felt nervous about all the challenges waiting ahead.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -11050,7 +11051,7 @@
         {
           "id": "b2",
           "set": "ocean_shore",
-          "text": "White foam brushed warm twilight sand below.",
+          "text": "Vishnu held up a white conch shell by the shore as the morning wind blew.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -11109,7 +11110,7 @@
         {
           "id": "b3",
           "set": "ocean_shore",
-          "text": "Breathe slow before you step forward.",
+          "text": "One steady, deep sound from the conch gathered everyone's scattered thoughts into calm focus.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -11136,7 +11137,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "hold_bow",
               "speaking": false,
               "action": "idle"
@@ -11168,7 +11169,7 @@
         {
           "id": "b4",
           "set": "ocean_shore",
-          "text": "Calm beginnings create cleaner outcomes.",
+          "text": "Take one slow deep breath before you start something hard so your mind stays steady.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -11187,7 +11188,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "bow_deep"
+              "action": "idle"
             },
             {
               "preset": "prince_tan",
@@ -11195,10 +11196,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
-              "rightArm": "namaste",
+              "leftArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "bow_deep"
+              "action": "idle"
             }
           ],
           "props": [
@@ -11253,7 +11254,7 @@
         {
           "id": "b1",
           "set": "celestial_cosmos",
-          "text": "High beyond empires and fleeting headlines, time's wheel keeps turning softly — carrying hard winters straight toward spring.",
+          "text": "When bad times hit, it feels like hard days will stay stuck forever without changing.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -11314,7 +11315,7 @@
         {
           "id": "b2",
           "set": "celestial_cosmos",
-          "text": "Golden spokes shimmered cleanly through deep indigo.",
+          "text": "Kings rise and fall, storms come and go, and seasons keep shifting across the earth.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -11344,7 +11345,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "idle"
+              "action": "walk_right"
             }
           ],
           "props": [
@@ -11373,7 +11374,7 @@
         {
           "id": "b3",
           "set": "celestial_cosmos",
-          "text": "Stay steady while the wheel moves.",
+          "text": "Just like a chariot wheel turning, hard winter seasons always move forward into warm spring.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -11432,7 +11433,7 @@
         {
           "id": "b4",
           "set": "celestial_cosmos",
-          "text": "No tough season stays forever; trust the turn.",
+          "text": "Keep steady during rough patches, because no hard season ever stays the same forever.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -11517,7 +11518,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Pressing soft clay gently at the center, a smiling potter reminded a hurried boy that rushed hands crack every vessel.",
+          "text": "A young boy tried shaping a clay pot quickly, and the soft walls broke immediately.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -11572,7 +11573,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Warm sunset rays lit damp earthen rims.",
+          "text": "He got frustrated because rushing his hands left only cracked lumps on the spinning wheel.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -11602,7 +11603,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "idle"
+              "action": "walk_right"
             }
           ],
           "props": [
@@ -11625,7 +11626,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Steady pressure creates lasting form.",
+          "text": "The elder potter placed his hands calmly at the center and shaped a sturdy pot.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -11652,7 +11653,7 @@
               "y": 890,
               "scale": 0.907,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -11678,7 +11679,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Good work requires patience at the center first.",
+          "text": "Good work takes steady focus at the start, because rushing usually breaks what you build.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -11757,7 +11758,7 @@
         {
           "id": "b1",
           "set": "river_night",
-          "text": "Even rooted in dark muddy water, the quiet lotus opens every morning spotless under pale gold light.",
+          "text": "A lotus plant grows its roots deep down at the bottom of dirty, muddy water.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -11816,7 +11817,7 @@
         {
           "id": "b2",
           "set": "river_night",
-          "text": "Pink petals glowed gently against deep night water.",
+          "text": "Anyone watching the mud would never guess something clean could grow out of that pond.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -11873,7 +11874,7 @@
         {
           "id": "b3",
           "set": "river_night",
-          "text": "Stay rooted, yet rise clear.",
+          "text": "Yet every morning, the lotus rises above the surface and opens bright, spotless pink petals.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -11930,7 +11931,7 @@
         {
           "id": "b4",
           "set": "river_night",
-          "text": "Your surroundings never have to stain your character.",
+          "text": "Tough surroundings do not have to ruin your kindness or honesty; you can still rise clean.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -12013,7 +12014,7 @@
         {
           "id": "b1",
           "set": "river_night",
-          "text": "Where two visible streams join one hidden underground current, travelers pause to honor both seen and unseen grace.",
+          "text": "At Triveni, travelers come to watch two big rivers meet under the open night sky.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -12081,7 +12082,7 @@
         {
           "id": "b2",
           "set": "river_night",
-          "text": "Warm floating lamps merged smoothly into one calm path.",
+          "text": "People also honor a third hidden river flowing silently underground that nobody can see.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -12111,7 +12112,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "walk_right"
+              "action": "idle"
             }
           ],
           "props": [
@@ -12147,7 +12148,7 @@
         {
           "id": "b3",
           "set": "river_night",
-          "text": "Harmony blends different voices into peace.",
+          "text": "All three currents join together smoothly and continue forward as one calm, steady stream.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -12213,7 +12214,7 @@
         {
           "id": "b4",
           "set": "river_night",
-          "text": "What guides us quietly matters as much as what shines loudly.",
+          "text": "Quiet help behind the scenes matters just as much as big work people see publicly.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -12305,7 +12306,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Even after locking up for sleep, a kind grandmother kept one earthen wick glowing outside the doorway just in case.",
+          "text": "Late at night, a tired grandmother finished her chores and locked her village front door.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -12361,7 +12362,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Soft amber light danced across quiet courtyard stones.",
+          "text": "Before going to sleep, she remembered lost travelers walking along the dark village road.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -12415,7 +12416,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Generosity costs little and means everything.",
+          "text": "She placed one lit clay oil lamp outside her gate so strangers could see safely.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -12469,7 +12470,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Small mercies turn strangers into family.",
+          "text": "Small acts of kindness cost very little, yet they mean everything to someone in need.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -12549,7 +12550,7 @@
         {
           "id": "b1",
           "set": "mountain_sunburst",
-          "text": "While heavy thunder scattered crowds in panic, the calm ascetic stayed seated unbothered until blue sky returned.",
+          "text": "A sudden mountain storm brought loud thunder and strong rain over a rocky camp.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -12566,9 +12567,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief",
+              "action": "idle",
               "nameTag": "SHIVA"
             },
             {
@@ -12606,7 +12607,7 @@
         {
           "id": "b2",
           "set": "mountain_sunburst",
-          "text": "Lightning flashed sharply behind tranquil eyes.",
+          "text": "People panicked and scattered everywhere looking for cover while lightning flashed in the sky.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -12661,7 +12662,7 @@
         {
           "id": "b3",
           "set": "mountain_sunburst",
-          "text": "Stillness outlasts every storm.",
+          "text": "Shiva stayed seated in calm silence, smiling gently until the clouds passed and cleared.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -12688,7 +12689,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -12716,7 +12717,7 @@
         {
           "id": "b4",
           "set": "mountain_sunburst",
-          "text": "You cannot control the weather, only the steadiness inside your chest.",
+          "text": "You cannot control every storm in life, so focus on keeping your own heart steady.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -12797,7 +12798,7 @@
         {
           "id": "b1",
           "set": "forest_ashram",
-          "text": "Stringing fallen blossoms one by one without hurrying, a mother taught her child that beauty takes gentle repetition.",
+          "text": "A child gathered fallen flowers in a basket and wanted a finished garland right away.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -12814,9 +12815,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief",
+              "action": "idle",
               "nameTag": "DEVOTEE"
             },
             {
@@ -12856,7 +12857,7 @@
         {
           "id": "b2",
           "set": "forest_ashram",
-          "text": "Warm golden scent lingered under green canopy shade.",
+          "text": "Tying knots too fast tore the soft petals and tangled the thin cotton thread.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -12913,7 +12914,7 @@
         {
           "id": "b3",
           "set": "forest_ashram",
-          "text": "Celebrate slow steady craft.",
+          "text": "Her mother showed her how to string one flower at a time with gentle patience.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -12970,7 +12971,7 @@
         {
           "id": "b4",
           "set": "forest_ashram",
-          "text": "Small daily care builds things worth offering.",
+          "text": "Small daily steps done with care build something beautiful you will be proud to share.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -13053,7 +13054,7 @@
         {
           "id": "b1",
           "set": "mountain_sunburst",
-          "text": "Even after the darkest midnight feels endless, dawn never once forgets its promise to climb over the eastern peak.",
+          "text": "During the longest winter night, the dark sky felt cold and endless over the mountains.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -13115,7 +13116,7 @@
         {
           "id": "b2",
           "set": "mountain_sunburst",
-          "text": "Golden spokes spilled brightly across pale snow ridges.",
+          "text": "Tired people wondered if the warm morning light would ever come back over the hills.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -13145,7 +13146,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "walk_right"
+              "action": "idle"
             }
           ],
           "props": [
@@ -13175,7 +13176,7 @@
         {
           "id": "b3",
           "set": "mountain_sunburst",
-          "text": "Light always keeps its appointment.",
+          "text": "Right on schedule, Aruna led Surya's chariot up the eastern ridge and brought bright morning.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -13194,7 +13195,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "avatara_rise"
+              "action": "idle"
             },
             {
               "preset": "bird_sage_winged",
@@ -13235,7 +13236,7 @@
         {
           "id": "b4",
           "set": "mountain_sunburst",
-          "text": "Keep hope warm through the final hour before sunrise.",
+          "text": "Keep hope alive during hard nights, because morning always shows up right on time.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -13321,7 +13322,7 @@
         {
           "id": "b1",
           "set": "tree_grid_stage",
-          "text": "From tiny fish in calm water to human wisdom on Kurukshetra, the ten avatars trace one unfolding story of awareness.",
+          "text": "Across ten stories, Vishnu appeared in ten different forms whenever the world needed protection.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -13388,7 +13389,7 @@
         {
           "id": "b2",
           "set": "tree_grid_stage",
-          "text": "Ten glowing chapters lined up cleanly beneath golden rings.",
+          "text": "He started in water as a fish, tortoise, and boar, then walked as brave humans.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -13418,7 +13419,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "avatara_rise"
+              "action": "walk_right"
             }
           ],
           "props": [
@@ -13453,7 +13454,7 @@
         {
           "id": "b3",
           "set": "tree_grid_stage",
-          "text": "Every era remembers the same quiet lesson: protect dharma gently.",
+          "text": "Each avatar stepped up at the right moment to protect good people and restore fairness.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -13480,7 +13481,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -13518,7 +13519,7 @@
         {
           "id": "b4",
           "set": "tree_grid_stage",
-          "text": "Evolution of courage always moves from survival toward compassion.",
+          "text": "Real growth means moving from just surviving each day toward helping others with kindness.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,

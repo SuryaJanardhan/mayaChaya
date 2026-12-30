@@ -5,7 +5,7 @@ Pre-analyzed BEFORE heavy rendering so `build_batch_200.py` makes **zero render-
 - **Total videos audited:** 200
 - **Hard errors (invalid set/preset/prop/vfx):** **0**
 - **Warnings (title wrap / consecutive set repeats):** 150
-- **Pronunciation overrides locked (`tts_text` vs clean caption `text`):** 50 hits across 22 Sanskrit names
+- **Pronunciation overrides locked (`tts_text` vs clean caption `text`):** 142 hits across 24 Sanskrit names
 
 ## Per-Sheet Readiness
 
@@ -20,13 +20,13 @@ Pre-analyzed BEFORE heavy rendering so `build_batch_200.py` makes **zero render-
 
 | Action | Beat-Puppet Instances |
 | --- | ---: |
-| `idle` | 1376 |
+| `idle` | 1402 |
 | `bow_deep` | 110 |
-| `tremble_grief` | 62 |
-| `walk_right` | 25 |
-| `avatara_rise` | 17 |
-| `raise_bow` | 6 |
-| `lower_bow` | 4 |
+| `tremble_grief` | 47 |
+| `walk_right` | 28 |
+| `raise_bow` | 7 |
+| `avatara_rise` | 4 |
+| `lower_bow` | 2 |
 
 ## Top Sanskrit Pronunciation Overrides (`tts_text` only)
 
@@ -34,26 +34,26 @@ Clean spellings stay unchanged in captions (`text`); phonetic hints guide Chatte
 
 | Name | Occurrences |
 | --- | ---: |
-| `Hanuman` | 18 |
-| `Vibhishana` | 5 |
-| `Bharata` | 4 |
-| `Yudhishthira` | 2 |
-| `Draupadi` | 2 |
-| `Kunti` | 2 |
-| `Parashurama` | 2 |
-| `Jambavan` | 1 |
-| `Mainaka` | 1 |
-| `Shabari` | 1 |
-| `Sugriva` | 1 |
-| `Kumbhakarna` | 1 |
-| `Jatayu` | 1 |
-| `Nachiketa` | 1 |
-| `Abhimanyu` | 1 |
-| `Prahlada` | 1 |
-| `Dhanvantari` | 1 |
-| `Markandeya` | 1 |
-| `Dhritarashtra` | 1 |
-| `Shatrughna` | 1 |
+| `Hanuman` | 38 |
+| `Yudhishthira` | 15 |
+| `Vibhishana` | 11 |
+| `Sugriva` | 10 |
+| `Duryodhana` | 9 |
+| `Bharata` | 8 |
+| `Ghatotkacha` | 6 |
+| `Draupadi` | 6 |
+| `Jatayu` | 4 |
+| `Kunti` | 4 |
+| `Parashurama` | 4 |
+| `Dhritarashtra` | 4 |
+| `Ahalya` | 3 |
+| `Markandeya` | 3 |
+| `Jambavan` | 2 |
+| `Mainaka` | 2 |
+| `Kumbhakarna` | 2 |
+| `Nachiketa` | 2 |
+| `Abhimanyu` | 2 |
+| `Prahlada` | 2 |
 
 ## Sample Warnings (First 15)
 

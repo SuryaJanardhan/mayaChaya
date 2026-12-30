@@ -31,7 +31,7 @@
         {
           "id": "b1",
           "set": "tree_grid_stage",
-          "text": "Confused by all the cousins, kings, and vows in the Mahabharata? Follow five clean generations in sixty calm seconds.",
+          "text": "The Mahabharata has dozens of cousins and kings, so here is the whole family tree made simple.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -86,8 +86,8 @@
         {
           "id": "b2",
           "set": "tree_grid_stage",
-          "text": "From Shantanu and Satyavati branch Bhishma, Pandu, and Dhritarashtra — turning love into difficult choices.",
-          "tts_text": "From Shantanu and Satyavati branch Bhishma, Pandu, and Dhritaraashtra — turning love into difficult choices.",
+          "text": "King Shantanu had Bhishma first, then married Satyavati and had Pandu and Dhritarashtra.",
+          "tts_text": "King Shantanu had Bhishma first, then married Satyavati and had Pandu and Dhritaraashtra.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -140,7 +140,8 @@
         {
           "id": "b3",
           "set": "tree_grid_stage",
-          "text": "Save this clean map so every future episode clicks effortlessly.",
+          "text": "Dhritarashtra raised the hundred Kauravas, while Pandu raised the five Pandavas, including Arjuna.",
+          "tts_text": "Dhritaraashtra raised the hundred Kauravas, while Pandu raised the five Pandavas, including Arjuna.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -193,7 +194,7 @@
         {
           "id": "b4",
           "set": "tree_grid_stage",
-          "text": "Every epic conflict starts as a simple family story.",
+          "text": "Knowing who is related to whom helps you understand every tough choice in life.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -272,8 +273,8 @@
         {
           "id": "b1",
           "set": "tree_grid_stage",
-          "text": "How are Rama, Bharata, Lakshmana, and Shatrughna connected across Ayodhya? Here is the whole royal family at one glance.",
-          "tts_text": "How are Rama, Bhaarata, Lakshmana, and Shatrooghna connected across Ayodhya? Here is the whole royal family at one glance.",
+          "text": "How were Rama, Bharata, Lakshmana, and Shatrughna related in the royal family of Ayodhya?",
+          "tts_text": "How were Rama, Bhaarata, Lakshmana, and Shatrooghna related in the royal family of Ayodhya?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -338,7 +339,7 @@
         {
           "id": "b2",
           "set": "tree_grid_stage",
-          "text": "Three wise mothers guided them while Janaka's court gifted Sita's steady grace.",
+          "text": "King Dasharatha and his three queens raised all four brothers together in one palace.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -401,7 +402,7 @@
         {
           "id": "b3",
           "set": "tree_grid_stage",
-          "text": "Keep this clean tree handy as you watch every hidden chapter.",
+          "text": "Later, Rama married King Janaka's daughter Sita, and his brothers married her sisters too.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -464,7 +465,7 @@
         {
           "id": "b4",
           "set": "tree_grid_stage",
-          "text": "Four brothers raised in harmony set the standard for loyalty.",
+          "text": "A loving family that stands together can handle any hard time that comes along.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -553,7 +554,7 @@
         {
           "id": "b1",
           "set": "celestial_cosmos",
-          "text": "Why do ancient Indian epics speak of seven timeless immortals still guiding humanity quietly through every age?",
+          "text": "Ancient Indian stories talk about seven immortals, called Chiranjeevis, who are believed to still live today.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -620,8 +621,8 @@
         {
           "id": "b2",
           "set": "celestial_cosmos",
-          "text": "Hanuman, Vyasa, Ashwatthama, Bali, Vibhishana, Kripa, and Parashurama each carry one distinct lesson.",
-          "tts_text": "Hanoomaan, Vyasa, Ashwatthaama, Bali, Vibheeshana, Kripa, and Parashooraama each carry one distinct lesson.",
+          "text": "They are Hanuman, Vyasa, Ashwatthama, King Bali, Vibhishana, Guru Kripa, and Parashurama.",
+          "tts_text": "They are Hanoomaan, Vyasa, Ashwatthaama, King Bali, Vibheeshana, Guru Kripa, and Parashooraama.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -637,7 +638,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "hold_staff",
               "speaking": false,
               "action": "idle"
@@ -686,7 +687,8 @@
         {
           "id": "b3",
           "set": "celestial_cosmos",
-          "text": "Notice how humility and duty sit at the heart of the lasting ones.",
+          "text": "Some earned long life through humble service and honesty, while Ashwatthama received it as a punishment.",
+          "tts_text": "Some earned long life through humble service and honesty, while Ashwatthaama received it as a punishment.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -713,7 +715,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -751,7 +753,7 @@
         {
           "id": "b4",
           "set": "celestial_cosmos",
-          "text": "True immortality is carrying living wisdom across generations.",
+          "text": "What people remember about you depends on how kindly and honestly you live today.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -770,7 +772,7 @@
               "leftArm": "namaste",
               "rightArm": "hold_staff",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "sage_elder",
@@ -778,10 +780,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -842,7 +844,7 @@
         {
           "id": "b1",
           "set": "tree_grid_stage",
-          "text": "Five unforgettable women from our oldest epics — each tested unfairly, each remembered for unbreakable dignity.",
+          "text": "In ancient Indian epics, five women are remembered together for staying strong through unfair times.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -907,8 +909,8 @@
         {
           "id": "b2",
           "set": "tree_grid_stage",
-          "text": "Ahalya, Draupadi, Kunti, Tara, and Mandodari taught patience, truth, and steady clarity.",
-          "tts_text": "Ahalya, Drowpadi, Koonti, Tara, and Mandodari taught patience, truth, and steady clarity.",
+          "text": "Ahalya, Draupadi, Kunti, Tara, and Mandodari each faced betrayal, loss, or hard family duties.",
+          "tts_text": "Ahalya, Drowpadi, Koonti, Tara, and Mandodari each faced betrayal, loss, or hard family duties.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -936,9 +938,9 @@
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "idle"
+              "action": "tremble_grief"
             }
           ],
           "props": [
@@ -971,7 +973,7 @@
         {
           "id": "b3",
           "set": "tree_grid_stage",
-          "text": "Honoring their stories deepens our respect for resilience.",
+          "text": "Instead of giving up, they spoke the truth and protected the people around them.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -998,7 +1000,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -1034,7 +1036,7 @@
         {
           "id": "b4",
           "set": "tree_grid_stage",
-          "text": "Courage often wears calm grace instead of loud armor.",
+          "text": "Real strength means keeping your dignity and doing right, even when life is unfair.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -1053,7 +1055,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "bow_deep"
+              "action": "idle"
             },
             {
               "preset": "elder_queen",
@@ -1061,10 +1063,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
-              "rightArm": "namaste",
+              "leftArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "bow_deep"
+              "action": "idle"
             }
           ],
           "props": [
@@ -1123,7 +1125,8 @@
         {
           "id": "b1",
           "set": "tree_grid_stage",
-          "text": "Bow, mace, trident, and solar disc — why did every ancient deity carry a completely different symbol of strength?",
+          "text": "Why did Rama, Hanuman, Shiva, and Vishnu each carry a completely different weapon in the epics?",
+          "tts_text": "Why did Rama, Hanoomaan, Shiva, and Vishnu each carry a completely different weapon in the epics?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -1140,9 +1143,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "hold_bow",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "lower_bow",
+              "action": "idle",
               "nameTag": "RAMA"
             },
             {
@@ -1200,7 +1203,8 @@
         {
           "id": "b2",
           "set": "tree_grid_stage",
-          "text": "The bow represents steady focus; the mace guards balance; the chakra spins away illusion.",
+          "text": "Rama carried a bow for accuracy, Hanuman carried a heavy mace, and Shiva held a trident.",
+          "tts_text": "Rama carried a bow for accuracy, Hanoomaan carried a heavy mace, and Shiva held a trident.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -1228,9 +1232,9 @@
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "idle"
+              "action": "tremble_grief"
             }
           ],
           "props": [
@@ -1275,7 +1279,7 @@
         {
           "id": "b3",
           "set": "tree_grid_stage",
-          "text": "True mastery starts inside before anything lifts.",
+          "text": "Vishnu held the spinning Sudarshana Chakra, which only worked when used for justice and protection.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -1350,7 +1354,7 @@
         {
           "id": "b4",
           "set": "tree_grid_stage",
-          "text": "Every sacred weapon mirrors a discipline of the mind.",
+          "text": "Tools and skills only do good when the person holding them stays calm and fair.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -1369,7 +1373,7 @@
               "leftArm": "namaste",
               "rightArm": "hold_bow",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "warrior_dark_bronze",
@@ -1377,10 +1381,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -1451,7 +1455,7 @@
         {
           "id": "b1",
           "set": "celestial_cosmos",
-          "text": "Satya, Treta, Dwapara, and Kali — how do the four great cosmic ages measure human honesty and kindness?",
+          "text": "Ancient Indian texts divide time into four long ages called Satya, Treta, Dwapara, and Kali Yuga.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -1470,7 +1474,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "avatara_rise",
+              "action": "idle",
               "nameTag": "VISHNU"
             },
             {
@@ -1512,7 +1516,7 @@
         {
           "id": "b2",
           "set": "celestial_cosmos",
-          "text": "Like four steady legs of dharma, each cycle asks us to hold kindness a little closer.",
+          "text": "In Satya Yuga, people mostly spoke the truth, and honesty dropped step by step across each age.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -1542,7 +1546,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "idle"
+              "action": "walk_right"
             }
           ],
           "props": [
@@ -1571,7 +1575,7 @@
         {
           "id": "b3",
           "set": "celestial_cosmos",
-          "text": "Even in a noisy age, one honest home creates its own Satya Yuga.",
+          "text": "Rama lived in Treta Yuga, Krishna lived in Dwapara Yuga, and today is called Kali Yuga.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -1630,7 +1634,7 @@
         {
           "id": "b4",
           "set": "celestial_cosmos",
-          "text": "Every age shifts by how carefully we protect simple truth.",
+          "text": "Even in tough times, choosing honesty in your own home makes the world much better.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -1715,7 +1719,7 @@
         {
           "id": "b1",
           "set": "celestial_cosmos",
-          "text": "Seven bright worlds above and seven deep realms below — here is the poetic map ancient storytellers used for the cosmos.",
+          "text": "Ancient Indian storytellers mapped the universe into fourteen different worlds, seven above and seven below.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -1776,7 +1780,7 @@
         {
           "id": "b2",
           "set": "celestial_cosmos",
-          "text": "Every realm symbolizes a state of awareness, from restless noise up toward calm stillness.",
+          "text": "From Brahma's highest world down to earth and the lower realms, each place held different beings.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -1792,7 +1796,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -1835,7 +1839,7 @@
         {
           "id": "b3",
           "set": "celestial_cosmos",
-          "text": "Where your mind dwells daily shapes the world you experience.",
+          "text": "Narada traveled between all fourteen worlds to share news, teach lessons, and settle big arguments.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -1862,7 +1866,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -1894,7 +1898,7 @@
         {
           "id": "b4",
           "set": "celestial_cosmos",
-          "text": "Inner peace lifts your perspective higher than fear.",
+          "text": "Your daily habits and thoughts decide whether your own life feels peaceful or restless.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -1979,7 +1983,7 @@
         {
           "id": "b1",
           "set": "celestial_cosmos",
-          "text": "Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu, and Ketu — nine cosmic rhythms shaping ancient calendars.",
+          "text": "What are the nine Navagrahas that show up in Indian calendars, temples, and daily traditions?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -1998,7 +2002,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "avatara_rise",
+              "action": "idle",
               "nameTag": "SURYA"
             },
             {
@@ -2046,7 +2050,7 @@
         {
           "id": "b2",
           "set": "celestial_cosmos",
-          "text": "Each orbit reminds us that change arrives on a steady rhythm, never randomly.",
+          "text": "They are the Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, plus Rahu and Ketu.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -2062,7 +2066,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -2111,7 +2115,7 @@
         {
           "id": "b3",
           "set": "celestial_cosmos",
-          "text": "Work cleanly today and let the seasons unfold.",
+          "text": "Ancient scholars tracked how these nine moved in the sky to plan seasons, farming, and festivals.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -2176,7 +2180,7 @@
         {
           "id": "b4",
           "set": "celestial_cosmos",
-          "text": "Timing and patience move gracefully like seasons in the sky.",
+          "text": "Just like seasons change on time, hard phases pass if you stay steady and patient.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -2267,7 +2271,7 @@
         {
           "id": "b1",
           "set": "battle_chariot_field",
-          "text": "Why did Krishna choose to hold the reins instead of lifting a weapon during the greatest battle ever told?",
+          "text": "During the Kurukshetra war, why did Krishna drive Arjuna's chariot instead of fighting with a weapon?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -2332,7 +2336,7 @@
         {
           "id": "b2",
           "set": "battle_chariot_field",
-          "text": "Without steady reins, even the sharpest archer loses focus in swirling dust.",
+          "text": "Krishna promised not to pick up a weapon, so he guided Arjuna's horses through every battle.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -2395,7 +2399,7 @@
         {
           "id": "b3",
           "set": "battle_chariot_field",
-          "text": "Keep clarity in the front seat of your daily choices.",
+          "text": "When Arjuna panicked before fighting his own family, Krishna calmed him down and showed him his duty.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -2422,7 +2426,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "hold_bow",
               "speaking": false,
               "action": "idle"
@@ -2458,7 +2462,7 @@
         {
           "id": "b4",
           "set": "battle_chariot_field",
-          "text": "Wisdom guides the direction; effort executes the step.",
+          "text": "Good advice from a calm friend matters even more than having skill or strength.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -2477,7 +2481,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "prince_tan",
@@ -2485,10 +2489,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -2547,7 +2551,7 @@
         {
           "id": "b1",
           "set": "tree_grid_stage",
-          "text": "Eighteen chapters of the Bhagavad Gita grouped into three calm steps: honest action, steady wisdom, and warm devotion.",
+          "text": "The Bhagavad Gita has eighteen chapters, and you can understand the whole book in three parts.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -2612,7 +2616,7 @@
         {
           "id": "b2",
           "set": "tree_grid_stage",
-          "text": "Work wholeheartedly, calm your restless mind, and offer your effort without anxiety.",
+          "text": "Vyasa recorded how Krishna taught Arjuna about doing honest work in the first six chapters.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -2628,7 +2632,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -2675,7 +2679,7 @@
         {
           "id": "b3",
           "set": "tree_grid_stage",
-          "text": "One calm verse practiced beats a hundred verses rushed.",
+          "text": "The middle six teach devotion and trust, while the last six explain clear thinking and peace.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -2738,7 +2742,7 @@
         {
           "id": "b4",
           "set": "tree_grid_stage",
-          "text": "You do not need to memorize Sanskrit to live peacefully.",
+          "text": "You do not need to memorize big books; just practice one honest habit every day.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -2757,7 +2761,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "bow_deep"
+              "action": "idle"
             },
             {
               "preset": "sage_elder",
@@ -2765,10 +2769,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
-              "rightArm": "namaste",
+              "leftArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "bow_deep"
+              "action": "idle"
             }
           ],
           "props": [
@@ -2827,7 +2831,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "The Gita warned that anger blurs memory first, then judgment — pause for three slow breaths before answering a sharp word.",
+          "text": "In the Bhagavad Gita, Krishna warned Arjuna that sudden anger ruins clear thinking very fast.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -2882,7 +2886,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Notice the heat rising in your chest like passing weather instead of obeying it.",
+          "text": "When anger hits, people forget what they learned and say hurtful things they later regret.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -2935,7 +2939,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Calm answers always outlast loud ones.",
+          "text": "Taking three slow breaths before replying stops an argument before it turns into real damage.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -2962,7 +2966,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "hold_bow",
               "speaking": false,
               "action": "idle"
@@ -2988,7 +2992,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Three calm seconds can save three years of regret.",
+          "text": "Pausing for three seconds can save you from years of hurt feelings and regret.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -3007,7 +3011,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "bow_deep"
+              "action": "idle"
             },
             {
               "preset": "prince_tan",
@@ -3015,10 +3019,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
-              "rightArm": "namaste",
+              "leftArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "bow_deep"
+              "action": "idle"
             }
           ],
           "props": [
@@ -3067,7 +3071,8 @@
         {
           "id": "b1",
           "set": "mountain_sunburst",
-          "text": "Living your own duty imperfectly brings deeper peace than copying someone else's path flawlessly.",
+          "text": "In the Mahabharata, wise Vidura taught Yudhishthira why comparing yourself to others only brings stress.",
+          "tts_text": "In the Mahabharata, wise Vidura taught Yoodhishtheera why comparing yourself to others only brings stress.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -3122,7 +3127,7 @@
         {
           "id": "b2",
           "set": "mountain_sunburst",
-          "text": "When eyes lock onto another's yard, your own garden dries silently.",
+          "text": "The Gita also says doing your own job imperfectly is better than copying someone else's job.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -3175,7 +3180,7 @@
         {
           "id": "b3",
           "set": "mountain_sunburst",
-          "text": "Tend the exact plot placed in your hands.",
+          "text": "When you stare at what neighbors have, you stop noticing and enjoying your own real progress.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -3228,7 +3233,7 @@
         {
           "id": "b4",
           "set": "mountain_sunburst",
-          "text": "Flowers never compete with the blossom next door — they simply bloom.",
+          "text": "Focus on improving your own work today instead of trying to live someone else's life.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -3307,7 +3312,7 @@
         {
           "id": "b1",
           "set": "river_night",
-          "text": "You own the honesty of your effort today, never the final applause tomorrow.",
+          "text": "Krishna taught a simple rule for people who worry too much about how things will turn out.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -3369,7 +3374,7 @@
         {
           "id": "b2",
           "set": "river_night",
-          "text": "An anxious mind races ten miles ahead while peace waits quietly right here.",
+          "text": "You have full control over the work you do today, not over the final result tomorrow.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -3385,7 +3390,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -3429,7 +3434,7 @@
         {
           "id": "b3",
           "set": "river_night",
-          "text": "Take the very next honest step.",
+          "text": "Worrying about future praise or failure wastes energy you need right now to do good work.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -3489,7 +3494,7 @@
         {
           "id": "b4",
           "set": "river_night",
-          "text": "Do clean work and gently release the scoreboard.",
+          "text": "Give your best effort today, then let go of stressing over things you cannot control.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -3575,7 +3580,7 @@
         {
           "id": "b1",
           "set": "forest_ashram",
-          "text": "Not every unfair comment deserves a debate; calm silence keeps your energy safe for things that matter.",
+          "text": "Why did wise Vidura tell the king that staying quiet is often smarter than arguing back?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -3630,7 +3635,7 @@
         {
           "id": "b2",
           "set": "forest_ashram",
-          "text": "Let hasty words pass right by like wind through tall leaves.",
+          "text": "In noisy royal courts, people shouted insults just to pull calm leaders into useless fights.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -3646,7 +3651,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -3683,7 +3688,7 @@
         {
           "id": "b3",
           "set": "forest_ashram",
-          "text": "Guard your quiet mind carefully.",
+          "text": "By refusing to argue over every rude comment, you save your energy for important decisions.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -3710,7 +3715,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -3736,7 +3741,7 @@
         {
           "id": "b4",
           "set": "forest_ashram",
-          "text": "Peace grows expensive the moment you argue with noise.",
+          "text": "You do not have to reply to every mean remark; protect your peace by staying calm.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -3815,7 +3820,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Steady balance beats frantic sprints — rest, discipline, and kindness belong in the very same schedule.",
+          "text": "Krishna reminded Arjuna that working hard does not mean skipping sleep, food, or proper rest.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -3870,7 +3875,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Work warmly while it is day; lay worry down gently at dusk.",
+          "text": "In the Gita, he explained that extreme habits, too much or too little, make the mind tired.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -3923,7 +3928,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Consistency always outlasts exhaustion.",
+          "text": "Balanced meals, steady work, and regular rest keep you strong enough to handle long challenges.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -3976,7 +3981,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "A bow left strung forever eventually loses its curve.",
+          "text": "Take care of your body and rest on time so you can keep going without burning out.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -3995,7 +4000,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "bow_deep"
+              "action": "idle"
             },
             {
               "preset": "prince_tan",
@@ -4003,10 +4008,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
-              "rightArm": "namaste",
+              "leftArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "bow_deep"
+              "action": "idle"
             }
           ],
           "props": [
@@ -4055,7 +4060,7 @@
         {
           "id": "b1",
           "set": "river_night",
-          "text": "Grief is not weakness; it is love with nowhere left to land — let it soften slowly instead of fighting it.",
+          "text": "Even a great warrior like Arjuna broke down in tears when he faced losing loved ones.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -4116,7 +4121,7 @@
         {
           "id": "b2",
           "set": "river_night",
-          "text": "Sit beside kind listeners and take one sunrise at a time.",
+          "text": "Krishna did not shame him for crying; instead, he listened patiently and spoke gently to him.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -4146,7 +4151,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "avatara_rise"
+              "action": "idle"
             }
           ],
           "props": [
@@ -4175,7 +4180,7 @@
         {
           "id": "b3",
           "set": "river_night",
-          "text": "Heavy evenings still give way to gentle dawns.",
+          "text": "Accepting sadness instead of hiding it lets your mind slowly heal one day at a time.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -4192,9 +4197,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief"
+              "action": "idle"
             },
             {
               "preset": "divine_blue",
@@ -4234,7 +4239,7 @@
         {
           "id": "b4",
           "set": "river_night",
-          "text": "Healing breathes in patient waves, never straight lines.",
+          "text": "Grief is not a weakness; give yourself time and lean on kind people who listen.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -4319,7 +4324,7 @@
         {
           "id": "b1",
           "set": "forest_ashram",
-          "text": "Forgiveness is not excusing unfairness; it is refusing to keep carrying another person's heavy stone in your chest.",
+          "text": "How do you move on when someone hurts you badly and never says they are sorry?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -4336,9 +4341,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief",
+              "action": "idle",
               "nameTag": "SITA"
             },
             {
@@ -4378,7 +4383,7 @@
         {
           "id": "b2",
           "set": "forest_ashram",
-          "text": "Peace returns the moment you stop rehearsing old hurts.",
+          "text": "Sita lived through exile and unfair rumors, yet she refused to let hatred fill her heart.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -4394,7 +4399,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -4435,7 +4440,7 @@
         {
           "id": "b3",
           "set": "forest_ashram",
-          "text": "Free yourself first.",
+          "text": "Holding onto anger hurts you every single day, even while the other person moves on.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -4492,7 +4497,7 @@
         {
           "id": "b4",
           "set": "forest_ashram",
-          "text": "Drop the hot coal so your own hands can finally cool.",
+          "text": "Forgiving does not mean their action was okay; it means you refuse to stay angry forever.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -4575,7 +4580,8 @@
         {
           "id": "b1",
           "set": "ocean_shore",
-          "text": "Courage is rarely the absence of fear — it is taking one honest step forward while knees still shake.",
+          "text": "Did you know even mighty Hanuman once forgot his own strength and felt afraid to act?",
+          "tts_text": "Did you know even mighty Hanoomaan once forgot his own strength and felt afraid to act?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -4636,7 +4642,8 @@
         {
           "id": "b2",
           "set": "ocean_shore",
-          "text": "Every wide sea looks impossible until your feet touch the edge.",
+          "text": "Standing before the huge ocean to Lanka, Hanuman doubted he could ever jump across it.",
+          "tts_text": "Standing before the huge ocean to Lanka, Hanoomaan doubted he could ever jump across it.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -4664,9 +4671,9 @@
               "scale": 0.907,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "idle"
+              "action": "tremble_grief"
             }
           ],
           "props": [
@@ -4695,7 +4702,8 @@
         {
           "id": "b3",
           "set": "ocean_shore",
-          "text": "Start smaller than your doubt.",
+          "text": "Once Jambavan reminded him of his past courage, Hanuman took the first step and leaped across.",
+          "tts_text": "Once Jaambavaan reminded him of his past courage, Hanoomaan took the first step and leaped across.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -4712,9 +4720,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief"
+              "action": "idle"
             },
             {
               "preset": "child_devotee",
@@ -4722,7 +4730,7 @@
               "y": 890,
               "scale": 0.907,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -4754,7 +4762,7 @@
         {
           "id": "b4",
           "set": "ocean_shore",
-          "text": "Small brave moves shrink giant shadows quickly.",
+          "text": "Bravery does not mean feeling zero fear; it means taking one small step forward anyway.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -4839,7 +4847,7 @@
         {
           "id": "b1",
           "set": "golden_citadel",
-          "text": "Failure hurts pride loudly, yet sudden success tests humility far more quietly.",
+          "text": "Vidura warned the king that winning big victories can quietly turn into dangerous pride.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -4894,7 +4902,7 @@
         {
           "id": "b2",
           "set": "golden_citadel",
-          "text": "Gratitude keeps achievements sweet instead of sharp.",
+          "text": "Failure hurts right away, so you learn fast, while success makes people stop listening to advice.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -4947,7 +4955,7 @@
         {
           "id": "b3",
           "set": "golden_citadel",
-          "text": "Remember everyone who helped steady your ladder.",
+          "text": "When leaders forget who helped them climb up, they start making careless mistakes at the top.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -4974,7 +4982,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -5000,7 +5008,7 @@
         {
           "id": "b4",
           "set": "golden_citadel",
-          "text": "Stay kind on the way up so you stay grounded at the top.",
+          "text": "Thank the people who helped you succeed, and stay humble enough to keep learning.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -5019,7 +5027,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "warrior_dark_bronze",
@@ -5027,10 +5035,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -5079,7 +5087,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "True friends stay steady when your name brings zero advantage — listen to who stands quiet beside you in winter.",
+          "text": "How can you tell who your real friends are before trouble shows up in your life?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -5132,7 +5140,8 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Shared hardship reveals loyal hearts faster than loud parties.",
+          "text": "When Rama lost his kingdom and wandered in the forest, Hanuman stood loyally beside him.",
+          "tts_text": "When Rama lost his kingdom and wandered in the forest, Hanoomaan stood loyally beside him.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -5183,7 +5192,8 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Treasure steady companionship.",
+          "text": "Hanuman asked for no crown or reward; he simply helped Rama through the hardest years.",
+          "tts_text": "Hanoomaan asked for no crown or reward; he simply helped Rama through the hardest years.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -5234,7 +5244,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Presence beats flattery every single time.",
+          "text": "Pay attention to who shows up when you have nothing to offer them in return.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -5311,7 +5321,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Nobody sees bamboo roots growing quietly underground for years — then sudden skyward growth amazes the room.",
+          "text": "Why do small daily habits often beat big bursts of effort that stop after one week?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -5366,7 +5376,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Tiny daily integrity compounds silently into trust.",
+          "text": "Sage Vyasa spent years patiently organizing ancient verses before the Mahabharata was finally complete.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -5419,7 +5429,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Stay patient with your own becoming.",
+          "text": "Steady daily work builds real skill quietly, even when nobody claps or notices at first.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -5446,7 +5456,7 @@
               "y": 890,
               "scale": 0.907,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -5472,7 +5482,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Keep watering quiet habits before results show.",
+          "text": "Keep doing the right small things every day, and trust that results will show up later.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -5491,7 +5501,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "bow_deep"
+              "action": "idle"
             },
             {
               "preset": "child_devotee",
@@ -5499,10 +5509,10 @@
               "y": 890,
               "scale": 0.907,
               "facing": "left",
-              "leftArm": "namaste",
-              "rightArm": "namaste",
+              "leftArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "bow_deep"
+              "action": "idle"
             }
           ],
           "props": [
@@ -5551,7 +5561,7 @@
         {
           "id": "b1",
           "set": "river_night",
-          "text": "Care deeply without clutching tightly — open hands hold genuine affection far longer than tight fists.",
+          "text": "Why does trying to control the people you love often push them further away?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -5616,7 +5626,7 @@
         {
           "id": "b2",
           "set": "river_night",
-          "text": "Let others grow at their own honest pace.",
+          "text": "In the stories of Vrindavan, Krishna and Radha cared deeply while giving each other total freedom.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -5679,7 +5689,7 @@
         {
           "id": "b3",
           "set": "river_night",
-          "text": "Gentle respect keeps bonds unbroken.",
+          "text": "When you stop bossing others around, people stay close because they want to, not out of fear.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -5706,7 +5716,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -5742,7 +5752,7 @@
         {
           "id": "b4",
           "set": "river_night",
-          "text": "Trust gives love fresh air to stay warm.",
+          "text": "Real love means caring for someone while still letting them make their own free choices.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -5831,7 +5841,7 @@
         {
           "id": "b1",
           "set": "battlefield_dusk",
-          "text": "Anyone can shout loudly when angry; real strength stays calm, fair, and protective under pressure.",
+          "text": "Many people think yelling loudest makes you strong, yet the epics show a different picture.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -5886,7 +5896,8 @@
         {
           "id": "b2",
           "set": "battlefield_dusk",
-          "text": "True courage lifts the weak instead of scaring the room.",
+          "text": "Both Bhishma and Kunti endured huge personal losses without taking their pain out on weaker people.",
+          "tts_text": "Both Bhishma and Koonti endured huge personal losses without taking their pain out on weaker people.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -5914,9 +5925,9 @@
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "idle"
+              "action": "tremble_grief"
             }
           ],
           "props": [
@@ -5939,7 +5950,7 @@
         {
           "id": "b3",
           "set": "battlefield_dusk",
-          "text": "Protect peace wherever you stand.",
+          "text": "Even under intense pressure, they stayed calm, kept their promises, and protected others from harm.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -5992,7 +6003,7 @@
         {
           "id": "b4",
           "set": "battlefield_dusk",
-          "text": "Gentle restraint outshines reckless force.",
+          "text": "Real strength is staying gentle, fair, and self-controlled when things get difficult around you.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -6071,7 +6082,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Counting three simple blessings each evening rewires a tired mind faster than chasing ten new upgrades.",
+          "text": "Why do simple elders seem happier than people who keep buying new things every single month?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -6133,7 +6144,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Warm meals, safe roofs, and kind voices deserve daily thanks.",
+          "text": "In village traditions, families pause every evening to say thank you for food, shelter, and family.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -6193,7 +6204,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Appreciation opens space for joy.",
+          "text": "When you name three good things before sleeping, your mind stops chasing what is missing.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -6253,7 +6264,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Gratitude turns enough into a quiet feast.",
+          "text": "Practicing daily thankfulness helps you enjoy what you already have instead of always wanting more.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -6339,7 +6350,7 @@
         {
           "id": "b1",
           "set": "forest_ashram",
-          "text": "Surround yourself with people who kindly correct your drift instead of clapping while you wander off trail.",
+          "text": "Should you keep friends who always agree with you, or friends who tell you the truth?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -6394,7 +6405,8 @@
         {
           "id": "b2",
           "set": "forest_ashram",
-          "text": "One wise companion beats a noisy room of yes-men.",
+          "text": "Vidura risked losing his royal job just to warn Yudhishthira and the king about bad choices.",
+          "tts_text": "Vidura risked losing his royal job just to warn Yoodhishtheera and the king about bad choices.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -6447,7 +6459,7 @@
         {
           "id": "b3",
           "set": "forest_ashram",
-          "text": "Keep truth welcome at your table.",
+          "text": "Mean courtiers flattered the king to his face while leading his whole family straight into war.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -6500,7 +6512,7 @@
         {
           "id": "b4",
           "set": "forest_ashram",
-          "text": "Honest mirrors save long journeys.",
+          "text": "Keep people in your life who kindly tell you the truth before you make big mistakes.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -6579,7 +6591,7 @@
         {
           "id": "b1",
           "set": "palace_arch_night",
-          "text": "Ancient wisdom kept two simple gates for speech: is it true, and is it spoken kindly enough to help?",
+          "text": "Is it enough to just say what is true, even if your words hurt someone badly?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -6640,7 +6652,7 @@
         {
           "id": "b2",
           "set": "palace_arch_night",
-          "text": "Pause gently until both gates stand open.",
+          "text": "Sage Vashishtha taught Rama two simple rules for speaking: tell the truth, and speak it kindly.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -6699,7 +6711,7 @@
         {
           "id": "b3",
           "set": "palace_arch_night",
-          "text": "Your tone decides whether wisdom lands.",
+          "text": "Saying something harsh just to win an argument makes people stop listening to your good point.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -6758,7 +6770,7 @@
         {
           "id": "b4",
           "set": "palace_arch_night",
-          "text": "Truth without kindness becomes a blade; kindness without truth becomes fog.",
+          "text": "Before you speak, ask yourself if your words are both honest and helpful to the listener.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -6843,7 +6855,7 @@
         {
           "id": "b1",
           "set": "golden_citadel",
-          "text": "Contentment is not giving up ambition — it is refusing to trade your peace and health for hollow extras.",
+          "text": "Why did rich kings in the Mahabharata still lose sleep even inside palaces full of gold?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -6898,7 +6910,7 @@
         {
           "id": "b2",
           "set": "golden_citadel",
-          "text": "Simple calm nights outshine anxious gilded palaces.",
+          "text": "Vidura explained that greed never feels full; getting more only makes you worry about losing it.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -6914,7 +6926,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -6951,7 +6963,7 @@
         {
           "id": "b3",
           "set": "golden_citadel",
-          "text": "Enough is a peaceful superpower.",
+          "text": "People who know when they have enough sleep well and enjoy time with their families.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -6978,7 +6990,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -7004,7 +7016,7 @@
         {
           "id": "b4",
           "set": "golden_citadel",
-          "text": "Know what actually matters before chasing more.",
+          "text": "Decide what really matters in your life so you do not trade peace for extra stuff.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -7023,7 +7035,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "warrior_dark_bronze",
@@ -7031,10 +7043,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -7083,7 +7095,7 @@
         {
           "id": "b1",
           "set": "palace_arch_night",
-          "text": "When applause gets loud, take one quiet bow and remember the countless teachers who lighted your path.",
+          "text": "How do you stay down-to-earth when everyone around you suddenly starts praising your hard work?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -7143,7 +7155,8 @@
         {
           "id": "b2",
           "set": "palace_arch_night",
-          "text": "Humility keeps doors open for deeper learning.",
+          "text": "After winning huge battles, Hanuman always gave credit to Rama and the teammates beside him.",
+          "tts_text": "After winning huge battles, Hanoomaan always gave credit to Rama and the teammates beside him.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -7201,7 +7214,7 @@
         {
           "id": "b3",
           "set": "palace_arch_night",
-          "text": "Stay a student always.",
+          "text": "Krishna also reminded leaders that arrogance closes your ears to new ideas and future growth.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -7228,7 +7241,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -7259,7 +7272,7 @@
         {
           "id": "b4",
           "set": "palace_arch_night",
-          "text": "Credit shared warmly comes back doubled.",
+          "text": "Say thank you when praised, share credit with others, and keep learning like a beginner.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -7278,7 +7291,7 @@
               "leftArm": "namaste",
               "rightArm": "hold_staff",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "divine_blue",
@@ -7286,10 +7299,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -7343,7 +7356,7 @@
         {
           "id": "b1",
           "set": "forest_ashram",
-          "text": "Just like aiming at the bird's eye, deep clarity arrives the moment you ignore ninety distracting leaves around it.",
+          "text": "Why could Arjuna hit a tiny target while all the other princes missed the exact same shot?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -7404,7 +7417,7 @@
         {
           "id": "b2",
           "set": "forest_ashram",
-          "text": "Silence small distractions before beginning important work.",
+          "text": "Teacher Drona asked each student what they saw, and only Arjuna saw just the bird's eye.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -7463,7 +7476,7 @@
         {
           "id": "b3",
           "set": "forest_ashram",
-          "text": "Give this hour your full calm heart.",
+          "text": "The other boys noticed the tree, branches, and sky, which pulled their attention away from aiming.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -7480,9 +7493,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "hold_bow",
               "speaking": true,
-              "action": "idle"
+              "action": "raise_bow"
             },
             {
               "preset": "white_elder_warrior",
@@ -7490,7 +7503,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -7522,7 +7535,7 @@
         {
           "id": "b4",
           "set": "forest_ashram",
-          "text": "One finished craft beats ten half-started sparks.",
+          "text": "Turn off extra distractions and finish one important task at a time with full focus.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -7607,7 +7620,7 @@
         {
           "id": "b1",
           "set": "mountain_sunburst",
-          "text": "No sincere effort is ever truly wasted — even after falling short, yesterday's lesson walks gently beside tomorrow's start.",
+          "text": "Do you ever feel embarrassed to start over after failing at something you really cared about?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -7669,7 +7682,7 @@
         {
           "id": "b2",
           "set": "mountain_sunburst",
-          "text": "Brush off the dust cleanly and step back onto the trail.",
+          "text": "Krishna told Arjuna in the Gita that no honest effort you make is ever wasted.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -7729,7 +7742,7 @@
         {
           "id": "b3",
           "set": "mountain_sunburst",
-          "text": "Fresh grace meets brave restarts.",
+          "text": "Even if you stop halfway or fall short, everything you learned stays with you next time.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -7748,7 +7761,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "avatara_rise"
+              "action": "idle"
             },
             {
               "preset": "prince_tan",
@@ -7789,7 +7802,7 @@
         {
           "id": "b4",
           "set": "mountain_sunburst",
-          "text": "Every sunrise lets you begin wiser, not smaller.",
+          "text": "Never feel ashamed of starting again; you are beginning with experience, not from zero.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -7875,7 +7888,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "A tiny flame placed at twilight honors awareness: inviting calm clarity into the house just as shadows arrive.",
+          "text": "Why do millions of Indian homes light a small oil lamp right when evening begins?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -7935,7 +7948,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Warm golden oil lamps remind families to pause and soften.",
+          "text": "Before electricity, lighting a diya at dusk kept the home safe, warm, and easy to see.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -7951,7 +7964,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -7993,7 +8006,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Simple beauty turns evenings sacred.",
+          "text": "Families also used that moment to stop rushing, gather together, and welcome calm into the evening.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -8020,7 +8033,7 @@
               "y": 890,
               "scale": 0.907,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -8051,7 +8064,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Light symbolizes curiosity pushing back carelessness.",
+          "text": "Taking one quiet minute each evening helps you leave daytime stress behind and feel peaceful.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -8070,7 +8083,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "child_devotee",
@@ -8078,10 +8091,10 @@
               "y": 890,
               "scale": 0.907,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -8135,7 +8148,7 @@
         {
           "id": "b1",
           "set": "palace_arch_night",
-          "text": "The clear bronze hum clears racing thoughts for seven calm seconds, inviting the mind to arrive fully present.",
+          "text": "Why do people always ring the heavy bronze bell before stepping inside an Indian temple?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -8152,9 +8165,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "idle",
+              "action": "tremble_grief",
               "nameTag": "DEVOTEE"
             },
             {
@@ -8197,7 +8210,7 @@
         {
           "id": "b2",
           "set": "palace_arch_night",
-          "text": "Its steady echo blends focus with quiet serenity.",
+          "text": "The bell makes a clear, deep sound that lasts about seven seconds before fading away.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -8213,7 +8226,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -8257,7 +8270,7 @@
         {
           "id": "b3",
           "set": "palace_arch_night",
-          "text": "Pause until the ring fades completely.",
+          "text": "Listening closely to that steady ring clears noisy thoughts and brings your mind into the room.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -8317,7 +8330,7 @@
         {
           "id": "b4",
           "set": "palace_arch_night",
-          "text": "Sound gently calls scattered attention home.",
+          "text": "One clear sound or deep breath can help you reset your focus before starting anything important.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -8403,7 +8416,7 @@
         {
           "id": "b1",
           "set": "river_night",
-          "text": "Deep conch resonance gathers everyone's attention into one shared breath of courage and auspicious beginning.",
+          "text": "Why did warriors like Krishna and priests at temples blow a white conch shell to begin?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -8464,7 +8477,7 @@
         {
           "id": "b2",
           "set": "river_night",
-          "text": "Sound waves ripple gently across morning air.",
+          "text": "The loud, steady sound carried far across open fields and got everyone's attention at once.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -8523,7 +8536,7 @@
         {
           "id": "b3",
           "set": "river_night",
-          "text": "Start meaningful moments mindfully.",
+          "text": "It signaled that a big moment or prayer was starting, so everyone focused together.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -8550,7 +8563,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -8582,7 +8595,7 @@
         {
           "id": "b4",
           "set": "river_night",
-          "text": "A clear opening sets a calm tone for the whole gathering.",
+          "text": "Starting important tasks with a clear signal helps you and your team focus right away.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -8601,7 +8614,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "bow_deep"
+              "action": "idle"
             },
             {
               "preset": "divine_blue",
@@ -8609,10 +8622,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
-              "rightArm": "namaste",
+              "leftArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "bow_deep"
+              "action": "idle"
             }
           ],
           "props": [
@@ -8667,7 +8680,7 @@
         {
           "id": "b1",
           "set": "palace_arch_night",
-          "text": "Bright saffron blossoms welcome weary visitors with warmth, vibrancy, and natural scent straight from the garden.",
+          "text": "Why do Indian homes and celebrations always hang bright orange and yellow marigold garlands at doors?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -8684,9 +8697,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief",
+              "action": "idle",
               "nameTag": "HOST"
             },
             {
@@ -8726,7 +8739,7 @@
         {
           "id": "b2",
           "set": "palace_arch_night",
-          "text": "Handmade garlands remind us care sits in simple details.",
+          "text": "Marigolds stay fresh for hours, smell clean, and naturally help keep annoying insects away from doorways.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -8742,7 +8755,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -8783,7 +8796,7 @@
         {
           "id": "b3",
           "set": "palace_arch_night",
-          "text": "Welcome others like bright daylight.",
+          "text": "Hosts also string them by hand to show visitors they cared enough to prepare early.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -8840,7 +8853,7 @@
         {
           "id": "b4",
           "set": "palace_arch_night",
-          "text": "Hospitality honors the joy inside every arrival.",
+          "text": "Small, thoughtful details make guests feel genuinely welcome as soon as they step inside.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -8859,7 +8872,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "bow_deep"
+              "action": "idle"
             },
             {
               "preset": "elder_queen",
@@ -8867,10 +8880,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
-              "rightArm": "namaste",
+              "leftArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "bow_deep"
+              "action": "idle"
             }
           ],
           "props": [
@@ -8923,7 +8936,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "That tiny cooling dot marks the quiet center of attention — reminding us to think calmly before reacting hastily.",
+          "text": "What is the real reason people apply a small tilak mark right between their eyebrows?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -8979,7 +8992,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Sandalwood cools restlessness while vermilion recalls courage.",
+          "text": "In old traditions, cooling sandalwood paste was placed there to help calm headaches and warm skin.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -8995,7 +9008,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -9033,7 +9046,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Small reminders shape steady habits.",
+          "text": "Touching that spot each morning also reminded people to think calmly before reacting to problems.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -9087,7 +9100,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Keep composure centered right between busy brows.",
+          "text": "A tiny daily reminder can help you stay cool-headed and thoughtful throughout a busy day.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -9106,7 +9119,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "child_devotee",
@@ -9114,10 +9127,10 @@
               "y": 890,
               "scale": 0.907,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -9167,7 +9180,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Cracking the hard outer shell reveals pure sweet water inside — a humble symbol of setting ego aside before new work.",
+          "text": "Why do people break a coconut before opening a new home, shop, or big project?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -9222,7 +9235,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Offer effort cleanly without arrogance.",
+          "text": "A coconut has a tough brown shell on the outside, yet sweet clean water sits inside.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -9275,7 +9288,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Fresh beginnings thrive on humility.",
+          "text": "Breaking the shell stands for setting aside stubborn pride so honesty and humility can come out.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -9328,7 +9341,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Soft sincerity lives beneath tough outer pride.",
+          "text": "Starting new work with humility helps you listen, learn fast, and build trust with others.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -9407,7 +9420,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Bowing low honors decades of quiet sacrifice and invites warmth, patience, and blessing into the next generation.",
+          "text": "Why do younger people bow down and touch their elders' feet in many Indian families?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -9466,7 +9479,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Lowering pride for a moment lifts both hearts.",
+          "text": "Bowing down shows genuine respect for the hard work elders put in to raise the family.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -9482,7 +9495,7 @@
               "y": 890,
               "scale": 0.907,
               "facing": "right",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -9523,7 +9536,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Gratitude keeps families tightly woven.",
+          "text": "In return, elders place a hand on your head and share a warm blessing for your day.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -9580,7 +9593,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Respect bridges youth's energy with age's wisdom.",
+          "text": "Showing respect to people who paved the way keeps families close and keeps pride small.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -9663,7 +9676,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Loving care for a single fragrant green plant brings fresh air, daily stillness, and grounding rhythm to the courtyard.",
+          "text": "Why do so many traditional Indian homes keep a sacred tulsi plant right in the courtyard?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -9729,7 +9742,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Morning water turns routine into quiet gratitude.",
+          "text": "Tulsi leaves have been used in simple teas for generations to soothe coughs and mild colds.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -9745,7 +9758,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -9793,7 +9806,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Small green corners heal tired eyes.",
+          "text": "Watering the plant every morning gives the family a peaceful five-minute break in fresh air.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -9820,7 +9833,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -9857,7 +9870,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Nature kept close keeps the home calmer.",
+          "text": "Caring for one living plant at home brings calm, fresh air, and steady daily routine.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -9947,7 +9960,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Drawn fresh at sunrise with rice flour, graceful doorways greet both neighbors and tiny ants with generosity.",
+          "text": "Why do people wake up early to draw rice-flour kolam patterns outside their front doors?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -10006,7 +10019,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Even patterns that fade by noon leave joy behind.",
+          "text": "Using plain rice flour feeds tiny ants and birds outside so they stay out of the house.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -10063,7 +10076,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Creativity celebrates the present morning.",
+          "text": "Even though footsteps wipe the drawing away by afternoon, artists happily draw a fresh one tomorrow.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -10120,7 +10133,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Art shared freely turns ordinary thresholds sacred.",
+          "text": "Sharing small acts of beauty and kindness every morning makes your neighborhood warmer for everyone.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -10203,7 +10216,7 @@
         {
           "id": "b1",
           "set": "forest_ashram",
-          "text": "Giving the body a simple pause teaches gentle discipline and sharpens gratitude for everyday food.",
+          "text": "Why did ancient sages suggest taking a simple break from heavy meals every now and then?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -10220,9 +10233,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "idle",
+              "action": "tremble_grief",
               "nameTag": "HERMIT"
             },
             {
@@ -10258,7 +10271,7 @@
         {
           "id": "b2",
           "set": "forest_ashram",
-          "text": "Less clutter creates wider stillness inside.",
+          "text": "Skipping extra snacks for a short day gives digestion a rest and builds quiet self-control.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -10274,7 +10287,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -10311,7 +10324,7 @@
         {
           "id": "b3",
           "set": "forest_ashram",
-          "text": "Simplicity strengthens willpower gently.",
+          "text": "When you are not always reaching for food, you notice how often boredom drives daily habits.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -10364,7 +10377,7 @@
         {
           "id": "b4",
           "set": "forest_ashram",
-          "text": "Intentional restraint refreshes both focus and appreciation.",
+          "text": "Practicing simple self-control helps you enjoy regular meals more and feel clearer in your head.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -10443,7 +10456,7 @@
         {
           "id": "b1",
           "set": "palace_arch_night",
-          "text": "What begins as a simple sincere offering ends divided equally among everyone standing in line — rich or poor alike.",
+          "text": "Why is food offered at a temple always shared back equally with everyone standing in line?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -10509,7 +10522,7 @@
         {
           "id": "b2",
           "set": "palace_arch_night",
-          "text": "Tiny handfuls carry quiet warmth and belonging.",
+          "text": "Whether someone is rich or poor, everybody receives the exact same small handful of sweet prasad.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -10525,7 +10538,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -10573,7 +10586,7 @@
         {
           "id": "b3",
           "set": "palace_arch_night",
-          "text": "Community grows around open trays.",
+          "text": "Sharing food together breaks down walls between strangers and turns a crowd into one caring community.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -10637,7 +10650,7 @@
         {
           "id": "b4",
           "set": "palace_arch_night",
-          "text": "Grace feels sweetest when shared equally.",
+          "text": "Good things feel twice as meaningful when you share them fairly with the people around you.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -10727,7 +10740,7 @@
         {
           "id": "b1",
           "set": "palace_arch_night",
-          "text": "Folding both palms together quietly says: the calm goodness inside me greets the calm goodness inside you.",
+          "text": "What are you actually saying when you press both palms together and say namaste to someone?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -10786,7 +10799,7 @@
         {
           "id": "b2",
           "set": "palace_arch_night",
-          "text": "Both hands unite heart and mind in one simple bow.",
+          "text": "It simply means: the good inside me respects and greets the good inside of you.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -10843,7 +10856,7 @@
         {
           "id": "b3",
           "set": "palace_arch_night",
-          "text": "Peace begins in how we greet strangers.",
+          "text": "Because both hands stay joined together, it shows you come peacefully with zero hidden weapons.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -10900,7 +10913,7 @@
         {
           "id": "b4",
           "set": "palace_arch_night",
-          "text": "Respect dissolves ego before a single word is spoken.",
+          "text": "Treating every person you meet with basic respect stops most arguments before they even begin.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -10983,7 +10996,7 @@
         {
           "id": "b1",
           "set": "mountain_sunburst",
-          "text": "Fine white ash remembers what endures after pride fades — inspiring gentle detachment and fearless honesty.",
+          "text": "Why do stories of Shiva show him wearing simple white ash instead of royal gold?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -11000,9 +11013,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief",
+              "action": "idle",
               "nameTag": "SHIVA"
             },
             {
@@ -11042,7 +11055,7 @@
         {
           "id": "b2",
           "set": "mountain_sunburst",
-          "text": "Focus on kindness that lasts past titles.",
+          "text": "After wood burns completely, only soft white ash stays behind; nothing fancy lasts forever.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -11099,7 +11112,7 @@
         {
           "id": "b3",
           "set": "mountain_sunburst",
-          "text": "Humility frees heavy hearts.",
+          "text": "Seeing that reminder keeps people from bragging about money, titles, or looks that fade with time.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -11116,9 +11129,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief"
+              "action": "idle"
             },
             {
               "preset": "prince_tan",
@@ -11126,7 +11139,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "hold_bow",
               "speaking": false,
               "action": "idle"
@@ -11156,7 +11169,7 @@
         {
           "id": "b4",
           "set": "mountain_sunburst",
-          "text": "Knowing life is brief keeps love urgent and petty grudges small.",
+          "text": "Remembering that life is short helps you drop silly grudges and love your family today.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -11175,7 +11188,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "prince_tan",
@@ -11183,10 +11196,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -11239,7 +11252,7 @@
         {
           "id": "b1",
           "set": "palace_arch_night",
-          "text": "Burning cleanly until zero dark residue stays behind, camphor pictures a generous mind letting go of ego gracefully.",
+          "text": "Why do people burn small pieces of white camphor at the end of a prayer?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -11295,7 +11308,7 @@
         {
           "id": "b2",
           "set": "palace_arch_night",
-          "text": "Bright clarity vanishes cleanly once service finishes.",
+          "text": "Unlike wood or paper, pure camphor burns cleanly and disappears completely without leaving black soot behind.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -11349,7 +11362,7 @@
         {
           "id": "b3",
           "set": "palace_arch_night",
-          "text": "Live light and leave kindness.",
+          "text": "Teachers used that clean burn to show what a generous heart looks like without selfish ego.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -11403,7 +11416,7 @@
         {
           "id": "b4",
           "set": "palace_arch_night",
-          "text": "Leave warmth behind instead of smoke.",
+          "text": "Try to help others cleanly and kindly, without leaving drama or resentment behind afterward.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -11483,7 +11496,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Taking slow peaceful steps around a sacred center reminds busy feet that life stays calmest when anchored around truth.",
+          "text": "Why do visitors walk slowly in a full circle around a sacred tree or shrine?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -11544,7 +11557,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Each unhurried circle calms restless breath.",
+          "text": "Taking slow, steady steps in one circle gives busy feet and racing minds a peaceful pause.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -11603,7 +11616,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Return gently to what matters most.",
+          "text": "Keeping the center on your right reminds you to keep core values at the center of life.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -11630,7 +11643,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -11662,7 +11675,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Keep your center steady while circumstances spin.",
+          "text": "When life gets noisy, slowing down and remembering what matters most keeps you steady.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -11681,7 +11694,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "elder_queen",
@@ -11689,10 +11702,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -11747,7 +11760,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Trusted for centuries as both natural healer and bright golden blessing, turmeric weaves health right into celebration.",
+          "text": "Why does bright yellow turmeric show up at weddings, welcome gifts, and home kitchens alike?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -11807,7 +11820,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Golden warmth honors both wellness and welcome.",
+          "text": "For centuries, families used turmeric to clean small scrapes, warm up milk, and season daily meals.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -11823,7 +11836,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -11865,7 +11878,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Wisdom protects what it celebrates.",
+          "text": "Because it kept people healthy, elders also made it a cheerful sign of blessing and protection.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -11923,7 +11936,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Ancient traditions often hid practical care inside beauty.",
+          "text": "Many old traditions lasted because they mixed practical everyday care right into family celebrations.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -12007,7 +12020,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Fresh, clean, biodegradable, and rooted straight in the earth — simple banana leaves keep gratitude grounded in nature.",
+          "text": "Why do so many festive meals in India still get served on fresh green banana leaves?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -12060,7 +12073,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Warm food meets natural aroma with zero leftover plastic.",
+          "text": "Hot food placed on a clean leaf warms up its natural coating and tastes fresh.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -12090,7 +12103,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "walk_right"
+              "action": "idle"
             }
           ],
           "props": [
@@ -12111,7 +12124,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Respect for earth starts at the plate.",
+          "text": "After everyone finishes eating, the leaves break down naturally in soil with zero plastic trash left.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -12138,7 +12151,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -12162,7 +12175,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Celebration never needs wasteful clutter.",
+          "text": "Good celebrations can feel warm and special without creating piles of wasteful garbage afterward.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -12239,7 +12252,7 @@
         {
           "id": "b1",
           "set": "forest_ashram",
-          "text": "Colors born naturally without vanity sit gently beside a smile, reminding us beauty needs no sharp arrogance.",
+          "text": "Why did Krishna wear a simple peacock feather on his head instead of a heavy gold crown?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -12256,9 +12269,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "idle",
+              "action": "tremble_grief",
               "nameTag": "KRISHNA"
             },
             {
@@ -12298,7 +12311,7 @@
         {
           "id": "b2",
           "set": "forest_ashram",
-          "text": "Natural wonder outshines forced glitter.",
+          "text": "Peacocks shed their colorful feathers naturally, so Krishna picked up what nature gave freely.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -12355,7 +12368,7 @@
         {
           "id": "b3",
           "set": "forest_ashram",
-          "text": "Keep joy playful and humble.",
+          "text": "Living simply in the village, he chose natural beauty over expensive jewels and royal show-off.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -12382,7 +12395,7 @@
               "y": 890,
               "scale": 0.907,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -12412,7 +12425,7 @@
         {
           "id": "b4",
           "set": "forest_ashram",
-          "text": "Stay vibrant yet soft-hearted.",
+          "text": "You do not need expensive things to look joyful; stay cheerful, kind, and comfortable being yourself.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -12495,7 +12508,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Resting cool water overnight inside simple copper pairs quiet mindfulness with an ancient everyday wellness habit.",
+          "text": "Why did grandparents keep drinking water overnight inside a clean copper pot until morning?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -12556,7 +12569,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Simplicity lasts longest when it respects nature.",
+          "text": "Storing water in copper was a simple household habit passed down for clean, cool morning drinks.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -12572,7 +12585,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -12615,7 +12628,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Care for the ordinary moments.",
+          "text": "Waking up to drink that water started the day slowly before rushing into chores.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -12674,7 +12687,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Small morning rituals anchor healthy days.",
+          "text": "Simple morning routines that care for your health help you start every day feeling steady.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -12759,7 +12772,7 @@
         {
           "id": "b1",
           "set": "tree_grid_stage",
-          "text": "Across three hundred stories of bows, vows, oceans, and lamps, every single tale points back to one quiet ending: peace inside.",
+          "text": "After three hundred stories of Rama, Krishna, wars, and traditions, what do they all teach?",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -12776,9 +12789,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "hold_bow",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "lower_bow",
+              "action": "idle",
               "nameTag": "RAMA"
             },
             {
@@ -12830,7 +12843,7 @@
         {
           "id": "b2",
           "set": "tree_grid_stage",
-          "text": "Carry one small flame of patience, honesty, or kindness into your week.",
+          "text": "Whether following battles in Kurukshetra or daily lamps at home, every story points toward inner peace.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -12846,7 +12859,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "hold_bow",
               "speaking": false,
               "action": "idle"
@@ -12899,7 +12912,7 @@
         {
           "id": "b3",
           "set": "tree_grid_stage",
-          "text": "Thank you for walking through mayaChaya's timeless world.",
+          "text": "Heroes won not just with weapons, but by staying patient, honest, and kind to others.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -12926,7 +12939,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -12968,7 +12981,7 @@
         {
           "id": "b4",
           "set": "tree_grid_stage",
-          "text": "Wisdom is never meant for shelves — it is meant for tomorrow morning.",
+          "text": "Thank you for watching; pick one simple lesson today and use it kindly tomorrow morning.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -12987,7 +13000,7 @@
               "leftArm": "namaste",
               "rightArm": "hold_bow",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "divine_blue",
@@ -12995,10 +13008,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [

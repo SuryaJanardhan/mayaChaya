@@ -31,7 +31,7 @@
         {
           "id": "b1",
           "set": "river_night",
-          "text": "Every dawn after praying beside the river, Karna promised never to turn away a single seeker who asked for help.",
+          "text": "Every morning by the river, Karna promised to give away anything a beggar asked for.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -98,7 +98,7 @@
         {
           "id": "b2",
           "set": "river_night",
-          "text": "Even warned in a quiet dream that a disguised guest sought his very shield, Karna kept his vow.",
+          "text": "God Indra came in disguise to ask for Karna's protective armor, even after a warning dream.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -114,7 +114,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -128,7 +128,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "idle"
+              "action": "walk_right"
             }
           ],
           "props": [
@@ -163,7 +163,7 @@
         {
           "id": "b3",
           "set": "river_night",
-          "text": "He offered the gift without a tremor, valuing his word above survival.",
+          "text": "Karna still cut off his own armor and handed it over to keep his promise.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -228,7 +228,7 @@
         {
           "id": "b4",
           "set": "river_night",
-          "text": "Generosity shines brightest when giving hurts the giver.",
+          "text": "Real generosity shows up when keeping your word costs you something huge in life.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -319,7 +319,8 @@
         {
           "id": "b1",
           "set": "river_night",
-          "text": "Standing alone on a quiet riverbank at dusk, a trembling mother finally told a proud warrior who he truly was.",
+          "text": "Before the big war began, Queen Kunti met Karna alone beside the river at dusk.",
+          "tts_text": "Before the big war began, Queen Koonti met Karna alone beside the river at dusk.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -336,9 +337,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief",
+              "action": "idle",
               "nameTag": "KUNTI"
             },
             {
@@ -378,7 +379,7 @@
         {
           "id": "b2",
           "set": "river_night",
-          "text": "Karna listened in silence as every unanswered question of his youth fell sharply into place.",
+          "text": "She finally confessed that she was his mother and the Pandavas were his own brothers.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -406,9 +407,9 @@
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief"
+              "action": "idle"
             }
           ],
           "props": [
@@ -435,7 +436,8 @@
         {
           "id": "b3",
           "set": "river_night",
-          "text": "Yet he refused to betray the friend who stood beside him when no one else would.",
+          "text": "Karna felt the hurt of waiting so long, and refused to abandon his friend Duryodhana.",
+          "tts_text": "Karna felt the hurt of waiting so long, and refused to abandon his friend Dooryodhana.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -492,7 +494,7 @@
         {
           "id": "b4",
           "set": "river_night",
-          "text": "Delayed truth breaks harder than early honesty.",
+          "text": "Waiting too long to tell the truth causes much deeper pain than speaking up early.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -575,7 +577,7 @@
         {
           "id": "b1",
           "set": "battlefield_dusk",
-          "text": "High on the dusty field when he needed mastery most, Karna realized a single hidden mistake had faded his sacred mantra.",
+          "text": "In the middle of battle, Karna suddenly forgot the secret chant for his strongest weapon.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -638,7 +640,8 @@
         {
           "id": "b2",
           "set": "battlefield_dusk",
-          "text": "He remembered his teacher's calm eyes the day the secret slipped out through sheer pain.",
+          "text": "Years earlier, he had lied to his teacher Parashurama just to learn that special skill.",
+          "tts_text": "Years earlier, he had lied to his teacher Parashooraama just to learn that special skill.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -654,7 +657,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -699,7 +702,8 @@
         {
           "id": "b3",
           "set": "battlefield_dusk",
-          "text": "Strength stays reliable only when honesty holds every corner together.",
+          "text": "When Parashurama discovered the lie, he cursed Karna to forget the chant in his worst moment.",
+          "tts_text": "When Parashooraama discovered the lie, he cursed Karna to forget the chant in his worst moment.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -760,7 +764,7 @@
         {
           "id": "b4",
           "set": "battlefield_dusk",
-          "text": "Foundations built on half-truths tremble under the heaviest weight.",
+          "text": "Anything you build on a lie will fall apart right when you need it most.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -847,7 +851,7 @@
         {
           "id": "b1",
           "set": "battle_chariot_field",
-          "text": "When his golden chariot wheel sank deep into Kurukshetra mud, Karna climbed down unarmed and asked for a fair pause.",
+          "text": "During the battle at Kurukshetra, Karna's heavy chariot wheel got stuck deep in the mud.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -864,9 +868,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "idle",
+              "action": "tremble_grief",
               "nameTag": "KARNA"
             },
             {
@@ -910,7 +914,7 @@
         {
           "id": "b2",
           "set": "battle_chariot_field",
-          "text": "Dust drifted slowly across the silent field between two rival archers staring across memory.",
+          "text": "Karna put down his weapons, climbed out to lift it, and asked Arjuna to pause fairly.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -940,7 +944,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "walk_right"
+              "action": "idle"
             }
           ],
           "props": [
@@ -971,7 +975,7 @@
         {
           "id": "b3",
           "set": "battle_chariot_field",
-          "text": "In that breathless stillness, pride and dharma collided louder than any war drum.",
+          "text": "Krishna reminded Arjuna of the unfair rules Karna had followed earlier, and Arjuna fired back.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -998,7 +1002,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "hold_bow",
               "speaking": false,
               "action": "idle"
@@ -1032,7 +1036,7 @@
         {
           "id": "b4",
           "set": "battle_chariot_field",
-          "text": "Destiny often echoes the quiet kindnesses and mistakes we forgot long ago.",
+          "text": "Your past choices catch up with you, even when you ask others to play fair.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -1051,7 +1055,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "bow_deep"
+              "action": "idle"
             },
             {
               "preset": "prince_tan",
@@ -1059,10 +1063,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
-              "rightArm": "namaste",
+              "leftArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "bow_deep"
+              "action": "idle"
             }
           ],
           "props": [
@@ -1119,7 +1123,7 @@
         {
           "id": "b1",
           "set": "battlefield_dusk",
-          "text": "As the amber sun slipped behind the ridge, even rivals lowered their bows in quiet respect for Karna's unmatched generosity.",
+          "text": "As the sun went down over the battlefield, Karna fell after fighting with everything he had.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -1136,9 +1140,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "idle",
+              "action": "tremble_grief",
               "nameTag": "KARNA"
             },
             {
@@ -1178,7 +1182,7 @@
         {
           "id": "b2",
           "set": "battlefield_dusk",
-          "text": "A final hush swept over the torn banners and glowing embers of dusk.",
+          "text": "Even Krishna paused to honor Karna, knowing how deeply he kept every promise to give.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -1194,7 +1198,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -1206,9 +1210,9 @@
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief"
+              "action": "idle"
             }
           ],
           "props": [
@@ -1235,7 +1239,7 @@
         {
           "id": "b3",
           "set": "battlefield_dusk",
-          "text": "True nobility outlives every flaw when a heart keeps giving till the end.",
+          "text": "Even at the very end, Karna still thought about helping others before himself.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -1292,7 +1296,7 @@
         {
           "id": "b4",
           "set": "battlefield_dusk",
-          "text": "People may forget who won a duel, but they remember who stayed generous.",
+          "text": "People might forget who won an argument, but they always remember who was kind and generous.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -1375,7 +1379,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "A quiet young archer carrying only three arrows promised to end the entire great war in less than a minute.",
+          "text": "Young Barbarika carried only three arrows and claimed he could finish the war in one minute.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -1437,7 +1441,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "When Krishna asked which side he would support, Barbarika answered: always the weaker side.",
+          "text": "When Krishna asked which side he would join, Barbarika said he always helps the weaker side.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -1497,7 +1501,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Krishna smiled gently, seeing instantly how a noble promise would trap itself forever.",
+          "text": "Krishna saw that switching sides would wipe out everyone, so he asked Barbarika to step down.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -1557,7 +1561,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Sometimes wisdom asks a hero to step aside for the greater balance.",
+          "text": "Good intentions still need clear thinking, or they can accidentally make a bad problem worse.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -1643,7 +1647,7 @@
         {
           "id": "b1",
           "set": "forest_ashram",
-          "text": "To test the young stranger's boast, Krishna asked him to pierce every single leaf on a towering sacred banyan tree.",
+          "text": "To test Barbarika's skill, Krishna asked him to mark every leaf on a giant banyan tree.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -1702,7 +1706,7 @@
         {
           "id": "b2",
           "set": "forest_ashram",
-          "text": "Barbarika released one shining arrow that darted smoothly past every branch, marking even a leaf hidden under Krishna's foot.",
+          "text": "Krishna secretly hid one leaf under his foot while Barbarika shot a single glowing arrow.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -1759,7 +1763,7 @@
         {
           "id": "b3",
           "set": "forest_ashram",
-          "text": "Arjuna lowered his bow in hushed astonishment at the precision before him.",
+          "text": "The arrow marked every leaf on the branches, then stopped right above Krishna's hidden foot.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -1786,7 +1790,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "hold_bow",
               "speaking": false,
               "action": "idle"
@@ -1816,7 +1820,7 @@
         {
           "id": "b4",
           "set": "forest_ashram",
-          "text": "Quiet mastery needs no noise to prove itself.",
+          "text": "People with real skill do not need to brag because their work speaks for itself.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -1835,7 +1839,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "bow_deep"
+              "action": "idle"
             },
             {
               "preset": "prince_tan",
@@ -1843,10 +1847,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
-              "rightArm": "namaste",
+              "leftArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "bow_deep"
+              "action": "idle"
             }
           ],
           "props": [
@@ -1899,7 +1903,7 @@
         {
           "id": "b1",
           "set": "mountain_sunburst",
-          "text": "Granted one final wish before the battle began, the young warrior asked only to witness the truth from a high hill.",
+          "text": "Before giving up his life to stop extra bloodshed, Barbarika asked Krishna for one final wish.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -1953,7 +1957,7 @@
         {
           "id": "b2",
           "set": "mountain_sunburst",
-          "text": "From the quiet ridge above Kurukshetra, every shout softened into one larger design.",
+          "text": "He did not ask for fame, only a chance to watch the eighteen-day war unfold.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -1969,7 +1973,7 @@
               "y": 890,
               "scale": 0.907,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -2005,7 +2009,7 @@
         {
           "id": "b3",
           "set": "mountain_sunburst",
-          "text": "Sometimes stepping back reveals the whole story.",
+          "text": "Krishna placed Barbarika's head high on a hilltop so he could see the whole field clearly.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -2057,7 +2061,7 @@
         {
           "id": "b4",
           "set": "mountain_sunburst",
-          "text": "A clear witness sees what fighters blinded by dust can never notice.",
+          "text": "Stepping back from the middle of a fight helps you see the whole truth clearly.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -2135,7 +2139,7 @@
         {
           "id": "b1",
           "set": "mountain_sunburst",
-          "text": "When proud princes argued over who truly won the war, they climbed the silent hill to ask the only witness above them all.",
+          "text": "After the war ended, the Pandava brothers argued over who deserved the most credit for winning.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -2197,7 +2201,7 @@
         {
           "id": "b2",
           "set": "mountain_sunburst",
-          "text": "One calm answer hushed every boast around the mountain fire.",
+          "text": "They climbed the hill to ask Barbarika, since he had watched all eighteen days from above.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -2213,7 +2217,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "hold_bow",
               "speaking": false,
               "action": "idle"
@@ -2257,7 +2261,7 @@
         {
           "id": "b3",
           "set": "mountain_sunburst",
-          "text": "Barbarika smiled: I saw neither sword nor hero, only a golden disc guiding dharma forward.",
+          "text": "Barbarika calmly told them he only saw Krishna's golden disc winning every fight for them.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -2284,7 +2288,7 @@
               "y": 890,
               "scale": 0.907,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -2317,7 +2321,7 @@
         {
           "id": "b4",
           "set": "mountain_sunburst",
-          "text": "Ego takes credit for victories that grace quietly made possible.",
+          "text": "Ego makes us take credit for big wins that other people's help made possible.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -2336,7 +2340,7 @@
               "leftArm": "namaste",
               "rightArm": "hold_bow",
               "speaking": false,
-              "action": "bow_deep"
+              "action": "idle"
             },
             {
               "preset": "child_devotee",
@@ -2344,10 +2348,10 @@
               "y": 890,
               "scale": 0.907,
               "facing": "left",
-              "leftArm": "namaste",
-              "rightArm": "namaste",
+              "leftArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "bow_deep"
+              "action": "idle"
             }
           ],
           "props": [
@@ -2403,7 +2407,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Long after armies vanished into memory, pilgrims lit simple brass lamps for the generous youth who gave without clinging.",
+          "text": "Long after the war ended, travelers climbed the hill to honor Barbarika with simple oil lamps.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -2469,7 +2473,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Soft incense drifted upward under calm dusk stars.",
+          "text": "He gave up his own chance at glory so thousands of soldiers would not die.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -2485,7 +2489,7 @@
               "y": 890,
               "scale": 0.907,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -2533,7 +2537,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Humility turned one short life into a timeless blessing.",
+          "text": "Krishna blessed him so people would remember his selfless courage for generations to come.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -2560,7 +2564,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -2597,7 +2601,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "What you surrender for truth becomes your lasting legacy.",
+          "text": "Giving up your own spotlight to help others leaves a legacy people never forget.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -2687,7 +2691,7 @@
         {
           "id": "b1",
           "set": "battlefield_dusk",
-          "text": "When tired warriors prayed for sleep under dark clouds, one loyal son stepped gladly into the dangerous night watch.",
+          "text": "Late on the fourteenth night of war, tired soldiers could barely stay awake to keep fighting.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -2744,7 +2748,7 @@
         {
           "id": "b2",
           "set": "battlefield_dusk",
-          "text": "Thunder rolled over dusty banners as he smiled bravely at his anxious father.",
+          "text": "Bhima's giant son Ghatotkacha stepped up into the dark without fear to lead the night battle.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -2772,9 +2776,9 @@
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "idle"
+              "action": "tremble_grief"
             }
           ],
           "props": [
@@ -2799,7 +2803,7 @@
         {
           "id": "b3",
           "set": "battlefield_dusk",
-          "text": "No hesitation dimmed his stride into the shadows.",
+          "text": "He smiled at his father and charged straight ahead to shield the exhausted Pandava army.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -2854,7 +2858,7 @@
         {
           "id": "b4",
           "set": "battlefield_dusk",
-          "text": "Love shields those you care about before thinking of tomorrow.",
+          "text": "Real love means stepping up to protect your family when things get hard and scary.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -2935,7 +2939,7 @@
         {
           "id": "b1",
           "set": "battlefield_dusk",
-          "text": "Karna held a divine spear saved exclusively for Arjuna, yet the night storm forced an impossible choice.",
+          "text": "Karna held a divine spear that worked only once, saved strictly to defeat Arjuna later.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -2992,7 +2996,7 @@
         {
           "id": "b2",
           "set": "battlefield_dusk",
-          "text": "Sparks lit the dark ridge as frantic cries begged Karna to save the army.",
+          "text": "In the dark, Ghatotkacha pushed the Kaurava army back so hard that soldiers begged for help.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -3047,7 +3051,7 @@
         {
           "id": "b3",
           "set": "battlefield_dusk",
-          "text": "With a heavy sigh, he raised the gleaming spear into the thunder.",
+          "text": "Left with no other option, Karna threw his precious spear and brought Ghatotkacha down.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -3064,9 +3068,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief"
+              "action": "idle"
             },
             {
               "preset": "warrior_dark_bronze",
@@ -3102,7 +3106,7 @@
         {
           "id": "b4",
           "set": "battlefield_dusk",
-          "text": "Protecting the present sometimes costs a carefully guarded plan.",
+          "text": "Solving an urgent crisis today sometimes forces you to give up your long-term plan.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -3183,7 +3187,7 @@
         {
           "id": "b1",
           "set": "battlefield_dusk",
-          "text": "When dawn broke calm again, mighty Bhima sat motionless on the ground unable to speak a single word.",
+          "text": "When morning light returned, mighty Bhima sat silently on the ground next to his fallen son.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -3236,7 +3240,7 @@
         {
           "id": "b2",
           "set": "battlefield_dusk",
-          "text": "Krishna stood quietly beside him, knowing no clever speech could rush sorrow away.",
+          "text": "The strongest warrior in the army could not hold back his tears over losing Ghatotkacha.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -3252,7 +3256,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -3287,7 +3291,7 @@
         {
           "id": "b3",
           "set": "battlefield_dusk",
-          "text": "Duty sometimes demands a price far heavier than victory.",
+          "text": "Krishna stood calmly beside Bhima, letting him grieve without trying to rush his pain away.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -3314,7 +3318,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -3338,7 +3342,7 @@
         {
           "id": "b4",
           "set": "battlefield_dusk",
-          "text": "Even the strongest shoulders grow heavy when grief knocks.",
+          "text": "Even the toughest people break down when they lose someone they truly love.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -3415,7 +3419,7 @@
         {
           "id": "b1",
           "set": "battle_chariot_field",
-          "text": "Arjuna trembled with confusion seeing Krishna quietly grateful even after a painful sacrifice.",
+          "text": "Arjuna felt confused when he saw Krishna looking relieved right after Ghatotkacha died in battle.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -3474,7 +3478,7 @@
         {
           "id": "b2",
           "set": "battle_chariot_field",
-          "text": "Krishna spoke gently about the deadly spear now spent forever.",
+          "text": "Arjuna asked how Krishna could feel thankful during such a sad morning for their family.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -3490,7 +3494,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -3531,7 +3535,7 @@
         {
           "id": "b3",
           "set": "battle_chariot_field",
-          "text": "Heavy choices often carry hidden mercies unseen in the dark.",
+          "text": "Krishna explained that Karna had spent his unbeatable spear, which meant Arjuna was finally safe.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -3548,9 +3552,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief"
+              "action": "idle"
             },
             {
               "preset": "prince_tan",
@@ -3588,7 +3592,7 @@
         {
           "id": "b4",
           "set": "battle_chariot_field",
-          "text": "Wisdom looks ahead to the lives saved tomorrow, even while mourning today.",
+          "text": "Wise leaders see the lives saved tomorrow, even while grieving a painful loss today.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -3671,7 +3675,7 @@
         {
           "id": "b1",
           "set": "river_night",
-          "text": "Beside quiet night water, a tiny glowing lamp drifted downstream in memory of a fearless child who protected his kin.",
+          "text": "Beside the dark river, Hidimba and Bhima floated a small oil lamp for their son Ghatotkacha.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -3688,9 +3692,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief",
+              "action": "idle",
               "nameTag": "HIDIMBA"
             },
             {
@@ -3733,7 +3737,7 @@
         {
           "id": "b2",
           "set": "river_night",
-          "text": "Silver ripples carried the warm spark slowly beneath silent stars.",
+          "text": "He had stepped into danger without complaining so his father's side could survive the night.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -3763,7 +3767,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "idle"
+              "action": "walk_right"
             }
           ],
           "props": [
@@ -3793,7 +3797,7 @@
         {
           "id": "b3",
           "set": "river_night",
-          "text": "Courage given for love never truly fades.",
+          "text": "As the tiny light drifted away on the water, they held onto pride through their tears.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -3810,9 +3814,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "idle"
+              "action": "tremble_grief"
             },
             {
               "preset": "golden_mace_warrior",
@@ -3853,7 +3857,7 @@
         {
           "id": "b4",
           "set": "river_night",
-          "text": "Gratitude keeps bright souls alive long after dusk.",
+          "text": "People who show up for their family with love are remembered long after they leave.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -3872,7 +3876,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "golden_mace_warrior",
@@ -3880,10 +3884,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -3939,7 +3943,8 @@
         {
           "id": "b1",
           "set": "palace_arch_night",
-          "text": "Unable to sleep on a silk bed of worry, a restless king summoned his wisest minister at midnight.",
+          "text": "King Dhritarashtra could not sleep at night, so he called his wise advisor Vidura for help.",
+          "tts_text": "King Dhritaraashtra could not sleep at night, so he called his wise advisor Vidura for help.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -4000,7 +4005,7 @@
         {
           "id": "b2",
           "set": "palace_arch_night",
-          "text": "Vidura spoke calmly without flattery: wealth, pride, and partiality steal every hour of peace.",
+          "text": "The king was worried about losing his throne after treating his nephews unfairly for years.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -4016,7 +4021,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -4059,7 +4064,7 @@
         {
           "id": "b3",
           "set": "palace_arch_night",
-          "text": "Truth delivered gently heals more than comfort built on denial.",
+          "text": "Vidura spoke the blunt truth: greed, pride, and unfair choices are what steal your sleep.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -4118,7 +4123,7 @@
         {
           "id": "b4",
           "set": "palace_arch_night",
-          "text": "A heavy conscience stays louder than the softest pillow.",
+          "text": "A guilty mind keeps you wide awake, even on the softest bed in the world.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -4203,7 +4208,8 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Sitting beneath quiet leaves, Vidura shared a simple measure of true success: stay steady in praise and calm in blame.",
+          "text": "Sitting under the trees, Vidura explained to Yudhishthira what makes a person truly peaceful inside.",
+          "tts_text": "Sitting under the trees, Vidura explained to Yoodhishtheera what makes a person truly peaceful inside.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -4264,7 +4270,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "No royal decree was needed, only honest reflection every single evening.",
+          "text": "He said a wise person does not brag when praised or fall apart when insulted.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -4323,7 +4329,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "A steady mind owns more freedom than a nervous emperor.",
+          "text": "You do not need a king's power to stay calm, only daily practice controlling your anger.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -4350,7 +4356,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "hold_bow",
               "speaking": false,
               "action": "idle"
@@ -4382,7 +4388,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Self-control turns ordinary days into quiet peace.",
+          "text": "Staying steady in both good and bad times brings more peace than chasing money.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -4467,7 +4473,7 @@
         {
           "id": "b1",
           "set": "golden_citadel",
-          "text": "In a hall eager to please power, Vidura warned softly that silence in front of injustice harms everyone inside.",
+          "text": "In a royal hall full of people cheering bad plans, Vidura refused to stay quiet.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -4520,7 +4526,8 @@
         {
           "id": "b2",
           "set": "golden_citadel",
-          "text": "No loud shout left his lips, only steady clarity against proud laughter.",
+          "text": "He warned Duryodhana that unfair cheating would eventually destroy their entire family and kingdom.",
+          "tts_text": "He warned Dooryodhana that unfair cheating would eventually destroy their entire family and kingdom.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -4550,7 +4557,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "walk_right"
+              "action": "idle"
             }
           ],
           "props": [
@@ -4571,7 +4578,8 @@
         {
           "id": "b3",
           "set": "golden_citadel",
-          "text": "Later, every single word returned to echo inside empty marble walls.",
+          "text": "Duryodhana laughed off the warning, and years later the whole palace stood completely empty.",
+          "tts_text": "Dooryodhana laughed off the warning, and years later the whole palace stood completely empty.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -4622,7 +4630,7 @@
         {
           "id": "b4",
           "set": "golden_citadel",
-          "text": "What you tolerate silently eventually becomes your home.",
+          "text": "When you stay silent around wrong behavior, that problem eventually destroys your own peace too.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -4641,7 +4649,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "golden_mace_warrior",
@@ -4649,10 +4657,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -4699,7 +4707,8 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Skipping gilded banquets packed with hidden motives, Krishna walked straight to a simple mud home for humble greens.",
+          "text": "Duryodhana invited Krishna to a fancy royal feast, hoping to win him over with luxury.",
+          "tts_text": "Dooryodhana invited Krishna to a fancy royal feast, hoping to win him over with luxury.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -4765,7 +4774,8 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Vidura's home glowed warm with sincerity rather than spectacle.",
+          "text": "Krishna politely turned down the gold plates because Duryodhana's heart was full of hate.",
+          "tts_text": "Krishna politely turned down the gold plates because Dooryodhana's heart was full of hate.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -4829,7 +4839,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Where the heart is clean, even simple meals feel sacred.",
+          "text": "Instead, Krishna walked to Vidura's humble mud house and happily ate plain boiled greens.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -4856,7 +4866,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -4893,7 +4903,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Love on a plain plate outshines pride on a golden tray.",
+          "text": "A simple meal shared with real love beats a fancy dinner full of fake smiles.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -4983,7 +4993,7 @@
         {
           "id": "b1",
           "set": "forest_ashram",
-          "text": "Years later in deep forest stillness, aging Vidura closed his eyes peacefully having spoken truth without hatred.",
+          "text": "Years after the war, old Vidura moved into a quiet forest to live out his days.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -5038,7 +5048,8 @@
         {
           "id": "b2",
           "set": "forest_ashram",
-          "text": "Warm morning light drifted across quiet hermitage leaves.",
+          "text": "When King Yudhishthira came to find him, Vidura had let go of every old grudge.",
+          "tts_text": "When King Yoodhishtheera came to find him, Vidura had let go of every old grudge.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -5054,7 +5065,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -5091,7 +5102,7 @@
         {
           "id": "b3",
           "set": "forest_ashram",
-          "text": "A clean conscience needs zero monuments.",
+          "text": "He had always told people the honest truth without hating anyone who refused to listen.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -5144,7 +5155,7 @@
         {
           "id": "b4",
           "set": "forest_ashram",
-          "text": "Speak clearly, stay kind, and let go of whether the room agrees.",
+          "text": "Speak the truth kindly, and do not stay bitter if people choose not to listen.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -5223,7 +5234,8 @@
         {
           "id": "b1",
           "set": "snow_himalaya_peak",
-          "text": "After ruling well for decades, five brothers set down their crowns quietly and walked north toward the snowy horizon.",
+          "text": "After ruling their kingdom well for decades, the five Pandava brothers and Draupadi stepped down.",
+          "tts_text": "After ruling their kingdom well for decades, the five Pandava brothers and Drowpadi stepped down.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -5278,7 +5290,7 @@
         {
           "id": "b2",
           "set": "snow_himalaya_peak",
-          "text": "No golden trumpets followed them up the cool mountain trail.",
+          "text": "They gave up their royal crowns, put on plain clothes, and walked north toward snowy mountains.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -5308,7 +5320,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "idle"
+              "action": "walk_right"
             }
           ],
           "props": [
@@ -5331,7 +5343,7 @@
         {
           "id": "b3",
           "set": "snow_himalaya_peak",
-          "text": "Peace awaited only those willing to travel light.",
+          "text": "No guards or parades followed them as they left everything behind to walk in peace.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -5384,7 +5396,7 @@
         {
           "id": "b4",
           "set": "snow_himalaya_peak",
-          "text": "Knowing when to let go completes every great journey.",
+          "text": "Knowing when it is time to step back and let go completes any big journey.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -5463,7 +5475,8 @@
         {
           "id": "b1",
           "set": "mountain_sunburst",
-          "text": "One by one along the high ridge, tiny hidden attachments slowed proud travelers from reaching the summit.",
+          "text": "As the Pandavas climbed the icy mountain ridge, Draupadi and the younger brothers fell one by one.",
+          "tts_text": "As the Pandavas climbed the icy mountain ridge, Drowpadi and the younger brothers fell one by one.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -5480,9 +5493,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "idle",
+              "action": "tremble_grief",
               "nameTag": "YUDHISHTHIRA"
             },
             {
@@ -5516,7 +5529,8 @@
         {
           "id": "b2",
           "set": "mountain_sunburst",
-          "text": "The wind blew crisp and honest across pale white slopes.",
+          "text": "Bhima asked Yudhishthira why good people were dropping on the cold path before reaching the top.",
+          "tts_text": "Bhima asked Yoodhishtheera why good people were dropping on the cold path before reaching the top.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -5567,7 +5581,8 @@
         {
           "id": "b3",
           "set": "mountain_sunburst",
-          "text": "Each gentle pause asked one question: what did your heart still hold?",
+          "text": "Yudhishthira explained that small hidden attachments and pride held each of them back on the climb.",
+          "tts_text": "Yoodhishtheera explained that small hidden attachments and pride held each of them back on the climb.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -5618,7 +5633,7 @@
         {
           "id": "b4",
           "set": "mountain_sunburst",
-          "text": "What we cling to quietly decides how far we can climb.",
+          "text": "The habits and ego you refuse to drop will decide how far you can go.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -5637,7 +5652,7 @@
               "leftArm": "namaste",
               "rightArm": "hold_bow",
               "speaking": false,
-              "action": "bow_deep"
+              "action": "idle"
             },
             {
               "preset": "woman_grace",
@@ -5645,10 +5660,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
-              "rightArm": "namaste",
+              "leftArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "bow_deep"
+              "action": "idle"
             }
           ],
           "props": [
@@ -5695,7 +5710,7 @@
         {
           "id": "b1",
           "set": "mountain_sunburst",
-          "text": "Even mighty Bhima wondered aloud why sheer strength alone could not carry a traveler safely to the top.",
+          "text": "Even strong Bhima finally collapsed in the deep snow, shocked that his muscles could not save him.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -5748,7 +5763,8 @@
         {
           "id": "b2",
           "set": "mountain_sunburst",
-          "text": "The quiet elder brother answered softly without turning back or judging.",
+          "text": "He called out to Yudhishthira to ask what mistake had stopped him near the finish.",
+          "tts_text": "He called out to Yoodhishtheera to ask what mistake had stopped him near the finish.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -5764,7 +5780,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -5799,7 +5815,8 @@
         {
           "id": "b3",
           "set": "mountain_sunburst",
-          "text": "True steadiness grows from humility, never boasting.",
+          "text": "Yudhishthira answered gently that Bhima often boasted about his power and forgot to be humble.",
+          "tts_text": "Yoodhishtheera answered gently that Bhima often boasted about his power and forgot to be humble.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -5826,7 +5843,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -5850,7 +5867,7 @@
         {
           "id": "b4",
           "set": "mountain_sunburst",
-          "text": "Kindness weighs less on the soul than pride ever does.",
+          "text": "Raw strength cannot carry you far if your pride weighs down every step you take.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -5927,7 +5944,8 @@
         {
           "id": "b1",
           "set": "mountain_sunburst",
-          "text": "At the final sparkling step, only one quiet stray companion remained loyal beside the weary king.",
+          "text": "At the top of the mountain, only a loyal stray dog still walked beside Yudhishthira.",
+          "tts_text": "At the top of the mountain, only a loyal stray dog still walked beside Yoodhishtheera.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -5989,8 +6007,8 @@
         {
           "id": "b2",
           "set": "mountain_sunburst",
-          "text": "Asked to abandon his faithful friend to enter heaven alone, Yudhishthira refused at once.",
-          "tts_text": "Asked to abandon his faithful friend to enter heaven alone, Yoodhishtheera refused at once.",
+          "text": "Indra offered Yudhishthira a ride straight to heaven, on one condition: leave the dog behind.",
+          "tts_text": "Indra offered Yoodhishtheera a ride straight to heaven, on one condition: leave the dog behind.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -6050,7 +6068,8 @@
         {
           "id": "b3",
           "set": "mountain_sunburst",
-          "text": "In that instant, every test turned into quiet light.",
+          "text": "Yudhishthira refused to dump a faithful friend, and the dog turned out to be Lord Dharma.",
+          "tts_text": "Yoodhishtheera refused to dump a faithful friend, and the dog turned out to be Lord Dharma.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -6077,7 +6096,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "hold_staff",
               "speaking": false,
               "action": "idle"
@@ -6110,7 +6129,7 @@
         {
           "id": "b4",
           "set": "mountain_sunburst",
-          "text": "Loyalty asks for nothing back when the crowd goes home.",
+          "text": "Never abandon someone who stood by you just because a better offer comes along.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -6196,7 +6215,8 @@
         {
           "id": "b1",
           "set": "snow_himalaya_peak",
-          "text": "Above clouds and snow, the final gate recognized not victory or crowns, only a heart that refused to leave love behind.",
+          "text": "High above the snowy peaks, Yudhishthira stood at the final gate after losing everything he owned.",
+          "tts_text": "High above the snowy peaks, Yoodhishtheera stood at the final gate after losing everything he owned.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -6257,7 +6277,7 @@
         {
           "id": "b2",
           "set": "snow_himalaya_peak",
-          "text": "Golden rings opened softly across the deep indigo sky.",
+          "text": "He did not get in because of royal titles, big victories, or years on a throne.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -6287,7 +6307,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "walk_right"
+              "action": "idle"
             }
           ],
           "props": [],
@@ -6316,7 +6336,7 @@
         {
           "id": "b3",
           "set": "snow_himalaya_peak",
-          "text": "Duty finished gently where mercy stayed unbroken.",
+          "text": "The gate opened because he refused to leave one helpless companion behind in the cold.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -6333,9 +6353,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief"
+              "action": "idle"
             },
             {
               "preset": "divine_blue",
@@ -6375,7 +6395,7 @@
         {
           "id": "b4",
           "set": "snow_himalaya_peak",
-          "text": "Heaven is never higher than the compassion you refuse to drop.",
+          "text": "In the end, basic kindness matters far more than any trophy or title you collect.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -6460,7 +6480,7 @@
         {
           "id": "b1",
           "set": "river_night",
-          "text": "Seeing his aging father lonely beside the river, young Devavrata gave away his own throne and future without hesitation.",
+          "text": "Prince Devavrata saw his father King Shantanu looking sad because he could not marry Satyavati.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -6515,7 +6535,7 @@
         {
           "id": "b2",
           "set": "river_night",
-          "text": "The sky hushed softly when the solemn vow echoed over moonlit water.",
+          "text": "Her father only wanted Satyavati's future sons to inherit the throne instead of Prince Devavrata.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -6568,7 +6588,7 @@
         {
           "id": "b3",
           "set": "river_night",
-          "text": "From that day forward, everyone called him Bhishma — keeper of the great vow.",
+          "text": "To make his father happy, Devavrata gave up the crown and swore never to marry.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -6621,7 +6641,7 @@
         {
           "id": "b4",
           "set": "river_night",
-          "text": "Love sometimes chooses sacrifice silently without expecting applause.",
+          "text": "Real love sometimes means making a hard sacrifice quietly without waiting for anyone to clap.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -6640,7 +6660,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "white_elder_warrior",
@@ -6648,10 +6668,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -6700,7 +6720,7 @@
         {
           "id": "b1",
           "set": "river_night",
-          "text": "Far from golden courts, a wise young woman asked questions sharper than royal ministers before sealing her promise.",
+          "text": "Satyavati grew up ferrying travelers across the river, far away from rich royal palaces.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -6761,7 +6781,7 @@
         {
           "id": "b2",
           "set": "river_night",
-          "text": "Gentle evening oars drifted past silver river reflections.",
+          "text": "When powerful men made big promises to her, she did not just nod and agree blindly.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -6820,7 +6840,7 @@
         {
           "id": "b3",
           "set": "river_night",
-          "text": "Her steady foresight shaped an entire dynasty.",
+          "text": "She asked smart, clear questions first to protect her own future and her children's rights.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -6879,7 +6899,7 @@
         {
           "id": "b4",
           "set": "river_night",
-          "text": "Clarity before a commitment prevents regret after it.",
+          "text": "Asking clear questions before you say yes saves you from big regrets later on.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -6964,7 +6984,7 @@
         {
           "id": "b1",
           "set": "forest_ashram",
-          "text": "When every royal court refused to help her, Amba stood alone in quiet patience until fate itself answered.",
+          "text": "Bhishma carried Princess Amba away for his brother, ruining her marriage to the man she loved.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -7017,7 +7037,7 @@
         {
           "id": "b2",
           "set": "forest_ashram",
-          "text": "Sacred firelight flickered softly across her unblinking gaze.",
+          "text": "When both men rejected her, Amba walked away alone with no royal court willing to help.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -7068,7 +7088,7 @@
         {
           "id": "b3",
           "set": "forest_ashram",
-          "text": "Forgotten wrongs often return in unexpected forms.",
+          "text": "She prayed for years in the forest and returned in another life as Shikhandi to defeat Bhishma.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -7095,7 +7115,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -7119,7 +7139,7 @@
         {
           "id": "b4",
           "set": "forest_ashram",
-          "text": "Unresolved hurt waits patiently until truth balances the scale.",
+          "text": "Unfair harm you ignore today has a way of coming back to settle the score later.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -7196,7 +7216,7 @@
         {
           "id": "b1",
           "set": "palace_arch_night",
-          "text": "Borrowing a thousand years of borrowed youth, King Yayati finally discovered that desire never fills by feeding it.",
+          "text": "Cursed with sudden old age, King Yayati borrowed his young son Puru's youth for a thousand years.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -7251,7 +7271,7 @@
         {
           "id": "b2",
           "set": "palace_arch_night",
-          "text": "One quiet evening he returned the youthful vigor with humble regret.",
+          "text": "He spent centuries chasing every fun pleasure he wanted, thinking it would finally satisfy him.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -7267,7 +7287,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -7304,7 +7324,7 @@
         {
           "id": "b3",
           "set": "palace_arch_night",
-          "text": "True peace arrived the exact moment he stopped craving.",
+          "text": "Eventually Yayati realized his cravings only grew stronger, so he gave Puru's youth back gladly.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -7331,7 +7351,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "hold_bow",
               "speaking": false,
               "action": "idle"
@@ -7357,7 +7377,7 @@
         {
           "id": "b4",
           "set": "palace_arch_night",
-          "text": "Chasing more is like pouring oil onto a glowing fire.",
+          "text": "Chasing more stuff never makes you feel full; it only makes you want even more.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -7436,7 +7456,7 @@
         {
           "id": "b1",
           "set": "forest_ashram",
-          "text": "When shadows claimed her beloved husband beneath a forest tree, Savitri walked calmly behind Death itself without fear.",
+          "text": "When her husband Satyavan died under a forest tree, Death god Yama came for his soul.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -7504,7 +7524,7 @@
         {
           "id": "b2",
           "set": "forest_ashram",
-          "text": "Her gentle, honest answers won respect with every quiet step.",
+          "text": "Instead of giving up, Savitri walked calmly behind Yama and spoke with respect and clear wisdom.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -7534,7 +7554,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "idle"
+              "action": "walk_right"
             }
           ],
           "props": [
@@ -7570,7 +7590,7 @@
         {
           "id": "b3",
           "set": "forest_ashram",
-          "text": "By dusk, steadfast devotion brought life home again.",
+          "text": "Yama liked her answers so much that he granted wishes until he had to free Satyavan.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -7597,7 +7617,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -7636,7 +7656,7 @@
         {
           "id": "b4",
           "set": "forest_ashram",
-          "text": "Calm wisdom speaks persuasively even to the darkest hour.",
+          "text": "Staying calm and thinking clearly can help you through even the scariest moment in life.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -7728,7 +7748,7 @@
         {
           "id": "b1",
           "set": "celestial_cosmos",
-          "text": "Offered gold, kingdoms, and endless comforts, young Nachiketa politely refused them all for one honest answer about life.",
+          "text": "Young boy Nachiketa waited at Death's door and was offered three wishes by Lord Yama himself.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -7789,7 +7809,7 @@
         {
           "id": "b2",
           "set": "celestial_cosmos",
-          "text": "Lord Yama smiled brightly at a child unbothered by shiny distractions.",
+          "text": "Yama tried to bribe him with gold, kingdoms, and long life so he would drop hard questions.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -7848,7 +7868,7 @@
         {
           "id": "b3",
           "set": "celestial_cosmos",
-          "text": "That fearless dialogue became the timeless Upanishad of inner peace.",
+          "text": "Nachiketa turned down all the shiny gifts and insisted on learning the truth about life.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -7865,9 +7885,9 @@
               "scale": 0.907,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief"
+              "action": "idle"
             },
             {
               "preset": "warrior_dark_bronze",
@@ -7875,7 +7895,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -7907,7 +7927,7 @@
         {
           "id": "b4",
           "set": "celestial_cosmos",
-          "text": "Curious hearts ask questions that outlast every temporary treasure.",
+          "text": "True curiosity about how life works is worth much more than chasing shiny distractions.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -7992,7 +8012,7 @@
         {
           "id": "b1",
           "set": "mountain_sunburst",
-          "text": "A proud ruler cursed into a giant serpent learned that power without humility falls harder than dust.",
+          "text": "Proud King Nahusha got so arrogant in heaven that a curse turned him into a giant snake.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -8045,7 +8065,7 @@
         {
           "id": "b2",
           "set": "mountain_sunburst",
-          "text": "Trapped until a calm stranger answered his hardest riddle, Nahusha bowed in silence.",
+          "text": "He caught Bhima in the forest and refused to let go unless someone answered his riddles.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -8061,7 +8081,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -8096,8 +8116,8 @@
         {
           "id": "b3",
           "set": "mountain_sunburst",
-          "text": "Yudhishthira's gentle honesty freed them both.",
-          "tts_text": "Yoodhishtheera's gentle honesty freed them both.",
+          "text": "Yudhishthira calmly explained that good character defines a person, freeing both Bhima and cursed Nahusha.",
+          "tts_text": "Yoodhishtheera calmly explained that good character defines a person, freeing both Bhima and cursed Nahusha.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -8124,7 +8144,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -8148,7 +8168,7 @@
         {
           "id": "b4",
           "set": "mountain_sunburst",
-          "text": "Never look down on wisdom wrapped in simple clothes.",
+          "text": "Power without humility always makes you fall, while simple kindness lifts everyone up.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -8225,7 +8245,7 @@
         {
           "id": "b1",
           "set": "palace_arch_night",
-          "text": "A royal court laughed at a young scholar's bent body until he reminded them a crooked pot never bends sweet honey inside.",
+          "text": "When young Ashtavakra walked in with a bent body, proud scholars in King Janaka's hall laughed.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -8286,7 +8306,7 @@
         {
           "id": "b2",
           "set": "palace_arch_night",
-          "text": "Silence settled over the proud scholars as the room listened intently.",
+          "text": "Ashtavakra reminded them that crooked sugarcane still holds sweet juice, just like a wise mind.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -8302,7 +8322,7 @@
               "y": 890,
               "scale": 0.907,
               "facing": "right",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -8345,7 +8365,7 @@
         {
           "id": "b3",
           "set": "palace_arch_night",
-          "text": "King Janaka stepped down softly to learn at the boy's feet.",
+          "text": "The whole court went quiet, and King Janaka stepped off his throne to learn from the boy.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -8372,7 +8392,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -8404,7 +8424,7 @@
         {
           "id": "b4",
           "set": "palace_arch_night",
-          "text": "Judge wisdom by clarity of mind, never outer appearance.",
+          "text": "Judge people by the clarity of their mind and heart, never by how they look.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -8489,7 +8509,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "To save one trembling dove from a hungry hawk, King Shibi stepped quietly onto the brass scales himself.",
+          "text": "A scared little dove flew into King Shibi's lap to hide from a hungry chasing hawk.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -8506,9 +8526,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief",
+              "action": "idle",
               "nameTag": "SHIBI"
             },
             {
@@ -8557,7 +8577,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "No royal minister could persuade him to hand over the frightened bird.",
+          "text": "To save the bird fairly, the hawk demanded an equal weight of meat from the king.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -8623,7 +8643,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "His selfless grace turned a harsh test into pure blessing.",
+          "text": "King Shibi stepped onto the scale himself to give his own body instead of the bird.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -8689,7 +8709,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Compassion counts every small life as precious.",
+          "text": "Real compassion protects the weak, even when helping someone small costs you something big.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -8781,7 +8801,7 @@
         {
           "id": "b1",
           "set": "battlefield_dusk",
-          "text": "After forty-eight thirsty days, King Rantideva shared his very last drop of water with a stranger without a pause.",
+          "text": "After starving for forty-eight days, King Rantideva finally got one small cup of clean water.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -8841,7 +8861,7 @@
         {
           "id": "b2",
           "set": "battlefield_dusk",
-          "text": "Each time he lifted the brass cup, another tired traveler appeared beside his door.",
+          "text": "Right before he drank, tired strangers kept knocking on his door begging for food and water.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -8899,7 +8919,7 @@
         {
           "id": "b3",
           "set": "battlefield_dusk",
-          "text": "He smiled in quiet contentment, happy simply to ease someone else's thirst.",
+          "text": "Rantideva gave away his very last drop happily, caring more about easing someone else's thirst.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -8926,7 +8946,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "hold_bow",
               "speaking": false,
               "action": "idle"
@@ -8957,7 +8977,7 @@
         {
           "id": "b4",
           "set": "battlefield_dusk",
-          "text": "Kindness given from scarcity weighs more than wealth given from excess.",
+          "text": "Sharing when you barely have enough yourself means much more than giving away spare leftovers.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -9041,7 +9061,7 @@
         {
           "id": "b1",
           "set": "forest_ashram",
-          "text": "When heavy rain breached the ashram dike, young Aruni lay down across the muddy gap himself to save the crop.",
+          "text": "During heavy rain, teacher Dhaumya sent young student Aruni to fix a broken farm wall.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -9100,7 +9120,7 @@
         {
           "id": "b2",
           "set": "forest_ashram",
-          "text": "Morning found him chilled yet smiling calmly at his grateful teacher.",
+          "text": "Mud kept washing away in the flood, so Aruni could not stop the rushing water.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -9116,7 +9136,7 @@
               "y": 890,
               "scale": 0.907,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -9157,7 +9177,7 @@
         {
           "id": "b3",
           "set": "forest_ashram",
-          "text": "Greatness often grows silently in ordinary duties.",
+          "text": "He lay down in the cold muddy gap all night long to save his teacher's crops.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -9214,7 +9234,7 @@
         {
           "id": "b4",
           "set": "forest_ashram",
-          "text": "Quiet dependability builds character stronger than loud talent.",
+          "text": "Doing ordinary jobs with full heart and reliability builds stronger character than chasing quick fame.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -9233,7 +9253,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "bow_deep"
+              "action": "idle"
             },
             {
               "preset": "sage_elder",
@@ -9241,10 +9261,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
-              "rightArm": "namaste",
+              "leftArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "bow_deep"
+              "action": "idle"
             }
           ],
           "props": [
@@ -9297,7 +9317,8 @@
         {
           "id": "b1",
           "set": "palace_arch_night",
-          "text": "Given clear sight of every sorrow on the battlefield, Sanjaya reported truth gently without softening harsh reality.",
+          "text": "Given special sight to watch the battlefield from afar, Sanjaya reported every update to Dhritarashtra.",
+          "tts_text": "Given special sight to watch the battlefield from afar, Sanjaya reported every update to Dhritaraashtra.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -9314,9 +9335,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief",
+              "action": "idle",
               "nameTag": "SANJAYA"
             },
             {
@@ -9352,7 +9373,7 @@
         {
           "id": "b2",
           "set": "palace_arch_night",
-          "text": "Night after night his calm voice carried difficult updates without anger.",
+          "text": "The blind king only wanted good news, yet his sons kept losing ground every day.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -9368,7 +9389,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -9405,7 +9426,7 @@
         {
           "id": "b3",
           "set": "palace_arch_night",
-          "text": "Honesty kept his own soul steady through grief.",
+          "text": "Sanjaya refused to lie or sugarcoat things, telling the sad truth calmly night after night.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -9422,9 +9443,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief"
+              "action": "idle"
             },
             {
               "preset": "blind_king_robe",
@@ -9432,7 +9453,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -9458,7 +9479,7 @@
         {
           "id": "b4",
           "set": "palace_arch_night",
-          "text": "Real loyalty protects you with truth, never sweet illusions.",
+          "text": "A real friend tells you the honest truth, not fake comfort that hides real trouble.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -9537,7 +9558,7 @@
         {
           "id": "b1",
           "set": "river_night",
-          "text": "Gliding silently over a lotus pond at twilight, a golden swan carried a quiet message between two honest hearts.",
+          "text": "King Nala caught a golden swan in his garden, then kindly let the frightened bird go.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -9596,7 +9617,7 @@
         {
           "id": "b2",
           "set": "river_night",
-          "text": "Soft ripples shimmered across the calm palace garden water.",
+          "text": "Grateful for its freedom, the swan flew straight to Princess Damayanti to tell her about Nala.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -9612,7 +9633,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -9626,7 +9647,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "walk_right"
+              "action": "idle"
             }
           ],
           "props": [
@@ -9653,7 +9674,7 @@
         {
           "id": "b3",
           "set": "river_night",
-          "text": "Even in tangled fate, patience finds a graceful bridge.",
+          "text": "The bird carried honest messages between them until the two finally met and chose each other.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -9710,7 +9731,7 @@
         {
           "id": "b4",
           "set": "river_night",
-          "text": "Goodness travels effortlessly when pride stays out of the way.",
+          "text": "Small acts of kindness you show today often come back to help you later on.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -9793,7 +9814,7 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Stripped of crown and royal name, King Nala stayed humble enough to serve quietly in a stranger's kitchen.",
+          "text": "After losing his entire kingdom in a rigged game, King Nala ended up totally alone.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -9852,7 +9873,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Years of patient humility eventually healed every old mistake.",
+          "text": "Instead of giving up in shame, he took a simple job cooking in another palace.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -9909,7 +9930,7 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Faithful love recognized him beneath every disguise.",
+          "text": "Years later, Damayanti tasted his cooking and recognized her humble husband beneath the disguise.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -9936,7 +9957,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -9966,7 +9987,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Your true dignity never disappears when your title changes.",
+          "text": "Your real worth never vanishes just because you lose a fancy job or title.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -10049,8 +10070,8 @@
         {
           "id": "b1",
           "set": "forest_ashram",
-          "text": "Even soaked by freezing exile rain, Draupadi stood firm beside her vows while anger begged for shortcuts.",
-          "tts_text": "Even soaked by freezing exile rain, Drowpadi stood firm beside her vows while anger begged for shortcuts.",
+          "text": "Soaked by freezing forest storms during exile, Draupadi begged Yudhishthira to fight back right away.",
+          "tts_text": "Soaked by freezing forest storms during exile, Drowpadi begged Yoodhishtheera to fight back right away.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -10113,7 +10134,7 @@
         {
           "id": "b2",
           "set": "forest_ashram",
-          "text": "Warm sparks danced weakly under dripping forest leaves.",
+          "text": "She reminded him how badly they had been cheated out of their home and honor.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -10129,7 +10150,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "hold_bow",
               "speaking": false,
               "action": "idle"
@@ -10174,7 +10195,7 @@
         {
           "id": "b3",
           "set": "forest_ashram",
-          "text": "Patience carried them through darkness into bright dawn.",
+          "text": "Even in pain, they chose to honor their promise and waited out every hard year.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -10201,7 +10222,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -10235,7 +10256,7 @@
         {
           "id": "b4",
           "set": "forest_ashram",
-          "text": "Integrity holds its value even when no reward is visible.",
+          "text": "Keeping your word matters most when life gets hard and shortcuts look super tempting.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -10322,7 +10343,7 @@
         {
           "id": "b1",
           "set": "forest_ashram",
-          "text": "Long after old heroes rested, quiet teachers passed timeless wisdom gently to the next small generation.",
+          "text": "After the great war wiped out older heroes, wise teacher Kripa stayed behind with one job.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -10384,7 +10405,7 @@
         {
           "id": "b2",
           "set": "forest_ashram",
-          "text": "A single golden flame reflected in bright curious eyes.",
+          "text": "He sat with young Prince Parikshit, the last surviving child of the royal family line.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -10444,7 +10465,7 @@
         {
           "id": "b3",
           "set": "forest_ashram",
-          "text": "The epic stayed alive not through swords, but through stories.",
+          "text": "Kripa shared every hard lesson from the war so the boy would rule with wisdom.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -10471,7 +10492,7 @@
               "y": 890,
               "scale": 0.907,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -10504,7 +10525,7 @@
         {
           "id": "b4",
           "set": "forest_ashram",
-          "text": "One careful teacher keeps a century of light alive.",
+          "text": "One patient teacher passing down honest lessons can light the way for a whole generation.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -10523,7 +10544,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "idle"
+              "action": "bow_deep"
             },
             {
               "preset": "child_devotee",
@@ -10531,10 +10552,10 @@
               "y": 890,
               "scale": 0.907,
               "facing": "left",
-              "leftArm": "rest",
-              "rightArm": "speak",
+              "leftArm": "namaste",
+              "rightArm": "namaste",
               "speaking": true,
-              "action": "idle"
+              "action": "bow_deep"
             }
           ],
           "props": [
@@ -10590,7 +10611,7 @@
         {
           "id": "b1",
           "set": "palace_arch_night",
-          "text": "When everyone mocked Karna's humble birth inside the arena, one outstretched hand gifted him respect and a crown.",
+          "text": "At the royal contest, princes mocked Karna for being a poor driver's son instead of royalty.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -10645,7 +10666,8 @@
         {
           "id": "b2",
           "set": "palace_arch_night",
-          "text": "That single act of friendship won loyalty deeper than gold.",
+          "text": "While everyone laughed, Duryodhana walked right up and defended Karna in front of the crowd.",
+          "tts_text": "While everyone laughed, Dooryodhana walked right up and defended Karna in front of the crowd.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -10675,7 +10697,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "idle"
+              "action": "walk_right"
             }
           ],
           "props": [
@@ -10698,7 +10720,8 @@
         {
           "id": "b3",
           "set": "palace_arch_night",
-          "text": "Yet even loyalty needs wisdom to stay safe.",
+          "text": "Duryodhana made Karna king of Anga on the spot, earning his fierce loyalty for life.",
+          "tts_text": "Dooryodhana made Karna king of Anga on the spot, earning his fierce loyalty for life.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -10751,7 +10774,7 @@
         {
           "id": "b4",
           "set": "palace_arch_night",
-          "text": "Never forget how powerfully dignity changes a person's life.",
+          "text": "Standing up for someone's dignity in public can change their entire life, for better or worse.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -10830,8 +10853,8 @@
         {
           "id": "b1",
           "set": "palace_arch_night",
-          "text": "Bearing lifelong secrets calmly, Kunti finally reminded her sons that peace outranks every bitter memory.",
-          "tts_text": "Bearing lifelong secrets calmly, Koonti finally reminded her sons that peace outranks every bitter memory.",
+          "text": "After the war ended, Queen Kunti carried a painful family secret she had hidden for decades.",
+          "tts_text": "After the war ended, Queen Koonti carried a painful family secret she had hidden for decades.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -10886,7 +10909,8 @@
         {
           "id": "b2",
           "set": "palace_arch_night",
-          "text": "Warm lamplight softened the quiet lines along her brow.",
+          "text": "She finally told Yudhishthira the truth about Karna and wept openly for her fallen eldest son.",
+          "tts_text": "She finally told Yoodhishtheera the truth about Karna and wept openly for her fallen eldest son.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -10902,7 +10926,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "namaste",
+              "leftArm": "rest",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -10914,9 +10938,9 @@
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "idle"
+              "action": "tremble_grief"
             }
           ],
           "props": [
@@ -10939,7 +10963,7 @@
         {
           "id": "b3",
           "set": "palace_arch_night",
-          "text": "True victory tastes sweetest when hearts let go.",
+          "text": "She reminded her surviving sons to let go of old anger and rule without bitterness.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -10966,7 +10990,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "hold_bow",
               "speaking": false,
               "action": "idle"
@@ -10992,7 +11016,7 @@
         {
           "id": "b4",
           "set": "palace_arch_night",
-          "text": "Holding anger after a storm only keeps the storm alive.",
+          "text": "Holding onto anger after a fight is over only keeps the hurt alive longer.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -11071,7 +11095,7 @@
         {
           "id": "b1",
           "set": "battle_chariot_field",
-          "text": "Even before the loudest clash in history, Krishna reminded Arjuna to listen for the quiet stillness inside his own breath.",
+          "text": "Right before the huge battle started, Arjuna panicked, felt sick with fear, and dropped his bow.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -11088,9 +11112,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "idle",
+              "action": "tremble_grief",
               "nameTag": "KRISHNA"
             },
             {
@@ -11136,7 +11160,7 @@
         {
           "id": "b2",
           "set": "battle_chariot_field",
-          "text": "A soft golden glow brushed the weathered chariot wheel in dusk.",
+          "text": "Two massive armies stood waiting while Arjuna could not think straight through his racing worries.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -11199,7 +11223,7 @@
         {
           "id": "b3",
           "set": "battle_chariot_field",
-          "text": "Clarity speaks softer than thunder yet guides much further.",
+          "text": "Krishna spoke calmly beside the chariot, teaching Arjuna to quiet his mind and do his duty.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -11226,7 +11250,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "hold_bow",
               "speaking": false,
               "action": "idle"
@@ -11262,7 +11286,7 @@
         {
           "id": "b4",
           "set": "battle_chariot_field",
-          "text": "Calm inside makes every action clearer outside.",
+          "text": "Finding calm inside your own mind helps you handle the loudest chaos around you.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -11351,7 +11375,7 @@
         {
           "id": "b1",
           "set": "river_night",
-          "text": "Silently flowing past proud dynasties, Ganga cradled both triumph and sorrow with the exact same cool grace.",
+          "text": "River goddess Ganga raised young Bhishma with care before returning him to his father King Shantanu.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -11368,9 +11392,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "tremble_grief",
+              "action": "idle",
               "nameTag": "GANGA"
             },
             {
@@ -11418,7 +11442,7 @@
         {
           "id": "b2",
           "set": "river_night",
-          "text": "Floating lamps drifted brightly along her mirrored surface.",
+          "text": "Over decades, she watched proud kings rise, fight bitter wars, and eventually fade away.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -11483,7 +11507,7 @@
         {
           "id": "b3",
           "set": "river_night",
-          "text": "Empires rise and fade, yet quiet grace continues flowing.",
+          "text": "Through every win and loss, the river kept flowing steadily without losing its calm.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -11500,9 +11524,9 @@
               "scale": 1.08,
               "facing": "right",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "idle"
+              "action": "tremble_grief"
             },
             {
               "preset": "white_elder_warrior",
@@ -11548,7 +11572,7 @@
         {
           "id": "b4",
           "set": "river_night",
-          "text": "Stay steady like water: gentle in shape, unstoppable in patience.",
+          "text": "Stay steady like flowing water through good days and bad, without letting chaos break you.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -11639,7 +11663,7 @@
         {
           "id": "b1",
           "set": "river_night",
-          "text": "When duty finally ended, Arjuna gently set down the mighty Gandiva bow instead of clinging to old battles.",
+          "text": "After the long war was over and peace finally returned, Arjuna still held his famous bow.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -11700,7 +11724,7 @@
         {
           "id": "b2",
           "set": "river_night",
-          "text": "Moonlight reflected calmly across quiet ripples beneath his feet.",
+          "text": "That golden Gandiva bow had won him battles, fame, and safety through every hard year.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -11730,7 +11754,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "avatara_rise"
+              "action": "idle"
             }
           ],
           "props": [
@@ -11759,7 +11783,7 @@
         {
           "id": "b3",
           "set": "river_night",
-          "text": "Wisdom knows both when to lift a bow and when to lay it down.",
+          "text": "Instead of clinging to old fights, Arjuna lowered his bow and let it rest for good.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -11818,7 +11842,7 @@
         {
           "id": "b4",
           "set": "river_night",
-          "text": "A tool meant for protection deserves rest once peace returns.",
+          "text": "A strong tool is for solving a problem, not something to carry when peace returns.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -11903,7 +11927,8 @@
         {
           "id": "b1",
           "set": "forest_ashram",
-          "text": "When an empty cooking pot threatened humiliation, one tiny leftover grain of rice was enough for grace to feed a crowd.",
+          "text": "In exile, angry Sage Durvasa arrived with thousands of hungry guests after Draupadi's pot was empty.",
+          "tts_text": "In exile, angry Sage Durvasa arrived with thousands of hungry guests after Drowpadi's pot was empty.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -11922,7 +11947,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "avatara_rise",
+              "action": "idle",
               "nameTag": "KRISHNA"
             },
             {
@@ -11969,7 +11994,8 @@
         {
           "id": "b2",
           "set": "forest_ashram",
-          "text": "Krishna smiled warmly as the exhausted queen offered what little remained.",
+          "text": "Terrified of being cursed, Draupadi prayed to Krishna, who asked to see the washed cooking pot.",
+          "tts_text": "Terrified of being cursed, Drowpadi prayed to Krishna, who asked to see the washed cooking pot.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -11985,7 +12011,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "right",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -12033,7 +12059,7 @@
         {
           "id": "b3",
           "set": "forest_ashram",
-          "text": "Love multiplies even the smallest drop of kindness.",
+          "text": "Krishna ate one tiny grain of rice stuck inside, and suddenly every single guest felt full.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -12097,7 +12123,7 @@
         {
           "id": "b4",
           "set": "forest_ashram",
-          "text": "Never despise a small offering given with a sincere heart.",
+          "text": "Never look down on a tiny effort given with real love and honesty from the heart.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -12187,7 +12213,7 @@
         {
           "id": "b1",
           "set": "golden_citadel",
-          "text": "Nursing one bitter memory through decades, Shakuni built clever traps that eventually burned his own house too.",
+          "text": "Shakuni held onto a bitter family grudge for years and decided to take down Hastinapura quietly.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -12240,7 +12266,8 @@
         {
           "id": "b2",
           "set": "golden_citadel",
-          "text": "Golden dice glimmered darkly beside flickering palace lamps.",
+          "text": "He used rigged dice games and bad advice to push his nephew Duryodhana toward war.",
+          "tts_text": "He used rigged dice games and bad advice to push his nephew Dooryodhana toward war.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -12291,7 +12318,8 @@
         {
           "id": "b3",
           "set": "golden_citadel",
-          "text": "Letting go early costs far less than winning anger.",
+          "text": "Shakuni's clever traps worked at first, yet they ended up destroying Duryodhana and himself too.",
+          "tts_text": "Shakuni's clever traps worked at first, yet they ended up destroying Dooryodhana and himself too.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -12342,7 +12370,7 @@
         {
           "id": "b4",
           "set": "golden_citadel",
-          "text": "Revenge quietly consumes the hands that craft it.",
+          "text": "Holding onto revenge hurts you just as much as the person you want to punish.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -12361,7 +12389,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "bow_deep"
+              "action": "idle"
             },
             {
               "preset": "golden_mace_warrior",
@@ -12369,10 +12397,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
-              "rightArm": "namaste",
+              "leftArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "bow_deep"
+              "action": "idle"
             }
           ],
           "props": [
@@ -12419,8 +12447,8 @@
         {
           "id": "b1",
           "set": "banyan_village",
-          "text": "Before learning how to release an arrow, young Abhimanyu first learned to listen completely to the stillness around him.",
-          "tts_text": "Before learning how to release an arrow, young Abhimanyoo first learned to listen completely to the stillness around him.",
+          "text": "Young Abhimanyu wanted to learn archery right away, just like his famous father Arjuna.",
+          "tts_text": "Young Abhimanyoo wanted to learn archery right away, just like his famous father Arjuna.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -12481,7 +12509,7 @@
         {
           "id": "b2",
           "set": "banyan_village",
-          "text": "Sunlight filtered warmly across young shoulders and steady hands.",
+          "text": "Before letting him shoot, Krishna taught the boy to sit still and calm his busy mind.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -12497,7 +12525,7 @@
               "y": 890,
               "scale": 0.907,
               "facing": "right",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -12511,7 +12539,7 @@
               "leftArm": "rest",
               "rightArm": "speak",
               "speaking": true,
-              "action": "avatara_rise"
+              "action": "idle"
             }
           ],
           "props": [
@@ -12540,7 +12568,8 @@
         {
           "id": "b3",
           "set": "banyan_village",
-          "text": "Preparation always shines brighter under pressure.",
+          "text": "Once Abhimanyu learned to focus quietly first, his hands stayed steady under real pressure.",
+          "tts_text": "Once Abhimanyoo learned to focus quietly first, his hands stayed steady under real pressure.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -12567,7 +12596,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
               "action": "idle"
@@ -12599,7 +12628,7 @@
         {
           "id": "b4",
           "set": "banyan_village",
-          "text": "Deep focus turns hard skills into quiet rhythm.",
+          "text": "Slowing down to focus first makes every hard skill work much better under pressure.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,
@@ -12618,7 +12647,7 @@
               "leftArm": "namaste",
               "rightArm": "rest",
               "speaking": false,
-              "action": "bow_deep"
+              "action": "idle"
             },
             {
               "preset": "divine_blue",
@@ -12626,10 +12655,10 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "namaste",
-              "rightArm": "namaste",
+              "leftArm": "rest",
+              "rightArm": "speak",
               "speaking": true,
-              "action": "bow_deep"
+              "action": "idle"
             }
           ],
           "props": [
@@ -12684,7 +12713,7 @@
         {
           "id": "b1",
           "set": "tree_grid_stage",
-          "text": "From Shantanu's vow to Parikshit's dawn, every branching family tie in the Mahabharata reflects one timeless mirror of human nature.",
+          "text": "From Shantanu's first vow to young Parikshit, the Mahabharata spans five generations of one big family.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.0,
@@ -12751,7 +12780,7 @@
         {
           "id": "b2",
           "set": "tree_grid_stage",
-          "text": "Courage, pride, mercy, and silence intertwined across five generations.",
+          "text": "Across the family tree, real people battled greed, jealousy, broken promises, loyalty, and hard choices.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.16,
@@ -12779,9 +12808,9 @@
               "scale": 1.08,
               "facing": "left",
               "leftArm": "rest",
-              "rightArm": "speak",
+              "rightArm": "rest",
               "speaking": true,
-              "action": "walk_right"
+              "action": "tremble_grief"
             }
           ],
           "props": [
@@ -12816,7 +12845,7 @@
         {
           "id": "b3",
           "set": "tree_grid_stage",
-          "text": "Understand their motives and you understand your own heart better.",
+          "text": "Krishna reminded Arjuna that understanding their mistakes helps us make wiser choices in our own lives.",
           "auraAtX": 220,
           "camera": {
             "zoom": 1.22,
@@ -12843,7 +12872,7 @@
               "y": 890,
               "scale": 1.08,
               "facing": "left",
-              "leftArm": "rest",
+              "leftArm": "namaste",
               "rightArm": "hold_bow",
               "speaking": false,
               "action": "idle"
@@ -12881,7 +12910,7 @@
         {
           "id": "b4",
           "set": "tree_grid_stage",
-          "text": "Every character inside the epic still walks somewhere in our own choices.",
+          "text": "Every flaw and strength in this ancient story still shows up in our choices today.",
           "auraAtX": 500,
           "camera": {
             "zoom": 1.06,

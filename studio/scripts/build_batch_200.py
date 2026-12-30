@@ -127,23 +127,33 @@ def build_audio_and_story(entry: dict, ref_wav: str, bgm_path: str, sheet: int, 
             sb = spec_beats[i] if spec_beats else None
             text = sb["text"] if sb else entry["dialogues"][i]
             tts_text = (sb.get("tts_text") if sb else None) or text
+            # Emotion-based pacing & warmth (calm storytelling, slightly lifted hook/climax, serene closing)
+            if i == beat_count - 1:
+                exag = 0.43
+            elif i == 0:
+                exag = 0.50
+            elif i == beat_count - 2:
+                exag = 0.52
+            else:
+                exag = 0.46
+            model.prepare_conditionals(ref_wav, exaggeration=exag)
             sents = split_sentences(tts_text)
             parts = []
             for si, sent in enumerate(sents):
                 raw = work / f"raw_{i}_{si}.wav"
                 pt = work / f"trim_{i}_{si}.wav"
                 wc = max(1, len(sent.split()))
-                min_s, max_s = max(0.55, wc * 0.22), max(4.5, wc * 0.95)
-                for temp, rep in [(0.68, 1.8), (0.55, 2.0), (0.48, 2.1)]:
+                min_s, max_s = max(0.55, wc * 0.22), max(4.8, wc * 0.96)
+                for temp, rep in [(0.66, 1.85), (0.54, 2.0), (0.48, 2.1)]:
                     wav = model.generate(
-                        sent, language_id="en", exaggeration=0.46,
+                        sent, language_id="en", exaggeration=exag,
                         cfg_weight=0.50, temperature=temp, repetition_penalty=rep,
                     )
                     ta.save(str(raw), wav, model.sr)
                     subprocess.run(
                         [
                             "ffmpeg", "-y", "-v", "error", "-i", str(raw),
-                            "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,atempo=0.94",
+                            "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,atempo=0.91",
                             "-ar", "48000", "-ac", "2", str(pt),
                         ],
                         check=True,
@@ -160,7 +170,7 @@ def build_audio_and_story(entry: dict, ref_wav: str, bgm_path: str, sheet: int, 
                 shutil.copy2(str(parts[0]), str(trim))
             else:
                 sil = work / f"sil_{i}.wav"
-                subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", "0.46", str(sil)], check=True)
+                subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", "0.52", str(sil)], check=True)
                 ct = work / f"c_{i}.txt"
                 ct.write_text("\n".join(f"file '{p}'" for k, pf in enumerate(parts) for p in ([pf, sil] if k < len(parts) - 1 else [pf])) + "\n")
                 subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(ct), "-ar", "48000", "-ac", "2", str(trim)], check=True)
@@ -170,7 +180,7 @@ def build_audio_and_story(entry: dict, ref_wav: str, bgm_path: str, sheet: int, 
             ).decode().strip())
             start_s = round(cursor, 3)
             end_s = round(cursor + dur, 3)
-            pause_after = 1.8 if i == beat_count - 1 else 0.78
+            pause_after = 1.9 if i == beat_count - 1 else 0.88
             beat = {
                 "id": f"b{i+1}",
                 "set": sb["set"] if sb else entry["set"],

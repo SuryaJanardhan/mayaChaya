@@ -97,9 +97,24 @@ def main() -> None:
 
                 try:
                     st = bb.upload_mp4(bucket, mp4, retries=2)
+                    # Also keep unified bucket mayachaya-all-300 in sync (canonical key epic-short-NNN.mp4)
+                    all_url_name = f"epic-short-{sid:03d}.mp4"
+                    import urllib.request
+                    req = urllib.request.Request(
+                        f"{os.environ['SUPABASE_URL'].rstrip('/')}/storage/v1/object/mayachaya-all-300/{all_url_name}",
+                        data=mp4.read_bytes(), method="POST",
+                        headers={
+                            "apikey": os.environ["SUPABASE_SERVICE_ROLE_KEY"],
+                            "Authorization": f"Bearer {os.environ['SUPABASE_SERVICE_ROLE_KEY']}",
+                            "Content-Type": "video/mp4",
+                            "x-upsert": "true",
+                        },
+                    )
+                    with urllib.request.urlopen(req, timeout=180) as r:
+                        all_st = r.status
                     uploaded.add(sid_s)
                     save_uploaded(uploaded)
-                    log(f"UPLOAD_OK #{sid} -> {bucket}/{mp4.name} HTTP {st} (total_uploaded={len(uploaded)}/200)")
+                    log(f"UPLOAD_OK #{sid} -> {bucket}/{mp4.name} HTTP {st} + mayachaya-all-300/{all_url_name} HTTP {all_st} (total_uploaded={len(uploaded)}/200)")
                 except Exception as exc:
                     log(f"UPLOAD_DEFER #{sid}: {exc} (keeping local MP4, continuing renders)")
 
