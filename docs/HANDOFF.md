@@ -2,6 +2,17 @@
 
 Start here with [workspace instructions](../AGENTS.md). This file records where to resume. The [original brief](project-brief.md) provides the full product requirements. The [Phase 0 assessment](phase-0-assessment.md) has the evaluation, source links, architecture, estimates and milestones. Follow the current workspace instructions for laptop access and Cloud commits wherever the historical brief differs.
 
+## 2026-12-30 · Sheets 3–6 (`#101–#300`) ALL COMPLETE & Verified in Supabase (`PASS`)
+
+- **Supabase buckets (private):** `mayachaya-shorts-s3` (`50/50`), `mayachaya-shorts-s4` (`50/50`), `mayachaya-shorts-s5` (`50/50`), `mayachaya-shorts-s6` (`50/50`) → **`200/200` new Shorts live** (plus Sheet 1 `mayachaya-shorts` + Sheet 2 `mayachaya-shorts-s2` = **all `300` catalog slots ready!**).
+- **Overlapped 8-core pipeline:** [pipeline_200_parallel.py](../studio/scripts/pipeline_200_parallel.py) (4-thread TTS) + resilient [render_upload_consumer.py](../studio/scripts/render_upload_consumer.py) (3-worker Remotion + deferred retry uploads) + 5× retry in [build_batch_200.py](../studio/scripts/build_batch_200.py). Sheets `4–6` MP4s stored under `/media/surya/windows/mayaChaya-out/` (`55G` free) keeping Linux `/` untouched.
+- **Gatekeeper spot-check (`#125`, `#175`, `#225`, `#300`):**
+  - Opening titles, `PART x/5` & `FINALE` badges, `nameTag` callouts, new sets (`celestial_cosmos`, `forest_ashram`, `tree_grid_stage`), props (`bansuri_flute`, `lotus_pedestal`, `diya_stand`, `scroll_granth`), and `divine_aura_rings` all render cleanly.
+  - Tail frames (`#175`, `#300`) confirm **zero post-speech subtitle replay**.
+  - Direct audio listen (`#300`): exact Sheet 1 parity — warm, calm voice + solo bass bansuri flute BGM, crisp *"MayaChaya's timeless world"*, zero gibberish or clipping.
+  - Minor non-blocking cosmetic note: 11-letter `nameTag` (`YUDHISHTHIRA`) touches the edges of the fixed 104px pill.
+- **Manifests flipped:** `studio/posts/101.json..300.json` set to `ready_to_post: true`.
+
 ## 2026-12-30 · Sheet 2 Sheet 1-Parity Rebuild COMPLETE: `50/50` Rendered & Uploaded
 
 - **`ALL_DONE rendered=50/50 uploaded=50/50`** via [rebuild_sheet2_s1_audio.py](../studio/scripts/rebuild_sheet2_s1_audio.py) (exact Sheet 1 voice `dreams-base-ref-24k.wav`, real looping PD `bansuri-e-bass-pd.ogg`, `atempo=0.94`, `0.46s`/`0.78s`/`1.8s` pacing, `loudnorm=I=-15.5`, caption fix `e9dc640`, `#51` title fixed to `THE GOLDEN BOW`, `1080×1920` CRF-16, `ffmpeg -xerror` verified).

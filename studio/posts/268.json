@@ -12,7 +12,8 @@
     "provider": "supabase",
     "bucket": "mayachaya-shorts-s6",
     "object_path": "epic-short-268.mp4",
-    "video_url": null
+    "video_url": null,
+    "object": "epic-short-268.mp4"
   },
   "youtube": {
     "title": "Facing Fear One Inch at a Time | Daily Wisdom",
@@ -40,7 +41,7 @@
     "url": null,
     "posted_at": null
   },
-  "ready_to_post": false,
+  "ready_to_post": true,
   "scheduled_slot": "afternoon",
   "notes": ""
 }

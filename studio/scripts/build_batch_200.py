@@ -247,16 +247,35 @@ def render_mp4(sheet: int, sid: int, concurrency: int) -> Path:
     return out_mp4
 
 
-def upload_mp4(bucket: str, mp4: Path) -> int:
+def upload_mp4(bucket: str, mp4: Path, retries: int = 5) -> int:
     supa = os.environ["SUPABASE_URL"].rstrip("/")
     key = os.environ["SUPABASE_SERVICE_ROLE_KEY"]
-    req = urllib.request.Request(
-        f"{supa}/storage/v1/object/{bucket}/{mp4.name}",
-        data=mp4.read_bytes(), method="POST",
-        headers={"apikey": key, "Authorization": f"Bearer {key}", "Content-Type": "video/mp4", "x-upsert": "true"},
-    )
-    with urllib.request.urlopen(req, timeout=180) as r:
-        return r.status
+    data = mp4.read_bytes()
+    url = f"{supa}/storage/v1/object/{bucket}/{mp4.name}"
+    last_err: Exception | None = None
+    for attempt in range(1, retries + 1):
+        try:
+            req = urllib.request.Request(
+                url,
+                data=data,
+                method="POST",
+                headers={
+                    "apikey": key,
+                    "Authorization": f"Bearer {key}",
+                    "Content-Type": "video/mp4",
+                    "x-upsert": "true",
+                },
+            )
+            with urllib.request.urlopen(req, timeout=180) as r:
+                return r.status
+        except Exception as exc:
+            last_err = exc
+            if attempt < retries:
+                wait = min(30, 3 * attempt)
+                print(f"UPLOAD_RETRY {mp4.name} attempt {attempt}/{retries} ({exc}) waiting {wait}s", flush=True)
+                time.sleep(wait)
+    assert last_err is not None
+    raise last_err
 
 
 def main() -> None:
@@ -267,6 +286,7 @@ def main() -> None:
     ap.add_argument("--resume", action="store_true")
     ap.add_argument("--upload", action="store_true")
     ap.add_argument("--concurrency", type=int, default=4)
+    ap.add_argument("--threads", type=int, default=4)
     ap.add_argument("--ref-wav", default=os.getenv("MC_REF_WAV", DEFAULT_REF_WAV))
     ap.add_argument("--bgm", default=os.getenv("MC_BGM_PATH", DEFAULT_BGM))
     ap.add_argument("--chatterbox-root", default=os.getenv("MC_CHATTERBOX_ROOT", str(DEFAULT_CHATTERBOX)))
@@ -289,7 +309,7 @@ def main() -> None:
         import torchaudio as ta_mod
         from chatterbox.mtl_tts import ChatterboxMultilingualTTS
         ta = ta_mod
-        torch.set_num_threads(min(4, os.cpu_count() or 1))
+        torch.set_num_threads(max(1, min(args.threads, os.cpu_count() or 1)))
         model = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
         model.prepare_conditionals(args.ref_wav, exaggeration=0.46)
 

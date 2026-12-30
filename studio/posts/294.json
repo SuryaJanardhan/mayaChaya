@@ -12,7 +12,8 @@
     "provider": "supabase",
     "bucket": "mayachaya-shorts-s6",
     "object_path": "epic-short-294.mp4",
-    "video_url": null
+    "video_url": null,
+    "object": "epic-short-294.mp4"
   },
   "youtube": {
     "title": "Why Camphor Flame Fades Without Smoke | Traditions",
@@ -40,7 +41,7 @@
     "url": null,
     "posted_at": null
   },
-  "ready_to_post": false,
+  "ready_to_post": true,
   "scheduled_slot": "morning",
   "notes": ""
 }
