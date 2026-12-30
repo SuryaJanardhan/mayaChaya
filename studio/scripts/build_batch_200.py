@@ -83,6 +83,16 @@ def build_puppets(entry: dict, beat_idx: int, total: int) -> list[dict]:
     return puppets
 
 
+def load_sheet_entries(sheet: int) -> tuple[list[dict], str]:
+    fname, bucket = SHEET_FILES[sheet]
+    spec_path = CATALOG / fname.replace("scripts_", "director_specs_")
+    if spec_path.exists():
+        data = json.loads(spec_path.read_text(encoding="utf-8"))
+        return data["specs"], bucket
+    data = json.loads((CATALOG / fname).read_text(encoding="utf-8"))
+    return data["scripts"], bucket
+
+
 def build_audio_and_story(entry: dict, ref_wav: str, bgm_path: str, sheet: int, model, ta) -> tuple[Path, Path]:
     sid = int(entry["id"])
     slug = f"epic-short-{sid}"
@@ -97,14 +107,27 @@ def build_audio_and_story(entry: dict, ref_wav: str, bgm_path: str, sheet: int, 
     vo_inputs: list[str] = []
     filter_parts: list[str] = []
     cursor = 0.60
-    dialogues = entry["dialogues"]
-    props = build_prop_placements(entry.get("props", []))
-    vfx_list = [{"type": v, "intensity": 0.72} for v in entry.get("vfx", [])]
+
+    # Prefer pre-analyzed director_specs beat array (zero render-time guesswork).
+    spec_beats = entry.get("beats")
+    if spec_beats:
+        beat_count = len(spec_beats)
+    else:
+        dialogues = entry["dialogues"]
+        beat_count = len(dialogues)
+        props = build_prop_placements(entry.get("props", []))
+        vfx_list = [
+            {"type": v, "intensity": 0.72, **({"y": 430} if v == "rays" else {})}
+            for v in entry.get("vfx", [])
+        ]
 
     with tempfile.TemporaryDirectory(prefix=f"mc_b{sid}_") as td:
         work = Path(td)
-        for i, text in enumerate(dialogues):
-            sents = split_sentences(text)
+        for i in range(beat_count):
+            sb = spec_beats[i] if spec_beats else None
+            text = sb["text"] if sb else entry["dialogues"][i]
+            tts_text = (sb.get("tts_text") if sb else None) or text
+            sents = split_sentences(tts_text)
             parts = []
             for si, sent in enumerate(sents):
                 raw = work / f"raw_{i}_{si}.wav"
@@ -147,23 +170,24 @@ def build_audio_and_story(entry: dict, ref_wav: str, bgm_path: str, sheet: int, 
             ).decode().strip())
             start_s = round(cursor, 3)
             end_s = round(cursor + dur, 3)
-            pause_after = 1.8 if i == len(dialogues) - 1 else 0.78
+            pause_after = 1.8 if i == beat_count - 1 else 0.78
             beat = {
                 "id": f"b{i+1}",
-                "set": entry["set"],
+                "set": sb["set"] if sb else entry["set"],
                 "text": text,
                 **({"title": entry["title"].upper(), "subtitle": entry["subtitle"].upper()} if i == 0 else {}),
                 **({"partBadge": entry["partBadge"]} if (i == 0 and entry.get("partBadge")) else {}),
                 "highlightColor": "#ffe48f",
-                "auraAtX": 360,
+                "auraAtX": sb["auraAtX"] if sb else 360,
+                **({"camera": sb["camera"]} if (sb and sb.get("camera")) else {}),
                 "startS": start_s,
                 "endS": end_s,
                 "startFrame": int(round(start_s * FPS)),
                 "spokenEndFrame": int(round(end_s * FPS)),
                 "endFrame": int(round((end_s + pause_after) * FPS)),
-                "puppets": build_puppets(entry, i, len(dialogues)),
-                "props": props,
-                "vfx": vfx_list,
+                "puppets": sb["puppets"] if sb else build_puppets(entry, i, beat_count),
+                "props": sb["props"] if sb else props,
+                "vfx": sb["vfx"] if sb else vfx_list,
             }
             built_beats.append(beat)
             vo_inputs.extend(["-i", str(trim)])
@@ -172,10 +196,10 @@ def build_audio_and_story(entry: dict, ref_wav: str, bgm_path: str, sheet: int, 
 
         total_dur = round(cursor, 3)
         bgm_off = entry["audio"]["bgm_offset"]
-        vo_lbl = "".join(f"[v{i}]" for i in range(len(dialogues)))
+        vo_lbl = "".join(f"[v{i}]" for i in range(beat_count))
         fc = (
             ";".join(filter_parts)
-            + f";{vo_lbl}amix=inputs={len(dialogues)}:normalize=0,highpass=f=65,equalizer=f=3000:t=q:w=1.2:g=0.9,volume=1.12[vo];"
+            + f";{vo_lbl}amix=inputs={beat_count}:normalize=0,highpass=f=65,equalizer=f=3000:t=q:w=1.2:g=0.9,volume=1.12[vo];"
             + f"[0:a]atrim=start={bgm_off:.1f}:end={bgm_off + total_dur:.3f},asetpts=PTS-STARTPTS,"
             + f"aresample=48000,highpass=f=80,equalizer=f=2200:t=q:w=1.2:g=-3.0,afade=t=in:st=0:d=1.2,afade=t=out:st={total_dur - 2.4:.2f}:d=2.4,volume=0.38[bgm];"
             + "[bgm][vo]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-15.5:TP=-1.5:LRA=9[out]"
@@ -248,8 +272,7 @@ def main() -> None:
     ap.add_argument("--chatterbox-root", default=os.getenv("MC_CHATTERBOX_ROOT", str(DEFAULT_CHATTERBOX)))
     args = ap.parse_args()
 
-    fname, bucket = SHEET_FILES[args.sheet]
-    entries = json.loads((CATALOG / fname).read_text(encoding="utf-8"))["scripts"]
+    entries, bucket = load_sheet_entries(args.sheet)
     if args.only:
         want = {x.strip() for x in args.only.split(",") if x.strip()}
         entries = [e for e in entries if e["id"] in want]

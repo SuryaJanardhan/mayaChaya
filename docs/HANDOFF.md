@@ -2,114 +2,33 @@
 
 Start here with [workspace instructions](../AGENTS.md). This file records where to resume. The [original brief](project-brief.md) provides the full product requirements. The [Phase 0 assessment](phase-0-assessment.md) has the evaluation, source links, architecture, estimates and milestones. Follow the current workspace instructions for laptop access and Cloud commits wherever the historical brief differs.
 
-## 2026-12-29 · Rebuilding Sheet 2 (`#51–#100`) with Sheet 1 Audio Engine + Real PD Bansuri
+## 2026-12-30 · Pre-Flight Director Audit for #101–#300 (Zero Render-Time Guesswork)
 
-- Cancelled old visual-only re-render (`e9dc640` only). Downloaded `dreams-base-ref-24k.wav` and `bansuri-e-bass-pd.ogg` from private bucket `mayachaya-audio-ref` to `/home/antigravity/mayachaya-tools/audio-lib/`.
-- Fixed `#51` clipped title (`THE GOLDEN BOW NO ONE COUL` → `THE GOLDEN BOW`).
-- Added [rebuild_sheet2_s1_audio.py](../studio/scripts/rebuild_sheet2_s1_audio.py) (exact Sheet 1 Chatterbox params, `prepare_conditionals`, runaway retry `temp=0.55`/`rep_pen=2.0`, `atempo=0.94`, `0.46s`/`0.78s`/`1.8s` pauses, looping real PD bansuri `bgm_offset=(id*9)%72`, `loudnorm=I=-15.5`, caption fix `e9dc640`, `x-upsert: true` → `mayachaya-shorts-s2`).
-- Running `#51–#100` in background → `studio/out/rebuild_s2_s1audio.log`.
+- **Added [preanalyze_200.py](../studio/scripts/preanalyze_200.py):** audits all 200 scripts (`#101–#300`) upfront and writes locked per-beat director specs into `studio/src/epics/catalog/director_specs_{101_150,151_200,201_250,251_300}.json` plus the summary report [epics-200-preflight-audit.md](epics-200-preflight-audit.md).
+  - **Audit result:** `200` videos, **`0` hard errors** (every set, preset, prop, and VFX exists in code), **`49` Sanskrit pronunciation overrides** locked into `tts_text` only (clean spellings stay in captions), `117` titles `>32` chars flagged for wrap verification, `41` consecutive multi-part arc set repeats noted.
+  - **Pre-locked choreography:** explicit per-beat `leftArm`, `rightArm`, `action` (`bow_deep` 110, `tremble_grief` 62, `walk_right` 25, `avatara_rise` 20, `raise_bow` 7, `lower_bow` 4, `idle` 1372), per-beat `camera` framing (`zoom`, `originX`, `originY`, `panX`, `panY`), collision-free prop slots, and VFX anchors (`rays` y=430/380, `water_ripples` y=665/710, `divine_aura_rings` behind active hero).
+- **Upgraded [build_batch_200.py](../studio/scripts/build_batch_200.py):** now reads `director_specs_*.json` automatically (falling back to `scripts_*.json` only if missing), feeds `tts_text` to Chatterbox while keeping clean `text` in captions, and copies pre-locked `camera`/`puppets`/`props`/`vfx`/`auraAtX` verbatim into story JSONs.
+- **Included `#101` polish fix:** `EpicShortEngine.tsx` raises `nameTag` to `py - 258 * pScale`; `build_batch_200.py` anchors `rays` at `y=430`.
+- **Running local batch (`task-3267`):** started before the `director_specs` upgrade (`#101–#106` already rendered & uploaded to `mayachaya-shorts-s3`, `#107` generating audio).
 
-## 2026-12-29 · Next-Agent Handoff Pack & Sheet 2 Visual-Only Re-Render Running
+## 2026-12-23 · Completed 2D batch and private storage
 
-- Added complete, secret-free agent handoff doc: [next-agent-handoff-sheet2.md](next-agent-handoff-sheet2.md) (paths, Supabase layout, Cloud Run & Pages URLs, Actions crons, editing CLI, visual upgrades, blockers).
-- Started background visual-only re-render (`--visual-only`, 0 TTS) of `#51–#100` picking up caption fix `e9dc640` and overwriting `mayachaya-shorts-s2` (`x-upsert: true`), logging to `studio/out/rerender_51_100.log`.
+All 50 catalog IDs now have distinct local MP4s. The first producer completed 37/37 with zero reported failures. The catch-up run rendered #22 separately and finished 1/1 at 16:55 IST. The median speech take in the main run took 17.4 seconds. The next run can use four render workers on its last job when speech generation has finished. That last-job adjustment is unbenchmarked. The owner requested storage in a dedicated private bucket in the existing Dreams Supabase project. The renders remain pending individual editorial review and YouTube approval. Cron stays paused.
 
-## 2026-12-29 · Sheet 2 Uploaded to Supabase (`mayachaya-shorts-s2`, `50/50`)
+Use [shorts_archive.py](../studio/scripts/shorts_archive.py) from the workspace. It reads Dreams configuration in memory from the sibling project, with an optional `DREAMS_ENV` path override. Credentials and signed URLs stay outside Git. The separate private bucket is `mayachaya-shorts` and the prefix is `untold-indian-epics/v1`. Locate the title or ID in [the storage index](../studio/src/epics/catalog/storage-index.json). Run `python3 studio/scripts/shorts_archive.py get 22` for a hash-verified copy in `studio/out/retrieved/`. The upload command uses a SHA-256 in each filename, checks the 50 names and sizes against the remote inventory, and stores a versioned JSON index beside the videos.
 
-- Uploaded all **`50/50`** Sheet 2 MP4s (`epic-short-51.mp4`..`epic-short-100.mp4`, `459.01 MiB`, `failed=0`) from Cloud VM into private bucket **`mayachaya-shorts-s2`**.
-- Verified `BUCKET_COUNT=50 MATCHED=50/50 MISSING=[]` and set `"ready_to_post": true` on `studio/posts/051.json..100.json` (zero secrets saved/committed).
-- Next: add separate `mayaChaya` YT + IG secrets in GitHub Settings to begin 3× daily posting.
+Observed archive verification: 50 MP4 names and sizes matched, totaling 434,687,428 bytes. The remote index matched the local JSON byte for byte. Independent fetches of #21 and #22 matched the original SHA-256 values. To recover the index, download `index-ed8a289d9479796e63f71e58d3969ad95cf3482120db1d2fb6a1827828952756.json` from the archive prefix. The Cloud checkout remains unavailable for a commit.
 
-## 2026-12-27 · Deployed to Cloud Run Starter Tier (`https://mayachaya.cloud.run`)
+## 2026-12-23 · 2D batch restart and duplicate repair
 
-- Provisioned free Starter Tier project **`pure-stream-86t0w`** (`chintalajanardhan2004@gmail.com`, canonical region `us-east1`, no billing).
-- Deployed `deploy/cloudrun/` (`mayachaya`, `Ready: True`, `--max=1 --no-cpu-boost`, `python313` no-build):
-  - **Custom URL:** `https://mayachaya.cloud.run`
-  - **Default URL:** `https://mayachaya-665319984158.us-east1.run.app`
-- No Google Sign-In / Firebase Auth used in the static dashboard.
+The interrupted runner was stopped during #08. The catalog had 13 paths but only 12 unique files because #22 pointed to #03's newer render. The #22 pointer and its generator default were cleared. The 37 originally missing entries are running under the transient Linux user service `mayachaya-shorts-50`. A one-shot `mayachaya-shorts-catchup` waits for the producer lock and rescans for missing files, including #22. Both services depend on the laptop user session and mounted assets. Check `systemctl --user status mayachaya-shorts-50 mayachaya-shorts-catchup` and `tail -10 studio/out/batch_50.log` before resuming. A new session can resume with `python3 studio/scripts/batch_generate_50.py` from the workspace. The uploader schedule remains paused.
 
-## 2026-12-29 · Reusable Generic Asset Pack Built (`#101–#300` Ready)
+The [producer](../studio/scripts/batch_generate_50.py) prepares voice conditioning once, uses four CPU inference threads, and overlaps audio for the next entry with a single two-worker Remotion export. It locks out duplicate producers, replaces the catalog atomically after each strict decode, and records failures. Observed #08 completed in 54.1 seconds with five cached takes while #09 narration ran. There were 13 distinct files after #08. Use live counts for later progress. Keep all exports pending individual review until the required independent Gatekeeper checks and owner approval. The Cloud checkout is unavailable for a commit.
 
-- Added **6 new generic character presets** in [PuppetFigure.tsx](../studio/src/epics/PuppetFigure.tsx): `ascetic_ash`, `warrior_dark_bronze`, `fierce_goddess`, `child_devotee`, `winged_messenger`, `elder_queen`.
-- Added **4 new sets** in [EpicSets.tsx](../studio/src/epics/EpicSets.tsx) (`golden_citadel`, `celestial_cosmos`, `banyan_village`, `tree_grid_stage` — 10 sets total).
-- Added [EpicProps.tsx](../studio/src/epics/EpicProps.tsx): **8 attachable weapons/attributes** (`bow_gold`, `gada_gold`, `trishul`, `chakra_disc`, `shankha_shell`, `vel_spear`, `sword_curved`, `bansuri_flute`) + **10 stage items/surroundings** (`diya_stand`, `homa_fire`, `lotus_pedestal`, `kalash_pot`, `scroll_granth`, `royal_crown`, `paduka_sandals`, `banyan_tree`, `floating_stone`, `chariot_wheel`).
-- Added **3 new VFX** in [EpicVfx.tsx](../studio/src/epics/EpicVfx.tsx) (`water_ripples`, `divine_aura_rings`, `sand_drift`) and wired `props`, `partBadge`, and 1.5s `nameTag` callouts into [EpicShortEngine.tsx](../studio/src/epics/EpicShortEngine.tsx).
-- Verified `tsc --noEmit` **PASS**.
+## 2026-12-23 · Dropped `ashen_core` 3D Experiment — Locked 100% on 2D *Kathputli* 50-Video Batch
 
-## 2026-12-29 · 200-Video Pre-Production Plan & Asset Bible (`#101–#300`)
-
-- Added [epics-200-production-plan.md](epics-200-production-plan.md): complete asset bible covering existing presets/sets/VFX, 6 new generic character presets, 4 new environments (`golden_citadel`, `celestial_cosmos`, `banyan_village`, `tree_grid_stage`), 8 attachable weapons/attributes, 10 stage items/surroundings, 3 new VFX, locked Sheet 1 audio/caption/upload parity, anti-repetition rules, 4-batch blueprint (`#101–#300`), and full 50-video Sheet 3 (`#101–#150`) mapping table (deduplicated against `#01–#100`).
-- **Next:** Owner approves Sheet 3 plan → build the new reusable generic presets/sets/props once → generate Sheet 3 scripts & audio → render & audit batches of 10.
-
-## 2026-12-26 · GitHub Pages Live, Supabase Secrets Wired, Sheet 1 Ready & Sheet 2 Bucket Created
-
-- **GitHub Pages enabled** (`build_type: workflow`) at `https://suryajanardhan.github.io/mayaChaya/` (`deploy-pages.yml` dispatched).
-- **GitHub Actions secrets configured** (from authorized Dreams `.env`): `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`. **Confirmed decision (2026-12-26):** `mayaChaya` and `Dreams` will use **separate YouTube channels** (do NOT copy `Dreams`'s YT OAuth tokens). Still pending owner input: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`, `YT_API_KEY`, `YT_CHANNEL_ID`, `IG_USER_ID`, `IG_ACCESS_TOKEN`.
-- **Private Supabase bucket created:** `mayachaya-shorts-s2` (`public=False`; existing `vedious`, `videos`, and `mayachaya-shorts` untouched). Sheet 2 MP4s (`#51–#100`, `509M`) are on the **Cloud VM** (not laptop) and need uploading from the Cloud VM into `mayachaya-shorts-s2`.
-- **Publisher & manifests fixed:** Added Supabase **signed URL** support (`POST /storage/v1/object/sign/...`, 1 h expiry) to [publish_social.py](../studio/scripts/publish_social.py) for private buckets. Remapped Sheet 1 (`001.json..050.json`) from `mayachaya-sheet1` → `mayachaya-shorts` with exact hashed paths (`untold-indian-epics/v1/<object>`) from `storage-index.json` and set `ready_to_post: true`. Remapped Sheet 2 (`051.json..100.json`) to `mayachaya-shorts-s2` (kept `ready_to_post: false` until Cloud VM upload completes).
-
-## 2026-12-25 · Visual Engine Upgrade (`EpicVfx`, 3 New Sets, Per-Beat Camera)
-
-- Existing 50 MP4s in `studio/out/` left untouched; upgrades apply cleanly to future renders.
-- Added [EpicVfx.tsx](../studio/src/epics/EpicVfx.tsx) (`petals`, `sparks`, `embers`, `rain`, `lightning`, `rays`, `glow_burst`, `bow_snap` + shake), 3 sets in [EpicSets.tsx](../studio/src/epics/EpicSets.tsx) (`forest_ashram`, `battlefield_dusk`, `ocean_shore`), and optional per-beat `camera` + `vfx` in [EpicShortEngine.tsx](../studio/src/epics/EpicShortEngine.tsx).
-- Preserved `camera`/`vfx` in [edit_short.py](../studio/scripts/edit_short.py) and [batch_generate_50_v2.py](../studio/scripts/batch_generate_50_v2.py). Verified `tsc --noEmit` + `py_compile` PASS.
-
-## 2026-12-25 · GitHub Actions YT+IG Automation (3× Daily) & Static Analytics Dashboard
-
-- **Setup reality:** Neither YouTube nor Instagram API secrets are configured yet — all workflows safely dry-run until secrets are added ([social-automation-setup.md](social-automation-setup.md)).
-- Generated **`100`** per-video JSON manifests (`studio/posts/001.json`..`100.json`) via [build_post_manifests_100.py](../studio/scripts/build_post_manifests_100.py) with varied human-like YT/IG captions & independent publish tracking.
-- Added [publish_social.py](../studio/scripts/publish_social.py), [collect_analytics.py](../studio/scripts/collect_analytics.py) (`docs/analytics/data.json`, pure math daily/weekly/monthly deltas, `mode=awaiting_keys`), [index.html](index.html) (single-file GitHub Pages dashboard), and `.github/workflows/{publish-reels,collect-analytics,deploy-pages}.yml`.
-- Next: enable GitHub Pages (`Source: GitHub Actions`), add YT/IG/Supabase secrets, upload MP4s to Supabase, and set `ready_to_post: true`.
-
-## 2026-12-24 · Sheet 2 Complete: `50/50` (`#51–#100`) Rendered on Cloud VM
-
-- Completed all **`50/50`** Chatterbox Multilingual CPU + layout v2 HD Shorts (`1080×1920`, `30 fps`, CRF-16, `ffmpeg -xerror` verified, `0` missing, `509M` total in `studio/out/`).
-- All editable scene sources (`spec_<id>_auto.json`, `epic-short-<id>.json`) are Git-tracked and editable individually via [edit_short.py](../studio/scripts/edit_short.py).
-- Waiting on owner signal + Supabase URL/bucket/key for upload.
-
-## 2026-12-24 · Per-Scene Editor (`edit_short.py`) Added · Batch at `19/50` (`#51–#69`)
-
-- Added [edit_short.py](../studio/scripts/edit_short.py) for editing any single scene later (`--visual-only` zero-TTS fast re-render, `--regen-beat bN` single-beat WAV cache clear, `--regen-all`) without touching other Shorts.
-- Live batch is at **`19/50`** (`#51–#69` done, `#70` generating in `studio/out/batch_50_v2.log`).
-
-## 2026-12-24 · Sheet 2 Progress `17/50` (`#51–#67`) + Resuming `#68–#100`
-
-- Completed & verified `17/50` Chatterbox HD Shorts (`#51–#67`) in `studio/out/`.
-- `#68` hit a `30000ms` browser startup timeout; added `--timeout=90000` + 2-try retry to [batch_generate_50_v2.py](../studio/scripts/batch_generate_50_v2.py) and resumed `#68–#100` (`studio/out/batch_50_v2.log`).
-
-## 2026-12-23 · Chatterbox CPU `#51` Verified + Launching Sheet 2 Batch (`#52–#100`)
-
-- Chatterbox Multilingual CPU installed in `/home/antigravity/mayachaya-tools/chatterbox/venv` (`torch 2.6.0+cu124`); weights cached.
-- Verified `#51` (`studio/out/epic-short-51.mp4`, `14.5 MB`, `1,044` f, `34.80s`, `DECODE_OK`, `LRA 4.3 LU`, peak `-1.7 dBFS`). Fixed word-boundary title wrap in [batch_generate_50_v2.py](../studio/scripts/batch_generate_50_v2.py).
-- Launching `#52–#100` background batch (`studio/out/batch_50_v2.log`). MP4s stay in VM until owner shares Supabase details.
-
-## 2026-12-23 · Visual Quality & Layout Upgrade Verified (`v2_layout_check.png`)
-
-- Upgraded [PalaceSet.tsx](../studio/src/epics/PalaceSet.tsx) (lowered moon window, wider arch, royal carpet runner, gold trim, diya floor pools), [EpicSets.tsx](../studio/src/epics/EpicSets.tsx) (dawn horizon glow), and [EpicShortEngine.tsx](../studio/src/epics/EpicShortEngine.tsx) (contact shadows, `1.12×` puppet scale, top/bottom scrims, `top="4.8%"` title).
-- Centered puppet slots in [batch_generate_50_v2.py](../studio/scripts/batch_generate_50_v2.py). Verified `tsc --noEmit` + side-by-side stills (`v2_layout_check.png`, zero overlap). Waiting on Chatterbox CPU install to render Sheet 2.
-
-## 2026-12-23 · `#51` Approved, Title Fix, Sheet 2 Batch Runner & Chatterbox Install
-
-- Owner approved `#51` (`review_51.md`). Fixed `EpicTitleCard` `top: "9%"` → `"5.5%"` in [ShortsCaptions.tsx](../studio/src/epics/ShortsCaptions.tsx).
-- Added [batch_generate_50_v2.py](../studio/scripts/batch_generate_50_v2.py) (`--engine chatterbox|edge`, resumable, `1080×1920` CRF-16 HD).
-- Installing Chatterbox Multilingual CPU in `/home/antigravity/mayachaya-tools/chatterbox/venv`; once done, batch-generate Sheet 2 (`#51–#100`) to `studio/out/` pending Supabase upload signal.
-
-## 2026-12-23 · Review Short `#51` Rendered on Cloud VM (`pending_review`)
-
-- Installed `ffmpeg 6.1.1`, Chromium libs, `edge-tts`, `numpy`, and Remotion (`studio/package.json`, `studio/src/epics-entry.tsx`, `tsc --noEmit` PASS).
-- Added [build_epic_story_vm.py](../studio/scripts/build_epic_story_vm.py) (`edge-tts` `en-IN-PrabhatNeural` + original synthesized ambient tanpura/flute bed) and [spec_51_golden_bow.json](../studio/src/epics/stories/spec_51_golden_bow.json).
-- Rendered `studio/out/epic-short-51-golden-bow.mp4` (`1080×1920`, `30 fps`, `1,034` f, `34.47s`, `13.9 MB`, `DECODE_OK`, peak `-2.7 dBFS`). Visual note: `b1` subtitle touches top of `palace_arch_night` moon window.
-- Updated [t3-context-handoff.md](t3-context-handoff.md) and `.gitignore`. Waiting for owner review before batch-generating `#52–#100` or uploading to Supabase.
-
-## 2026-12-23 · Sheet 2 Catalog (`51–100`) & `t3-context-handoff.md`
-
-- Created [generate_scripts_50_v2.py](../studio/scripts/generate_scripts_50_v2.py) → [scripts_50_v2.json](../studio/src/epics/catalog/scripts_50_v2.json) + [epics-50-scripts-v2.md](epics-50-scripts-v2.md) (`50` unique scripts, `0` title overlap with Sheet 1).
-- Added [t3-context-handoff.md](t3-context-handoff.md) to track exact Cloud VM commands, installs, renders, and pending Supabase upload step.
-- Next: install `ffmpeg` + Remotion deps + TTS in VM, render `#51` for owner review before running all 50.
-
-## 2026-12-23 · Git Policy Updated: Commit & Push Meaningful Changes to `origin/main`
-
-- **Owner directive:** Explicitly updated [AGENTS.md](../AGENTS.md) so every meaningful change is committed and pushed to `origin` (`main`) instead of kept local-only. Generated media, credentials, and large binary assets remain excluded from commits.
+- Owner & agent confirmed `ashen_core` 3D procedural temple rings have zero story/character connection to narration (primitive boxes/cylinders look like Lego pegs). Kept completely off `main` (zero `ashen` files in `studio` or `SuryaJanardhan/mayaChaya`). Upstream PR #3 opened separately on `nkieswetter/ashen-engine` (`linux-core-support` docs/requirements/smoke helper).
+- **Pure 2D *Kathputli* batch resumed:** **`13/50` rendered locally** (`#04`–`#07` completed in `~114s` each once CPU freed up); **`37` remaining** (`#08` → `#50`) running via `batch_generate_50.py`, logging to [batch_50.log](../studio/out/batch_50.log).
 
 ## 2026-12-23 · Cron Paused, README Updated (`25429a1`), Resuming Remaining 41/50 Videos
 

@@ -193,7 +193,7 @@ const BeatLayer: React.FC<{
               actionProgress={Math.min(1, localFrame / Math.max(1, spokenDur * 0.78))}
             />
             {p.nameTag && tagOpacity > 0.02 ? (
-              <g transform={`translate(${p.x}, ${py - 236 * pScale})`} opacity={tagOpacity}>
+              <g transform={`translate(${p.x}, ${py - 258 * pScale})`} opacity={tagOpacity}>
                 <rect x={-52} y={-15} width={104} height={24} rx={12} fill="rgba(14,10,12,0.78)" stroke="#f5d178" strokeWidth="1.2" />
                 <text
                   x={0}
