@@ -10,10 +10,9 @@
   "local_render": "studio/out/sheet6/epic-short-260.mp4",
   "storage": {
     "provider": "supabase",
-    "bucket": "mayachaya-shorts-s6",
+    "bucket": "mayachaya-all-300",
     "object_path": "epic-short-260.mp4",
-    "video_url": null,
-    "object": "epic-short-260.mp4"
+    "video_url": null
   },
   "youtube": {
     "title": "Gita Chapters Mapped Simply | Family Trees",

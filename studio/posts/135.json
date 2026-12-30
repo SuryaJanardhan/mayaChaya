@@ -10,10 +10,9 @@
   "local_render": "studio/out/sheet3/epic-short-135.mp4",
   "storage": {
     "provider": "supabase",
-    "bucket": "mayachaya-shorts-s3",
+    "bucket": "mayachaya-all-300",
     "object_path": "epic-short-135.mp4",
-    "video_url": null,
-    "object": "epic-short-135.mp4"
+    "video_url": null
   },
   "youtube": {
     "title": "The Vow of the Quiet Charioteer | Ramayana",

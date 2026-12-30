@@ -10,10 +10,9 @@
   "local_render": "studio/out/sheet4/epic-short-167.mp4",
   "storage": {
     "provider": "supabase",
-    "bucket": "mayachaya-shorts-s4",
+    "bucket": "mayachaya-all-300",
     "object_path": "epic-short-167.mp4",
-    "video_url": null,
-    "object": "epic-short-167.mp4"
+    "video_url": null
   },
   "youtube": {
     "title": "Six Signs of a Peaceful Mind | Mahabharata",

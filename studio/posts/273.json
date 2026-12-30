@@ -10,10 +10,9 @@
   "local_render": "studio/out/sheet6/epic-short-273.mp4",
   "storage": {
     "provider": "supabase",
-    "bucket": "mayachaya-shorts-s6",
+    "bucket": "mayachaya-all-300",
     "object_path": "epic-short-273.mp4",
-    "video_url": null,
-    "object": "epic-short-273.mp4"
+    "video_url": null
   },
   "youtube": {
     "title": "What Real Strength Actually Looks Like | Daily Wisdom",

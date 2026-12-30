@@ -41,12 +41,13 @@ def list_manifests() -> list[Path]:
     return sorted(POSTS_DIR.glob("[0-9][0-9][0-9].json"))
 
 
-def pick_next_manifest(post_id: str | None) -> Path | None:
+def pick_next_manifests(post_id: str | None, count: int) -> list[Path]:
     if post_id:
         p = POSTS_DIR / f"{int(post_id):03d}.json"
         if not p.exists():
             sys.exit(f"Manifest not found: {p}")
-        return p
+        return [p]
+    picked: list[Path] = []
     for p in list_manifests():
         m = json.loads(p.read_text(encoding="utf-8"))
         if not m.get("ready_to_post", False):
@@ -54,9 +55,96 @@ def pick_next_manifest(post_id: str | None) -> Path | None:
         yt_done = m["youtube"]["status"] == "posted"
         ig_done = m["instagram"]["status"] == "posted"
         if not (yt_done and ig_done):
-            return p
-    # Fallback preview: first unposted regardless of ready_to_post (for dry-run reporting)
-    return None
+            picked.append(p)
+            if len(picked) >= max(1, count):
+                break
+    return picked
+
+
+def upload_tracker_to_supabase() -> None:
+    supa_url = os.getenv("SUPABASE_URL", "").rstrip("/")
+    service_key = os.getenv("SUPABASE_SERVICE_ROLE_KEY", "")
+    xlsx = POSTS_DIR / "mayaChaya-300-tracker.xlsx"
+    if not (supa_url and service_key and xlsx.exists()):
+        return
+    req = urllib.request.Request(
+        f"{supa_url}/storage/v1/object/mayachaya-all-300/tracker/mayaChaya-300-tracker.xlsx",
+        data=xlsx.read_bytes(),
+        method="POST",
+        headers={
+            "apikey": service_key,
+            "Authorization": f"Bearer {service_key}",
+            "Content-Type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "x-upsert": "true",
+        },
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            print(f"TRACKER_SUPA_OK HTTP {r.status}")
+    except Exception as exc:
+        print(f"WARN: tracker Supabase upload failed: {exc}", file=sys.stderr)
+
+
+def send_result_email(results: list[dict], remaining: int, slot_label: str) -> None:
+    host = os.getenv("SMTP_HOST", "")
+    port = int(os.getenv("SMTP_PORT", "587") or 587)
+    user = os.getenv("SMTP_USER", "")
+    pw = os.getenv("SMTP_PASS", "")
+    sender = os.getenv("SMTP_FROM", user)
+    to_addr = os.getenv("SMTP_TO", "")
+    if not (host and user and pw and sender and to_addr and results):
+        print("EMAIL_SKIP: missing SMTP secrets or no results")
+        return
+
+    import smtplib
+    from email.mime.multipart import MIMEMultipart
+    from email.mime.text import MIMEText
+
+    subject = f"mayaChaya {slot_label}: {len(results)} Short(s) processed ({remaining} left in queue)"
+    txt_lines = [f"mayaChaya Auto-Publish Report ({slot_label})", f"Remaining queue: {remaining}/300", ""]
+    html_rows = []
+    for r in results:
+        txt_lines.append(f"#{r['id']} — {r['title']}")
+        txt_lines.append(f"  YouTube:   {r['yt_status']} {r['yt_url'] or r['yt_err'] or ''}".rstrip())
+        txt_lines.append(f"  Instagram: {r['ig_status']} {r['ig_url'] or r['ig_err'] or ''}".rstrip())
+        txt_lines.append("")
+        yt_cell = f'<a href="{r["yt_url"]}">{r["yt_url"]}</a>' if r["yt_url"] else (r["yt_err"] or r["yt_status"])
+        ig_cell = f'<a href="{r["ig_url"]}">{r["ig_url"]}</a>' if r["ig_url"] else (r["ig_err"] or r["ig_status"])
+        html_rows.append(
+            f"<tr><td style='padding:6px 10px;border:1px solid #ddd;'>#{r['id']}</td>"
+            f"<td style='padding:6px 10px;border:1px solid #ddd;'>{r['title']}</td>"
+            f"<td style='padding:6px 10px;border:1px solid #ddd;'>{r['yt_status']}: {yt_cell}</td>"
+            f"<td style='padding:6px 10px;border:1px solid #ddd;'>{r['ig_status']}: {ig_cell}</td></tr>"
+        )
+    html = (
+        f"<h3>mayaChaya Auto-Publish Report ({slot_label})</h3>"
+        f"<p><b>Remaining queue:</b> {remaining} / 300</p>"
+        "<table style='border-collapse:collapse;font-family:Arial,sans-serif;font-size:13px;'>"
+        "<tr style='background:#1f2a44;color:#fff;'>"
+        "<th style='padding:6px 10px;border:1px solid #ddd;'>ID</th>"
+        "<th style='padding:6px 10px;border:1px solid #ddd;'>Title</th>"
+        "<th style='padding:6px 10px;border:1px solid #ddd;'>YouTube</th>"
+        "<th style='padding:6px 10px;border:1px solid #ddd;'>Instagram</th></tr>"
+        + "".join(html_rows)
+        + "</table>"
+        "<p style='font-size:12px;color:#555;'>Tracker updated in Git: <code>studio/posts/mayaChaya-300-tracker.xlsx</code> &amp; Supabase <code>mayachaya-all-300/tracker/</code>.</p>"
+    )
+
+    msg = MIMEMultipart("alternative")
+    msg["Subject"] = subject
+    msg["From"] = sender
+    msg["To"] = to_addr
+    msg.attach(MIMEText("\n".join(txt_lines), "plain", "utf-8"))
+    msg.attach(MIMEText(html, "html", "utf-8"))
+
+    with smtplib.SMTP(host, port, timeout=30) as srv:
+        srv.ehlo()
+        if port in (587, 25):
+            srv.starttls()
+            srv.ehlo()
+        srv.login(user, pw)
+        srv.sendmail(sender, [a.strip() for a in to_addr.split(",") if a.strip()], msg.as_string())
+    print(f"EMAIL_SENT -> {to_addr}")
 
 
 def resolve_video_url(manifest: dict) -> str | None:
@@ -223,64 +311,98 @@ def upload_instagram(manifest: dict, video_url: str) -> tuple[str, str]:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--post-id", default=None, help="Optional specific manifest ID, e.g. 051")
-    ap.add_argument("--dry-run", action="store_true", help="Report next manifest and credentials state without uploading")
+    ap.add_argument("--count", type=int, default=2, help="Number of pending manifests to process per run")
+    ap.add_argument("--dry-run", action="store_true", help="Report next manifests and credentials state without uploading")
     ap.add_argument("--platform", choices=["both", "youtube", "instagram"], default="both")
+    ap.add_argument("--send-email", action="store_true", help="Email live links summary using SMTP_* secrets")
     args = ap.parse_args()
 
     yt_configured = all(os.getenv(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
     ig_configured = all(os.getenv(k) for k in ("IG_USER_ID", "IG_ACCESS_TOKEN"))
 
-    mpath = pick_next_manifest(args.post_id)
-    if mpath is None:
-        print(
-            f"NO_READY_MANIFEST (yt_keys={yt_configured}, ig_keys={ig_configured}). "
-            "Upload MP4s to Supabase, set storage.video_url + ready_to_post=true on manifests."
+    targets = pick_next_manifests(args.post_id, args.count)
+    if not targets:
+        print(f"NO_READY_MANIFEST (yt_keys={yt_configured}, ig_keys={ig_configured}). All 300 may be posted.")
+        return
+
+    results: list[dict] = []
+    any_changed = False
+    for mpath in targets:
+        manifest = json.loads(mpath.read_text(encoding="utf-8"))
+        video_url = resolve_video_url(manifest)
+        print(f"TARGET={manifest['id']} title={manifest['title']!r} video_url={bool(video_url)} dry_run={args.dry_run}")
+
+        if args.dry_run or (not yt_configured and not ig_configured):
+            print(f"DRY_RUN_OK: yt_keys={yt_configured}, ig_keys={ig_configured}, manifest={mpath.relative_to(ROOT)}")
+            continue
+
+        if not video_url:
+            print(f"SKIP: no video_url configured for {manifest['id']} (set storage.video_url or SUPABASE_URL)")
+            continue
+
+        changed = False
+        yt_err = ig_err = ""
+        if args.platform in ("both", "youtube") and manifest["youtube"]["status"] != "posted":
+            if yt_configured:
+                try:
+                    vid, url = upload_youtube(manifest, video_url)
+                    manifest["youtube"].update({"status": "posted", "video_id": vid, "url": url, "posted_at": now_iso(), "last_error": None})
+                    print(f"YT_POSTED: {manifest['id']} -> {url}")
+                    changed = True
+                except Exception as e:
+                    yt_err = str(e)[:400]
+                    manifest["youtube"]["last_error"] = yt_err
+                    print(f"YT_ERROR: {e}", file=sys.stderr)
+                    changed = True
+            else:
+                print("YT_SKIP: missing GitHub secrets")
+
+        if args.platform in ("both", "instagram") and manifest["instagram"]["status"] != "posted":
+            if ig_configured:
+                try:
+                    mid, url = upload_instagram(manifest, video_url)
+                    manifest["instagram"].update({"status": "posted", "media_id": mid, "url": url, "posted_at": now_iso(), "last_error": None})
+                    print(f"IG_POSTED: {manifest['id']} -> {url}")
+                    changed = True
+                except Exception as e:
+                    ig_err = str(e)[:400]
+                    manifest["instagram"]["last_error"] = ig_err
+                    print(f"IG_ERROR: {e}", file=sys.stderr)
+                    changed = True
+            else:
+                print("IG_SKIP: missing GitHub secrets")
+
+        if changed:
+            mpath.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            any_changed = True
+
+        results.append({
+            "id": manifest["id"],
+            "title": manifest["title"],
+            "yt_status": manifest["youtube"]["status"],
+            "yt_url": manifest["youtube"].get("url") or "",
+            "yt_err": yt_err,
+            "ig_status": manifest["instagram"]["status"],
+            "ig_url": manifest["instagram"].get("url") or "",
+            "ig_err": ig_err,
+        })
+
+    if any_changed:
+        import subprocess
+        subprocess.run([sys.executable, str(ROOT / "studio/scripts/build_tracker_xlsx.py")], check=True)
+        upload_tracker_to_supabase()
+
+    if args.send_email and results:
+        remaining = sum(
+            1 for p in list_manifests()
+            if not (
+                (d := json.loads(p.read_text(encoding="utf-8")))["youtube"]["status"] == "posted"
+                and d["instagram"]["status"] == "posted"
+            )
         )
-        return
-
-    manifest = json.loads(mpath.read_text(encoding="utf-8"))
-    video_url = resolve_video_url(manifest)
-    print(f"TARGET={manifest['id']} title={manifest['title']!r} video_url={bool(video_url)} dry_run={args.dry_run}")
-
-    if args.dry_run or (not yt_configured and not ig_configured):
-        print(f"DRY_RUN_OK: yt_keys={yt_configured}, ig_keys={ig_configured}, manifest={mpath.relative_to(ROOT)}")
-        return
-
-    if not video_url:
-        print(f"SKIP: no video_url configured for {manifest['id']} (set storage.video_url or SUPABASE_URL)")
-        return
-
-    changed = False
-    if args.platform in ("both", "youtube") and manifest["youtube"]["status"] != "posted":
-        if yt_configured:
-            try:
-                vid, url = upload_youtube(manifest, video_url)
-                manifest["youtube"].update({"status": "posted", "video_id": vid, "url": url, "posted_at": now_iso()})
-                print(f"YT_POSTED: {manifest['id']} -> {url}")
-                changed = True
-            except Exception as e:
-                manifest["youtube"]["last_error"] = str(e)[:400]
-                print(f"YT_ERROR: {e}", file=sys.stderr)
-                changed = True
-        else:
-            print("YT_SKIP: missing GitHub secrets")
-
-    if args.platform in ("both", "instagram") and manifest["instagram"]["status"] != "posted":
-        if ig_configured:
-            try:
-                mid, url = upload_instagram(manifest, video_url)
-                manifest["instagram"].update({"status": "posted", "media_id": mid, "url": url, "posted_at": now_iso()})
-                print(f"IG_POSTED: {manifest['id']} -> {url}")
-                changed = True
-            except Exception as e:
-                manifest["instagram"]["last_error"] = str(e)[:400]
-                print(f"IG_ERROR: {e}", file=sys.stderr)
-                changed = True
-        else:
-            print("IG_SKIP: missing GitHub secrets")
-
-    if changed:
-        mpath.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        ist_hour = (dt.datetime.now(dt.timezone.utc).hour + 5) % 24
+        slot_label = "Morning" if ist_hour < 14 else "Evening"
+        send_result_email(results, remaining, slot_label)
 
 
 if __name__ == "__main__":

@@ -1,15 +1,19 @@
-name: Publish Reels (3x Daily)
+name: Publish Reels & Shorts (2x Daily x 2 Videos)
 
 on:
   schedule:
-    # 8:00 AM, 2:00 PM, 8:00 PM IST (UTC+5:30)
-    - cron: "30 2,8,14 * * *"
+    # 08:30 AM IST (03:00 UTC) and 06:30 PM IST (13:00 UTC) — 2 videos per slot = 4/day
+    - cron: "0 3,13 * * *"
   workflow_dispatch:
     inputs:
       post_id:
-        description: "Optional manifest ID (e.g. 051). Leave empty for next ready post."
+        description: "Optional manifest ID (e.g. 051). Leave empty for next pending ready posts."
         required: false
         default: ""
+      count:
+        description: "How many videos to publish in this run"
+        required: false
+        default: "2"
       dry_run:
         description: "Dry run without uploading"
         type: boolean
@@ -40,7 +44,7 @@ jobs:
             pip install --quiet google-api-python-client google-auth-oauthlib google-auth-httplib2
           fi
 
-      - name: Publish next Short/Reel to YouTube & Instagram
+      - name: Publish 2 Shorts & Reels to YouTube & Instagram + update Excel + email links
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -49,8 +53,14 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          SMTP_FROM: ${{ secrets.SMTP_FROM }}
+          SMTP_TO: ${{ secrets.SMTP_TO }}
         run: |
-          ARGS=""
+          ARGS="--count ${{ github.event.inputs.count || '2' }} --platform both --send-email"
           if [ -n "${{ github.event.inputs.post_id }}" ]; then
             ARGS="$ARGS --post-id ${{ github.event.inputs.post_id }}"
           fi
@@ -59,12 +69,12 @@ jobs:
           fi
           python3 studio/scripts/publish_social.py $ARGS
 
-      - name: Commit updated post manifest state
+      - name: Commit updated manifests & Excel tracker
         run: |
           if [ -n "$(git status --porcelain studio/posts/)" ]; then
             git config user.name "mayachaya-bot"
             git config user.email "mayachaya-bot@users.noreply.github.com"
             git add studio/posts/
-            git commit -m "chore(social): update publish state [skip ci]"
+            git commit -m "chore(social): update publish state & Excel tracker [skip ci]"
             git push
           fi

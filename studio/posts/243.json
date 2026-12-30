@@ -10,10 +10,9 @@
   "local_render": "studio/out/sheet5/epic-short-243.mp4",
   "storage": {
     "provider": "supabase",
-    "bucket": "mayachaya-shorts-s5",
+    "bucket": "mayachaya-all-300",
     "object_path": "epic-short-243.mp4",
-    "video_url": null,
-    "object": "epic-short-243.mp4"
+    "video_url": null
   },
   "youtube": {
     "title": "The Potter Who Shaped Clay With Patience | Puranas",

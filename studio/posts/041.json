@@ -10,8 +10,8 @@
   "local_render": null,
   "storage": {
     "provider": "supabase",
-    "bucket": "mayachaya-shorts",
-    "object_path": "untold-indian-epics/v1/41-c6b6a3dd61e3fa31b2cea09e76a4316389d5194f9723f60ec87cfd515e765cd1.mp4",
+    "bucket": "mayachaya-all-300",
+    "object_path": "epic-short-041.mp4",
     "video_url": null
   },
   "youtube": {

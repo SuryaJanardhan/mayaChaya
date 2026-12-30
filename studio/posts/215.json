@@ -10,10 +10,9 @@
   "local_render": "studio/out/sheet5/epic-short-215.mp4",
   "storage": {
     "provider": "supabase",
-    "bucket": "mayachaya-shorts-s5",
+    "bucket": "mayachaya-all-300",
     "object_path": "epic-short-215.mp4",
-    "video_url": null,
-    "object": "epic-short-215.mp4"
+    "video_url": null
   },
   "youtube": {
     "title": "The Lesson of Sharing the Nectar | Puranas",

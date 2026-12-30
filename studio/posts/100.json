@@ -10,10 +10,9 @@
   "local_render": "studio/out/epic-short-100.mp4",
   "storage": {
     "provider": "supabase",
-    "bucket": "mayachaya-shorts-s2",
+    "bucket": "mayachaya-all-300",
     "object_path": "epic-short-100.mp4",
-    "video_url": null,
-    "object": "epic-short-100.mp4"
+    "video_url": null
   },
   "youtube": {
     "title": "The River That Forgot Where It Came From | Puranas",
